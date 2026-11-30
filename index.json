@@ -1,6 +1,6 @@
 {
   "lang": "de",
-  "generated": "2026-11-30T02:12:04.102Z",
+  "generated": "2026-11-30T02:12:33.805Z",
   "total_datasets": 599,
   "total_records": 1885756,
   "categories": [
@@ -1096,26 +1096,25 @@
     },
     {
       "id": "de-groesste-molkereiunternehmen-deutschland",
-      "name": "Die größten Molkereiunternehmen in Deutschland nach Umsatz",
+      "name": "Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022)",
       "category": "economy",
       "record_count": 20,
       "columns": [
         "rang",
         "unternehmen",
-        "umsatz_deutschland_mio_eur",
-        "jahr"
+        "umsatz_deutschland_mio_eur"
       ],
       "source": "https://de.wikipedia.org/wiki/Liste_der_größten_Molkereiunternehmen",
       "updated": "2026-11",
-      "size": 4631,
+      "size": 4182,
       "files": {
         "csv": {
           "name": "de-groesste-molkereiunternehmen-deutschland_DE.csv",
-          "size": 1008
+          "size": 861
         },
         "xlsx": {
           "name": "de-groesste-molkereiunternehmen-deutschland_DE.xlsx",
-          "size": 7478
+          "size": 7393
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "id": "de-groesste-molkereiunternehmen-deutschland",
-  "name": "Die größten Molkereiunternehmen in Deutschland nach Umsatz",
-  "title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz",
-  "description": "Rangliste der 20 größten Molkereiunternehmen in Deutschland nach Umsatz in Deutschland (Mio. €) mit Bezugsjahr.",
+  "name": "Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022)",
+  "title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022)",
+  "description": "Rangliste der 20 größten Molkereiunternehmen in Deutschland nach Umsatz in Deutschland (Mio. €) im Jahr 2022.",
   "category": "economy",
   "source": "https://de.wikipedia.org/wiki/Liste_der_größten_Molkereiunternehmen",
   "source_url": "https://de.wikipedia.org/wiki/Liste_der_größten_Molkereiunternehmen",
@@ -23,142 +23,117 @@
       "key": "umsatz_deutschland_mio_eur",
       "label": "Umsatz Deutschland Mio Eur",
       "type": "number"
-    },
-    {
-      "key": "jahr",
-      "label": "Jahr",
-      "type": "number"
     }
   ],
   "rows": [
     {
       "rang": 1,
       "unternehmen": "DMK Deutsches Milchkontor GmbH",
-      "umsatz_deutschland_mio_eur": 5500,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 5500
     },
     {
       "rang": 2,
       "unternehmen": "Unternehmensgruppe Theo Müller S.e.c.s.",
-      "umsatz_deutschland_mio_eur": 3200,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 3200
     },
     {
       "rang": 3,
       "unternehmen": "Hochland SE",
-      "umsatz_deutschland_mio_eur": 2200,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 2200
     },
     {
       "rang": 4,
       "unternehmen": "Hochwald Foods GmbH",
-      "umsatz_deutschland_mio_eur": 1975,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1975
     },
     {
       "rang": 5,
       "unternehmen": "Arla Foods GmbH",
-      "umsatz_deutschland_mio_eur": 1737,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1737
     },
     {
       "rang": 6,
       "unternehmen": "Fude + Serrahn Milchprodukte GmbH & Co. KG",
-      "umsatz_deutschland_mio_eur": 1700,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1700
     },
     {
       "rang": 7,
       "unternehmen": "Molkerei Ammerland eG",
-      "umsatz_deutschland_mio_eur": 1679,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1679
     },
     {
       "rang": 8,
       "unternehmen": "FrieslandCampina Germany GmbH",
-      "umsatz_deutschland_mio_eur": 1157,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1157
     },
     {
       "rang": 9,
       "unternehmen": "Uelzena eG",
-      "umsatz_deutschland_mio_eur": 1077,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1077
     },
     {
       "rang": 10,
       "unternehmen": "Lactalis Deutschland GmbH",
-      "umsatz_deutschland_mio_eur": 1040,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1040
     },
     {
       "rang": 11,
       "unternehmen": "Zott SE & Co. KG",
-      "umsatz_deutschland_mio_eur": 1025,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1025
     },
     {
       "rang": 12,
       "unternehmen": "Bayernland eG",
-      "umsatz_deutschland_mio_eur": 1000,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 1000
     },
     {
       "rang": 13,
       "unternehmen": "Meierei Barmstedt eG",
-      "umsatz_deutschland_mio_eur": 926,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 926
     },
     {
       "rang": 14,
       "unternehmen": "frischli Milchwerke GmbH",
-      "umsatz_deutschland_mio_eur": 884,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 884
     },
     {
       "rang": 15,
       "unternehmen": "Meggle Group GmbH",
-      "umsatz_deutschland_mio_eur": 880,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 880
     },
     {
       "rang": 16,
       "unternehmen": "Molkerei Gropper GmbH & Co. KG",
-      "umsatz_deutschland_mio_eur": 850,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 850
     },
     {
       "rang": 17,
       "unternehmen": "Rücker GmbH + Ostsee-Molkerei Wismar GmbH",
-      "umsatz_deutschland_mio_eur": 823,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 823
     },
     {
       "rang": 18,
       "unternehmen": "Bayerische Milchindustrie eG",
-      "umsatz_deutschland_mio_eur": 818,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 818
     },
     {
       "rang": 19,
       "unternehmen": "Privatmolkerei Bechtel – Naabtaler Milchwerke GmbH & Co. KG",
-      "umsatz_deutschland_mio_eur": 800,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 800
     },
     {
       "rang": 20,
       "unternehmen": "Goldsteig Käserei Bayerwald GmbH",
-      "umsatz_deutschland_mio_eur": 716,
-      "jahr": 2022
+      "umsatz_deutschland_mio_eur": 716
     }
   ],
   "meta": {
-    "title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz - Free Download",
-    "description": "Rangliste der 20 größten Molkereiunternehmen in Deutschland nach Umsatz in Deutschland (Mio. €) mit Bezugsjahr. Contains 20 records. Download in Excel, CSV, PDF formats.",
-    "seo_title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz | ListBase",
-    "seo_description": "Download Die größten Molkereiunternehmen in Deutschland nach Umsatz — 20 records. Available in Excel, CSV, PDF formats.",
+    "title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022) - Free Download",
+    "description": "Rangliste der 20 größten Molkereiunternehmen in Deutschland nach Umsatz in Deutschland (Mio. €) im Jahr 2022. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022) | ListBase",
+    "seo_description": "Download Die größten Molkereiunternehmen in Deutschland nach Umsatz (2022) — 20 records. Available in Excel, CSV, PDF formats.",
     "key_takeaways": [
-      "Contains 20 records / 4 fields",
+      "Contains 20 records / 3 fields",
       "Available for free download in Excel, CSV, and PDF formats",
       "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_größten_Molkereiunternehmen"
     ]
