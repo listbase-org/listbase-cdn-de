@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-11-30T02:12:33.805Z",
-  "total_datasets": 599,
-  "total_records": 1885756,
+  "generated": "2026-11-30T02:24:53.191Z",
+  "total_datasets": 600,
+  "total_records": 1886972,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3851,6 +3851,40 @@
         "xlsx": {
           "name": "de-ch-kaesesorten_DE.xlsx",
           "size": 8344
+        }
+      }
+    },
+    {
+      "id": "de-ch-naehrwerte-lebensmittel",
+      "name": "Nährwerte von Lebensmitteln (Schweizer Nährwertdatenbank)",
+      "category": "food",
+      "record_count": 1216,
+      "columns": [
+        "name",
+        "synonyme",
+        "kategorie",
+        "energie_kcal",
+        "energie_kj",
+        "fett_g",
+        "gesaettigte_fettsaeuren_g",
+        "kohlenhydrate_g",
+        "zucker_g",
+        "nahrungsfasern_g",
+        "protein_g",
+        "salz_g",
+        "wasser_g"
+      ],
+      "source": "https://naehrwertdaten.ch/de/downloads/",
+      "updated": "2026-11",
+      "size": 503663,
+      "files": {
+        "csv": {
+          "name": "de-ch-naehrwerte-lebensmittel_DE.csv",
+          "size": 171359
+        },
+        "xlsx": {
+          "name": "de-ch-naehrwerte-lebensmittel_DE.xlsx",
+          "size": 93040
         }
       }
     },
