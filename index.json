@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-11-27T02:11:53.737Z",
-  "total_datasets": 597,
-  "total_records": 1885228,
+  "generated": "2026-11-30T02:11:55.915Z",
+  "total_datasets": 598,
+  "total_records": 1885736,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -289,6 +289,30 @@
         "xlsx": {
           "name": "de-landwirtschaftsminister_DE.xlsx",
           "size": 10054
+        }
+      }
+    },
+    {
+      "id": "de-molkereien-deutschland",
+      "name": "Molkereien in Deutschland",
+      "category": "agriculture",
+      "record_count": 508,
+      "columns": [
+        "zulassungsnummer",
+        "unternehmen",
+        "ort"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Molkereien_in_Deutschland",
+      "updated": "2026-11",
+      "size": 67935,
+      "files": {
+        "csv": {
+          "name": "de-molkereien-deutschland_DE.csv",
+          "size": 28339
+        },
+        "xlsx": {
+          "name": "de-molkereien-deutschland_DE.xlsx",
+          "size": 26230
         }
       }
     },
