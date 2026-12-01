@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-01T02:10:37.904Z",
-  "total_datasets": 601,
-  "total_records": 1887681,
+  "generated": "2026-12-01T02:10:46.793Z",
+  "total_datasets": 602,
+  "total_records": 1887717,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -5901,6 +5901,32 @@
         "xlsx": {
           "name": "de-bundeslaender-lebenserwartung_DE.xlsx",
           "size": 7429
+        }
+      }
+    },
+    {
+      "id": "de-ch-psychiatrische-kliniken",
+      "name": "Psychiatrische Kliniken in der Schweiz nach Kanton",
+      "category": "health",
+      "record_count": 36,
+      "columns": [
+        "kanton",
+        "traditionelle_bezeichnung",
+        "standort",
+        "gruendungsjahr",
+        "heutige_institution"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_psychiatrischen_Kliniken_in_der_Schweiz",
+      "updated": "2026-12",
+      "size": 9686,
+      "files": {
+        "csv": {
+          "name": "de-ch-psychiatrische-kliniken_DE.csv",
+          "size": 2710
+        },
+        "xlsx": {
+          "name": "de-ch-psychiatrische-kliniken_DE.xlsx",
+          "size": 8472
         }
       }
     },

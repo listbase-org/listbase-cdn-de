@@ -1,0 +1,303 @@
+{
+  "id": "de-ch-psychiatrische-kliniken",
+  "name": "Psychiatrische Kliniken in der Schweiz nach Kanton",
+  "title": "Psychiatrische Kliniken in der Schweiz nach Kanton",
+  "description": "Historische kantonale psychiatrische Kliniken der Schweiz mit traditioneller Bezeichnung, Standort, Gründungsjahr und heute zuständiger Institution, geordnet nach Kanton (bei Kantonen ohne eigene Klinik nur die zuständige Institution).",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Liste_von_psychiatrischen_Kliniken_in_der_Schweiz",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_von_psychiatrischen_Kliniken_in_der_Schweiz",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "kanton",
+      "label": "Kanton",
+      "type": "string"
+    },
+    {
+      "key": "traditionelle_bezeichnung",
+      "label": "Traditionelle Bezeichnung",
+      "type": "string"
+    },
+    {
+      "key": "standort",
+      "label": "Standort",
+      "type": "string"
+    },
+    {
+      "key": "gruendungsjahr",
+      "label": "Gruendungsjahr",
+      "type": "number"
+    },
+    {
+      "key": "heutige_institution",
+      "label": "Heutige Institution",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kanton": "Aargau",
+      "traditionelle_bezeichnung": "Königsfelden",
+      "standort": "Windisch",
+      "gruendungsjahr": 1868,
+      "heutige_institution": "Psychiatrische Dienste Aargau"
+    },
+    {
+      "kanton": "Appenzell Ausserrhoden",
+      "traditionelle_bezeichnung": "Krombach",
+      "standort": "Herisau",
+      "gruendungsjahr": 1908,
+      "heutige_institution": "Psychiatrisches Zentrum Appenzell Ausserrhoden"
+    },
+    {
+      "kanton": "Appenzell Innerrhoden",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Psychiatrisches Zentrum Appenzell Ausserrhoden"
+    },
+    {
+      "kanton": "Basel-Landschaft",
+      "traditionelle_bezeichnung": "Hasenbühl",
+      "standort": "Liestal",
+      "gruendungsjahr": 1930,
+      "heutige_institution": "Psychiatrie Baselland"
+    },
+    {
+      "kanton": "Basel-Stadt",
+      "traditionelle_bezeichnung": "Markgräflerhof",
+      "standort": "Basel",
+      "gruendungsjahr": 1842,
+      "heutige_institution": "Universitäre Psychiatrische Kliniken Basel"
+    },
+    {
+      "kanton": "Basel-Stadt",
+      "traditionelle_bezeichnung": "Friedmatt",
+      "standort": "Basel",
+      "gruendungsjahr": 1886,
+      "heutige_institution": "Universitäre Psychiatrische Kliniken Basel"
+    },
+    {
+      "kanton": "Bern",
+      "traditionelle_bezeichnung": "Waldau",
+      "standort": "Bern",
+      "gruendungsjahr": 1855,
+      "heutige_institution": "Universitäre Psychiatrische Dienste Bern"
+    },
+    {
+      "kanton": "Bern",
+      "traditionelle_bezeichnung": "Münsingen",
+      "standort": "Münsingen",
+      "gruendungsjahr": 1895,
+      "heutige_institution": "Psychiatriezentrum Münsingen"
+    },
+    {
+      "kanton": "Bern",
+      "traditionelle_bezeichnung": "Bellelay",
+      "standort": "Bellelay",
+      "gruendungsjahr": 1899,
+      "heutige_institution": "Psychiatrische Dienste Biel-Seeland – Berner Jura"
+    },
+    {
+      "kanton": "Freiburg",
+      "traditionelle_bezeichnung": "Marsens",
+      "standort": "Marsens",
+      "gruendungsjahr": 1880,
+      "heutige_institution": "Freiburger Netzwerk für psychische Gesundheit"
+    },
+    {
+      "kanton": "Genf",
+      "traditionelle_bezeichnung": "Corsier",
+      "standort": "Corsier",
+      "gruendungsjahr": 1832,
+      "heutige_institution": "Hôpitaux universitaires de Genève"
+    },
+    {
+      "kanton": "Genf",
+      "traditionelle_bezeichnung": "Les Vernets",
+      "standort": "Plainpalais",
+      "gruendungsjahr": 1838,
+      "heutige_institution": "Hôpitaux universitaires de Genève"
+    },
+    {
+      "kanton": "Genf",
+      "traditionelle_bezeichnung": "Bel-Air",
+      "standort": "Thônex",
+      "gruendungsjahr": 1900,
+      "heutige_institution": "Hôpitaux universitaires de Genève"
+    },
+    {
+      "kanton": "Glarus",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Kantonsspital Glarus"
+    },
+    {
+      "kanton": "Graubünden",
+      "traditionelle_bezeichnung": "Waldhaus",
+      "standort": "Chur",
+      "gruendungsjahr": 1892,
+      "heutige_institution": "Psychiatrische Dienste Graubünden"
+    },
+    {
+      "kanton": "Graubünden",
+      "traditionelle_bezeichnung": "Realta",
+      "standort": "Cazis",
+      "gruendungsjahr": 1919,
+      "heutige_institution": "Psychiatrische Dienste Graubünden"
+    },
+    {
+      "kanton": "Jura",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Hôpital du Jura"
+    },
+    {
+      "kanton": "Luzern",
+      "traditionelle_bezeichnung": "St. Urban",
+      "standort": "Pfaffnau",
+      "gruendungsjahr": 1873,
+      "heutige_institution": "Luzerner Psychiatrie"
+    },
+    {
+      "kanton": "Neuenburg",
+      "traditionelle_bezeichnung": "Préfargier",
+      "standort": "Marin",
+      "gruendungsjahr": 1849,
+      "heutige_institution": "Centre neuchâtelois de psychiatrie"
+    },
+    {
+      "kanton": "Neuenburg",
+      "traditionelle_bezeichnung": "Perreux",
+      "standort": "Perreux",
+      "gruendungsjahr": 1897,
+      "heutige_institution": "Centre neuchâtelois de psychiatrie"
+    },
+    {
+      "kanton": "Nidwalden",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Psychiatrie Obwalden/Nidwalden"
+    },
+    {
+      "kanton": "Obwalden",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Psychiatrie Obwalden/Nidwalden"
+    },
+    {
+      "kanton": "St. Gallen",
+      "traditionelle_bezeichnung": "St. Pirminsberg",
+      "standort": "Pfäfers",
+      "gruendungsjahr": 1845,
+      "heutige_institution": "St. Gallische Psychiatrie-Dienste Süd"
+    },
+    {
+      "kanton": "St. Gallen",
+      "traditionelle_bezeichnung": "Wil",
+      "standort": "Wil",
+      "gruendungsjahr": 1892,
+      "heutige_institution": "Psychiatrie St.Gallen Nord"
+    },
+    {
+      "kanton": "Schaffhausen",
+      "traditionelle_bezeichnung": "Breitenau",
+      "standort": "Schaffhausen",
+      "gruendungsjahr": 1891,
+      "heutige_institution": "Spitäler Schaffhausen"
+    },
+    {
+      "kanton": "Schwyz",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Psychiatrische Klinik Zugersee"
+    },
+    {
+      "kanton": "Solothurn",
+      "traditionelle_bezeichnung": "Rosegg",
+      "standort": "Solothurn",
+      "gruendungsjahr": 1860,
+      "heutige_institution": "Psychiatrische Dienste Solothurn"
+    },
+    {
+      "kanton": "Tessin",
+      "traditionelle_bezeichnung": "Casvegno",
+      "standort": "Mendrisio",
+      "gruendungsjahr": 1898,
+      "heutige_institution": "Organizzazione socio-psichiatrica cantonale"
+    },
+    {
+      "kanton": "Thurgau",
+      "traditionelle_bezeichnung": "Münsterlingen",
+      "standort": "Münsterlingen",
+      "gruendungsjahr": 1840,
+      "heutige_institution": "Psychiatrische Dienste Thurgau"
+    },
+    {
+      "kanton": "Uri",
+      "traditionelle_bezeichnung": "",
+      "standort": "",
+      "gruendungsjahr": "",
+      "heutige_institution": "Psychiatrische Klinik Zugersee"
+    },
+    {
+      "kanton": "Waadt",
+      "traditionelle_bezeichnung": "Cery",
+      "standort": "Prilly",
+      "gruendungsjahr": 1873,
+      "heutige_institution": "Service de la santé publique"
+    },
+    {
+      "kanton": "Wallis",
+      "traditionelle_bezeichnung": "Malévoz",
+      "standort": "Monthey",
+      "gruendungsjahr": 1901,
+      "heutige_institution": "Spital Wallis"
+    },
+    {
+      "kanton": "Zug",
+      "traditionelle_bezeichnung": "Franziskusheim",
+      "standort": "Oberwil bei Zug",
+      "gruendungsjahr": 1909,
+      "heutige_institution": "Psychiatrische Klinik Zugersee"
+    },
+    {
+      "kanton": "Zug",
+      "traditionelle_bezeichnung": "Meisenberg",
+      "standort": "Oberwil bei Zug",
+      "gruendungsjahr": 1926,
+      "heutige_institution": "Psychiatrische Klinik Zugersee"
+    },
+    {
+      "kanton": "Zürich",
+      "traditionelle_bezeichnung": "Rheinau",
+      "standort": "Rheinau",
+      "gruendungsjahr": 1867,
+      "heutige_institution": "Psychiatrische Universitätsklinik Zürich"
+    },
+    {
+      "kanton": "Zürich",
+      "traditionelle_bezeichnung": "Burghölzli",
+      "standort": "Zürich",
+      "gruendungsjahr": 1870,
+      "heutige_institution": "Psychiatrische Universitätsklinik Zürich"
+    }
+  ],
+  "meta": {
+    "title": "Psychiatrische Kliniken in der Schweiz nach Kanton - Free Download",
+    "description": "Historische kantonale psychiatrische Kliniken der Schweiz mit traditioneller Bezeichnung, Standort, Gründungsjahr und heute zuständiger Institution, geordnet nach Kanton (bei Kantonen ohne eigene Klinik nur die zuständige Institution). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Psychiatrische Kliniken in der Schweiz nach Kanton | ListBase",
+    "seo_description": "Download Psychiatrische Kliniken in der Schweiz nach Kanton — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_von_psychiatrischen_Kliniken_in_der_Schweiz"
+    ]
+  }
+}
