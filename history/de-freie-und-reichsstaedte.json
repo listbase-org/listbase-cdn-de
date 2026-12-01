@@ -1,0 +1,1046 @@
+{
+  "id": "de-freie-und-reichsstaedte",
+  "name": "Freie und Reichsstädte des Heiligen Römischen Reiches",
+  "title": "Freie und Reichsstädte des Heiligen Römischen Reiches",
+  "description": "Liste der Freien Städte und Reichsstädte des Heiligen Römischen Reiches mit Eintrag in der Heeresmatrikel 1422 und der Wormser Matrikel 1521, Bank im Städtekollegium des Reichstags, Reichskreis, Zeitpunkt und Umstände des Endes der Reichsunmittelbarkeit sowie heutigem Staat.",
+  "category": "history",
+  "source": "https://de.wikipedia.org/wiki/Freie_und_Reichsstädte",
+  "source_url": "https://de.wikipedia.org/wiki/Freie_und_Reichsstädte",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "stadt",
+      "label": "Stadt",
+      "type": "string"
+    },
+    {
+      "key": "heeresmatrikel_1422",
+      "label": "Heeresmatrikel 1422",
+      "type": "string"
+    },
+    {
+      "key": "wormser_matrikel_1521",
+      "label": "Wormser Matrikel 1521",
+      "type": "string"
+    },
+    {
+      "key": "staedtebank_reichstag",
+      "label": "Staedtebank Reichstag",
+      "type": "string"
+    },
+    {
+      "key": "reichskreis",
+      "label": "Reichskreis",
+      "type": "string"
+    },
+    {
+      "key": "ende_reichsstadt_status",
+      "label": "Ende Reichsstadt Status",
+      "type": "number"
+    },
+    {
+      "key": "bemerkungen_zum_ende",
+      "label": "Bemerkungen Zum Ende",
+      "type": "string"
+    },
+    {
+      "key": "heutiger_staat",
+      "label": "Heutiger Staat",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "stadt": "Aachen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1794",
+      "bemerkungen_zum_ende": "durch Frankreich erobert und 1797 mit dem Frieden von Campo Formio annektiert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Aalen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Augsburg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1805",
+      "bemerkungen_zum_ende": "im Frieden von Pressburg mediatisiert. Am 4. März 1806 an Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Basel",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft; 1833 geteilt in die Kantone Basel-Stadt und Basel-Landschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Bern",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Biberach an der Riß",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen (1806 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Bisanz (Besançon)",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Burgundischer",
+      "ende_reichsstadt_status": "1664",
+      "bemerkungen_zum_ende": "in die spanische Franche-Comté integriert, 1668 und 1674 von Frankreich erobert, 1678/79 im Frieden von Nimwegen von Frankreich annektiert.",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Bopfingen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Boppard",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1309",
+      "bemerkungen_zum_ende": "mit Oberwesel an Erzstift Trier gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Bremen",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1806",
+      "bemerkungen_zum_ende": "1806 Auflösung des Heiligen Römischen Reiches, damit Ende des Reichsstadtstatus. 1811–1814 von Frankreich annektiert, ab 1815 freie Stadt im Deutschen Bund, seit 1868 Bundesstaat bzw. Land im Norddeutschen Bund bzw. Deutschen Reich bzw. in der Bundesrepublik Deutschland.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Buchau",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An den Fürsten von Thurn und Taxis gefallen (1806 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Buchhorn (Friedrichshafen)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Colmar",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, 1680 annektiert, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Dinkelsbühl",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Donauwörth",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1607",
+      "bemerkungen_zum_ende": "nach einer entgegen dem Reichsrecht durch das Herzogtum Bayern vollstreckten Reichsexekution als Pfandbesitz zu Bayern, endgültig nach der 1705 wiedererlangten Reichsstandschaft im Frieden von Rastatt.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Dortmund",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Nassau-Dillenburg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Duisburg",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1290",
+      "bemerkungen_zum_ende": "wurde von König Rudolf von Habsburg an den Grafen von Kleve verpfändet.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Düren",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1241",
+      "bemerkungen_zum_ende": "Kaiser Friedrich II. verpfändete die Stadt an die Grafen von Jülich.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Endingen am Kaiserstuhl",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1428",
+      "bemerkungen_zum_ende": "",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Essen",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Preußen gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Esslingen am Neckar",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Feuchtwangen",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. Mit Ansbach-Bayreuth an Preußen gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Frankfurt am Main",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1806",
+      "bemerkungen_zum_ende": "1806 Auflösung des Heiligen Römischen Reiches, damit Ende des Reichsstadtstatus, Mediatisierung an das Fürstentum Aschaffenburg. Ab 1815 wieder freie Stadt, 1866 schließlich von Preußen annektiert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Freiburg im Üechtland",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Friedberg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "1455 verpfändet an die Burggrafschaft Friedberg, 1803 Reichsdeputationshauptschluss. An Hessen-Darmstadt gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Gelnhausen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "Kurrheinischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Wiederholte Verpfändung ab 1326 mit zunehmendem Einfluss der Pfandherren. Ab 16. bis Mitte 18. Jh. langwierige Streitigkeiten um Reichsstadtstatus vor dem Reichskammergericht. 1803 Reichsdeputationshauptschluss. An letzte Pfandherrschaft Hessen-Kassel.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Gengenbach",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Giengen an der Brenz",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Goslar",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Preußen gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Hagenau (Haguenau)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Hamburg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1806",
+      "bemerkungen_zum_ende": "1806 Auflösung des Heiligen Römischen Reiches, damit Ende des Reichsstadtstatus. 1811–1814 von Frankreich annektiert, ab 1815 freie Stadt im Deutschen Bund, seit 1868 Bundesstaat bzw. Land im Norddeutschen Bund bzw. Deutschen Reich bzw. in der Bundesrepublik Deutschland.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Heilbronn",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Herford",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1652",
+      "bemerkungen_zum_ende": "Durch Brandenburg-Preußen annektiert und dessen Grafschaft Ravensberg zugeschlagen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Isny",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An den Grafen von Quadt gefallen (1806 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Kaisersberg (Kaysersberg)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, 1680 annektiert, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Kaiserslautern",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1313/1314",
+      "bemerkungen_zum_ende": "zunächst verpfändet, ab 1357 endgültiger Verlust der Reichsunmittelbarkeit.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Kaiserswerth",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1273",
+      "bemerkungen_zum_ende": "an den Kölner Erzbischof verpfändet.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Kaufbeuren",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Kempten",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Köln",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1794",
+      "bemerkungen_zum_ende": "von Frankreich erobert und 1797 mit dem Frieden von Campo Formio annektiert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Konstanz",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1548",
+      "bemerkungen_zum_ende": "nach der Niederlage im Schmalkaldischen Krieg 1547 durch Karl V. an Vorderösterreich angegliedert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Landau in der Pfalz",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Leutkirch",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Lindau",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An den Fürsten von Bretzenheim gefallen (1804 Österreich, seit 1806 Bayern).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Lübeck",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1806",
+      "bemerkungen_zum_ende": "1806 Auflösung des Heiligen Römischen Reiches, damit Ende des Reichsstadtstatus. Danach weiter freie Stadt, 1811 bis 1813 von Frankreich annektiert, 1937 Eingliederung in die preußische Provinz Schleswig-Holstein durch das Groß-Hamburg-Gesetz, damit endgültiger Verlust territorialer Eigenständigkeit.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Luzern",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Markgröningen",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1336",
+      "bemerkungen_zum_ende": "gelangten die Württemberger Grafen endgültig in den Besitz der Stadt.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Memmingen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Metz",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "1552 von Frankreich auf Grundlage des Vertrages von Chambord besetzt; im Westfälischen Frieden an Frankreich.",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Mühlhausen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Preußen gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Mülhausen (Mulhouse)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1798",
+      "bemerkungen_zum_ende": "Westfälischer Friede; anschließend freie Stadt und «zugewandter Ort» der Schweizerischen Eidgenossenschaft; 1798 von Frankreich okkupiert",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Münster im Gregorienthal (Munster)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, 1680 annektiert, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Neuenburg am Rhein",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1311",
+      "bemerkungen_zum_ende": "kam die Stadt an die Habsburger und wurde damit ein Teil von Vorderösterreich.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Neumarkt in der Oberpfalz",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1268",
+      "bemerkungen_zum_ende": "Ab 1268 wurde Neumarkt an die Wittelbacher verpfändet, 1329 fiel die Stadt im Hausvertrag von Pavia schließlich an die Pfalz bei Rhein.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Nimwegen (Nijmegen)",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1247",
+      "bemerkungen_zum_ende": "an Geldern verpfändet.",
+      "heutiger_staat": "Niederlande"
+    },
+    {
+      "stadt": "Nordhausen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Niedersächsischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Preußen gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Nördlingen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Nürnberg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Fränkischer",
+      "ende_reichsstadt_status": "1806",
+      "bemerkungen_zum_ende": "durch Franzosen besetzt. Das Ende des Heiligen Römischen Reiches besiegelte auch die Eigenständigkeit der Stadt; sie wurde gemäß der Rheinbundakte an Bayern übergeben.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Oberehnheim (Obernai)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Offenburg",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Oppenheim",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1398",
+      "bemerkungen_zum_ende": "gehörte es endgültig zum Territorium der Kurpfalz, wurde aber bereits im 14. Jh. auch an Kurmainz verpfändet.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Pfeddersheim",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden an Kurpfalz",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Pfullendorf",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Ravensburg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 dann an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Regensburg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Bayerischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An das Fürstentum Regensburg gefallen (1810 an Bayern).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Reutlingen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Rheinfelden",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1330",
+      "bemerkungen_zum_ende": "Verpfändung an die Habsburger, somit wurde es ein Teil von Vorderösterreich.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Rosheim",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Rothenburg ob der Tauber",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Fränkischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Rottweil",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "St. Gallen",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1648/1798",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souverän (bis 1798); 1803 in den neugeschaffenen Kanton St. Gallen integriert.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Schaffhausen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Schlettstadt (Sélestat)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/73",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, direkte Besetzung durch Frankreich 1673, Abtretung an Frankreich endgültig 1697 im Frieden von Rijswijk anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Schwäbisch Gmünd",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Schwäbisch Hall",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Schweinfurt",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Fränkischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Solothurn",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Speyer",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1792",
+      "bemerkungen_zum_ende": "von Frankreich erobert und 1797 mit dem Frieden von Campo Formio annektiert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Straßburg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1681",
+      "bemerkungen_zum_ende": "von Frankreich besetzt und endgültig 1697 im Frieden von Rijswijk annektiert.",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Tull (Toul)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "1552 von Frankreich auf Grundlage des Vertrages von Chambord besetzt; im Westfälischen Frieden an Frankreich.",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Türkheim (Turckheim)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, 1680 annektiert, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Überlingen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Ulm",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 an Württemberg, bis auf den bei Bayern verbleibenden Teil rechts der Donau).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Verden",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Niederrheinisch-Westfälischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden an Schweden.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Wangen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen (1810 an Württemberg).",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Weil der Stadt",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Württemberg gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Weißenburg im Nordgau",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Fränkischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Weißenburg (Wissembourg)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648/1697",
+      "bemerkungen_zum_ende": "im Westfälischen Frieden unter französische Oberherrschaft geraten, Abtretung an Frankreich 1697 im Frieden von Rijswijk endgültig anerkannt",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Wirten (Verdun)",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "1552 von Frankreich auf Grundlage des Vertrages von Chambord besetzt; im Westfälischen Frieden an Frankreich.",
+      "heutiger_staat": "Frankreich"
+    },
+    {
+      "stadt": "Weinsberg",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1417",
+      "bemerkungen_zum_ende": "",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Wetzlar",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An die Grafschaft Wetzlar gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Wimpfen",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. Zunächst an Baden gefallen, kurz darauf an Hessen-Darmstadt abgetreten.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Windsheim",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Fränkischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Kurpfalz-Bayern gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Winterthur",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "–",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1442",
+      "bemerkungen_zum_ende": "fiel die Stadt wieder Habsburg zu, das es 1467 endgültig an die Stadt Zürich verpfändete.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Worms",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Rheinische Städtebank",
+      "reichskreis": "Oberrheinischer",
+      "ende_reichsstadt_status": "1792",
+      "bemerkungen_zum_ende": "von Frankreich erobert und 1797 mit dem Frieden von Campo Formio annektiert.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Zell am Harmersbach",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Ja",
+      "staedtebank_reichstag": "Schwäbische Städtebank",
+      "reichskreis": "Schwäbischer",
+      "ende_reichsstadt_status": "1803",
+      "bemerkungen_zum_ende": "Reichsdeputationshauptschluss. An Baden gefallen.",
+      "heutiger_staat": "Deutschland"
+    },
+    {
+      "stadt": "Zug",
+      "heeresmatrikel_1422": "Nein",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    },
+    {
+      "stadt": "Zürich",
+      "heeresmatrikel_1422": "Ja",
+      "wormser_matrikel_1521": "Nein",
+      "staedtebank_reichstag": "",
+      "reichskreis": "",
+      "ende_reichsstadt_status": "1648",
+      "bemerkungen_zum_ende": "Westfälischer Friede: Austritt aus dem Reich, anschließend souveräner «Ort» (ab 1803 Kanton) der Schweizerischen Eidgenossenschaft.",
+      "heutiger_staat": "Schweiz"
+    }
+  ],
+  "meta": {
+    "title": "Freie und Reichsstädte des Heiligen Römischen Reiches - Free Download",
+    "description": "Liste der Freien Städte und Reichsstädte des Heiligen Römischen Reiches mit Eintrag in der Heeresmatrikel 1422 und der Wormser Matrikel 1521, Bank im Städtekollegium des Reichstags, Reichskreis, Zeitpunkt und Umstände des Endes der Reichsunmittelbarkeit sowie heutigem Staat. Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Freie und Reichsstädte des Heiligen Römischen Reiches | ListBase",
+    "seo_description": "Download Freie und Reichsstädte des Heiligen Römischen Reiches — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Freie_und_Reichsstädte"
+    ]
+  }
+}

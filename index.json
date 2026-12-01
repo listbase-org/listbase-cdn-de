@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-01T02:10:46.793Z",
-  "total_datasets": 602,
-  "total_records": 1887717,
+  "generated": "2026-12-01T02:10:55.505Z",
+  "total_datasets": 603,
+  "total_records": 1887815,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6169,6 +6169,35 @@
         "xlsx": {
           "name": "de-ch-kriege-schlachten_DE.xlsx",
           "size": 19346
+        }
+      }
+    },
+    {
+      "id": "de-freie-und-reichsstaedte",
+      "name": "Freie und Reichsstädte des Heiligen Römischen Reiches",
+      "category": "history",
+      "record_count": 98,
+      "columns": [
+        "stadt",
+        "heeresmatrikel_1422",
+        "wormser_matrikel_1521",
+        "staedtebank_reichstag",
+        "reichskreis",
+        "ende_reichsstadt_status",
+        "bemerkungen_zum_ende",
+        "heutiger_staat"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Freie_und_Reichsstädte",
+      "updated": "2026-12",
+      "size": 43249,
+      "files": {
+        "csv": {
+          "name": "de-freie-und-reichsstaedte_DE.csv",
+          "size": 17989
+        },
+        "xlsx": {
+          "name": "de-freie-und-reichsstaedte_DE.xlsx",
+          "size": 12909
         }
       }
     },
