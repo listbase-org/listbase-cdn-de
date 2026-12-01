@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-11-30T02:24:53.191Z",
-  "total_datasets": 600,
-  "total_records": 1886972,
+  "generated": "2026-12-01T02:10:37.904Z",
+  "total_datasets": 601,
+  "total_records": 1887681,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -7352,6 +7352,34 @@
         "xlsx": {
           "name": "de-ch-bundesraete_DE.xlsx",
           "size": 13036
+        }
+      }
+    },
+    {
+      "id": "de-ch-eidgenoessische-volksabstimmungen",
+      "name": "Eidgenössische Volksabstimmungen in der Schweiz seit 1848",
+      "category": "politics",
+      "record_count": 709,
+      "columns": [
+        "datum",
+        "vorlage",
+        "typ",
+        "stimmbeteiligung_pct",
+        "ja_anteil_pct",
+        "staende_ja_nein",
+        "ergebnis"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_eidgenössischen_Volksabstimmungen",
+      "updated": "2026-12",
+      "size": 232279,
+      "files": {
+        "csv": {
+          "name": "de-ch-eidgenoessische-volksabstimmungen_DE.csv",
+          "size": 119413
+        },
+        "xlsx": {
+          "name": "de-ch-eidgenoessische-volksabstimmungen_DE.xlsx",
+          "size": 51179
         }
       }
     },
