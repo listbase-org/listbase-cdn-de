@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-01T02:10:55.505Z",
-  "total_datasets": 603,
-  "total_records": 1887815,
+  "generated": "2026-12-02T02:18:27.147Z",
+  "total_datasets": 604,
+  "total_records": 1888062,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -16804,6 +16804,36 @@
         "xlsx": {
           "name": "de-wochentage-quartale-aeren_DE.xlsx",
           "size": 7578
+        }
+      }
+    },
+    {
+      "id": "de-at-skigebiete",
+      "name": "Skigebiete in Österreich",
+      "category": "tourism",
+      "record_count": 247,
+      "columns": [
+        "name",
+        "bundesland",
+        "orte",
+        "hoehe_min_m",
+        "hoehe_max_m",
+        "seilbahnen",
+        "sessellifte",
+        "schlepplifte",
+        "pisten_km"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Skigebiete_in_Österreich",
+      "updated": "2026-12",
+      "size": 66779,
+      "files": {
+        "csv": {
+          "name": "de-at-skigebiete_DE.csv",
+          "size": 20011
+        },
+        "xlsx": {
+          "name": "de-at-skigebiete_DE.xlsx",
+          "size": 21357
         }
       }
     },
