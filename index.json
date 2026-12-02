@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-02T02:18:27.147Z",
-  "total_datasets": 604,
-  "total_records": 1888062,
+  "generated": "2026-12-02T02:18:36.085Z",
+  "total_datasets": 605,
+  "total_records": 1888086,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -6432,6 +6432,30 @@
         "xlsx": {
           "name": "de-buchstabenhaeufigkeit_DE.xlsx",
           "size": 7293
+        }
+      }
+    },
+    {
+      "id": "de-ch-wort-des-jahres",
+      "name": "Wort des Jahres (Schweiz)",
+      "category": "language",
+      "record_count": 24,
+      "columns": [
+        "jahr",
+        "wort_des_jahres",
+        "erklaerung"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Wort_des_Jahres_(Schweiz)",
+      "updated": "2026-12",
+      "size": 7470,
+      "files": {
+        "csv": {
+          "name": "de-ch-wort-des-jahres_DE.csv",
+          "size": 4328
+        },
+        "xlsx": {
+          "name": "de-ch-wort-des-jahres_DE.xlsx",
+          "size": 9338
         }
       }
     },
