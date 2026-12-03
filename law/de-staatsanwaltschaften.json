@@ -1,0 +1,626 @@
+{
+  "id": "de-staatsanwaltschaften",
+  "name": "Staatsanwaltschaften in Deutschland",
+  "title": "Staatsanwaltschaften in Deutschland",
+  "description": "Verzeichnis der 116 Staatsanwaltschaften und 2 Amtsanwaltschaften in Deutschland mit Bundesland und zuständiger Generalstaatsanwaltschaft.",
+  "category": "law",
+  "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Staatsanwaltschaften",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_deutscher_Staatsanwaltschaften",
+  "updated": "2026-12",
+  "record_count": 117,
+  "columns": [
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "generalstaatsanwaltschaft",
+      "label": "Generalstaatsanwaltschaft",
+      "type": "string"
+    },
+    {
+      "key": "staatsanwaltschaft",
+      "label": "Staatsanwaltschaft",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Baden-Baden"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Freiburg"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Heidelberg"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Karlsruhe"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Konstanz"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Mannheim"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Mosbach"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Offenburg"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Karlsruhe",
+      "staatsanwaltschaft": "Staatsanwaltschaft Waldshut-Tiengen"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Ellwangen"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hechingen"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Heilbronn"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Ravensburg"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Rottweil"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Stuttgart"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Tübingen"
+    },
+    {
+      "bundesland": "Baden-Württemberg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Stuttgart",
+      "staatsanwaltschaft": "Staatsanwaltschaft Ulm"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Aschaffenburg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bamberg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bayreuth"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Coburg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hof"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Schweinfurt"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bamberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Würzburg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Augsburg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Deggendorf"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Ingolstadt"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Kempten"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Landshut"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Memmingen"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft München I"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft München II"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Passau"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft München",
+      "staatsanwaltschaft": "Staatsanwaltschaft Traunstein"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Nürnberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Amberg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Nürnberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Ansbach"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Nürnberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Nürnberg-Fürth"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Nürnberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Regensburg"
+    },
+    {
+      "bundesland": "Bayern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Nürnberg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Weiden"
+    },
+    {
+      "bundesland": "Berlin",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Berlin",
+      "staatsanwaltschaft": "Staatsanwaltschaft Berlin"
+    },
+    {
+      "bundesland": "Berlin",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Berlin",
+      "staatsanwaltschaft": "Amtsanwaltschaft Berlin"
+    },
+    {
+      "bundesland": "Brandenburg",
+      "generalstaatsanwaltschaft": "Brandenburgische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Cottbus"
+    },
+    {
+      "bundesland": "Brandenburg",
+      "generalstaatsanwaltschaft": "Brandenburgische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Frankfurt (Oder)"
+    },
+    {
+      "bundesland": "Brandenburg",
+      "generalstaatsanwaltschaft": "Brandenburgische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Neuruppin"
+    },
+    {
+      "bundesland": "Brandenburg",
+      "generalstaatsanwaltschaft": "Brandenburgische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Potsdam"
+    },
+    {
+      "bundesland": "Bremen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Bremen",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bremen"
+    },
+    {
+      "bundesland": "Hamburg",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hamburg"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Darmstadt"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Frankfurt am Main"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Amtsanwaltschaft Frankfurt am Main"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Fulda"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Gießen"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hanau"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Kassel"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Limburg a. d. Lahn"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Marburg"
+    },
+    {
+      "bundesland": "Hessen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Frankfurt am Main",
+      "staatsanwaltschaft": "Staatsanwaltschaft Wiesbaden"
+    },
+    {
+      "bundesland": "Mecklenburg-Vorpommern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Rostock",
+      "staatsanwaltschaft": "Staatsanwaltschaft Neubrandenburg"
+    },
+    {
+      "bundesland": "Mecklenburg-Vorpommern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Rostock",
+      "staatsanwaltschaft": "Staatsanwaltschaft Rostock"
+    },
+    {
+      "bundesland": "Mecklenburg-Vorpommern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Rostock",
+      "staatsanwaltschaft": "Staatsanwaltschaft Schwerin"
+    },
+    {
+      "bundesland": "Mecklenburg-Vorpommern",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Rostock",
+      "staatsanwaltschaft": "Staatsanwaltschaft Stralsund"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Braunschweig",
+      "staatsanwaltschaft": "Staatsanwaltschaft Braunschweig"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Braunschweig",
+      "staatsanwaltschaft": "Staatsanwaltschaft Göttingen"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bückeburg"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hannover"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hildesheim"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Lüneburg"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Stade"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Celle",
+      "staatsanwaltschaft": "Staatsanwaltschaft Verden"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Oldenburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Aurich"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Oldenburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Oldenburg"
+    },
+    {
+      "bundesland": "Niedersachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Oldenburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Osnabrück"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Duisburg"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Düsseldorf"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Kleve"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Krefeld"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Mönchengladbach"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Düsseldorf",
+      "staatsanwaltschaft": "Staatsanwaltschaft Wuppertal"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Arnsberg"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bielefeld"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bochum"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Detmold"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Dortmund"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Essen"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Hagen"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Münster"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Paderborn"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Hamm",
+      "staatsanwaltschaft": "Staatsanwaltschaft Siegen"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Köln",
+      "staatsanwaltschaft": "Staatsanwaltschaft Aachen"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Köln",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bonn"
+    },
+    {
+      "bundesland": "Nordrhein-Westfalen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Köln",
+      "staatsanwaltschaft": "Staatsanwaltschaft Köln"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Zweibrücken",
+      "staatsanwaltschaft": "Staatsanwaltschaft Frankenthal (Pfalz)"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Zweibrücken",
+      "staatsanwaltschaft": "Staatsanwaltschaft Kaiserslautern"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Zweibrücken",
+      "staatsanwaltschaft": "Staatsanwaltschaft Landau in der Pfalz"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Zweibrücken",
+      "staatsanwaltschaft": "Staatsanwaltschaft Zweibrücken"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Koblenz",
+      "staatsanwaltschaft": "Staatsanwaltschaft Bad Kreuznach"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Koblenz",
+      "staatsanwaltschaft": "Staatsanwaltschaft Koblenz"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Koblenz",
+      "staatsanwaltschaft": "Staatsanwaltschaft Mainz"
+    },
+    {
+      "bundesland": "Rheinland-Pfalz",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Koblenz",
+      "staatsanwaltschaft": "Staatsanwaltschaft Trier"
+    },
+    {
+      "bundesland": "Saarland",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Saarbrücken",
+      "staatsanwaltschaft": "Staatsanwaltschaft Saarbrücken"
+    },
+    {
+      "bundesland": "Sachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Dresden",
+      "staatsanwaltschaft": "Staatsanwaltschaft Chemnitz"
+    },
+    {
+      "bundesland": "Sachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Dresden",
+      "staatsanwaltschaft": "Staatsanwaltschaft Dresden"
+    },
+    {
+      "bundesland": "Sachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Dresden",
+      "staatsanwaltschaft": "Staatsanwaltschaft Görlitz"
+    },
+    {
+      "bundesland": "Sachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Dresden",
+      "staatsanwaltschaft": "Staatsanwaltschaft Leipzig"
+    },
+    {
+      "bundesland": "Sachsen",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Dresden",
+      "staatsanwaltschaft": "Staatsanwaltschaft Zwickau"
+    },
+    {
+      "bundesland": "Sachsen-Anhalt",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Naumburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Dessau-Roßlau"
+    },
+    {
+      "bundesland": "Sachsen-Anhalt",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Naumburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Halle"
+    },
+    {
+      "bundesland": "Sachsen-Anhalt",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Naumburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Magdeburg"
+    },
+    {
+      "bundesland": "Sachsen-Anhalt",
+      "generalstaatsanwaltschaft": "Generalstaatsanwaltschaft Naumburg",
+      "staatsanwaltschaft": "Staatsanwaltschaft Stendal"
+    },
+    {
+      "bundesland": "Schleswig-Holstein",
+      "generalstaatsanwaltschaft": "Schleswig-Holsteinische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Flensburg"
+    },
+    {
+      "bundesland": "Schleswig-Holstein",
+      "generalstaatsanwaltschaft": "Schleswig-Holsteinische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Itzehoe"
+    },
+    {
+      "bundesland": "Schleswig-Holstein",
+      "generalstaatsanwaltschaft": "Schleswig-Holsteinische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Kiel"
+    },
+    {
+      "bundesland": "Schleswig-Holstein",
+      "generalstaatsanwaltschaft": "Schleswig-Holsteinische Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Lübeck"
+    },
+    {
+      "bundesland": "Thüringen",
+      "generalstaatsanwaltschaft": "Thüringer Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Erfurt"
+    },
+    {
+      "bundesland": "Thüringen",
+      "generalstaatsanwaltschaft": "Thüringer Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Gera"
+    },
+    {
+      "bundesland": "Thüringen",
+      "generalstaatsanwaltschaft": "Thüringer Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Meiningen"
+    },
+    {
+      "bundesland": "Thüringen",
+      "generalstaatsanwaltschaft": "Thüringer Generalstaatsanwaltschaft",
+      "staatsanwaltschaft": "Staatsanwaltschaft Mühlhausen"
+    }
+  ],
+  "meta": {
+    "title": "Staatsanwaltschaften in Deutschland - Free Download",
+    "description": "Verzeichnis der 116 Staatsanwaltschaften und 2 Amtsanwaltschaften in Deutschland mit Bundesland und zuständiger Generalstaatsanwaltschaft. Contains 117 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Staatsanwaltschaften in Deutschland | ListBase",
+    "seo_description": "Download Staatsanwaltschaften in Deutschland — 117 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 117 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_deutscher_Staatsanwaltschaften"
+    ]
+  }
+}

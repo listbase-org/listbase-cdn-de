@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-03T02:16:06.166Z",
-  "total_datasets": 608,
-  "total_records": 1888477,
+  "generated": "2026-12-03T02:16:15.129Z",
+  "total_datasets": 609,
+  "total_records": 1888594,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -6985,6 +6985,30 @@
         "xlsx": {
           "name": "de-richter-bundesverfassungsgericht_DE.xlsx",
           "size": 14333
+        }
+      }
+    },
+    {
+      "id": "de-staatsanwaltschaften",
+      "name": "Staatsanwaltschaften in Deutschland",
+      "category": "law",
+      "record_count": 117,
+      "columns": [
+        "bundesland",
+        "generalstaatsanwaltschaft",
+        "staatsanwaltschaft"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Staatsanwaltschaften",
+      "updated": "2026-12",
+      "size": 23010,
+      "files": {
+        "csv": {
+          "name": "de-staatsanwaltschaften_DE.csv",
+          "size": 9988
+        },
+        "xlsx": {
+          "name": "de-staatsanwaltschaften_DE.xlsx",
+          "size": 9373
         }
       }
     },
