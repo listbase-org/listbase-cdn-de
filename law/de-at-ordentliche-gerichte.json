@@ -1,0 +1,1152 @@
+{
+  "id": "de-at-ordentliche-gerichte",
+  "name": "Ordentliche Gerichte in Österreich",
+  "title": "Ordentliche Gerichte in Österreich",
+  "description": "Alle Oberlandesgerichte, Landesgerichte und Bezirksgerichte der ordentlichen Gerichtsbarkeit in Österreich mit ECLI-Gerichtscode, Bundesland und übergeordnetem Oberlandesgericht bzw. Landesgericht.",
+  "category": "law",
+  "source": "https://de.wikipedia.org/wiki/Liste_österreichischer_Gerichte",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_österreichischer_Gerichte",
+  "updated": "2026-12",
+  "record_count": 137,
+  "columns": [
+    {
+      "key": "gericht",
+      "label": "Gericht",
+      "type": "string"
+    },
+    {
+      "key": "ecli_code",
+      "label": "Ecli Code",
+      "type": "string"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "oberlandesgericht",
+      "label": "Oberlandesgericht",
+      "type": "string"
+    },
+    {
+      "key": "landesgericht",
+      "label": "Landesgericht",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gericht": "Oberlandesgericht Wien",
+      "ecli_code": "OLG0009",
+      "typ": "Oberlandesgericht",
+      "bundesland": "",
+      "oberlandesgericht": "",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht für Zivilrechtssachen Wien",
+      "ecli_code": "LG00003",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht für Strafsachen Wien",
+      "ecli_code": "LG00046",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Handelsgericht Wien",
+      "ecli_code": "LG00007",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Arbeits- und Sozialgericht Wien",
+      "ecli_code": "LG00021",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Innere Stadt Wien",
+      "ecli_code": "BG00001",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Leopoldstadt",
+      "ecli_code": "BG00082",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Josefstadt",
+      "ecli_code": "BG00028",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Favoriten",
+      "ecli_code": "BG00011",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Meidling",
+      "ecli_code": "BG00081",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Hietzing",
+      "ecli_code": "BG00012",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Fünfhaus",
+      "ecli_code": "BG00013",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Hernals",
+      "ecli_code": "BG00014",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Döbling",
+      "ecli_code": "BG00015",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Floridsdorf",
+      "ecli_code": "BG00016",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Donaustadt",
+      "ecli_code": "BG00027",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Liesing",
+      "ecli_code": "BG00018",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht für Handelssachen Wien",
+      "ecli_code": "BG00008",
+      "typ": "Bezirksgericht",
+      "bundesland": "Wien",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht St. Pölten",
+      "ecli_code": "LG00199",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Amstetten",
+      "ecli_code": "BG00030",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Haag",
+      "ecli_code": "BG00083",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Lilienfeld",
+      "ecli_code": "BG00193",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Melk",
+      "ecli_code": "BG00141",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Neulengbach",
+      "ecli_code": "BG00197",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Purkersdorf",
+      "ecli_code": "BG00019",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht St. Pölten",
+      "ecli_code": "BG00192",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Scheibbs",
+      "ecli_code": "BG00220",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Tulln",
+      "ecli_code": "BG00201",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Bezirksgericht Waidhofen an der Ybbs",
+      "ecli_code": "BG00084",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht St. Pölten"
+    },
+    {
+      "gericht": "Landesgericht Korneuburg",
+      "ecli_code": "LG00119",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Bruck an der Leitha",
+      "ecli_code": "BG00050",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Schwechat",
+      "ecli_code": "BG00052",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Gänserndorf",
+      "ecli_code": "BG00060",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Hollabrunn",
+      "ecli_code": "BG00090",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Korneuburg",
+      "ecli_code": "BG00110",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Mistelbach",
+      "ecli_code": "BG00150",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Bezirksgericht Klosterneuburg",
+      "ecli_code": "BG00017",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Korneuburg"
+    },
+    {
+      "gericht": "Landesgericht Krems an der Donau",
+      "ecli_code": "LG00129",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Gmünd in Niederösterreich",
+      "ecli_code": "BG00070",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Krems an der Donau"
+    },
+    {
+      "gericht": "Bezirksgericht Horn",
+      "ecli_code": "BG00100",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Krems an der Donau"
+    },
+    {
+      "gericht": "Bezirksgericht Krems an der Donau",
+      "ecli_code": "BG00121",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Krems an der Donau"
+    },
+    {
+      "gericht": "Bezirksgericht Waidhofen an der Thaya",
+      "ecli_code": "BG00211",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Krems an der Donau"
+    },
+    {
+      "gericht": "Bezirksgericht Zwettl",
+      "ecli_code": "BG00243",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Krems an der Donau"
+    },
+    {
+      "gericht": "Landesgericht Wiener Neustadt",
+      "ecli_code": "LG00239",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Baden",
+      "ecli_code": "BG00040",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Wiener Neustadt"
+    },
+    {
+      "gericht": "Bezirksgericht Mödling",
+      "ecli_code": "BG00161",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Wiener Neustadt"
+    },
+    {
+      "gericht": "Bezirksgericht Neunkirchen",
+      "ecli_code": "BG00233",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Wiener Neustadt"
+    },
+    {
+      "gericht": "Bezirksgericht Wiener Neustadt",
+      "ecli_code": "BG00234",
+      "typ": "Bezirksgericht",
+      "bundesland": "Niederösterreich",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Wiener Neustadt"
+    },
+    {
+      "gericht": "Landesgericht Eisenstadt",
+      "ecli_code": "LG00309",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Eisenstadt",
+      "ecli_code": "BG00300",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Bezirksgericht Güssing",
+      "ecli_code": "BG00310",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Bezirksgericht Mattersburg",
+      "ecli_code": "BG00301",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Bezirksgericht Neusiedl am See",
+      "ecli_code": "BG00320",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Bezirksgericht Oberpullendorf",
+      "ecli_code": "BG00330",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Bezirksgericht Oberwart",
+      "ecli_code": "BG00340",
+      "typ": "Bezirksgericht",
+      "bundesland": "Burgenland",
+      "oberlandesgericht": "Oberlandesgericht Wien",
+      "landesgericht": "Landesgericht Eisenstadt"
+    },
+    {
+      "gericht": "Oberlandesgericht Graz",
+      "ecli_code": "OLG0639",
+      "typ": "Oberlandesgericht",
+      "bundesland": "",
+      "oberlandesgericht": "",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht für Strafsachen Graz",
+      "ecli_code": "LG00637",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht für Zivilrechtssachen Graz",
+      "ecli_code": "LG00638",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Deutschlandsberg",
+      "ecli_code": "BG00610",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Graz-Ost",
+      "ecli_code": "BG00631",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Graz-West",
+      "ecli_code": "BG00641",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Fürstenfeld",
+      "ecli_code": "BG00622",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Leibnitz",
+      "ecli_code": "BG00660",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Feldbach",
+      "ecli_code": "BG00620",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Voitsberg",
+      "ecli_code": "BG00633",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Bezirksgericht Weiz",
+      "ecli_code": "BG00682",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht für Zivilrechtssachen Graz"
+    },
+    {
+      "gericht": "Landesgericht Leoben",
+      "ecli_code": "LG00609",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Bruck an der Mur",
+      "ecli_code": "BG00600",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Mürzzuschlag",
+      "ecli_code": "BG00605",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Leoben",
+      "ecli_code": "BG00603",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Liezen",
+      "ecli_code": "BG00671",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Schladming",
+      "ecli_code": "BG00676",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Murau",
+      "ecli_code": "BG00652",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Bezirksgericht Judenburg",
+      "ecli_code": "BG00650",
+      "typ": "Bezirksgericht",
+      "bundesland": "Steiermark",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Leoben"
+    },
+    {
+      "gericht": "Landesgericht Klagenfurt",
+      "ecli_code": "LG00729",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Ferlach",
+      "ecli_code": "BG00720",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Klagenfurt",
+      "ecli_code": "BG00721",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Feldkirchen",
+      "ecli_code": "BG00723",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Hermagor",
+      "ecli_code": "BG00750",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Sankt Veit an der Glan",
+      "ecli_code": "BG00740",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Spittal an der Drau",
+      "ecli_code": "BG00730",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Villach",
+      "ecli_code": "BG00752",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Bleiburg",
+      "ecli_code": "BG00760",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Eisenkappel",
+      "ecli_code": "BG00762",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Völkermarkt",
+      "ecli_code": "BG00761",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Bezirksgericht Wolfsberg",
+      "ecli_code": "BG00770",
+      "typ": "Bezirksgericht",
+      "bundesland": "Kärnten",
+      "oberlandesgericht": "Oberlandesgericht Graz",
+      "landesgericht": "Landesgericht Klagenfurt"
+    },
+    {
+      "gericht": "Oberlandesgericht Linz",
+      "ecli_code": "OLG0459",
+      "typ": "Oberlandesgericht",
+      "bundesland": "",
+      "oberlandesgericht": "",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht Linz",
+      "ecli_code": "LG00458",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Freistadt",
+      "ecli_code": "BG00410",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Bezirksgericht Linz",
+      "ecli_code": "BG00452",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Bezirksgericht Rohrbach",
+      "ecli_code": "BG00473",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Bezirksgericht Urfahr",
+      "ecli_code": "BG00456",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Bezirksgericht Traun",
+      "ecli_code": "BG00453",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Bezirksgericht Perg",
+      "ecli_code": "BG00432",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Linz"
+    },
+    {
+      "gericht": "Landesgericht Ried im Innkreis",
+      "ecli_code": "LG00469",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Braunau am Inn",
+      "ecli_code": "BG00400",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Ried im Innkreis"
+    },
+    {
+      "gericht": "Bezirksgericht Mattighofen",
+      "ecli_code": "BG00401",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Ried im Innkreis"
+    },
+    {
+      "gericht": "Bezirksgericht Ried im Innkreis",
+      "ecli_code": "BG00461",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Ried im Innkreis"
+    },
+    {
+      "gericht": "Bezirksgericht Schärding",
+      "ecli_code": "BG00482",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Ried im Innkreis"
+    },
+    {
+      "gericht": "Landesgericht Steyr",
+      "ecli_code": "LG00499",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Kirchdorf an der Krems",
+      "ecli_code": "BG00491",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Steyr"
+    },
+    {
+      "gericht": "Bezirksgericht Steyr",
+      "ecli_code": "BG00492",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Steyr"
+    },
+    {
+      "gericht": "Landesgericht Wels",
+      "ecli_code": "LG00519",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Wels",
+      "ecli_code": "BG00512",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Bezirksgericht Eferding",
+      "ecli_code": "BG00450",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Bezirksgericht Gmunden",
+      "ecli_code": "BG00421",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Bezirksgericht Bad Ischl",
+      "ecli_code": "BG00420",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Bezirksgericht Grieskirchen",
+      "ecli_code": "BG00440",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Bezirksgericht Vöcklabruck",
+      "ecli_code": "BG00503",
+      "typ": "Bezirksgericht",
+      "bundesland": "Oberösterreich",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Wels"
+    },
+    {
+      "gericht": "Landesgericht Salzburg",
+      "ecli_code": "LG00569",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Salzburg",
+      "ecli_code": "BG00565",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Bezirksgericht Seekirchen",
+      "ecli_code": "BG00590",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Bezirksgericht Hallein",
+      "ecli_code": "BG00562",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Bezirksgericht Sankt Johann im Pongau",
+      "ecli_code": "BG00551",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Bezirksgericht Tamsweg",
+      "ecli_code": "BG00580",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Bezirksgericht Zell am See",
+      "ecli_code": "BG00573",
+      "typ": "Bezirksgericht",
+      "bundesland": "Salzburg",
+      "oberlandesgericht": "Oberlandesgericht Linz",
+      "landesgericht": "Landesgericht Salzburg"
+    },
+    {
+      "gericht": "Oberlandesgericht Innsbruck",
+      "ecli_code": "OLG0819",
+      "typ": "Oberlandesgericht",
+      "bundesland": "",
+      "oberlandesgericht": "",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Landesgericht Innsbruck",
+      "ecli_code": "LG00818",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Hall (in Tirol)",
+      "ecli_code": "BG00810",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Innsbruck",
+      "ecli_code": "BG00811",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Telfs",
+      "ecli_code": "BG00813",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Imst",
+      "ecli_code": "BG00800",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Silz",
+      "ecli_code": "BG00801",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Kitzbühel",
+      "ecli_code": "BG00821",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Kufstein",
+      "ecli_code": "BG00830",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Rattenberg",
+      "ecli_code": "BG00831",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Landeck",
+      "ecli_code": "BG00840",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Lienz",
+      "ecli_code": "BG00850",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Reutte",
+      "ecli_code": "BG00860",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Schwaz",
+      "ecli_code": "BG00870",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Bezirksgericht Zell am Ziller",
+      "ecli_code": "BG00871",
+      "typ": "Bezirksgericht",
+      "bundesland": "Tirol",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Innsbruck"
+    },
+    {
+      "gericht": "Landesgericht Feldkirch",
+      "ecli_code": "LG00929",
+      "typ": "Gerichtshof erster Instanz",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": ""
+    },
+    {
+      "gericht": "Bezirksgericht Bezau",
+      "ecli_code": "BG00910",
+      "typ": "Bezirksgericht",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Feldkirch"
+    },
+    {
+      "gericht": "Bezirksgericht Bregenz",
+      "ecli_code": "BG00911",
+      "typ": "Bezirksgericht",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Feldkirch"
+    },
+    {
+      "gericht": "Bezirksgericht Bludenz",
+      "ecli_code": "BG00900",
+      "typ": "Bezirksgericht",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Feldkirch"
+    },
+    {
+      "gericht": "Bezirksgericht Dornbirn",
+      "ecli_code": "BG00920",
+      "typ": "Bezirksgericht",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Feldkirch"
+    },
+    {
+      "gericht": "Bezirksgericht Feldkirch",
+      "ecli_code": "BG00921",
+      "typ": "Bezirksgericht",
+      "bundesland": "Vorarlberg",
+      "oberlandesgericht": "Oberlandesgericht Innsbruck",
+      "landesgericht": "Landesgericht Feldkirch"
+    }
+  ],
+  "meta": {
+    "title": "Ordentliche Gerichte in Österreich - Free Download",
+    "description": "Alle Oberlandesgerichte, Landesgerichte und Bezirksgerichte der ordentlichen Gerichtsbarkeit in Österreich mit ECLI-Gerichtscode, Bundesland und übergeordnetem Oberlandesgericht bzw. Landesgericht. Contains 137 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ordentliche Gerichte in Österreich | ListBase",
+    "seo_description": "Download Ordentliche Gerichte in Österreich — 137 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 137 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_österreichischer_Gerichte"
+    ]
+  }
+}
