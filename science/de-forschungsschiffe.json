@@ -1,0 +1,367 @@
+{
+  "id": "de-forschungsschiffe",
+  "name": "Deutsche Forschungsschiffe",
+  "title": "Deutsche Forschungsschiffe",
+  "description": "Liste deutscher Forschungs-, Vermessungs- und Fischereiforschungsschiffe mit Status, Stapellauf, Bruttoraumzahl, Besatzung, Betreiber/Heimathafen und Aufgabenbereich.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Forschungsschiffe",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_deutscher_Forschungsschiffe",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "schiff",
+      "label": "Schiff",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "stapellauf",
+      "label": "Stapellauf",
+      "type": "number"
+    },
+    {
+      "key": "brz",
+      "label": "Brz",
+      "type": "number"
+    },
+    {
+      "key": "besatzung",
+      "label": "Besatzung",
+      "type": "string"
+    },
+    {
+      "key": "betreiber_heimathafen",
+      "label": "Betreiber Heimathafen",
+      "type": "string"
+    },
+    {
+      "key": "aufgabenbereich",
+      "label": "Aufgabenbereich",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "schiff": "Atair",
+      "status": "in Dienst",
+      "stapellauf": "2019",
+      "brz": "3134",
+      "besatzung": "18 + 15 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Hamburg",
+      "aufgabenbereich": "Vermessungs-, Wracksuch- und Forschungsschiffe (VWFS)"
+    },
+    {
+      "schiff": "Atair",
+      "status": "außer Dienst gestellt 2020",
+      "stapellauf": "1987",
+      "brz": "950",
+      "besatzung": "16 + 7 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Hamburg",
+      "aufgabenbereich": "Vermessungs-, Wracksuch- und Forschungsschiffe (VWFS)"
+    },
+    {
+      "schiff": "Deneb",
+      "status": "in Dienst",
+      "stapellauf": "1994",
+      "brz": "969",
+      "besatzung": "16 + 7 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Rostock",
+      "aufgabenbereich": "Vermessungs-, Wracksuch- und Forschungsschiffe (VWFS)"
+    },
+    {
+      "schiff": "Wega",
+      "status": "in Dienst",
+      "stapellauf": "1990",
+      "brz": "969",
+      "besatzung": "16 + 7 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Hamburg",
+      "aufgabenbereich": "Vermessungs-, Wracksuch- und Forschungsschiffe (VWFS)"
+    },
+    {
+      "schiff": "Capella",
+      "status": "in Dienst",
+      "stapellauf": "2003",
+      "brz": "552",
+      "besatzung": "9 + 2 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Rostock",
+      "aufgabenbereich": "Vermessungsschiff"
+    },
+    {
+      "schiff": "Elisabeth Mann Borgese",
+      "status": "in Dienst",
+      "stapellauf": "1986",
+      "brz": "899",
+      "besatzung": "11 + 12 Wissenschaftler",
+      "betreiber_heimathafen": "IOW Warnemünde (KDM)",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Komet",
+      "status": "in Dienst",
+      "stapellauf": "1998",
+      "brz": "1482",
+      "besatzung": "18 + 6 Wissenschaftler",
+      "betreiber_heimathafen": "BSH Hamburg",
+      "aufgabenbereich": "Vermessungsschiff"
+    },
+    {
+      "schiff": "Poseidon",
+      "status": "außer Dienst gestellt 2020",
+      "stapellauf": "1976",
+      "brz": "1105",
+      "besatzung": "15 + 11 Wissenschaftler",
+      "betreiber_heimathafen": "GEOMAR (KDM) Kiel",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Polarfuchs",
+      "status": "in Dienst",
+      "stapellauf": "1982",
+      "brz": "25",
+      "besatzung": "2 + 6 Wissenschaftler",
+      "betreiber_heimathafen": "GEOMAR (KDM)",
+      "aufgabenbereich": "Forschungsboot, ehemals Beiboot der Polarstern"
+    },
+    {
+      "schiff": "Alkor",
+      "status": "in Dienst",
+      "stapellauf": "1989",
+      "brz": "1322",
+      "besatzung": "10 + 12 Wissenschaftler",
+      "betreiber_heimathafen": "GEOMAR (KDM) Kiel",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Littorina",
+      "status": "in Dienst",
+      "stapellauf": "1975",
+      "brz": "185",
+      "besatzung": "5 + 6 Wissenschaftler (12 auf Tagesfahrten)",
+      "betreiber_heimathafen": "GEOMAR Kiel",
+      "aufgabenbereich": "Forschungskutter"
+    },
+    {
+      "schiff": "Jago",
+      "status": "in Dienst",
+      "stapellauf": "1989",
+      "brz": "3 t Gewicht",
+      "besatzung": "1 + 1 Wissenschaftler",
+      "betreiber_heimathafen": "GEOMAR Kiel",
+      "aufgabenbereich": "Forschungs-U-Boot"
+    },
+    {
+      "schiff": "Heincke",
+      "status": "in Dienst",
+      "stapellauf": "1990",
+      "brz": "1322",
+      "besatzung": "11 + 12 Wissenschaftler",
+      "betreiber_heimathafen": "AWI (KDM) Helgoland",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Polarstern",
+      "status": "in Dienst",
+      "stapellauf": "1982",
+      "brz": "12614",
+      "besatzung": "44 + 70 Wissenschaftler",
+      "betreiber_heimathafen": "AWI (KDM) Bremerhaven",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Mya II",
+      "status": "in Dienst",
+      "stapellauf": "2013",
+      "brz": "75",
+      "besatzung": "2 + 3 Wissenschaftler (12 auf Tagesfahrten)",
+      "betreiber_heimathafen": "AWI Sylt",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Uthörn",
+      "status": "außer Dienst gestellt 2022",
+      "stapellauf": "1982",
+      "brz": "274",
+      "besatzung": "5 + 2 (25 auf Tagesfahrten)",
+      "betreiber_heimathafen": "AWI (KDM) Helgoland",
+      "aufgabenbereich": "Forschungskutter"
+    },
+    {
+      "schiff": "Uthörn",
+      "status": "in Dienst",
+      "stapellauf": "2022",
+      "brz": "411",
+      "besatzung": "5 + 2 (25 auf Tagesfahrten)",
+      "betreiber_heimathafen": "AWI (KDM) Helgoland",
+      "aufgabenbereich": "Forschungskutter"
+    },
+    {
+      "schiff": "Maria S. Merian",
+      "status": "in Dienst",
+      "stapellauf": "2004",
+      "brz": "5573",
+      "besatzung": "22 + 23 Wissenschaftler",
+      "betreiber_heimathafen": "Leitstelle Deutsche Forschungsschiffe (UHH), Rostock",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Meteor",
+      "status": "außer Dienst gestellt 1985",
+      "stapellauf": "1964",
+      "brz": "2615",
+      "besatzung": "55",
+      "betreiber_heimathafen": "(DHI), Hamburg",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Meteor",
+      "status": "in Dienst",
+      "stapellauf": "1985",
+      "brz": "4280",
+      "besatzung": "32 + 30 Wissenschaftler",
+      "betreiber_heimathafen": "Leitstelle Deutsche Forschungsschiffe (UHH), Hamburg",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Meteor",
+      "status": "im Bau",
+      "stapellauf": "2026 geplant",
+      "brz": "~ 10.000",
+      "besatzung": "36 + 35 Wissenschaftler",
+      "betreiber_heimathafen": "",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Senckenberg",
+      "status": "in Dienst",
+      "stapellauf": "1976",
+      "brz": "185",
+      "besatzung": "5 + 6 Wissenschaftler",
+      "betreiber_heimathafen": "Forschungsinstitut Senckenberg Wilhelmshaven",
+      "aufgabenbereich": "Forschungskutter"
+    },
+    {
+      "schiff": "Coriolis",
+      "status": "in Dienst",
+      "stapellauf": "2023",
+      "brz": "",
+      "besatzung": "2 + 12 Wissenschaftler",
+      "betreiber_heimathafen": "HZG (KDM)",
+      "aufgabenbereich": ""
+    },
+    {
+      "schiff": "Ludwig Prandtl",
+      "status": "in Dienst",
+      "stapellauf": "1983",
+      "brz": "181",
+      "besatzung": "2 + 10 Wissenschaftler",
+      "betreiber_heimathafen": "HZG (KDM)",
+      "aufgabenbereich": "Flachwasser-Forschungsschiff"
+    },
+    {
+      "schiff": "Professor Albrecht Penck",
+      "status": "außer Dienst gestellt 2011",
+      "stapellauf": "1951",
+      "brz": "307",
+      "besatzung": "10 + 11 Wissenschaftler",
+      "betreiber_heimathafen": "IOW (KDM) Rostock",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Sonne",
+      "status": "außer Dienst gestellt 2016",
+      "stapellauf": "1968",
+      "brz": "3516",
+      "besatzung": "25 + 25 Wissenschaftler",
+      "betreiber_heimathafen": "RF Forschungsschiffahrt GmbH (KDM) Bremen",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Sonne",
+      "status": "in Dienst",
+      "stapellauf": "2014",
+      "brz": "8554",
+      "besatzung": "35 + 40",
+      "betreiber_heimathafen": "Leitstelle Deutsche Forschungsschiffe (UHH), Wilhelmshaven",
+      "aufgabenbereich": "Forschungsschiff"
+    },
+    {
+      "schiff": "Clupea",
+      "status": "außer Dienst gestellt 2012",
+      "stapellauf": "1949",
+      "brz": "39",
+      "besatzung": "4 + 4 Wissenschaftler",
+      "betreiber_heimathafen": "BLE / Thünen-Institut Rostock",
+      "aufgabenbereich": "Fischereiforschungsschiff"
+    },
+    {
+      "schiff": "Clupea",
+      "status": "in Dienst",
+      "stapellauf": "2011",
+      "brz": "241",
+      "besatzung": "",
+      "betreiber_heimathafen": "Thünen-Institut",
+      "aufgabenbereich": "Fischereiforschungsschiff"
+    },
+    {
+      "schiff": "Solea",
+      "status": "in Dienst",
+      "stapellauf": "2003",
+      "brz": "638",
+      "besatzung": "14 + 7 Wissenschaftler",
+      "betreiber_heimathafen": "BLE / Thünen-Institut Cuxhaven",
+      "aufgabenbereich": "Fischereiforschungsschiff"
+    },
+    {
+      "schiff": "Walther Herwig III",
+      "status": "in Dienst",
+      "stapellauf": "1992",
+      "brz": "2131",
+      "besatzung": "21 + 12 Wissenschaftler",
+      "betreiber_heimathafen": "BLE / Thünen-Institut Bremerhaven",
+      "aufgabenbereich": "Fischereiforschungsschiff"
+    },
+    {
+      "schiff": "Haithabu",
+      "status": "in Dienst",
+      "stapellauf": "2014",
+      "brz": "469",
+      "besatzung": "4 + 8 Wissenschaftler",
+      "betreiber_heimathafen": "Land Schleswig-Holstein",
+      "aufgabenbereich": "Mehrzweckschiff"
+    },
+    {
+      "schiff": "Südfall",
+      "status": "in Dienst",
+      "stapellauf": "1982",
+      "brz": "",
+      "besatzung": "2 + 6 Wissenschaftler",
+      "betreiber_heimathafen": "Universität Kiel, Forschungs- und Technologiezentrum Westküste (FTZ)",
+      "aufgabenbereich": "Forschungskutter"
+    },
+    {
+      "schiff": "Eugen Seibold",
+      "status": "in Dienst",
+      "stapellauf": "2018",
+      "brz": "44 t Gewicht",
+      "besatzung": "8, davon 4–6 Wissenschaftler",
+      "betreiber_heimathafen": "Max-Planck-Institut für Chemie",
+      "aufgabenbereich": "Hochseeforschungsyacht"
+    }
+  ],
+  "meta": {
+    "title": "Deutsche Forschungsschiffe - Free Download",
+    "description": "Liste deutscher Forschungs-, Vermessungs- und Fischereiforschungsschiffe mit Status, Stapellauf, Bruttoraumzahl, Besatzung, Betreiber/Heimathafen und Aufgabenbereich. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deutsche Forschungsschiffe | ListBase",
+    "seo_description": "Download Deutsche Forschungsschiffe — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_deutscher_Forschungsschiffe"
+    ]
+  }
+}

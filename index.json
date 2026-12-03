@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-03T02:15:57.674Z",
-  "total_datasets": 607,
-  "total_records": 1888443,
+  "generated": "2026-12-03T02:16:06.166Z",
+  "total_datasets": 608,
+  "total_records": 1888477,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13638,6 +13638,34 @@
         "xlsx": {
           "name": "de-deutscher-zukunftspreis-preistraeger_DE.xlsx",
           "size": 10216
+        }
+      }
+    },
+    {
+      "id": "de-forschungsschiffe",
+      "name": "Deutsche Forschungsschiffe",
+      "category": "science",
+      "record_count": 34,
+      "columns": [
+        "schiff",
+        "status",
+        "stapellauf",
+        "brz",
+        "besatzung",
+        "betreiber_heimathafen",
+        "aufgabenbereich"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Forschungsschiffe",
+      "updated": "2026-12",
+      "size": 11340,
+      "files": {
+        "csv": {
+          "name": "de-forschungsschiffe_DE.csv",
+          "size": 4088
+        },
+        "xlsx": {
+          "name": "de-forschungsschiffe_DE.xlsx",
+          "size": 8983
         }
       }
     },
