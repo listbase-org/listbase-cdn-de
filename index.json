@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-04T02:11:08.065Z",
-  "total_datasets": 610,
-  "total_records": 1889335,
+  "generated": "2026-12-04T02:11:16.525Z",
+  "total_datasets": 611,
+  "total_records": 1890516,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1035,6 +1035,30 @@
         "xlsx": {
           "name": "de-ch-groesste-unternehmen_DE.xlsx",
           "size": 31393
+        }
+      }
+    },
+    {
+      "id": "de-ddr-marken-und-produkte",
+      "name": "Markennamen und Produkte der DDR",
+      "category": "economy",
+      "record_count": 1181,
+      "columns": [
+        "marke_produkt",
+        "beschreibung",
+        "buchstabe"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Markennamen_und_Produkten_in_der_DDR",
+      "updated": "2026-12",
+      "size": 205516,
+      "files": {
+        "csv": {
+          "name": "de-ddr-marken-und-produkte_DE.csv",
+          "size": 110576
+        },
+        "xlsx": {
+          "name": "de-ddr-marken-und-produkte_DE.xlsx",
+          "size": 66573
         }
       }
     },
