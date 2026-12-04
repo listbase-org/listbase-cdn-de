@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-04T02:11:16.525Z",
-  "total_datasets": 611,
-  "total_records": 1890516,
+  "generated": "2026-12-04T02:11:24.857Z",
+  "total_datasets": 612,
+  "total_records": 1890771,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6353,6 +6353,34 @@
         "xlsx": {
           "name": "de-kriege-schlachten-preussens_DE.xlsx",
           "size": 15141
+        }
+      }
+    },
+    {
+      "id": "de-limeskastelle-obergermanisch-raetischer-limes",
+      "name": "Kastelle am Obergermanisch-Raetischen Limes",
+      "category": "history",
+      "record_count": 255,
+      "columns": [
+        "kastell",
+        "orl_nr",
+        "von",
+        "bis",
+        "typ",
+        "naechstgelegener_ort",
+        "abschnitt"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Kastelle_am_Obergermanisch-Raetischen_Limes",
+      "updated": "2026-12",
+      "size": 75397,
+      "files": {
+        "csv": {
+          "name": "de-limeskastelle-obergermanisch-raetischer-limes_DE.csv",
+          "size": 37483
+        },
+        "xlsx": {
+          "name": "de-limeskastelle-obergermanisch-raetischer-limes_DE.xlsx",
+          "size": 20180
         }
       }
     },
