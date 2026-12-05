@@ -1,0 +1,2383 @@
+{
+  "id": "de-orgeln-in-sachsen",
+  "name": "Orgeln in Sachsen",
+  "title": "Orgeln in Sachsen",
+  "description": "Liste bedeutender Kirchen- und Konzertorgeln in Sachsen mit Ort, Gebäude, Orgelbauer, Baujahr, Manualen, Registerzahl und Bemerkungen (u. a. Silbermann-Orgeln).",
+  "category": "music",
+  "source": "https://de.wikipedia.org/wiki/Liste_von_Orgeln_in_Sachsen",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_von_Orgeln_in_Sachsen",
+  "updated": "2026-12",
+  "record_count": 258,
+  "columns": [
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "gebaeude",
+      "label": "Gebaeude",
+      "type": "string"
+    },
+    {
+      "key": "orgelbauer",
+      "label": "Orgelbauer",
+      "type": "string"
+    },
+    {
+      "key": "jahr",
+      "label": "Jahr",
+      "type": "number"
+    },
+    {
+      "key": "manuale",
+      "label": "Manuale",
+      "type": "string"
+    },
+    {
+      "key": "register",
+      "label": "Register",
+      "type": "number"
+    },
+    {
+      "key": "bemerkungen",
+      "label": "Bemerkungen",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ort": "Altenberg",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Georg Wünning",
+      "jahr": "1994",
+      "manuale": "II/P",
+      "register": 17,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Altstadt (Stadt Stolpen)",
+      "gebaeude": "St.-Lorenz-Kirche",
+      "orgelbauer": "Wilhelm Leberecht Herbrig",
+      "jahr": "1856",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1971 Überholung und Instandsetzung des Instruments durch Reinhard Schmeisser; 2006 Restaurierung im denkmalpflegerischen Sinn durch Johannes Lindner"
+    },
+    {
+      "ort": "Annaberg (Stadt Annaberg-Buchholz)",
+      "gebaeude": "St.-Annen-Kirche",
+      "orgelbauer": "Eberhard Friedrich Walcker",
+      "jahr": "1883–1884",
+      "manuale": "III/P",
+      "register": 65,
+      "bemerkungen": "Hinter neugotischem Prospekt; 1894 Erweiterung durch Jehmlich"
+    },
+    {
+      "ort": "Arnoldsgrün (Stadt Schöneck/Vogtl.)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "1836",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "bis auf die Prospektpfeifen nahezu unverändert erhalten"
+    },
+    {
+      "ort": "Audigast",
+      "gebaeude": "Kirche",
+      "orgelbauer": "anonym",
+      "jahr": "um 1780",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Auerbach (Erzgebirge)",
+      "gebaeude": "Ev. Kirche",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "1846–1847",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Augustusburg",
+      "gebaeude": "Jagdschloss Augustusburg, Schlosskirche",
+      "orgelbauer": "Georg Renkewitz / Carl Gottfried Bellmann",
+      "jahr": "1740–1784",
+      "manuale": "I/P",
+      "register": 15,
+      "bemerkungen": "weitgehend erhalten"
+    },
+    {
+      "ort": "Bad Lausick",
+      "gebaeude": "St.-Kilian-Kirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1721–1722",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Ursprünglich für St. Johannis, Chemnitz gebaut, 1792 durch Johann Gottlob Trampeli um ein Oberwerk erweitert; 1879 nach Auligk verkauft, Austausch zweier Register; seit 1958 in Bad Lausick, Erweiterung des Pedalwerks; verändert erhalten; 1988 durch Eule restauriert"
+    },
+    {
+      "ort": "Bad Schandau",
+      "gebaeude": "St.-Johannis-Kirche",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1927",
+      "manuale": "",
+      "register": "",
+      "bemerkungen": "Ersetzte eine ältere Orgel von Eule von 1876/77"
+    },
+    {
+      "ort": "Bärenstein (Stadt Altenberg)",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Johann Ernst Hähnel",
+      "jahr": "1741–1743",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "Einige Register erhalten"
+    },
+    {
+      "ort": "Bautzen",
+      "gebaeude": "Dom St. Petri",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1910",
+      "manuale": "III/P",
+      "register": 62,
+      "bemerkungen": "1946 und 1975 Dispositionsänderungen durch Eule, heute rekonstruiert"
+    },
+    {
+      "ort": "Belgern (Stadt Belgern-Schildau)",
+      "gebaeude": "Stadtkirche St. Bartholomäus",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1843–1844",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "weitgehend erhalten"
+    },
+    {
+      "ort": "Bernsbach (Stadt Lauter-Bernsbach)",
+      "gebaeude": "Pfarrkirche zur Ehre Gottes",
+      "orgelbauer": "Georg Wünning",
+      "jahr": "1999",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "Neubau hinter dem Prospekt von Trampeli (1809)"
+    },
+    {
+      "ort": "Beucha",
+      "gebaeude": "Bergkirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1931 (Schmeisser; Ursprung: 1863), 2006",
+      "manuale": "II/P",
+      "register": 19,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Bobenneukirchen (Bösenbrunn)",
+      "gebaeude": "St. Margareten",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1862",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "restauriert 2015"
+    },
+    {
+      "ort": "Bockau",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1860",
+      "manuale": "",
+      "register": "",
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Bockelwitz (Stadt Leisnig)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottlieb Entzemann",
+      "jahr": "1797–1798",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Böhlen",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Gottlob Donati/Gotthold Heinrich Donati",
+      "jahr": "1794",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Böhlitz (Gemeinde Thallwitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Emanuel Schweinefleisch",
+      "jahr": "1770–1771",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Brand-Erbisdorf",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1770–1774",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Brandis",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Christoph Donat, Georg Wünning",
+      "jahr": "1705, 2007",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "Zum großen Teil erhalten"
+    },
+    {
+      "ort": "Breitenborn (Stadt Rochlitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1846",
+      "manuale": "I/P",
+      "register": "",
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Burkhardswalde (Gemeinde Müglitztal)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Daniel Ranft",
+      "jahr": "1764",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Cainsdorf (Stadt Zwickau)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Conrad Geißler",
+      "jahr": "1869",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1964 erweitert auf II/24"
+    },
+    {
+      "ort": "Cämmerswalde (Gemeinde Neuhausen/Erzgeb.)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1776",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Chemnitz",
+      "gebaeude": "Jakobikirche",
+      "orgelbauer": "Wilhelm Rühle & Sohn",
+      "jahr": "2005",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Chemnitz-Ebersdorf",
+      "gebaeude": "Stiftskirche (Ebersdorf)",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "2010",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Chemnitz-Lutherviertel",
+      "gebaeude": "Lutherkirche",
+      "orgelbauer": "Wilhelm Sauer",
+      "jahr": "1908",
+      "manuale": "III/P",
+      "register": 50,
+      "bemerkungen": "1938 Umdisponierungen"
+    },
+    {
+      "ort": "Coswig",
+      "gebaeude": "Alte Kirche",
+      "orgelbauer": "unbekannt",
+      "jahr": "1620er",
+      "manuale": "I",
+      "register": 9,
+      "bemerkungen": "möglicherweise Gottfried Fritzsche oder Tobias Weller; um 1735 nach Coswig umgesetzt, 1760 neu bemalt"
+    },
+    {
+      "ort": "Crostau (Stadt Schirgiswalde-Kirschau)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1731–1732",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1808 Ersatz gestohlener Zinnpfeifen; 1869 in den Kirchenneubau umgesetzt; 1914 Austausch eines Registers; erhalten"
+    },
+    {
+      "ort": "Culitzsch (Stadt Wilkau-Haßlau)",
+      "gebaeude": "Laurentiuskirche",
+      "orgelbauer": "Richard Kreutzbach",
+      "jahr": "1884",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": "1964 umdisponiert, 2008 saniert"
+    },
+    {
+      "ort": "Cunnersdorf (Stadt Kamenz)",
+      "gebaeude": "Evangelische Kirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "um 1820?",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Mehrfach umgebaut"
+    },
+    {
+      "ort": "Dahlen",
+      "gebaeude": "Unser Lieben Frauen",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1866 - Opus 45",
+      "manuale": "II/P",
+      "register": 29,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Delitzsch",
+      "gebaeude": "St. Peter und Paul",
+      "orgelbauer": "Wilhelm Rühlmann",
+      "jahr": "1890",
+      "manuale": "III/P",
+      "register": 35,
+      "bemerkungen": "bis 2003 restauriert"
+    },
+    {
+      "ort": "Deutzen (Gemeinde Neukieritzsch)",
+      "gebaeude": "Kath. Kirche",
+      "orgelbauer": "Johann Gottlob Ehregott Stephani",
+      "jahr": "1799–1801",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1899 und 1957 umdisponiert"
+    },
+    {
+      "ort": "Dittersbach (Gemeinde Dürrröhrsdorf-Dittersbach)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1726",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Einzige unbemalte Silbermann-Orgel, 1893 lackiert (1980 Lack entfernt); 1926 ein Register ersetzt; weitgehend erhalten; 1980 Restaurierung durch Eule"
+    },
+    {
+      "ort": "Dittersbach (Stadt Frauenstein)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "um 1780?",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Dorfchemnitz",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Kayser",
+      "jahr": "1801–1803",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Dorf Wehlen (Stadt Wehlen)",
+      "gebaeude": "St.-Michaelis-Kirche",
+      "orgelbauer": "Christian Gottfried Herbrig",
+      "jahr": "1831",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "1877 Reparatur durch Carl Eduard Jehmlich; 1886 Einbau drei neuer Kastenbälge von Bruno Kircheisen; 2007 Restaurierung durch Ekkehard Groß"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Annenkirche",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1909",
+      "manuale": "III/P",
+      "register": 50,
+      "bemerkungen": "nach dem Zweiten Weltkrieg verändert"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Frauenkirche, Unterkirche",
+      "orgelbauer": "Jehmlich Orgelbau Dresden, op.1126",
+      "jahr": "1996",
+      "manuale": "I",
+      "register": 4,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Frauenkirche",
+      "orgelbauer": "Daniel Kern",
+      "jahr": "2005",
+      "manuale": "IV/P",
+      "register": 67,
+      "bemerkungen": "Keine Rekonstruktion der Orgel Gottfried Silbermanns, sondern Neubau mit neoklassisch-französischer Prägung und erweiterter Disposition"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Katholische Hofkirche",
+      "orgelbauer": "Gottfried Silbermann und Mitarbeiter",
+      "jahr": "1750–1755",
+      "manuale": "III/P",
+      "register": 47,
+      "bemerkungen": "Maßgeblich von Mitarbeitern erbaut und nach Silbermanns Tod vollendet; außer Gehäuse und Bälgen im Zweiten Weltkrieg ausgelagert; 1963–1971 wiederaufgebaut und Gehäuse nach fotogrammetrischem Verfahren rekonstruiert; 2001/2002 durch Jehmlich und Wegscheider weiterführend rekonstruiert (Wiederherstellung der ursprünglichen Kammertonstimmung, Nachbau der Balganlage); Pfeifenwerk bis auf Unda maris erhalten; Änderungen weitgehend beseitigt"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Kreuzkirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1963",
+      "manuale": "IV/P",
+      "register": 80,
+      "bemerkungen": "Geprägt von der Orgelbewegung, Gehäuse nach einem Entwurf von Fritz Steudtner, im Prospekt Wechsel von Kupfer- und Zinnpfeifen, 2005–2008 Erweiterung um 4 Register"
+    },
+    {
+      "ort": "Dresden",
+      "gebaeude": "Kulturpalast",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "2017",
+      "manuale": "IV/P",
+      "register": 61,
+      "bemerkungen": "mit 6 Transmissionen und 6 Extensionen"
+    },
+    {
+      "ort": "Dresden - Cotta",
+      "gebaeude": "Evangelisch-Freikirchliche Gemeinde (Baptisten)",
+      "orgelbauer": "Jehmlich Orgelbau Dresden op.954",
+      "jahr": "1974",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Dresden - Cotta",
+      "gebaeude": "Immanuelkirche",
+      "orgelbauer": "Jehmlich Orgelbau Dresden op.631",
+      "jahr": "1947",
+      "manuale": "II/P",
+      "register": 17,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Dresden - Blasewitz",
+      "gebaeude": "Heilig-Geist-Kirche",
+      "orgelbauer": "Hermann Eule op.228",
+      "jahr": "1954",
+      "manuale": "III/P",
+      "register": 38,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Dresden - Blasewitz",
+      "gebaeude": "Hochschule für Kirchenmusik Dresden",
+      "orgelbauer": "Jehmlich Orgelbau Dresden op.718",
+      "jahr": "1956",
+      "manuale": "II/P",
+      "register": 8,
+      "bemerkungen": "Orgel. Die Orgel stand bis 2016 im Gemeindesaal der Heilig-Geist-Kirche."
+    },
+    {
+      "ort": "Dresden - Johannstadt",
+      "gebaeude": "Herz-Jesu-Kirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1909",
+      "manuale": "III/P",
+      "register": 37,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Dresden - Leuben",
+      "gebaeude": "Himmelfahrtskirche (Dresden)",
+      "orgelbauer": "Hermann Eule Orgelbau Bautzen",
+      "jahr": "1901",
+      "manuale": "II/P",
+      "register": 39,
+      "bemerkungen": "Orgel"
+    },
+    {
+      "ort": "Dresden - Pirnaische Vorstadt",
+      "gebaeude": "Johanneskirche",
+      "orgelbauer": "Hermann Eule op.8+op.120",
+      "jahr": "1877+1909",
+      "manuale": "II/P+III/P",
+      "register": "28+50",
+      "bemerkungen": "Kirche und Orgel 1945 Kriegsverlust, Orgel"
+    },
+    {
+      "ort": "Dresden-Neustadt",
+      "gebaeude": "Martin-Luther-Kirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1887",
+      "manuale": "III/P",
+      "register": 60,
+      "bemerkungen": "Zunächst II/P/33; 1902 und 1937 erweitert"
+    },
+    {
+      "ort": "Dröda",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1887",
+      "manuale": "I/P",
+      "register": 8,
+      "bemerkungen": "op. 40, original erhalten"
+    },
+    {
+      "ort": "Ebersbrunn (Lichtentanne)",
+      "gebaeude": "Kreuzkirche",
+      "orgelbauer": "Trampeli",
+      "jahr": "1820",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "Orgelgehäuse von 1820 original erhalten, Pfeifen von 1902 von W. Müller (Werdau), Umbau 1938 durch G. Schuster (Zittau), Prospektpfeifen aus Zink von 1928, Michel (Crimmitschau), neue Orgel mit größtenteils orig. Pfeifen, 2004 von Christian Reinhold (Bernsdorf), mech. Schleifladenorgel"
+    },
+    {
+      "ort": "Eilenburg",
+      "gebaeude": "Marienkirche",
+      "orgelbauer": "Conrad Geißler",
+      "jahr": "1864",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "mechanische Trakturen, Orgel nahezu original erhalten, im Jahr 2000 restauriert"
+    },
+    {
+      "ort": "Elterlein",
+      "gebaeude": "St. Laurentius",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1895",
+      "manuale": "II/P",
+      "register": 28,
+      "bemerkungen": "Pneumatische Kegelladen"
+    },
+    {
+      "ort": "Elbisbach (Stadt Frohburg)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Ephraim Hübner",
+      "jahr": "1758",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": "Erhalten"
+    },
+    {
+      "ort": "Engelsdorf (Stadt Leipzig)",
+      "gebaeude": "St. Pankratius",
+      "orgelbauer": "Alfred Schmeisser",
+      "jahr": "1924, Bochmann 2017",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Flöha",
+      "gebaeude": "Georgenkirche",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1873",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "2015 umfassend saniert"
+    },
+    {
+      "ort": "Forchheim (Stadt Pockau-Lengefeld)",
+      "gebaeude": "Evangelische Kirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1726",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1910 um eine Aeoline 8′ ergänzt; 1917 Beschlagnahmung der Prospektpfeifen; weitgehend erhalten; 2001 durch Wieland Rühle restauriert"
+    },
+    {
+      "ort": "Frankenstein (Stadt Oederan)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1749 (?)–1752 (?)",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "Durch Johann Daniel Silbermann vollendet; 1883 nach einem Brandschaden instand gesetzt; erhalten; 1997–1998 durch Wieland Rühle restauriert unter Einbeziehung der Prospektpfeifen von 1883"
+    },
+    {
+      "ort": "Frauenstein",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Richard Kreutzbach",
+      "jahr": "1873",
+      "manuale": "II/P",
+      "register": 30,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Fraureuth",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1739–1742",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1850, 1862 und 1916 instand gesetzt; 1952 Kammertonstimmung eingerichtet durch Umhängen der Tontraktur und Ergänzen des tiefen C in allen Registern auf Zusatzladen durch Jehmlich; weitgehend unverändert erhalten"
+    },
+    {
+      "ort": "Freiberg",
+      "gebaeude": "Dom (Große Orgel)",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1710–1714",
+      "manuale": "III/P",
+      "register": 44,
+      "bemerkungen": "1738 Oberwerk durch Silbermann geringfügig umdisponiert; 1933 ein Register ersetzt; weitgehend unverändert erhalten. Nach mehreren Umstimmungen wurde 1985 ein Kompromiss zwischen mitteltöniger und wohltemperierter Stimmung gewählt. 1981–1983 und 2009–2010 durch Jehmlich restauriert"
+    },
+    {
+      "ort": "Freiberg",
+      "gebaeude": "Dom (Chororgel)",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1718–1719",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Bis 1939 in Johanniskirche; weitgehend erhalten; 1996/1997 durch Jehmlich teilrestauriert"
+    },
+    {
+      "ort": "Freiberg",
+      "gebaeude": "Jakobikirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1716–1717",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1892 in neuerbaute Jakobikirche umgesetzt, wobei eine Erweiterung durch Ladegast erfolgte; 1905 ein Register ersetzt; 1954/55 Entfernung der Zusatzregister von 1892 und Ergänzung um zwei Pedalregister mit Pfeifenbestand von 1892, Neubau der gemischten Stimmen im Hauptwerk; erhalten, teils neues Pfeifenwerk; 1995 durch Wegscheider repariert und teils rekonstruiert, 2017 durch Ekkehard Groß restauriert"
+    },
+    {
+      "ort": "Freiberg",
+      "gebaeude": "Stadtkirche St. Petri",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1734–1735",
+      "manuale": "II/P",
+      "register": 32,
+      "bemerkungen": "Erste Großorgel Silbermanns in neuer Konzeption auf Grundlage des Principal 16′ im Prospekt mit überhöhtem Mittelturm; 1893–1895 Traktur erneuert, Einbau eines dritten Manualwerks mit fünf Registern und eines zusätzlichen Pedalregisters; 1959 Echowerk entfernt und Kerne bei acht Metallregistern erneuert; weitgehend erhalten; 2006/2007 durch Wegscheider und Jehmlich restauriert und rekonstruiert"
+    },
+    {
+      "ort": "Freiberg",
+      "gebaeude": "Huthaus „Alte Elisabeth“, Betstube",
+      "orgelbauer": "Unbekannt",
+      "jahr": "Ende 18. Jh.",
+      "manuale": "I",
+      "register": 4,
+      "bemerkungen": "1956 Klaviatur, 1962 Registratur erneuert"
+    },
+    {
+      "ort": "Geilsdorf",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Friedrich Polster",
+      "jahr": "1834",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "Op. 1; restauriert 1988 u. 2019"
+    },
+    {
+      "ort": "Geising (Stadt Altenberg)",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Johann Daniel Ranft",
+      "jahr": "1755–1757",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "Mehrfach umgebaut. 2013 erfolgte die Rekonstruktion der Originaldisposition mit technischer Überholung der Orgel durch die Orgelbaufirma Hermann Eule, Bautzen. Orgel"
+    },
+    {
+      "ort": "Geithain",
+      "gebaeude": "St. Nikolai",
+      "orgelbauer": "Urban Kreutzbach, Schmeisser, Georg Wünning",
+      "jahr": "1847, 1902, 2005",
+      "manuale": "II/P",
+      "register": 30,
+      "bemerkungen": "2005 Erweiterungsumbau"
+    },
+    {
+      "ort": "Gerichshain (Gemeinde Machern)",
+      "gebaeude": "Pfarrkirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1802–1803",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": "Zum großen Teil erhalten"
+    },
+    {
+      "ort": "Geringswalde",
+      "gebaeude": "Martin-Luther-Kirche",
+      "orgelbauer": "Friedrich Ladegast",
+      "jahr": "1890",
+      "manuale": "III/P",
+      "register": 50,
+      "bemerkungen": "wurde durch Schmeisser 1926 erneuert"
+    },
+    {
+      "ort": "Glashütte",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Johann Christian Kayser",
+      "jahr": "1794–1797",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Glauchau",
+      "gebaeude": "Stadtkirche St. Georgen",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1727–1730",
+      "manuale": "II/P",
+      "register": 27,
+      "bemerkungen": "1836, 1853, 1891, 1936, 1949 mehrfach umdisponiert; 1952–1953 Ersatz der meisten Metallpfeifen und Einbau neuer Kerne in die restlichen; 24 Prozent des Pfeifenbestands erhalten, keine unveränderte Metallpfeife; 1997–1998 Restaurierung durch Eule, Rekonstruktion der meisten Register"
+    },
+    {
+      "ort": "Göbschelwitz, (Stadt Leipzig)",
+      "gebaeude": "Kirche Göbschelwitz",
+      "orgelbauer": "Eduard Offenhauer",
+      "jahr": "1859",
+      "manuale": "II/P",
+      "register": 11,
+      "bemerkungen": "Nicht mehr nutzbar, durch elektronisches Instrument ersetzt."
+    },
+    {
+      "ort": "Göhren (Gemeinde Wechselburg)",
+      "gebaeude": "St. Katharinen und Georgen",
+      "orgelbauer": "Johann Andreas Hesse",
+      "jahr": "1795–1796",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": "Mehrfach umgebaut"
+    },
+    {
+      "ort": "Goldbach (Stadt Bischofswerda)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Zacharias Hildebrandt",
+      "jahr": "um 1756",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "1908 eingreifend umgebaut; Gehäuse erweitert, einige Register erhalten"
+    },
+    {
+      "ort": "Görlitz",
+      "gebaeude": "Kathedrale St. Jakobus",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1988–1989",
+      "manuale": "IV/P",
+      "register": 47,
+      "bemerkungen": "Hinter dem Gehäuse von Julius Röhle (1910) und unter Einbeziehung einiger Register der Vorgängerorgel."
+    },
+    {
+      "ort": "Görlitz",
+      "gebaeude": "Peterskirche",
+      "orgelbauer": "Mathis Orgelbau",
+      "jahr": "1997",
+      "manuale": "IV/P",
+      "register": 76,
+      "bemerkungen": "„Sonnenorgel“ hinter dem Prospekt von Eugenio Casparini (1703)."
+    },
+    {
+      "ort": "Gottscheina",
+      "gebaeude": "Kirche Gottscheina",
+      "orgelbauer": "Nicolaus Schrickel",
+      "jahr": "1883",
+      "manuale": "I/p",
+      "register": 5,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Grimma",
+      "gebaeude": "Frauenkirche",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1890",
+      "manuale": "II/P",
+      "register": 32,
+      "bemerkungen": "Umbau 1928 (Eule-Opus 167);"
+    },
+    {
+      "ort": "Großdeuben (Stadt Böhlen)",
+      "gebaeude": "St. Katharina",
+      "orgelbauer": "Christian Ernst Friederici",
+      "jahr": "1754–1755",
+      "manuale": "I/P",
+      "register": 15,
+      "bemerkungen": "1972/1973 Umsetzung in neue Kirche; weitgehend erhalten"
+    },
+    {
+      "ort": "Gröba (Stadt Riesa)",
+      "gebaeude": "Ev.-luth. Kirche",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1907",
+      "manuale": "",
+      "register": "",
+      "bemerkungen": "Hinter dem Prospekt von Johann Georg Friedlieb Zöllner (1795), 1978 Restaurierung und Dispositionsänderung durch Johannes Schubert"
+    },
+    {
+      "ort": "Großdrebnitz (Stadt Bischofswerda)",
+      "gebaeude": "Martinskirche",
+      "orgelbauer": "Christian Gottfried Herbrig",
+      "jahr": "1828",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1938 durchgreifende Erneuerung, Fa. Eule, 1955 und 2006 weitere Durchsichten durch Eule"
+    },
+    {
+      "ort": "Großenhain",
+      "gebaeude": "Marienkirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1901",
+      "manuale": "III/P",
+      "register": 53,
+      "bemerkungen": "Hinter dem veränderten Gehäuse von Johann Gottlieb Mauer (1778)"
+    },
+    {
+      "ort": "Großhartmannsdorf",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "?–1741",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": "Weitgehend unverändert erhalten; 1967 durch Eule restauriert; weitere Arbeiten 1972 und 1990"
+    },
+    {
+      "ort": "Großolbersdorf",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Georg Wünning",
+      "jahr": "1997–2001",
+      "manuale": "II/P",
+      "register": 31,
+      "bemerkungen": "Neubau hinter dem historischen Gehäuse von Christian Friedrich Göthel (1871), ergänzt um ein Rückpositiv"
+    },
+    {
+      "ort": "Großpostwitz",
+      "gebaeude": "Ev. Kirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1857",
+      "manuale": "II/P",
+      "register": 26,
+      "bemerkungen": "1893 umgesetzt"
+    },
+    {
+      "ort": "Großrückerswalde",
+      "gebaeude": "Wehrkirche",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "1828",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "mehrfach umgebaut"
+    },
+    {
+      "ort": "Großwig (Gemeinde Dreiheide)",
+      "gebaeude": "St. Maria Magdalena",
+      "orgelbauer": "Johann Christian Friedrich Flemming",
+      "jahr": "1787",
+      "manuale": "I/P",
+      "register": 8,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Grünhain (Stadt Grünhain-Beierfeld)",
+      "gebaeude": "St.-Nicolai-Kirche",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "um 1812",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": "1912/13 eingreifender Umbau durch Schuster & Sohn; Gehäuse und sieben Register von Steinmüller erhalten"
+    },
+    {
+      "ort": "Grünlichtenberg (Gemeinde Kriebstein)",
+      "gebaeude": "St. Nikolai",
+      "orgelbauer": "Christian Friedrich Göthel",
+      "jahr": "1866–1867",
+      "manuale": "II/P",
+      "register": "",
+      "bemerkungen": "Erhalten"
+    },
+    {
+      "ort": "Hainichen",
+      "gebaeude": "Trinitatiskirche",
+      "orgelbauer": "Orgelbau Sauer",
+      "jahr": "1899",
+      "manuale": "II/P",
+      "register": 35,
+      "bemerkungen": "1953 klanglich verändert"
+    },
+    {
+      "ort": "Hartenstein",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Conrad Geißler",
+      "jahr": "1869–70",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "1986–87 Teilrekonstruktion durch VEB Eule"
+    },
+    {
+      "ort": "Härtensdorf (Stadt Wildenfels)",
+      "gebaeude": "Dorfkirche Zu den drei Marien",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1846",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "2010–11 rekonstruiert"
+    },
+    {
+      "ort": "Helbigsdorf (Gemeinde Mulda/Sa.)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1726–1728",
+      "manuale": "II/P",
+      "register": 17,
+      "bemerkungen": "Kleinste zweimanualige Orgel Silbermanns; 1935 und 1952 einige Holzpfeifen ersetzt, 1957 bei vier Registern neue Pfeifenfüße; weitgehend erhalten (96 Prozent der Metallpfeifen); 1994 durch Jehmlich restauriert, 1998 durch Wieland Rühle klanglich überarbeitet"
+    },
+    {
+      "ort": "Herzogswalde (Stadt Wilsdruff)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Georg Schön",
+      "jahr": "1763",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "Zum großen Teil erhalten"
+    },
+    {
+      "ort": "Höckendorf (Gemeinde Laußnitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Andreas Mager/Johann Christoph Pfützner",
+      "jahr": "1754–1755",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Höfgen (Stadt Grimma)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Georg Friedlieb Zöllner",
+      "jahr": "1803",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Zum großen Teil erhalten, 2013 bis 2014 restauriert."
+    },
+    {
+      "ort": "Hohnstädt",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1858, Wünning 1993",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Hohenheida (Stadt Leipzig)",
+      "gebaeude": "Ev. Kirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1855",
+      "manuale": "II/P",
+      "register": 14,
+      "bemerkungen": "1999 Restaurierung durch Georg Wünning"
+    },
+    {
+      "ort": "Holzhausen (Stadt Leipzig)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1822",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "unter Einbeziehung von Registern der Vorgängerorgel (1786); erhalten"
+    },
+    {
+      "ort": "Jahnshain (Stadt Frohburg)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Michael Gottlob Böhme",
+      "jahr": "1809–1810",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "Gehäuse und zwei Register erhalten"
+    },
+    {
+      "ort": "Jesewitz",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Richard Kreutzbach",
+      "jahr": "1872",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "Erhalten"
+    },
+    {
+      "ort": "Jöhstadt",
+      "gebaeude": "St.-Salvator-Kirche",
+      "orgelbauer": "Georg Wünning",
+      "jahr": "1994–1996",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "Neubau hinter dem Prospekt von Christian Friedrich Göthel (1860/1861)"
+    },
+    {
+      "ort": "Kamenz",
+      "gebaeude": "Klosterkirche St. Annen",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1849–1850",
+      "manuale": "II/P",
+      "register": 26,
+      "bemerkungen": "erhalten"
+    },
+    {
+      "ort": "Kleinbardau (Stadt Grimma)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Georg Friedlieb Zöllner",
+      "jahr": "1782",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": "Teils zerstört"
+    },
+    {
+      "ort": "Kleinolbersdorf (Stadt Chemnitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "1693",
+      "manuale": "I/P",
+      "register": 8,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Kleinröhrsdorf (Stadt Großröhrsdorf)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Bruno Kircheisen",
+      "jahr": "1901",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": "1980 Umdisponierung durch Schubert/Dresden im neobarocken Stil → Orgel,"
+    },
+    {
+      "ort": "Kleinwaltersdorf (Stadt Freiberg)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1774 oder 1776",
+      "manuale": "I/P",
+      "register": 8,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Klinga (Gemeinde Parthenstein)",
+      "gebaeude": "Kirche Klinga",
+      "orgelbauer": "Christian Schmidt",
+      "jahr": "1744",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "1942 einige Register durch Alfred Schmeisser ersetzt"
+    },
+    {
+      "ort": "Klingenthal",
+      "gebaeude": "Rundkirche Zum Friedefürsten",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1872",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": "Hinter dem Prospekt von Johann Paulus Trampeli (1760); mehrfach umgebaut, 1982 von Rühle repariert"
+    },
+    {
+      "ort": "Klitzschen (Gemeinde Mockrehna)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Friedrich Flemming",
+      "jahr": "Um 1780",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Königsfeld",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Georg Friedlieb Zöllner",
+      "jahr": "1820",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "1956 von Reinhard Schmeisser umgebaut"
+    },
+    {
+      "ort": "Königstein (Sächsische Schweiz)",
+      "gebaeude": "Marienkirche",
+      "orgelbauer": "Johann Gottlieb Jehmlich, Georg Wünning",
+      "jahr": "1851, 1907, 2007–2008",
+      "manuale": "III/P",
+      "register": 38,
+      "bemerkungen": "2008 Neubau hinter Prospekt von (1851) und unter Einbeziehung von Registern von 1851 und 1907. Des Weiteren existiert ein Chorpositiv von Eule Orgelbau"
+    },
+    {
+      "ort": "Kötzschenbroda (Stadt Radebeul)",
+      "gebaeude": "Friedenskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1885/1928",
+      "manuale": "III/P",
+      "register": 52,
+      "bemerkungen": "1928 Erweiterungsumbau, Ergänzung eines Schwellwerkes, 1999–2000 Sanierung durch die Erbauerfirma"
+    },
+    {
+      "ort": "Krippehna",
+      "gebaeude": "St. Lukas",
+      "orgelbauer": "Johann Ernst Hähnel",
+      "jahr": "1771/2018",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Restaurierung 2015–2018: Orgelwerkstatt Wegscheider"
+    },
+    {
+      "ort": "Landwüst (Stadt Markneukirchen)",
+      "gebaeude": "Laurentiuskirche",
+      "orgelbauer": "Friedrich Wilhelm Trampeli",
+      "jahr": "1822",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Zum großen Teil erhalten"
+    },
+    {
+      "ort": "Langenbach",
+      "gebaeude": "Michaeliskirche",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1889",
+      "manuale": "II/P",
+      "register": 13,
+      "bemerkungen": "restauriert 2002"
+    },
+    {
+      "ort": "Langenhessen (Stadt Werdau)",
+      "gebaeude": "St. Johannis",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1855",
+      "manuale": "",
+      "register": "",
+      "bemerkungen": "1997 Restaurierung durch Georg Wünning"
+    },
+    {
+      "ort": "Langenwolmsdorf (Stadt Stolpen)",
+      "gebaeude": "Ev.-Luth. Kirche",
+      "orgelbauer": "Wilhelm Leberecht Herbrig",
+      "jahr": "1843–1844",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1923 und 1949 Umdisponierungen durch Fa. Eule"
+    },
+    {
+      "ort": "Langhennersdorf (Gemeinde Oberschöna)",
+      "gebaeude": "Nikolaikirche",
+      "orgelbauer": "Zacharias Hildebrandt",
+      "jahr": "1722",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": "Erhaltenes Meisterstück; 1990–1996 restauriert durch Wegscheider"
+    },
+    {
+      "ort": "Lauenstein (Stadt Altenberg)",
+      "gebaeude": "Evang. Stadtkirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1818/2005",
+      "manuale": "II/P",
+      "register": 19,
+      "bemerkungen": "Älteste Jehmlich-Orgel 2003 durch Brand zerstört, Neubau 2005 durch Jehmlich nach alten Zeichnungen"
+    },
+    {
+      "ort": "Lauterbach (Stadt Marienberg)",
+      "gebaeude": "Wehrgangkirche",
+      "orgelbauer": "Unbekannt, Jehmlich",
+      "jahr": "Frühes 17. Jahrhundert, 1957",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "1957 fast vollständiger Neubau unter Einbeziehung der erhaltenen Teile aus den 1620er Jahren"
+    },
+    {
+      "ort": "Leipzig",
+      "gebaeude": "Neues Gewandhaus",
+      "orgelbauer": "Alexander Schuke",
+      "jahr": "1981",
+      "manuale": "IV/P",
+      "register": 91,
+      "bemerkungen": "Größter Orgelneubau in der DDR (damals 89 Register), 2008 erweitert"
+    },
+    {
+      "ort": "Leipzig",
+      "gebaeude": "Michaeliskirche",
+      "orgelbauer": "Wilhelm Sauer",
+      "jahr": "1904",
+      "manuale": "III/P",
+      "register": 47,
+      "bemerkungen": "Romantische Disposition; nahezu vollständig erhalten"
+    },
+    {
+      "ort": "Leipzig",
+      "gebaeude": "Nikolaikirche",
+      "orgelbauer": "Friedrich Ladegast, Wilhelm Sauer, Eule",
+      "jahr": "1862, 1902/1903, 2002/03",
+      "manuale": "V/P",
+      "register": 102,
+      "bemerkungen": "Ursprünglich hochromantische Disposition; 1902/03 umgebaut und erweitert, 1934 barockisiert, 1988 Trakturen elektrifiziert, 2002/03 Rekonstruktion der Ladegast-Disposition, Neubau einer mechanischen Spielanlage + Erweiterung"
+    },
+    {
+      "ort": "Leipzig",
+      "gebaeude": "Thomaskirche",
+      "orgelbauer": "Wilhelm Sauer",
+      "jahr": "1885–1889, 1908",
+      "manuale": "III/P",
+      "register": 88,
+      "bemerkungen": "Romantische Disposition; 1908 von 63 auf 88 Register erweitert"
+    },
+    {
+      "ort": "Leipzig",
+      "gebaeude": "Thomaskirche",
+      "orgelbauer": "Gerald Woehl",
+      "jahr": "2000",
+      "manuale": "IV/P",
+      "register": 61,
+      "bemerkungen": "Sog. „Bach-Orgel“ als Ergänzung zur Sauer-Orgel, ersetzt ein neobarockes Instrument von 1967 von A. Schuke, Disposition orientiert sich ehemaliger Stertzing -Orgel der Georgenkirche Eisenach"
+    },
+    {
+      "ort": "Lengefeld (Stadt Pockau-Lengefeld)",
+      "gebaeude": "Zum Heiligen Kreuz",
+      "orgelbauer": "Zacharias Hildebrandt",
+      "jahr": "1726",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "1933 durch Eule umgebaut; 2010–2014 Restaurierung durch Eule und Wegscheider"
+    },
+    {
+      "ort": "Lichtenberg/Erzgeb.",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Kayser",
+      "jahr": "1799–1800",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Lichtentanne",
+      "gebaeude": "Christuskirche (Lichtentanne)",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1908",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "original erhalten, Pedal um einen Ton nach links verschoben"
+    },
+    {
+      "ort": "Limbach-Oberfrohna",
+      "gebaeude": "Stadtkirche Limbach",
+      "orgelbauer": "H. Eule, Bautzen",
+      "jahr": "1983",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Lindenau (Stadt Leipzig)",
+      "gebaeude": "Nathanaelkirche",
+      "orgelbauer": "Richard Kreutzbach",
+      "jahr": "1884",
+      "manuale": "II/P",
+      "register": 34,
+      "bemerkungen": "Romantische Disposition"
+    },
+    {
+      "ort": "Lindenau (Stadt Leipzig)",
+      "gebaeude": "Philippuskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1910",
+      "manuale": "III/P",
+      "register": 63,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Lindenthal (Stadt Leipzig)",
+      "gebaeude": "Gustav-Adolf-Kirche",
+      "orgelbauer": "Johann Christian Friedrich Flemming",
+      "jahr": "1792",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "1937 Änderung der Disposition durch Eule"
+    },
+    {
+      "ort": "Lippersdorf (Stadt Pockau-Lengefeld)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "Um 1670",
+      "manuale": "I/P",
+      "register": 8,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Löbichau",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Friedrich Poppe",
+      "jahr": "Um 1800",
+      "manuale": "II/P",
+      "register": 23,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Löbnitz (Sachsen)",
+      "gebaeude": "Dorfkirche Löbnitz",
+      "orgelbauer": "Eduard Offenhauer (1825–1904)",
+      "jahr": "1885",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "Restaurierung der Orgel von Eduard Offenhauer durch Orgelbau Reinhard Hüfken 2016"
+    },
+    {
+      "ort": "Lohmen",
+      "gebaeude": "Philippuskirche",
+      "orgelbauer": "Johann Christian Kayser",
+      "jahr": "1789",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "1964 durch Eule restauriert"
+    },
+    {
+      "ort": "Lößnitz",
+      "gebaeude": "Johanniskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1899",
+      "manuale": "III/P",
+      "register": 53,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Luppa",
+      "gebaeude": "Kirche Luppa",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1863",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Machern",
+      "gebaeude": "St. Nikolai",
+      "orgelbauer": "Conrad Geißler",
+      "jahr": "1875; Welde 1999",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Malkwitz (Gemeinde Wermsdorf)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1828",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Marienberg",
+      "gebaeude": "St. Marien",
+      "orgelbauer": "Carl Eduard Schubert",
+      "jahr": "1872–1879",
+      "manuale": "III/P",
+      "register": 51,
+      "bemerkungen": "Mehrere Umbauten im 20. Jahrhundert"
+    },
+    {
+      "ort": "Markersbach (Gemeinde Raschau-Markersbach)",
+      "gebaeude": "St.-Barbara-Kirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1803–1806",
+      "manuale": "I/P",
+      "register": 15,
+      "bemerkungen": "1988 Restaurierung durch Georg Wünning"
+    },
+    {
+      "ort": "Markneukirchen",
+      "gebaeude": "St. Nicolai",
+      "orgelbauer": "Johann Friedrich Schulze",
+      "jahr": "1848",
+      "manuale": "II/P",
+      "register": 32,
+      "bemerkungen": "Mehrfach umgebaut; 1994 durch Kristian Wegscheider auf ursprünglichen Zustand rekonstruiert"
+    },
+    {
+      "ort": "Meißen",
+      "gebaeude": "St. Afra",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1907, 1947",
+      "manuale": "III/P",
+      "register": 42,
+      "bemerkungen": "1947 umgebaut"
+    },
+    {
+      "ort": "Merkwitz (Stadt Oschatz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Georg Friedlieb Zöllner",
+      "jahr": "1819 oder 1825",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Mißlareuth",
+      "gebaeude": "Johanneskirche",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1862",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "restauriert 1987 und 2008"
+    },
+    {
+      "ort": "Mittelsaida (Gemeinde Großhartmannsdorf)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Ernst Hähnel",
+      "jahr": "1723–1724",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Möckern (Stadt Leipzig)",
+      "gebaeude": "Auferste­hungskirche",
+      "orgelbauer": "Johann Emanuel Schweinefleisch",
+      "jahr": "1766",
+      "manuale": "II/P",
+      "register": 26,
+      "bemerkungen": "Ursprünglich für die Reformierte Kirche (Thomaskirchhof) gebaut; mehrfach umgebaut, 1901 umgesetzt; 2004 durch Groß Orgelbau auf ursprünglichen Zustand rekonstruiert"
+    },
+    {
+      "ort": "Moritzburg (Sachsen)",
+      "gebaeude": "Moritzburger Kirche",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1904",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Mörtitz (Gemeinde Doberschütz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Gottlob Kunath",
+      "jahr": "1799",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Mutzschen",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Paul Schmeisser",
+      "jahr": "1899",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Mylau (Stadt Reichenbach im Vogtland)",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1730–1731",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": "1890 in neue Kirche überführt, mit neugotischem Gehäuse versehen und Pfeifenbestand zum Teil ersetzt; 1896 und 1911 je ein Register ersetzt; zwei Drittel der Register erhalten (Foto vor 1890); 1997 stellte Jehmlich den Zustand von 1896 wieder her"
+    },
+    {
+      "ort": "Nassau (Stadt Frauenstein)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1748",
+      "manuale": "II/P",
+      "register": 19,
+      "bemerkungen": "Weitgehend unverändert erhalten; 1998 durch Jehmlich restauriert"
+    },
+    {
+      "ort": "Naunhof",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Friedrich Ladegast",
+      "jahr": "1882",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "1950 umgebaut, 2008 auf ursprünglichen Zustand rekonstruiert"
+    },
+    {
+      "ort": "Neuplanitz (Stadt Zwickau)",
+      "gebaeude": "Versöhnungskirche",
+      "orgelbauer": "Gross & Soldan",
+      "jahr": "1996",
+      "manuale": "II/P",
+      "register": 14,
+      "bemerkungen": "Opus 2 der Firma"
+    },
+    {
+      "ort": "Neustädtel (Stadt Schneeberg)",
+      "gebaeude": "Zu unserer lieben Frauen",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1810–1812",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": "historisches Trampeli-Prospekt, 1980 Orgelneubau durch die Firma Eule"
+    },
+    {
+      "ort": "Niederoderwitz (Gemeinde Oderwitz)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1874",
+      "manuale": "III/P",
+      "register": 50,
+      "bemerkungen": "Mehrmals erweitert und überholt"
+    },
+    {
+      "ort": "Niederschlema (Stadt Aue-Bad Schlema)",
+      "gebaeude": "Martin-Luther-Kirche",
+      "orgelbauer": "Eule Orgelbau",
+      "jahr": "1922",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "Umbau einer Orgel von Georg Emil Müller, beschriftet mit Op. 157"
+    },
+    {
+      "ort": "Niederschöna (Gemeinde Halsbrücke)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1715–1716",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "1754/55 auf die Westempore umgesetzt; 1854 ein Pedalregister ersetzt; 1876 Erneuerung der Windanlage nach einem Blitzschlag; 1907 Erweiterungsumbau durch Jehmlich; verändert erhalten; 1959/60 und 1975 durch Jehmlich restauriert (nicht in originaler Bauweise); 1992 Rekonstruktion der Pedaltrompete durch Wegscheider"
+    },
+    {
+      "ort": "Oberbobritzsch (Gemeinde Bobritzsch-Hilbersdorf)",
+      "gebaeude": "St. Nikolai",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1714–1716",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "1743 Tausch eines Pedalregisters durch Silbermann; 1898–1899 zwei Register ersetzt; 1915/16 durch Johannes Jahn eingreifend umgebaut; 1946 durch Eule umdisponiert; stark veränderter Zustand (73 Prozent des Pfeifenbestands erhalten)"
+    },
+    {
+      "ort": "Obergräfenhain (Stadt Penig)",
+      "gebaeude": "St. Jakobus",
+      "orgelbauer": "Johann David Gerstenberger",
+      "jahr": "1752",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Oberhermersdorf (Stadt Chemnitz)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1849",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "derzeit ausgelagert wegen Kirchenumbau"
+    },
+    {
+      "ort": "Oberlosa (Stadt Plauen)",
+      "gebaeude": "Stephanuskirche",
+      "orgelbauer": "Johann Gottlob Trampeli /Christian Wilhelm Trampeli",
+      "jahr": "1784–1788",
+      "manuale": "II/P",
+      "register": 23,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Oberwiesenthal",
+      "gebaeude": "Martin-Luther-Kirche",
+      "orgelbauer": "Johann Gotthilf Bärmig",
+      "jahr": "1866",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "2009 Restaurierung durch Georg Wünning"
+    },
+    {
+      "ort": "Oederan",
+      "gebaeude": "Stadtkirche St. Marien",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1724–1727",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "Neugotisches Gehäuse von 1892, gleichzeitig zwei Register ersetzt, die ausgelagert und 1937 wieder eingebaut wurden; 1917 Beschlagnahme der Prospektpfeifen; verändert erhalten; 1992/1993 durch Eule restauriert; 1997 um eine Vox humana 8′ auf Zusatzschleife ergänzt"
+    },
+    {
+      "ort": "Oelsa (Gemeinde Rabenau)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gebr. Jehmlich",
+      "jahr": "1928",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "1985 renoviert"
+    },
+    {
+      "ort": "Olbernhau",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Johann Christian Kayser",
+      "jahr": "1790",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Panitzsch (Gemeinde Borsdorf)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Johann Christian Friedrich Flemming",
+      "jahr": "1786; Voigt 1993",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Papstdorf (Gemeinde Gohrisch)",
+      "gebaeude": "Ev.-luth. Kirche",
+      "orgelbauer": "Wilhelm Leberecht Herbrig",
+      "jahr": "1845",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "1986/87 Generalüberholung durch Johannes Lindner und Hartmut Vetter; 2008 Restaurierung durch Benjamin Welde"
+    },
+    {
+      "ort": "Pausa (Stadt Pausa-Mühltroff)",
+      "gebaeude": "St. Michaelis",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "1831",
+      "manuale": "II/P",
+      "register": 21,
+      "bemerkungen": "mehrfach umgebaut"
+    },
+    {
+      "ort": "Pesterwitz (Stadt Freital)",
+      "gebaeude": "St.-Jakobus-Kirche",
+      "orgelbauer": "Georg Wünning",
+      "jahr": "1993",
+      "manuale": "II/P",
+      "register": 28,
+      "bemerkungen": "hinter dem Prospekt von Christian Gottlob Steinmüller (1843) und Julius Jahn & Sohn (1907)"
+    },
+    {
+      "ort": "Pfaffroda (Stadt Olbernhau)",
+      "gebaeude": "St. Georg",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1715",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Weitgehend erhalten; 1967–1968 durch Wilhelm Rühle restauriert; 1983 und 1992–1993 durch Wieland Rühle instand gesetzt"
+    },
+    {
+      "ort": "Pillnitz (Stadt Dresden)",
+      "gebaeude": "Weinbergkirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1891",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": "Eine der ersten pneumatischen Orgeln Sachsens, ab 1976 Verfall, Rekonstruktion 1997 durch Orgelbau Ekkehart Groß und Johannes Soldan"
+    },
+    {
+      "ort": "Pirna",
+      "gebaeude": "Marienkirche",
+      "orgelbauer": "Friedrich Nikolaus Jahn, Julius Jahn & Sohn",
+      "jahr": "1842, 1890, 1927, 1950/1979",
+      "manuale": "III/P",
+      "register": 56,
+      "bemerkungen": "1927 Erweiterung, 1950 und 1979 Umbauten von Eule, 2005 restauriert; verändert erhalten, Jahn-Gehäuse von 1890."
+    },
+    {
+      "ort": "Plauen (Stadt Dresden)",
+      "gebaeude": "Auferstehungskirche",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1985",
+      "manuale": "III/P",
+      "register": 44,
+      "bemerkungen": "Unter Einbeziehung einiger Register der Vorgängerorgel von Jehmlich (1902)"
+    },
+    {
+      "ort": "Plaußig (Stadt Leipzig)",
+      "gebaeude": "Kirche Plaußig",
+      "orgelbauer": "Eduard Offenhauer",
+      "jahr": "1881",
+      "manuale": "II/P",
+      "register": 13,
+      "bemerkungen": "1999 restauriert durch Johannes Lindner aus Radebeul"
+    },
+    {
+      "ort": "Podelwitz (Gemeinde Rackwitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Gottlob Mende",
+      "jahr": "1841 oder 1843–1844",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "1888–1903 und 1912 Umdisponierungen"
+    },
+    {
+      "ort": "Pödelwitz (Stadt Groitzsch)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "Um 1750",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Polditz (Stadt Leisnig)",
+      "gebaeude": "St. Nicolai",
+      "orgelbauer": "Friedrich Ladegast",
+      "jahr": "1868/1997",
+      "manuale": "III/P",
+      "register": 33,
+      "bemerkungen": "größte Ladegast-Orgel Sachsens, restauriert von Christian Scheffler"
+    },
+    {
+      "ort": "Polenz (Stadt Brandis)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Conrad Geißler",
+      "jahr": "1878; Peiter 2016",
+      "manuale": "II/P",
+      "register": 13,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Pomßen (Gemeinde Parthenstein)",
+      "gebaeude": "Wehrkirche",
+      "orgelbauer": "Gottfried Richter",
+      "jahr": "1670–1671",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "Mehrfach umgebaut; weitgehend erhalten, eine der ältesten weitgehend erhaltenen Orgel Sachsens; 2000 und 2005/2006 Restaurierung/Rekonstruktion durch Wegscheider"
+    },
+    {
+      "ort": "Portitz (Stadt Leipzig)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1867",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "1997 Restaurierung durch Johannes Lindner, Radebeul,"
+    },
+    {
+      "ort": "Pötzschau (Stadt Rötha)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Poppe",
+      "jahr": "1814–1815",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "1962 umdisponiert durch Reinhard Schmeisser"
+    },
+    {
+      "ort": "Rabenau",
+      "gebaeude": "St. Egidien",
+      "orgelbauer": "Gebr. Jehmlich",
+      "jahr": "1993",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Radefeld (Stadt Schkeuditz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Friedrich Flemming",
+      "jahr": "Um 1780",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Ramsdorf (Stadt Regis-Breitingen)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann David Gerstenberger",
+      "jahr": "1767",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1869 Erweiterungsumbau, 1966 Renovierung durch Reinhard Schmeisser"
+    },
+    {
+      "ort": "Reichenberg (Gemeinde Moritzburg)",
+      "gebaeude": "Ev.-luth. Kirche",
+      "orgelbauer": "Jacob Oertel",
+      "jahr": "1760",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Ursprünglich für Trachenau gebaut, 1963 nach Borna/ Kunigundenkirche umgesetzt und 1987 nach Reichenberg; zum großen Teil erhalten"
+    },
+    {
+      "ort": "Reinhardts­grimma (Stadt Glashütte)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1729–1731",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1852 eingreifend überarbeitet, Ersatz aller Holzpfeifen, neue Pfeifenfüße aller (halb)gedackten Metallpfeifen; erhalten; etliche Pfeifen erneuert oder verändert; 1997 durch Wegscheider restauriert"
+    },
+    {
+      "ort": "Reuth",
+      "gebaeude": "Ev.-luth. Kirche",
+      "orgelbauer": "Karl Robert Barth",
+      "jahr": "1871",
+      "manuale": "II/P",
+      "register": 13,
+      "bemerkungen": "verändert 1952, restauriert 2000–2001 durch Vogtländischer Orgelbau Thomas Wolf"
+    },
+    {
+      "ort": "Ringethal (Stadt Mittweida)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1725 (?)",
+      "manuale": "I",
+      "register": 6,
+      "bemerkungen": "Ursprünglich in der Schlosskapelle, 1762 in Dorfkirche umgesetzt; weitgehend unverändert erhalten; 1995 durch Eule restauriert"
+    },
+    {
+      "ort": "Rodau",
+      "gebaeude": "St. Nikolaus",
+      "orgelbauer": "Gebr. Heidenreich",
+      "jahr": "1814",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "zuletzt restauriert 1969"
+    },
+    {
+      "ort": "Rodewisch",
+      "gebaeude": "St.-Petri",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1976 (Einweihung)",
+      "manuale": "II/P",
+      "register": 26,
+      "bemerkungen": "→ Orgel erste Orgel belegt für 1664"
+    },
+    {
+      "ort": "Rossau",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Unbekannt",
+      "jahr": "Um 1660",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Rötha",
+      "gebaeude": "Stadtkirche St. Georg",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1718–1721",
+      "manuale": "II/P",
+      "register": 23,
+      "bemerkungen": "1935 Erneuerungen, vor allem der wurmstichigen Holzpfeifen; erhalten; 1979–1980 durch Eule restauriert"
+    },
+    {
+      "ort": "Rötha",
+      "gebaeude": "Marienkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1721–1722",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "Weitgehend unverändert erhalten; 2008 durch Ekkehart Groß restauriert"
+    },
+    {
+      "ort": "Sachsgrün",
+      "gebaeude": "St. Ägidius",
+      "orgelbauer": "Georg Christoph Hofmann",
+      "jahr": "1827",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "restauriert 1995"
+    },
+    {
+      "ort": "Sadisdorf (Stadt Dippoldiswalde)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Jacob Oertel",
+      "jahr": "1749–1750",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schellenberg (Gemeinde Leubsdorf)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Johann Christian Friedrich Treubluth",
+      "jahr": "1782",
+      "manuale": "II/P",
+      "register": 17,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schildau (Stadt Belgern-Schildau)",
+      "gebaeude": "St. Marien",
+      "orgelbauer": "Matthias Vogler",
+      "jahr": "1805",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1939 umgebaut, 2003 restauriert durch Mitteldeutscher Orgelbau A. Voigt"
+    },
+    {
+      "ort": "Schirgiswalde (Stadt Schirgiswalde-Kirschau)",
+      "gebaeude": "Dreifaltigkeitskirche",
+      "orgelbauer": "Johann Jacob Donati der Ältere (?)",
+      "jahr": "1724",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schmannewitz",
+      "gebaeude": "Kirche Schmannewitz",
+      "orgelbauer": "Rühle (Moritzburg)",
+      "jahr": "1977",
+      "manuale": "II/P",
+      "register": 17,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schmiedefeld (Gemeinde Großharthau)",
+      "gebaeude": "St.-Michaelis-Kirche",
+      "orgelbauer": "Christian Gottfried Herbrig",
+      "jahr": "1821",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": "1889, 1970 und 2008 Sanierungen durch Eule"
+    },
+    {
+      "ort": "Schneeberg",
+      "gebaeude": "St.-Wolfgangs-Kirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1995–1998",
+      "manuale": "III/P",
+      "register": 56,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schönau (Gemeinde Wildenfels)",
+      "gebaeude": "Rochuskirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1822–1823",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Schönefeld (Stadt Leipzig)",
+      "gebaeude": "Gedächtniskirche Schönefeld",
+      "orgelbauer": "Eule",
+      "jahr": "1974",
+      "manuale": "II/P",
+      "register": 29,
+      "bemerkungen": "Neubau von 1974 durch Eule, unter Verwendung des Prospektes von Johann Gottlob Mende aus dem Jahr 1820"
+    },
+    {
+      "ort": "Schönfels (Gemeinde Lichtentanne)",
+      "gebaeude": "Burg Schönfels, Kapelle",
+      "orgelbauer": "Unbekannt",
+      "jahr": "um 1730",
+      "manuale": "II",
+      "register": 6,
+      "bemerkungen": "288 Holzpfeifen, Prospektpfeifen versilbert; 2007 aufgrund von Schimmelbefall durch Christoph Rühle saniert; zur Hälfte erhalten"
+    },
+    {
+      "ort": "Schönfels (Gemeinde Lichtentanne)",
+      "gebaeude": "St. Martin",
+      "orgelbauer": "Alfred Schmeisser",
+      "jahr": "1914",
+      "manuale": "II/P",
+      "register": 19,
+      "bemerkungen": "1971 Überholung und Einbau eines Zimbelsterns"
+    },
+    {
+      "ort": "Schweikershain (Gemeinde Erlau)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "vor 1734",
+      "manuale": "I/P",
+      "register": 6,
+      "bemerkungen": "1923 ein Register ersetzt; 1955 auf die Westempore umgesetzt; weitgehend erhalten"
+    },
+    {
+      "ort": "Seehausen (Stadt Leipzig)",
+      "gebaeude": "Kirche Seehausen",
+      "orgelbauer": "Eduard Offenhauer",
+      "jahr": "1872",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Siebenlehn (Stadt Großschirma)",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Carl Heinrich Albrecht von Knoblauch",
+      "jahr": "1810–1811",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "Restaurierung 2011 gefördert von der Stiftung Orgelklang"
+    },
+    {
+      "ort": "Skassa (Stadt Großenhain)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Christian Pfennig",
+      "jahr": "1758",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1818 Umbau durch Johann Georg Friedlieb Zöllner, der Pedal ergänzt"
+    },
+    {
+      "ort": "Sommerfeld (Stadt Leipzig)",
+      "gebaeude": "Kirche",
+      "orgelbauer": "Urban Kreutzbach",
+      "jahr": "1957 (Ursprung: 1861), Rietzsch und Balzer 1989",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Sornzig (Stadt Mügeln)",
+      "gebaeude": "Pfarrkirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1808–1810",
+      "manuale": "II/P",
+      "register": 23,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Stangengrün (Stadt Kirchberg)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Jacob Schramm",
+      "jahr": "1766–1769",
+      "manuale": "I/P",
+      "register": 17,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Steinbach (Stadt Bad Lausick)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Ernst Hähnel",
+      "jahr": "Um 1724",
+      "manuale": "II/P",
+      "register": 14,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Stenn",
+      "gebaeude": "Auferstehungskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "ca. 1896",
+      "manuale": "II/P",
+      "register": 12,
+      "bemerkungen": "Gehäuse original erhalten, im Zuge der Gebäudesanierung wurde 1991 die Schmeisser Orgel der Katharinenkirche, Oelsnitz/Vogtland nach Stenn umgesetzt, die Jehmlich-Orgel war nicht zu retten."
+    },
+    {
+      "ort": "Störmthal (Gemeinde Großpösna)",
+      "gebaeude": "Kreuzkirche",
+      "orgelbauer": "Zacharias Hildebrandt",
+      "jahr": "1722–1723",
+      "manuale": "I/P",
+      "register": 14,
+      "bemerkungen": "2007/2008 restauriert"
+    },
+    {
+      "ort": "Straßberg (Stadt Plauen)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1802–1804",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "weitgehend erhalten, restauriert 1998 durch Ekkehart Groß & Johannes Soldan"
+    },
+    {
+      "ort": "Strehlen (Stadt Dresden)",
+      "gebaeude": "Christuskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1905",
+      "manuale": "III/P",
+      "register": 62,
+      "bemerkungen": "2013–2015 von der Erbauerfirma auf den ursprünglichen Zustand rekonstruiert."
+    },
+    {
+      "ort": "Striesen (Stadt Dresden)",
+      "gebaeude": "Versöhnungs­kirche",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1909",
+      "manuale": "III/P",
+      "register": 49,
+      "bemerkungen": "Nach Umbau 1939 wurde die Orgel 2008–2011 in mehreren Bauabschnitten teilweise dem Originalzustand angenähert. Das Fernwerk erhielt eine pneumatische Traktur und die Orgel einen neuen Spieltisch nach Bauform Wilhelm Sauer."
+    },
+    {
+      "ort": "Struppen",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Daniel Ranft",
+      "jahr": "1785",
+      "manuale": "I/P",
+      "register": 12,
+      "bemerkungen": "Mehrfach umgebaut, 2010 von Georg Wünning auf ursprünglichen Zustand zurückgeführt"
+    },
+    {
+      "ort": "Taltitz",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christoph Opitz",
+      "jahr": "1876",
+      "manuale": "II/P",
+      "register": 16,
+      "bemerkungen": "1984 überholt und umdisponiert durch Georg Wünning"
+    },
+    {
+      "ort": "Thonhausen",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Tobias Heinrich Gottfried Trost",
+      "jahr": "1744–1746",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": "1913 Umbau durch Heinrich Hegermann, 1970 Restaurierung durch Hermann Lahmann"
+    },
+    {
+      "ort": "Tolkewitz (Stadt Dresden)",
+      "gebaeude": "Johannisfriedhof",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1928",
+      "manuale": "II/P",
+      "register": 15,
+      "bemerkungen": "einzige original erhaltene Jahn-Orgel"
+    },
+    {
+      "ort": "Tolkewitz (Stadt Dresden)",
+      "gebaeude": "Urnenhain, Altes Krematorium",
+      "orgelbauer": "Julius Jahn & Sohn",
+      "jahr": "1911",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1947 durch Jehmlich erweitert; Umstellung auf elektropneumatische Traktur; 2014/2015 Restaurierung durch Ekkehart Groß"
+    },
+    {
+      "ort": "Torgau",
+      "gebaeude": "Schlosskapelle (Schloss Hartenfels)",
+      "orgelbauer": "Peter Vier",
+      "jahr": "1994",
+      "manuale": "III/P",
+      "register": 32,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Trachau (Stadt Dresden)",
+      "gebaeude": "Apostelkirche",
+      "orgelbauer": "Alexander Schuke Potsdam Orgelbau",
+      "jahr": "1958",
+      "manuale": "II/P",
+      "register": 22,
+      "bemerkungen": "Op. 284"
+    },
+    {
+      "ort": "Treuen",
+      "gebaeude": "St. Bartholomäus",
+      "orgelbauer": "Hermann Eule Orgelbau Bautzen",
+      "jahr": "1877",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": "Op. 5; umgebaut in den 1980er Jahren, restauriert/rekonstruiert 2008–2009 durch Vogtländischer Orgelbau Thomas Wolf"
+    },
+    {
+      "ort": "Tuttendorf (Gemeinde Halsbrücke)",
+      "gebaeude": "Dorfkirche St. Anna",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1778–1782",
+      "manuale": "II/P",
+      "register": 13,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Unterwürschnitz (Gemeinde Mühlental)",
+      "gebaeude": "Pfarrkirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1791–1792",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Wallroda (Gemeinde Arnsdorf)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Eduard Berger",
+      "jahr": "1902",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": "Enthielt bis 1993 drei Register der vorher in Wallroda befindlichen Silbermann-Orgel."
+    },
+    {
+      "ort": "Waltersdorf (Gemeinde Großschönau)",
+      "gebaeude": "Pfarrkirche",
+      "orgelbauer": "Johann Gottlieb Tamitius",
+      "jahr": "1765",
+      "manuale": "II/P",
+      "register": 18,
+      "bemerkungen": "1912 Umdisponierung durch A. Schuster & Sohn"
+    },
+    {
+      "ort": "Wechselburg",
+      "gebaeude": "St. Otto",
+      "orgelbauer": "Johann Jacob Schramm",
+      "jahr": "1774–1781",
+      "manuale": "II/P",
+      "register": 26,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Weigmannsdorf (Gemeinde Lichtenberg/Erzgeb.)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1768–1771",
+      "manuale": "I/P",
+      "register": 11,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Weinböhla",
+      "gebaeude": "St.-Martins-Kirche",
+      "orgelbauer": "Johann Gottlieb Jehmlich, Georg Wünning",
+      "jahr": "1915, 1995",
+      "manuale": "II/P",
+      "register": 32,
+      "bemerkungen": "1995 Neubau hinter historischem Prospekt und unter Einbeziehung von Registern von 1915."
+    },
+    {
+      "ort": "Wermsdorf",
+      "gebaeude": "Schlosskapelle Hubertusburg",
+      "orgelbauer": "Tobias Schramm, Eule",
+      "jahr": "1749, 2001",
+      "manuale": "I/P",
+      "register": 10,
+      "bemerkungen": "Ursprünglich für Kaiserkapelle in Dresden-Neustadt; im Stil des Rokoko, 2001 durch Eule hinter historischem Prospekt rekonstruiert"
+    },
+    {
+      "ort": "Wettelswalde (Gemeinde Thonhausen)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Christian Gottlob Donati/Gotthold Heinrich Donati",
+      "jahr": "1793",
+      "manuale": "I/P",
+      "register": 9,
+      "bemerkungen": "1983 umgesetzt in die Kirche Weißbach (Schmölln)."
+    },
+    {
+      "ort": "Wildbach (Stadt Aue-Bad Schlema)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Andreas Hesse, Julius Jahn & Sohn",
+      "jahr": "1814, 1909",
+      "manuale": "II/P",
+      "register": "",
+      "bemerkungen": "1909 Erweiterungsumbau"
+    },
+    {
+      "ort": "Wilkau-Haßlau",
+      "gebaeude": "St. Michaelis",
+      "orgelbauer": "Jehmlich Orgelbau",
+      "jahr": "1926",
+      "manuale": "II/P",
+      "register": 24,
+      "bemerkungen": "techn. Neubau einer Orgel von Guido Herman Schäf, 1970 durch Schuster umdisponiert"
+    },
+    {
+      "ort": "Wolkenstein",
+      "gebaeude": "St.-Bartholomäus-Kirche",
+      "orgelbauer": "Christian Gottlob Steinmüller",
+      "jahr": "1817–1818",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Wurzen",
+      "gebaeude": "Dom St. Marien",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1932",
+      "manuale": "III/P",
+      "register": 49,
+      "bemerkungen": "Ursprünglich 46 Register"
+    },
+    {
+      "ort": "Wurzen",
+      "gebaeude": "Stadtkirche St. Wenceslai",
+      "orgelbauer": "Jehmlich Orgelbau Dresden",
+      "jahr": "1902",
+      "manuale": "II/P",
+      "register": 40,
+      "bemerkungen": "weitgehend erhalten, nicht spielbar"
+    },
+    {
+      "ort": "Zelle (Stadt Aue-Bad Schlema)",
+      "gebaeude": "Friedenskirche",
+      "orgelbauer": "Jehmlich",
+      "jahr": "1914",
+      "manuale": "II/P",
+      "register": 32,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Zethau (Gemeinde Mulda/Sa.)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Adam Gottfried Oehme",
+      "jahr": "1784–1788",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "Weitgehend erhalten"
+    },
+    {
+      "ort": "Zitzschen (Stadt Zwenkau)",
+      "gebaeude": "Pfarrkirche",
+      "orgelbauer": "Johann Gottlob Trampeli",
+      "jahr": "1793–1795",
+      "manuale": "II/P",
+      "register": 25,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Zöblitz (Stadt Marienberg)",
+      "gebaeude": "Stadtkirche",
+      "orgelbauer": "Gottfried Silbermann",
+      "jahr": "1736–1742",
+      "manuale": "II/P",
+      "register": 20,
+      "bemerkungen": "1903 ein Register entfernt und zwei ergänzt; weitgehend erhalten; 1996/1997 durch Wieland Rühle restauriert"
+    },
+    {
+      "ort": "Zöschau (Stadt Oschatz)",
+      "gebaeude": "St. Nikolaus",
+      "orgelbauer": "Friedrich Gotthelf Pfützner",
+      "jahr": "1846",
+      "manuale": "I/P",
+      "register": 7,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Zschopau",
+      "gebaeude": "Stadtkirche St. Martin",
+      "orgelbauer": "Jacob Oertel",
+      "jahr": "1753–1755",
+      "manuale": "II/P",
+      "register": 35,
+      "bemerkungen": "Zum großen Teil erhalten"
+    },
+    {
+      "ort": "Zschortau (Gemeinde Rackwitz)",
+      "gebaeude": "Dorfkirche",
+      "orgelbauer": "Johann Scheibe",
+      "jahr": "1745–1746",
+      "manuale": "I/P",
+      "register": 13,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Zwickau",
+      "gebaeude": "Kunstsammlungen Zwickau",
+      "orgelbauer": "Unbekannt",
+      "jahr": "Ende 18. Jahrhundert",
+      "manuale": "I",
+      "register": 4,
+      "bemerkungen": "1962 durch Wilhelm Rühle restauriert"
+    },
+    {
+      "ort": "Zwickau",
+      "gebaeude": "Pauluskirche",
+      "orgelbauer": "U. Kreuzbachs's Sohn",
+      "jahr": "",
+      "manuale": "II/P",
+      "register": 35,
+      "bemerkungen": ""
+    },
+    {
+      "ort": "Zwickau",
+      "gebaeude": "St.-Marien-Kirche",
+      "orgelbauer": "Hermann Eule",
+      "jahr": "1966–1969",
+      "manuale": "IV/P",
+      "register": 83,
+      "bemerkungen": "Neobarocke Disposition; größter Neubau (damals 77 Register) einer Kirchenorgel in der DDR; 2001 restauriert und leicht umdisponiert durch Arno Voigt, 2008–2012 überarbeitet und erweitert durch Christian Reinhold"
+    }
+  ],
+  "meta": {
+    "title": "Orgeln in Sachsen - Free Download",
+    "description": "Liste bedeutender Kirchen- und Konzertorgeln in Sachsen mit Ort, Gebäude, Orgelbauer, Baujahr, Manualen, Registerzahl und Bemerkungen (u. a. Silbermann-Orgeln). Contains 258 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Orgeln in Sachsen | ListBase",
+    "seo_description": "Download Orgeln in Sachsen — 258 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 258 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_von_Orgeln_in_Sachsen"
+    ]
+  }
+}

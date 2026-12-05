@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-05T02:13:23.241Z",
-  "total_datasets": 614,
-  "total_records": 1890913,
+  "generated": "2026-12-05T02:13:32.066Z",
+  "total_datasets": 615,
+  "total_records": 1891171,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -7331,6 +7331,34 @@
         "xlsx": {
           "name": "de-opernfestspiele-dach_DE.xlsx",
           "size": 9030
+        }
+      }
+    },
+    {
+      "id": "de-orgeln-in-sachsen",
+      "name": "Orgeln in Sachsen",
+      "category": "music",
+      "record_count": 258,
+      "columns": [
+        "ort",
+        "gebaeude",
+        "orgelbauer",
+        "jahr",
+        "manuale",
+        "register",
+        "bemerkungen"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Orgeln_in_Sachsen",
+      "updated": "2026-12",
+      "size": 76129,
+      "files": {
+        "csv": {
+          "name": "de-orgeln-in-sachsen_DE.csv",
+          "size": 38753
+        },
+        "xlsx": {
+          "name": "de-orgeln-in-sachsen_DE.xlsx",
+          "size": 26681
         }
       }
     },
