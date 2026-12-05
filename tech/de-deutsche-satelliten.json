@@ -1,0 +1,802 @@
+{
+  "id": "de-deutsche-satelliten",
+  "name": "Deutsche Satelliten",
+  "title": "Deutsche Satelliten",
+  "description": "Liste deutscher Satelliten seit 1969 mit Startdatum (UTC), Betreiber und Missionszweck – von Forschungs- und Erdbeobachtungssatelliten bis zu Kleinsatelliten von Universitäten.",
+  "category": "tech",
+  "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Satelliten",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_deutscher_Satelliten",
+  "updated": "2026-12",
+  "record_count": 126,
+  "columns": [
+    {
+      "key": "satellit",
+      "label": "Satellit",
+      "type": "string"
+    },
+    {
+      "key": "start_utc",
+      "label": "Start Utc",
+      "type": "string"
+    },
+    {
+      "key": "betreiber",
+      "label": "Betreiber",
+      "type": "string"
+    },
+    {
+      "key": "zweck",
+      "label": "Zweck",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "satellit": "Azur",
+      "start_utc": "8. Nov. 1969",
+      "betreiber": "DFVLR NASA (USA)",
+      "zweck": "Ionosphärenforschung"
+    },
+    {
+      "satellit": "Dial-Wika",
+      "start_utc": "10. März 1970",
+      "betreiber": "DFVLR",
+      "zweck": "Ionosphärenforschung"
+    },
+    {
+      "satellit": "Aeros-A",
+      "start_utc": "16. Dez. 1972",
+      "betreiber": "DFVLR NASA (USA)",
+      "zweck": "Aeronomie"
+    },
+    {
+      "satellit": "Aeros-B",
+      "start_utc": "16. Juli 1974",
+      "betreiber": "DFVLR NASA (USA)",
+      "zweck": "Aeronomie"
+    },
+    {
+      "satellit": "Helios A",
+      "start_utc": "10. Dez. 1974",
+      "betreiber": "DFVLR NASA (USA)",
+      "zweck": "Sonnenforschung, erste Raumsonde innerhalb der Merkurbahn"
+    },
+    {
+      "satellit": "Symphonie 1",
+      "start_utc": "19. Dez. 1974",
+      "betreiber": "DFVLR CNES (Frankreich)",
+      "zweck": "Technologieerprobung für spätere Kommunikationssatelliten"
+    },
+    {
+      "satellit": "Symphonie 2",
+      "start_utc": "27. Aug. 1975",
+      "betreiber": "DFVLR CNES (Frankreich)",
+      "zweck": "Technologieerprobung für spätere Kommunikationssatelliten"
+    },
+    {
+      "satellit": "Helios B",
+      "start_utc": "15. Jan. 1976",
+      "betreiber": "DFVLR NASA (USA)",
+      "zweck": "Sonnenforschung"
+    },
+    {
+      "satellit": "P3A",
+      "start_utc": "23. Mai 1980",
+      "betreiber": "AMSAT-DL",
+      "zweck": "Amateurfunk"
+    },
+    {
+      "satellit": "Feuerrad + Subsatellit",
+      "start_utc": "23. Mai 1980",
+      "betreiber": "MPE",
+      "zweck": "Plasma -Experimente"
+    },
+    {
+      "satellit": "OSCAR 10",
+      "start_utc": "16. Juni 1983",
+      "betreiber": "AMSAT-DL",
+      "zweck": "Amateurfunk"
+    },
+    {
+      "satellit": "SPAS 01",
+      "start_utc": "18. Juni 1983",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "zehn wissenschaftliche Experimente"
+    },
+    {
+      "satellit": "TV-Sat 1",
+      "start_utc": "21. Nov. 1987",
+      "betreiber": "Bundespost / Telekom",
+      "zweck": "Fernsehübertragung"
+    },
+    {
+      "satellit": "OSCAR 13",
+      "start_utc": "15. Juni 1988",
+      "betreiber": "AMSAT-DL",
+      "zweck": "Amateurfunk"
+    },
+    {
+      "satellit": "DFS-Kopernikus 1",
+      "start_utc": "5. Juni 1989",
+      "betreiber": "Bundespost/Telekom",
+      "zweck": "Telekommunikation und Fernsehübertragung"
+    },
+    {
+      "satellit": "TV-Sat 2",
+      "start_utc": "8. Aug. 1989",
+      "betreiber": "Bundespost/Telekom",
+      "zweck": "Fernsehübertragung"
+    },
+    {
+      "satellit": "ROSAT",
+      "start_utc": "1. Juni 1990",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "Röntgenobservatorium"
+    },
+    {
+      "satellit": "DFS-Kopernikus 2",
+      "start_utc": "24. Juli 1990",
+      "betreiber": "Bundespost/Telekom",
+      "zweck": "Telekommunikation und Fernsehübertragung"
+    },
+    {
+      "satellit": "TUBSAT-A",
+      "start_utc": "17. Juli 1991",
+      "betreiber": "TU Berlin",
+      "zweck": "Technologieerprobung und zeitversetzte Übermittlung von Sprachnachrichten; erster Satellit einer deutschen Hochschule"
+    },
+    {
+      "satellit": "DFS-Kopernikus 3",
+      "start_utc": "12. Okt. 1992",
+      "betreiber": "Bundespost/Telekom",
+      "zweck": "Rundfunk und Telefonie"
+    },
+    {
+      "satellit": "ORFEUS-SPAS 1",
+      "start_utc": "12. Sep. 1993",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "Weltraumteleskop für den Ultraviolettbereich"
+    },
+    {
+      "satellit": "TUBSAT-B",
+      "start_utc": "25. Jan. 1994",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung von Erdbeobachtungstechnik"
+    },
+    {
+      "satellit": "BremSat",
+      "start_utc": "3. Feb. 1994",
+      "betreiber": "DARA, ZARM",
+      "zweck": "Experimente in Mikrogravitation, Beschleunigungsmessungen"
+    },
+    {
+      "satellit": "CRISTA-SPAS 1",
+      "start_utc": "3. Nov. 1994",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "Messung von Spurengasen und Temperaturen in der Erdatmosphäre"
+    },
+    {
+      "satellit": "GFZ-1",
+      "start_utc": "9. Apr. 1995",
+      "betreiber": "GFZ",
+      "zweck": "Geodäsie"
+    },
+    {
+      "satellit": "ORFEUS-SPAS 2",
+      "start_utc": "19. Jan. 1996",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "Weltraumteleskop für den Ultraviolettbereich"
+    },
+    {
+      "satellit": "CRISTA-SPAS 2",
+      "start_utc": "7. Aug. 1997",
+      "betreiber": "DARA NASA (USA)",
+      "zweck": "Messung von Spurengasen und Temperaturen in der Erdatmosphäre"
+    },
+    {
+      "satellit": "Equator-S",
+      "start_utc": "2. Dez. 1997",
+      "betreiber": "DARA, MPE",
+      "zweck": "Ionosphärenforschung"
+    },
+    {
+      "satellit": "TUBSAT-N TUBSAT-N1",
+      "start_utc": "7. Juli 1998",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung von Satelliten- und Kommunikationstechnik"
+    },
+    {
+      "satellit": "Safir 2",
+      "start_utc": "10. Juli 1998",
+      "betreiber": "OHB",
+      "zweck": "digitale Datenübertragung; erster vollständig privatwirtschaftlicher deutscher Satellit"
+    },
+    {
+      "satellit": "ABRIXAS",
+      "start_utc": "28. Apr. 1999",
+      "betreiber": "DLR",
+      "zweck": "Röntgensatellit zur Durchmusterung des gesamten Himmels"
+    },
+    {
+      "satellit": "DLR-TUBSAT",
+      "start_utc": "26. Mai 1999",
+      "betreiber": "DLR, TU Berlin",
+      "zweck": "Ausbildung, Erprobung von Satellitentechnik"
+    },
+    {
+      "satellit": "CHAMP",
+      "start_utc": "15. Juli 2000",
+      "betreiber": "DLR, GFZ",
+      "zweck": "Vermessung von Schwere- und Magnetfeld der Erde sowie globaler Temperatur- und Wasserdampfverteilung"
+    },
+    {
+      "satellit": "OSCAR 40",
+      "start_utc": "16. Nov. 2000",
+      "betreiber": "AMSAT-DL",
+      "zweck": "Amateurfunk"
+    },
+    {
+      "satellit": "BIRD",
+      "start_utc": "22. Okt. 2001",
+      "betreiber": "DLR",
+      "zweck": "Erprobung von Erdbeobachtungstechnologie"
+    },
+    {
+      "satellit": "MAROC-TUBSAT",
+      "start_utc": "10. Dez. 2001",
+      "betreiber": "TU Berlin CRTS (Marokko)",
+      "zweck": "Ausbildung, Erdfotografie"
+    },
+    {
+      "satellit": "GRACE 1 GRACE 2",
+      "start_utc": "17. März 2002",
+      "betreiber": "DLR NASA (USA)",
+      "zweck": "Vermessung des Erdschwerefelds"
+    },
+    {
+      "satellit": "Rubin 2",
+      "start_utc": "20. Dez. 2002",
+      "betreiber": "OHB",
+      "zweck": "Technologieerprobung, Amateurfunk"
+    },
+    {
+      "satellit": "UWE-1",
+      "start_utc": "27. Okt. 2005",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Test einer Internetprotokoll variante im Weltraum, Amateurfunk"
+    },
+    {
+      "satellit": "SAR-Lupe 1",
+      "start_utc": "19. Dez. 2006",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "LAPAN-TUBSAT",
+      "start_utc": "10. Jan. 2007",
+      "betreiber": "TU Berlin LAPAN (Indonesien)",
+      "zweck": "Ausbildung, Erdfotografie, Amateurfunk"
+    },
+    {
+      "satellit": "TerraSAR-X",
+      "start_utc": "15. Juni 2007",
+      "betreiber": "DLR",
+      "zweck": "Radar-Erdbeobachtung"
+    },
+    {
+      "satellit": "SAR-Lupe 2",
+      "start_utc": "2. Juli 2007",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "SAR-Lupe 3",
+      "start_utc": "1. Nov. 2007",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "SAR-Lupe 4",
+      "start_utc": "27. März 2008",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "Compass-1",
+      "start_utc": "28. Apr. 2008",
+      "betreiber": "FH Aachen",
+      "zweck": "Ausbildung, Erprobung von Satellitentechnik, Amateurfunk"
+    },
+    {
+      "satellit": "SAR-Lupe 5",
+      "start_utc": "22. Juli 2008",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "RapidEye 1–5",
+      "start_utc": "29. Aug. 2008",
+      "betreiber": "RapidEye AG (bis 2011)",
+      "zweck": "kommerzielle Erdfotografie"
+    },
+    {
+      "satellit": "BeeSat",
+      "start_utc": "23. Sep. 2009",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung von Satellitentechnik, Amateurfunk; erster deutscher Cubesat"
+    },
+    {
+      "satellit": "UWE-2",
+      "start_utc": "23. Sep. 2009",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Erprobung von Satellitentechnik und einer Internetprotokollvariante, Amateurfunk"
+    },
+    {
+      "satellit": "COMSATBw-1",
+      "start_utc": "1. Okt. 2009",
+      "betreiber": "Bundeswehr / MilSat Services",
+      "zweck": "Militärkommunikation"
+    },
+    {
+      "satellit": "COMSATBw-2",
+      "start_utc": "21. Mai 2010",
+      "betreiber": "Bundeswehr / MilSat Services",
+      "zweck": "Militärkommunikation"
+    },
+    {
+      "satellit": "TanDEM-X",
+      "start_utc": "21. Juni 2010",
+      "betreiber": "DLR",
+      "zweck": "Radar-Erdbeobachtung"
+    },
+    {
+      "satellit": "TET-1",
+      "start_utc": "22. Juli 2012",
+      "betreiber": "DLR",
+      "zweck": "Erprobung von Satellitentechnik"
+    },
+    {
+      "satellit": "Beesat-2 Beesat-3",
+      "start_utc": "19. Apr. 2013",
+      "betreiber": "TU Berlin",
+      "zweck": "Ausbildung, Erprobung von Satellitentechnik, Amateurfunk"
+    },
+    {
+      "satellit": "SOMP",
+      "start_utc": "19. Apr. 2013",
+      "betreiber": "TU Dresden",
+      "zweck": "Ausbildung, Technologieerprobung, Sauerstoffmessung in der oberen Atmosphäre"
+    },
+    {
+      "satellit": "First-MOVE",
+      "start_utc": "21. Nov. 2013",
+      "betreiber": "TU München",
+      "zweck": "Technologieerprobung, Amateurfunk"
+    },
+    {
+      "satellit": "UWE-3",
+      "start_utc": "21. Nov. 2013",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Erprobung von Satellitentechnik, Amateurfunk"
+    },
+    {
+      "satellit": "Wren",
+      "start_utc": "21. Nov. 2013",
+      "betreiber": "Stadoko (heute My Radar)",
+      "zweck": "per Crowdfunding finanzierter Technologieerprobungssatellit"
+    },
+    {
+      "satellit": "AISat 1",
+      "start_utc": "30. Juni 2014",
+      "betreiber": "DLR",
+      "zweck": "AIS -Erprobung"
+    },
+    {
+      "satellit": "BIROS",
+      "start_utc": "22. Juni 2016",
+      "betreiber": "DLR",
+      "zweck": "Branderkennung und -beobachtung"
+    },
+    {
+      "satellit": "Beesat-4",
+      "start_utc": "22. Juni 2016",
+      "betreiber": "TU Berlin",
+      "zweck": "Ausbildung, Erprobung von Satellitentechnik"
+    },
+    {
+      "satellit": "SOMP2",
+      "start_utc": "18. Apr. 2017",
+      "betreiber": "TU Dresden",
+      "zweck": "Ausbildung, Technologieerprobung, Sauerstoffmessung in der oberen Atmosphäre"
+    },
+    {
+      "satellit": "Compass-2",
+      "start_utc": "23. Juni 2017",
+      "betreiber": "FH Aachen",
+      "zweck": "Erprobung eines Bremssegels und weiterer Satellitentechnik"
+    },
+    {
+      "satellit": "Flying Laptop",
+      "start_utc": "14. Juli 2017",
+      "betreiber": "Uni Stuttgart",
+      "zweck": "Erprobung von Satellitentechnik"
+    },
+    {
+      "satellit": "TechnoSat",
+      "start_utc": "14. Juli 2017",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung von Satellitentechnik"
+    },
+    {
+      "satellit": "D-Star One",
+      "start_utc": "28. Nov. 2017",
+      "betreiber": "German Orbital Systems",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "D-Star One Phoenix",
+      "start_utc": "1. Feb. 2018",
+      "betreiber": "German Orbital Systems",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "S-Net A-D",
+      "start_utc": "1. Feb. 2018",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung eines Kommunikationsnetzwerks zwischen vier Satelliten"
+    },
+    {
+      "satellit": "GRACE-FO 1 GRACE-FO 2",
+      "start_utc": "22. Mai 2018",
+      "betreiber": "DLR NASA (USA)",
+      "zweck": "Vermessung des Erdschwerefelds"
+    },
+    {
+      "satellit": "NABEO 1",
+      "start_utc": "11. Nov. 2018",
+      "betreiber": "HPS GmbH",
+      "zweck": "Bremssegel experiment"
+    },
+    {
+      "satellit": "Eu:CROPIS",
+      "start_utc": "3. Dez. 2018",
+      "betreiber": "DLR",
+      "zweck": "biologisches Experiment mit Bakterien und Augentierchen"
+    },
+    {
+      "satellit": "MOVE-II",
+      "start_utc": "3. Dez. 2018",
+      "betreiber": "TU München",
+      "zweck": "Erprobung eines Satellitenbusses"
+    },
+    {
+      "satellit": "D-Star One iSat D-Star One Sparrow",
+      "start_utc": "27. Dez. 2018",
+      "betreiber": "German Orbital Systems",
+      "zweck": "Kommunikationserprobung, Amateurfunk"
+    },
+    {
+      "satellit": "UWE-4",
+      "start_utc": "27. Dez. 2018",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Erprobung eines elektrischen Antriebs, Amateurfunk"
+    },
+    {
+      "satellit": "D-Star One Exoconnect D-Star One LightSat",
+      "start_utc": "5. Juli 2019",
+      "betreiber": "German Orbital Systems",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "Beesat-9 Beesat 10–13",
+      "start_utc": "5. Juli 2019",
+      "betreiber": "TU Berlin",
+      "zweck": "Technologieerprobung, Ausbildung"
+    },
+    {
+      "satellit": "Carbonix",
+      "start_utc": "5. Juli 2019",
+      "betreiber": "Exolaunch",
+      "zweck": "Massesimulator zur Erprobung eines Satellitenauswurfmechanismus"
+    },
+    {
+      "satellit": "MOVE-IIb",
+      "start_utc": "5. Juli 2019",
+      "betreiber": "TU München",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "Sonate",
+      "start_utc": "5. Juli 2019",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "Spektr-RG",
+      "start_utc": "13. Juli 2019",
+      "betreiber": "DLR Russland",
+      "zweck": "Röntgen- und Gammaobservatorium"
+    },
+    {
+      "satellit": "KL-Alpha A KL-Alpha B",
+      "start_utc": "17. Nov. 2019",
+      "betreiber": "KLEO Connect",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "TRSI-Sat",
+      "start_utc": "6. Dez. 2019",
+      "betreiber": "My Radar",
+      "zweck": "Kommunikationserprobung; erster deutscher PocketQube"
+    },
+    {
+      "satellit": "NetSat 1–4",
+      "start_utc": "28. Sep. 2020",
+      "betreiber": "Zentrum für Telematik",
+      "zweck": "Formationsflug von vier Satelliten"
+    },
+    {
+      "satellit": "SALSAT",
+      "start_utc": "28. Sep. 2020",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung von Erdbeobachtungstechnologie"
+    },
+    {
+      "satellit": "GMS-T",
+      "start_utc": "20. Jan. 2021",
+      "betreiber": "OHB",
+      "zweck": "Frequenzreservierung für eine geplante Konstellation von Kommunikationssatelliten"
+    },
+    {
+      "satellit": "PIXL (CubeL)",
+      "start_utc": "24. Jan. 2021",
+      "betreiber": "DLR, Tesat",
+      "zweck": "Erprobung von Laserkommunikation"
+    },
+    {
+      "satellit": "SOMP2b",
+      "start_utc": "24. Jan. 2021",
+      "betreiber": "TU Dresden",
+      "zweck": "Ausbildung, Technologieerprobung, Forschung"
+    },
+    {
+      "satellit": "Beesat 5–8",
+      "start_utc": "22. März 2021",
+      "betreiber": "TU Berlin",
+      "zweck": "Technologieerprobung, Ausbildung"
+    },
+    {
+      "satellit": "TUBIN",
+      "start_utc": "30. Juni 2021",
+      "betreiber": "TU Berlin",
+      "zweck": "Erdbeobachtung im Infrarotbereich"
+    },
+    {
+      "satellit": "KL-Beta A KL-Beta B",
+      "start_utc": "4. Aug. 2021",
+      "betreiber": "KLEO Connect",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "Forest 1",
+      "start_utc": "13. Jan. 2022",
+      "betreiber": "OroraTech Spire Global",
+      "zweck": "Erprobung eines Waldbrand -Frühwarnsystems"
+    },
+    {
+      "satellit": "EnMAP",
+      "start_utc": "1. Apr. 2022",
+      "betreiber": "DLR, GFZ",
+      "zweck": "hyperspektrale Erdbeobachtung"
+    },
+    {
+      "satellit": "TRSI-2 TRSI-3",
+      "start_utc": "3. Mai 2022",
+      "betreiber": "My Radar",
+      "zweck": ""
+    },
+    {
+      "satellit": "MyRadar-1",
+      "start_utc": "3. Mai 2022",
+      "betreiber": "My Radar",
+      "zweck": "Technologieerprobung für eine geplante Konstellation von Erdbeobachtungssatelliten"
+    },
+    {
+      "satellit": "Spin-1",
+      "start_utc": "25. Mai 2022",
+      "betreiber": "Spin",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "SARah 1",
+      "start_utc": "18. Juni 2022",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "EIVE",
+      "start_utc": "12. Juni 2023",
+      "betreiber": "Uni Stuttgart",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "Forest 2",
+      "start_utc": "12. Juni 2023",
+      "betreiber": "OroraTech Spire Global",
+      "zweck": "Waldbrand-Frühwarnsystem"
+    },
+    {
+      "satellit": "Heinrich Hertz",
+      "start_utc": "5. Juli 2023",
+      "betreiber": "DLR",
+      "zweck": "Kommunikationserprobung"
+    },
+    {
+      "satellit": "2× NanoFF",
+      "start_utc": "1. Dez. 2023",
+      "betreiber": "TU Berlin",
+      "zweck": "Erprobung eines Cubesat-Formationsflugs"
+    },
+    {
+      "satellit": "SARah 2 & 3",
+      "start_utc": "24. Dez. 2023",
+      "betreiber": "Bundeswehr",
+      "zweck": "Radaraufklärung"
+    },
+    {
+      "satellit": "Sonate-2",
+      "start_utc": "4. März 2024",
+      "betreiber": "Uni Würzburg",
+      "zweck": "Erprobung von KI -Erdbeobachtungstechnologie"
+    },
+    {
+      "satellit": "Replicator",
+      "start_utc": "9. Juli 2024",
+      "betreiber": "Orbital Matter (Deutschland/Polen)",
+      "zweck": "3D-Druck -Erprobung"
+    },
+    {
+      "satellit": "Curium One",
+      "start_utc": "9. Juli 2024",
+      "betreiber": "PTS Libre Space (Griechenland)",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "OOV-Cube",
+      "start_utc": "9. Juli 2024",
+      "betreiber": "TU Berlin RapidCubes",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "Ernst",
+      "start_utc": "16. Aug. 2024",
+      "betreiber": "Fraunhofer EMI",
+      "zweck": "Erprobung von Erdbeobachtungstechnik"
+    },
+    {
+      "satellit": "Qube",
+      "start_utc": "16. Aug. 2024",
+      "betreiber": "Zentrum für Telematik",
+      "zweck": "Erprobung von Quantenkommunikation"
+    },
+    {
+      "satellit": "SkyBee 1",
+      "start_utc": "14. Jan. 2025",
+      "betreiber": "Constellr",
+      "zweck": "Erdbeobachtung im Infrarotbereich"
+    },
+    {
+      "satellit": "Sigi",
+      "start_utc": "14. Jan. 2025",
+      "betreiber": "Reflex Aerospace",
+      "zweck": "Kommunikationssatellit"
+    },
+    {
+      "satellit": "InnoCube",
+      "start_utc": "14. Jan. 2025",
+      "betreiber": "Uni Würzburg TU Berlin",
+      "zweck": "Technologieerprobung"
+    },
+    {
+      "satellit": "Forest 3",
+      "start_utc": "14. Jan. 2025",
+      "betreiber": "OroraTech",
+      "zweck": "Waldbrand-Frühwarnsystem"
+    },
+    {
+      "satellit": "8× Lemur-2",
+      "start_utc": "26. März 2025",
+      "betreiber": "OroraTech Spire Global",
+      "zweck": "Waldbrand-Frühwarnsystem"
+    },
+    {
+      "satellit": "SkyBee 2",
+      "start_utc": "24. Juni 2025",
+      "betreiber": "Constellr",
+      "zweck": "Erdbeobachtung im Infrarotbereich"
+    },
+    {
+      "satellit": "2× Horis",
+      "start_utc": "24. Juni 2025",
+      "betreiber": "MyRadar",
+      "zweck": "Erdbeobachtung"
+    },
+    {
+      "satellit": "Quick 3",
+      "start_utc": "24. Juni 2025",
+      "betreiber": "TU München TU Berlin",
+      "zweck": "Erprobung von Quantenkommunikation"
+    },
+    {
+      "satellit": "Gena-OT 1",
+      "start_utc": "28. Nov. 2025",
+      "betreiber": "OroraTech, UniBw München",
+      "zweck": "Erprobung eines neuen Satellitenbusses"
+    },
+    {
+      "satellit": "Otter",
+      "start_utc": "28. Nov. 2025",
+      "betreiber": "DLR",
+      "zweck": "Erprobung des Entwicklungsprozesses für einen Satelliten, AIS"
+    },
+    {
+      "satellit": "Flamingo 1",
+      "start_utc": "11. Jan. 2026",
+      "betreiber": "Vyoma",
+      "zweck": "erster Satellit einer geplanten Konstellation von zwölf SSA -Teleskopen"
+    },
+    {
+      "satellit": "Dcubed-1 (Araqys‑D1)",
+      "start_utc": "11. Jan. 2026",
+      "betreiber": "Dcubed",
+      "zweck": "Erprobung von In-Orbit-Fertigung"
+    },
+    {
+      "satellit": "Tacheles",
+      "start_utc": "1. Apr. 2026",
+      "betreiber": "Neurospace",
+      "zweck": "Erprobung elektronischer Bauteile für Mondrover"
+    },
+    {
+      "satellit": "Raven (Icarus 2.0)",
+      "start_utc": "3. Mai 2026",
+      "betreiber": "MPG",
+      "zweck": "Verfolgung von Tiermigration"
+    },
+    {
+      "satellit": "Qube II",
+      "start_utc": "3. Mai 2026",
+      "betreiber": "OHB, DLR, FAU, LMU, ZfT",
+      "zweck": "Erprobung von Quantenschlüsselgenerierung und -austausch"
+    },
+    {
+      "satellit": "5× CuBy",
+      "start_utc": "7. Juli 2026",
+      "betreiber": "ZfT, TU München",
+      "zweck": ""
+    },
+    {
+      "satellit": "3× Tim",
+      "start_utc": "7. Juli 2026",
+      "betreiber": "ZfT, TU München, Uni Würzburg",
+      "zweck": ""
+    },
+    {
+      "satellit": "CloudCT Precursor",
+      "start_utc": "7. Juli 2026",
+      "betreiber": "Technion, ZfT",
+      "zweck": ""
+    }
+  ],
+  "meta": {
+    "title": "Deutsche Satelliten - Free Download",
+    "description": "Liste deutscher Satelliten seit 1969 mit Startdatum (UTC), Betreiber und Missionszweck – von Forschungs- und Erdbeobachtungssatelliten bis zu Kleinsatelliten von Universitäten. Contains 126 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deutsche Satelliten | ListBase",
+    "seo_description": "Download Deutsche Satelliten — 126 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 126 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_deutscher_Satelliten"
+    ]
+  }
+}

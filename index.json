@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-04T02:11:24.857Z",
-  "total_datasets": 612,
-  "total_records": 1890771,
+  "generated": "2026-12-05T02:13:13.970Z",
+  "total_datasets": 613,
+  "total_records": 1890897,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15566,6 +15566,31 @@
         "xlsx": {
           "name": "de-tv-sender-sport_DE.xlsx",
           "size": 10831
+        }
+      }
+    },
+    {
+      "id": "de-deutsche-satelliten",
+      "name": "Deutsche Satelliten",
+      "category": "tech",
+      "record_count": 126,
+      "columns": [
+        "satellit",
+        "start_utc",
+        "betreiber",
+        "zweck"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Satelliten",
+      "updated": "2026-12",
+      "size": 22994,
+      "files": {
+        "csv": {
+          "name": "de-deutsche-satelliten_DE.csv",
+          "size": 10459
+        },
+        "xlsx": {
+          "name": "de-deutsche-satelliten_DE.xlsx",
+          "size": 12464
         }
       }
     },
