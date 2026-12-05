@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-05T02:13:13.970Z",
-  "total_datasets": 613,
-  "total_records": 1890897,
+  "generated": "2026-12-05T02:13:23.241Z",
+  "total_datasets": 614,
+  "total_records": 1890913,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -7638,6 +7638,44 @@
         "xlsx": {
           "name": "de-ch-nationalratspraesidenten_DE.xlsx",
           "size": 12896
+        }
+      }
+    },
+    {
+      "id": "de-landtagswahlen-letzte-ergebnisse",
+      "name": "Ergebnisse der jeweils letzten Landtagswahlen in Deutschland",
+      "category": "politics",
+      "record_count": 16,
+      "columns": [
+        "bundesland",
+        "letzte_wahl",
+        "wahlbeteiligung",
+        "cdu_csu",
+        "spd",
+        "afd",
+        "gruene",
+        "linke",
+        "freie_waehler",
+        "fdp",
+        "bsw",
+        "tierschutzpartei",
+        "volt",
+        "die_partei",
+        "basis",
+        "weitere_parteien",
+        "sonstige"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Ergebnisse_der_Landtagswahlen_in_der_Bundesrepublik_Deutschland",
+      "updated": "2026-12",
+      "size": 9761,
+      "files": {
+        "csv": {
+          "name": "de-landtagswahlen-letzte-ergebnisse_DE.csv",
+          "size": 1990
+        },
+        "xlsx": {
+          "name": "de-landtagswahlen-letzte-ergebnisse_DE.xlsx",
+          "size": 8482
         }
       }
     },
