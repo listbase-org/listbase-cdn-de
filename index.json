@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-05T02:13:32.066Z",
-  "total_datasets": 615,
-  "total_records": 1891171,
+  "generated": "2026-12-06T02:18:21.681Z",
+  "total_datasets": 616,
+  "total_records": 1891292,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -17369,6 +17369,37 @@
         "xlsx": {
           "name": "de-seebaeder-mecklenburg-vorpommern_DE.xlsx",
           "size": 9646
+        }
+      }
+    },
+    {
+      "id": "de-seilbahnen",
+      "name": "Seilbahnen in Deutschland",
+      "category": "tourism",
+      "record_count": 121,
+      "columns": [
+        "ort_strecke",
+        "bundesland",
+        "art",
+        "laenge_m",
+        "hoehenunterschied_m",
+        "gipfelhoehe_m",
+        "in_betrieb_seit",
+        "in_betrieb_bis",
+        "bezeichnung",
+        "bemerkungen"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Seilbahnen_in_Deutschland",
+      "updated": "2026-12",
+      "size": 45116,
+      "files": {
+        "csv": {
+          "name": "de-seilbahnen_DE.csv",
+          "size": 14960
+        },
+        "xlsx": {
+          "name": "de-seilbahnen_DE.xlsx",
+          "size": 16069
         }
       }
     },
