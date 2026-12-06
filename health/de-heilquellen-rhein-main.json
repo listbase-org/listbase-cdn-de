@@ -1,0 +1,622 @@
+{
+  "id": "de-heilquellen-rhein-main",
+  "name": "Heilquellen im Rhein-Main-Gebiet",
+  "title": "Heilquellen im Rhein-Main-Gebiet",
+  "description": "Heil- und Mineralquellen sowie Trinkbrunnen im Rhein-Main-Gebiet (Taunus, Wetterau, Main-Kinzig-Kreis u. a.) mit Ort, Region und Wassertyp.",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Heilquellen_im_Rhein-Main-Gebiet",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Heilquellen_im_Rhein-Main-Gebiet",
+  "updated": "2026-12",
+  "record_count": 96,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "wassertyp",
+      "label": "Wassertyp",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Elisabethenquelle",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natriumchlorid-Säuerling"
+    },
+    {
+      "name": "Elisabethenbrunnen Trinkentnahmestelle",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natriumchlorid-Säuerling"
+    },
+    {
+      "name": "Ludwigsbrunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling bzw. ein Natrium-Calcium-Säuerling"
+    },
+    {
+      "name": "Kaiserbrunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Stahlbrunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Auguste-Viktoria-Brunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Louisenbrunnen neu",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Louisenbrunnen alt",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Solesprudel",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Eisen- und Kohlensäure Sole"
+    },
+    {
+      "name": "Landgrafenbrunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Viktoria-Luise-Brunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Chulalongkornbrunnen",
+      "ort": "Bad Homburg vor der Höhe",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Neuer Sprudel Alter Kurpark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Fluorid- und kohlensäurehaltige Thermalsole"
+    },
+    {
+      "name": "Solbrunnen Quellenpark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Fluoridhaltiger Natrium-Chlorid-Thermalsäuerling"
+    },
+    {
+      "name": "Schwefelbrunnen Alter Kurpark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Fluoridhaltiger Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Sauerbrunnen Zum Quellenpark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Fluoridhaltiger Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Justus-von-Liebig-Brunnen Franzensbader Platz Warmbrunnen Franzensbader Platz Milchbrunnen Franzensbader Platz",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Thermalsäuerling Natrium-Chlorid-Hydrogencarbonat-Thermalsäuerling Natrium-Calcium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Winklerbrunnen Wilhelmspark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Glockenbrunnen Wilhelmspark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Champagnerbrunnen Wilhelmspark",
+      "ort": "Bad Soden",
+      "region": "Taunus",
+      "wassertyp": "Thermalen Natrium-Calcium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Stahlquelle Sauberborn-Gelände in Neuenhain",
+      "ort": "Neuenhain",
+      "region": "Taunus",
+      "wassertyp": "Eisenhaltiger Calcium-Natrium-Hydrogencarbonat-Chlorid-Säuerling"
+    },
+    {
+      "name": "Kochbrunnen",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Thermalquelle"
+    },
+    {
+      "name": "Drei-Lilien-Quelle",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Bäckerbrunnen",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Schützenhofquelle",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "kleine/Große Adlerquelle",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Faulbrunnen",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Salmquelle",
+      "ort": "Wiesbaden",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "Theodorusquelle Quellenpark Kronthal",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling, Staatlich anerkannte Heilquelle"
+    },
+    {
+      "name": "Fürstenbergquelle Quellenpark Kronthal",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": ""
+    },
+    {
+      "name": "alte Nymphenquelle Quellenpark Kronthal",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Wilhelmsquelle Quellenpark Kronthal",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "neue Nymphenquelle Quellenpark Kronthal",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Entnahmestelle Nymphenquelle",
+      "ort": "Kronberg im Taunus",
+      "region": "Taunus",
+      "wassertyp": "Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Weinbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Magnesium-Calcium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Stahlbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "eisenhaltiger Magnesium-Calcium-Hydrogencarbonat-Chlorid-Säuerling"
+    },
+    {
+      "name": "Schwalbenbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "eisenhaltiger Calcium-Magnesium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Champagnerbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Calcium-Magnesium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Ehebrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Calcium-Magnesium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Lindenbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "eisenhaltiger Calcium-Magnesium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Brodelbrunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "eisenhaltiger Calcium-Magnesium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Adelheid-Quelle",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Heilquelle"
+    },
+    {
+      "name": "Neubrunnen-Quelle",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Heilquelle"
+    },
+    {
+      "name": "Paulinen-Quelle",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Heilquelle"
+    },
+    {
+      "name": "Borner Brunnen-Quelle Bahnbrünnchen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Heilquelle"
+    },
+    {
+      "name": "Sankt Hubertus Brunnen",
+      "ort": "Bad Schwalbach",
+      "region": "Taunus",
+      "wassertyp": "Heilquelle"
+    },
+    {
+      "name": "Sauerbrunnen",
+      "ort": "Fischbach",
+      "region": "Taunus",
+      "wassertyp": "Mineralquelle"
+    },
+    {
+      "name": "Sauerbrunnen",
+      "ort": "Ramscheid",
+      "region": "Taunus",
+      "wassertyp": "Mineralquelle"
+    },
+    {
+      "name": "Schlangenbrunnen Pferdebadquelle",
+      "ort": "Schlangenbad",
+      "region": "Taunus",
+      "wassertyp": "kieselsäurehaltigen Thermalquelle"
+    },
+    {
+      "name": "Hochzeitsbrunnen",
+      "ort": "Schlangenbad",
+      "region": "Taunus",
+      "wassertyp": "kieselsäurehaltigen Thermalquelle"
+    },
+    {
+      "name": "Kurbrunnen",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "Hydrogencarbonatreicher Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Ludwigsbrunnen",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "Hydrogencarbonatreicher Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Karlsbrunnen",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "Hydrogencarbonat-haltiger Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Löwenquelle",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "Calciumhaltiger Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Sauerbrunnen",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "Calciumhaltiger Natrium-Chlorid-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Sprudel VII Sprudel XII Friedrich-Wilhelm-Sprudel Sprudel XIV Ernst Ludig Sprudel",
+      "ort": "Bad Nauheim",
+      "region": "Wetterau",
+      "wassertyp": "thermale kohlensäurehaltige Sole"
+    },
+    {
+      "name": "Römerbrunnen",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": "natürlichen Mineralisation mit einem hohen Gehalt an Natrium, Calcium, Magnesium, Chlorid und Hydrogencarbonat"
+    },
+    {
+      "name": "Hassia Sprudel Quellentempel mit unterirdischer Quellenanlage im Kurpark an der Parkstraße",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": "Calcium-Natrium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Trinkgelegenheit für Hassia-Sprudel Brunnen an der Rathausbrücke",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": "Calcium-Natrium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Trinkentnahmestelle HassiaSprudel Hospizgruppe der Nachbarschaftshilfe Bad Vilbel e. V.",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": "Calcium-Natrium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "Friedrich-Karl-Sprudel-Tempel",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": "Calcium-Natrium-Hydrogencarbonat-Säuerling"
+    },
+    {
+      "name": "UrQuelle Brunnen",
+      "ort": "Bad Vilbel",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Selzer Brunnen",
+      "ort": "Karben",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Ludwigsbrunnen",
+      "ort": "Karben",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Sauerbrunnen",
+      "ort": "Staden",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Roland-Krug-Quelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Nibelungenquelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Schwefelquelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Stahlquelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Lithiumquelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Södergrundquelle",
+      "ort": "Bad Salzhausen",
+      "region": "Wetterau",
+      "wassertyp": ""
+    },
+    {
+      "name": "Schwefelquelle Bad Weilbach",
+      "ort": "Bad Weilbach Flörsheim",
+      "region": "Main-Taunus-Kreis",
+      "wassertyp": "Schwefelquelle"
+    },
+    {
+      "name": "Natronquelle Bad Weilbach",
+      "ort": "Bad Weilbach Flörsheim",
+      "region": "Main-Taunus-Kreis",
+      "wassertyp": "Natronquelle"
+    },
+    {
+      "name": "Fritz-Hamm-Sprudel",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "eisen- und kohlensäurehaltige Sole"
+    },
+    {
+      "name": "Otto-Quelle",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "Pacificus-Sprudel",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "Sprudel I",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "König-Heinrich-Sprudel",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "eisen- und kohlensäurehaltige Thermal-Sole"
+    },
+    {
+      "name": "Barbarossaquelle",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "alter Badesprudel (Sprudel II)",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "Huttenquelle",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "neuer Trinksprudel",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "kohlensäurehaltigsten Solesprudel"
+    },
+    {
+      "name": "Karl Roh Quelle",
+      "ort": "Bad Soden Salmünster",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "Martinus – Quelle",
+      "ort": "Bad Orb",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "Kohlensäure-Soolesprudel"
+    },
+    {
+      "name": "Phillips – Quelle",
+      "ort": "Bad Orb",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "Kohlensäure-Soolesprudel"
+    },
+    {
+      "name": "Ludwigs – Quelle",
+      "ort": "Bad Orb",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "Kohlensäure-Soolesprudel"
+    },
+    {
+      "name": "Trinkennahmestelle Martinus-Phillips-Quelle",
+      "ort": "Bad Orb",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "Trinkennahmestelle Martinus-Phillips-Quelle"
+    },
+    {
+      "name": "Leopoldquelle Quelle",
+      "ort": "Bad Orb",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": "Leopoldquelle Quelle Bad Orb"
+    },
+    {
+      "name": "alte Solequelle",
+      "ort": "Gelnhausen",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "gute Brunnen",
+      "ort": "Hanau",
+      "region": "Main-Kinzig-Kreis",
+      "wassertyp": ""
+    },
+    {
+      "name": "Bonifazius-Brunnen Martiny-Brunnen Trinkentnahmestelle",
+      "ort": "Bad Salzschlierf",
+      "region": "Landkreis Fulda",
+      "wassertyp": "Natrium-Chlorid-Säuerling, eisen- und kohlensäurehaltige Sole"
+    },
+    {
+      "name": "Martiny-Brunnen",
+      "ort": "Bad Salzschlierf",
+      "region": "Landkreis Fulda",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Sturmius-Brunnen",
+      "ort": "Bad Salzschlierf",
+      "region": "Landkreis Fulda",
+      "wassertyp": "Natrium-Chlorid-Säuerling"
+    },
+    {
+      "name": "Urbani",
+      "ort": "Bad Königshofen",
+      "region": "Odenwald",
+      "wassertyp": ""
+    },
+    {
+      "name": "Regius",
+      "ort": "Bad Königshofen",
+      "region": "Odenwald",
+      "wassertyp": ""
+    },
+    {
+      "name": "Ass-Quelle",
+      "ort": "Assmanshausen",
+      "region": "Rheingau",
+      "wassertyp": ""
+    }
+  ],
+  "meta": {
+    "title": "Heilquellen im Rhein-Main-Gebiet - Free Download",
+    "description": "Heil- und Mineralquellen sowie Trinkbrunnen im Rhein-Main-Gebiet (Taunus, Wetterau, Main-Kinzig-Kreis u. a.) mit Ort, Region und Wassertyp. Contains 96 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Heilquellen im Rhein-Main-Gebiet | ListBase",
+    "seo_description": "Download Heilquellen im Rhein-Main-Gebiet — 96 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 96 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Heilquellen_im_Rhein-Main-Gebiet"
+    ]
+  }
+}

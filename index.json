@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-06T02:18:21.681Z",
-  "total_datasets": 616,
-  "total_records": 1891292,
+  "generated": "2026-12-06T02:18:30.827Z",
+  "total_datasets": 617,
+  "total_records": 1891388,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -6004,6 +6004,31 @@
         "xlsx": {
           "name": "de-gesetzliche-krankenkassen_DE.xlsx",
           "size": 13619
+        }
+      }
+    },
+    {
+      "id": "de-heilquellen-rhein-main",
+      "name": "Heilquellen im Rhein-Main-Gebiet",
+      "category": "health",
+      "record_count": 96,
+      "columns": [
+        "name",
+        "ort",
+        "region",
+        "wassertyp"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Heilquellen_im_Rhein-Main-Gebiet",
+      "updated": "2026-12",
+      "size": 17352,
+      "files": {
+        "csv": {
+          "name": "de-heilquellen-rhein-main_DE.csv",
+          "size": 8266
+        },
+        "xlsx": {
+          "name": "de-heilquellen-rhein-main_DE.xlsx",
+          "size": 10012
         }
       }
     },
