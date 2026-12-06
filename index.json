@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-12-06T02:18:30.827Z",
-  "total_datasets": 617,
-  "total_records": 1891388,
+  "generated": "2026-12-06T02:18:39.861Z",
+  "total_datasets": 618,
+  "total_records": 1891601,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -234,6 +234,36 @@
         "xlsx": {
           "name": "de-groesste-unternehmen-fleischwirtschaft_DE.xlsx",
           "size": 8414
+        }
+      }
+    },
+    {
+      "id": "de-huehnerrassen",
+      "name": "Hühnerrassen",
+      "category": "agriculture",
+      "record_count": 213,
+      "columns": [
+        "rasse",
+        "anerkannt_standard",
+        "herkunft",
+        "gewicht_hahn",
+        "gewicht_henne",
+        "legeleistung_pro_jahr",
+        "bruteimindestgewicht",
+        "eierfarbe",
+        "zwergform"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Hühnerrassen",
+      "updated": "2026-12",
+      "size": 70814,
+      "files": {
+        "csv": {
+          "name": "de-huehnerrassen_DE.csv",
+          "size": 20728
+        },
+        "xlsx": {
+          "name": "de-huehnerrassen_DE.xlsx",
+          "size": 18686
         }
       }
     },
