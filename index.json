@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-12-07T02:15:21.460Z",
-  "total_datasets": 620,
-  "total_records": 1891669,
+  "generated": "2026-12-07T02:15:30.069Z",
+  "total_datasets": 621,
+  "total_records": 1891857,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -370,6 +370,31 @@
         "xlsx": {
           "name": "de-pferderassen-dach_DE.xlsx",
           "size": 10312
+        }
+      }
+    },
+    {
+      "id": "de-streuobstsorten-des-jahres",
+      "name": "Streuobstsorten des Jahres",
+      "category": "agriculture",
+      "record_count": 188,
+      "columns": [
+        "jahr",
+        "obstsorte",
+        "region",
+        "initiative"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Streuobstsorte_des_Jahres",
+      "updated": "2026-12",
+      "size": 35584,
+      "files": {
+        "csv": {
+          "name": "de-streuobstsorten-des-jahres_DE.csv",
+          "size": 18439
+        },
+        "xlsx": {
+          "name": "de-streuobstsorten-des-jahres_DE.xlsx",
+          "size": 12613
         }
       }
     },
