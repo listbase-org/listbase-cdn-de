@@ -1,0 +1,238 @@
+{
+  "id": "de-arzneipflanzen-des-jahres",
+  "name": "Arzneipflanzen des Jahres",
+  "title": "Arzneipflanzen des Jahres",
+  "description": "Arzneipflanze des Jahres in Deutschland (Studienkreis Entwicklungsgeschichte der Arzneipflanzenkunde, Universität Würzburg) seit 1987 mit deutschem und wissenschaftlichem Namen sowie Pflanzenfamilie.",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Arzneipflanze_des_Jahres",
+  "source_url": "https://de.wikipedia.org/wiki/Arzneipflanze_des_Jahres",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "jahr",
+      "label": "Jahr",
+      "type": "number"
+    },
+    {
+      "key": "deutscher_name",
+      "label": "Deutscher Name",
+      "type": "string"
+    },
+    {
+      "key": "wissenschaftlicher_name",
+      "label": "Wissenschaftlicher Name",
+      "type": "string"
+    },
+    {
+      "key": "familie",
+      "label": "Familie",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jahr": 1987,
+      "deutscher_name": "Echte Kamille",
+      "wissenschaftlicher_name": "Matricaria chamomilla",
+      "familie": "Korbblütler"
+    },
+    {
+      "jahr": 1988,
+      "deutscher_name": "Zitronenmelisse",
+      "wissenschaftlicher_name": "Melissa officinalis",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 1989,
+      "deutscher_name": "Knoblauch",
+      "wissenschaftlicher_name": "Allium sativum",
+      "familie": "Amaryllisgewächse"
+    },
+    {
+      "jahr": "1990–1998",
+      "deutscher_name": "–",
+      "wissenschaftlicher_name": "–",
+      "familie": "–"
+    },
+    {
+      "jahr": 1999,
+      "deutscher_name": "Echter Buchweizen",
+      "wissenschaftlicher_name": "Fagopyrum esculentum",
+      "familie": "Knöterichgewächse"
+    },
+    {
+      "jahr": 2000,
+      "deutscher_name": "–",
+      "wissenschaftlicher_name": "–",
+      "familie": "–"
+    },
+    {
+      "jahr": 2001,
+      "deutscher_name": "Echte Arnika",
+      "wissenschaftlicher_name": "Arnica montana",
+      "familie": "Korbblütler"
+    },
+    {
+      "jahr": 2002,
+      "deutscher_name": "Stechender Mäusedorn",
+      "wissenschaftlicher_name": "Ruscus aculeatus",
+      "familie": "Spargelgewächse"
+    },
+    {
+      "jahr": 2003,
+      "deutscher_name": "Artischocke",
+      "wissenschaftlicher_name": "Cynara cardunculus",
+      "familie": "Korbblütler"
+    },
+    {
+      "jahr": 2004,
+      "deutscher_name": "Pfefferminze",
+      "wissenschaftlicher_name": "Mentha × piperita",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2005,
+      "deutscher_name": "Gartenkürbis",
+      "wissenschaftlicher_name": "Cucurbita pepo",
+      "familie": "Kürbisgewächse"
+    },
+    {
+      "jahr": 2006,
+      "deutscher_name": "Echter Thymian",
+      "wissenschaftlicher_name": "Thymus vulgaris",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2007,
+      "deutscher_name": "Echter Hopfen",
+      "wissenschaftlicher_name": "Humulus lupulus",
+      "familie": "Hanfgewächse"
+    },
+    {
+      "jahr": 2008,
+      "deutscher_name": "Gewöhnliche Rosskastanie",
+      "wissenschaftlicher_name": "Aesculus hippocastanum",
+      "familie": "Seifenbaumgewächse"
+    },
+    {
+      "jahr": 2009,
+      "deutscher_name": "Fenchel",
+      "wissenschaftlicher_name": "Foeniculum vulgare",
+      "familie": "Doldenblütler"
+    },
+    {
+      "jahr": 2010,
+      "deutscher_name": "Gemeiner Efeu",
+      "wissenschaftlicher_name": "Hedera helix",
+      "familie": "Araliengewächse"
+    },
+    {
+      "jahr": 2011,
+      "deutscher_name": "Passionsblume",
+      "wissenschaftlicher_name": "Passiflora incarnata",
+      "familie": "Passionsblumengewächse"
+    },
+    {
+      "jahr": 2012,
+      "deutscher_name": "Süßhölzer",
+      "wissenschaftlicher_name": "Glycyrrhiza",
+      "familie": "Hülsenfrüchtler"
+    },
+    {
+      "jahr": 2013,
+      "deutscher_name": "Große Kapuzinerkresse",
+      "wissenschaftlicher_name": "Tropaeolum majus",
+      "familie": "Kapuzinerkressengewächse"
+    },
+    {
+      "jahr": 2014,
+      "deutscher_name": "Spitzwegerich",
+      "wissenschaftlicher_name": "Plantago lanceolata",
+      "familie": "Wegerichgewächse"
+    },
+    {
+      "jahr": 2015,
+      "deutscher_name": "Echtes Johanniskraut",
+      "wissenschaftlicher_name": "Hypericum perforatum",
+      "familie": "Johanniskrautgewächse"
+    },
+    {
+      "jahr": 2016,
+      "deutscher_name": "Echter Kümmel",
+      "wissenschaftlicher_name": "Carum carvi",
+      "familie": "Doldenblütler"
+    },
+    {
+      "jahr": 2017,
+      "deutscher_name": "Saat-Hafer",
+      "wissenschaftlicher_name": "Avena sativa",
+      "familie": "Süßgräser"
+    },
+    {
+      "jahr": 2018,
+      "deutscher_name": "Gewöhnlicher Andorn",
+      "wissenschaftlicher_name": "Marrubium vulgare",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2019,
+      "deutscher_name": "Weißdorne",
+      "wissenschaftlicher_name": "Crataegus",
+      "familie": "Rosengewächse"
+    },
+    {
+      "jahr": 2020,
+      "deutscher_name": "Echter Lavendel",
+      "wissenschaftlicher_name": "Lavandula angustifolia",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2021,
+      "deutscher_name": "Myrrhenbaum",
+      "wissenschaftlicher_name": "Commiphora myrrha",
+      "familie": "Balsambaumgewächse"
+    },
+    {
+      "jahr": 2022,
+      "deutscher_name": "Mönchspfeffer",
+      "wissenschaftlicher_name": "Vitex agnus-castus",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2023,
+      "deutscher_name": "Echter Salbei",
+      "wissenschaftlicher_name": "Salvia officinalis",
+      "familie": "Lippenblütler"
+    },
+    {
+      "jahr": 2024,
+      "deutscher_name": "Blutwurz",
+      "wissenschaftlicher_name": "Potentilla erecta",
+      "familie": "Rosengewächse"
+    },
+    {
+      "jahr": 2025,
+      "deutscher_name": "Gemeine Schafgarbe",
+      "wissenschaftlicher_name": "Achillea millefolium",
+      "familie": "Korbblütler"
+    },
+    {
+      "jahr": 2026,
+      "deutscher_name": "Ingwer",
+      "wissenschaftlicher_name": "Zingiber officinale",
+      "familie": "Ingwergewächse"
+    }
+  ],
+  "meta": {
+    "title": "Arzneipflanzen des Jahres - Free Download",
+    "description": "Arzneipflanze des Jahres in Deutschland (Studienkreis Entwicklungsgeschichte der Arzneipflanzenkunde, Universität Würzburg) seit 1987 mit deutschem und wissenschaftlichem Namen sowie Pflanzenfamilie. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Arzneipflanzen des Jahres | ListBase",
+    "seo_description": "Download Arzneipflanzen des Jahres — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Arzneipflanze_des_Jahres"
+    ]
+  }
+}

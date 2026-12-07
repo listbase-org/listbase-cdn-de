@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-06T02:18:39.861Z",
-  "total_datasets": 618,
-  "total_records": 1891601,
+  "generated": "2026-12-07T02:15:12.030Z",
+  "total_datasets": 619,
+  "total_records": 1891633,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -5901,6 +5901,31 @@
         "xlsx": {
           "name": "de-akademische-lehrkrankenhaeuser_DE.xlsx",
           "size": 25526
+        }
+      }
+    },
+    {
+      "id": "de-arzneipflanzen-des-jahres",
+      "name": "Arzneipflanzen des Jahres",
+      "category": "health",
+      "record_count": 32,
+      "columns": [
+        "jahr",
+        "deutscher_name",
+        "wissenschaftlicher_name",
+        "familie"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Arzneipflanze_des_Jahres",
+      "updated": "2026-12",
+      "size": 6912,
+      "files": {
+        "csv": {
+          "name": "de-arzneipflanzen-des-jahres_DE.csv",
+          "size": 1984
+        },
+        "xlsx": {
+          "name": "de-arzneipflanzen-des-jahres_DE.xlsx",
+          "size": 8242
         }
       }
     },
