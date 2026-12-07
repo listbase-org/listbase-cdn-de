@@ -1,0 +1,262 @@
+{
+  "id": "de-palaeontologische-museen",
+  "name": "Paläontologische Museen in Deutschland und der Schweiz",
+  "title": "Paläontologische Museen in Deutschland und der Schweiz",
+  "description": "Museen und Sammlungen mit paläontologischem Schwerpunkt (Fossilien, Dinosaurier, Eiszeit) in Deutschland und der Schweiz mit Ort, Bundesland und Staat.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Liste_paläontologischer_Museen",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_paläontologischer_Museen",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "staat",
+      "label": "Staat",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institution": "Eiszeit-Haus",
+      "ort": "Flensburg",
+      "bundesland": "Schleswig-Holstein",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Eiszeitmuseum",
+      "ort": "Lütjenburg",
+      "bundesland": "Schleswig-Holstein",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Fossilien- und Heimatmuseum Messel",
+      "ort": "Messel",
+      "bundesland": "Hessen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Geiseltalmuseum",
+      "ort": "Halle",
+      "bundesland": "Sachsen-Anhalt",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Geologisch-Paläontologisches Museum Hamburg",
+      "ort": "Hamburg",
+      "bundesland": "Hamburg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Geologisch-Paläontologisches Museum Münster",
+      "ort": "Münster",
+      "bundesland": "Nordrhein-Westfalen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Geotanium",
+      "ort": "Gettorf",
+      "bundesland": "Schleswig-Holstein",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Goldfuß-Museum",
+      "ort": "Bonn",
+      "bundesland": "Nordrhein-Westfalen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Hunsrück-Fossilienmuseum",
+      "ort": "Bundenbach",
+      "bundesland": "Rheinland-Pfalz",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Jura-Museum",
+      "ort": "Eichstätt",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Muschelkalkmuseum Hagdorn",
+      "ort": "Ingelfingen",
+      "bundesland": "Baden-Württemberg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Museum am Löwentor",
+      "ort": "Stuttgart",
+      "bundesland": "Baden-Württemberg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Museum für Naturkunde (HMN)",
+      "ort": "Berlin",
+      "bundesland": "Berlin",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Museum Kloster Banz",
+      "ort": "Bad Staffelstein",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Museum Terra Triassica",
+      "ort": "Euerdorf",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Paläon",
+      "ort": "Schöningen",
+      "bundesland": "Niedersachsen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Paläontologische Sammlung der Universität Tübingen",
+      "ort": "Tübingen",
+      "bundesland": "Baden-Württemberg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Paläontologisches Museum München (BSP)",
+      "ort": "München",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Paläontologisches Museum Nierstein",
+      "ort": "Nierstein",
+      "bundesland": "Rheinland-Pfalz",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Ruhr Museum",
+      "ort": "Essen",
+      "bundesland": "Nordrhein-Westfalen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Senckenberg Naturmuseum",
+      "ort": "Frankfurt am Main",
+      "bundesland": "Hessen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Sieblos-Museum",
+      "ort": "Poppenhausen",
+      "bundesland": "Hessen",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Tertiär- und Industrie-Erlebnispark Stöffel",
+      "ort": "Enspel",
+      "bundesland": "Rheinland-Pfalz",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Trias-Museum",
+      "ort": "Ochsenfurt",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Urweltmuseum Aalen",
+      "ort": "Aalen",
+      "bundesland": "Baden-Württemberg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Urwelt-Museum Hauff",
+      "ort": "Holzmaden",
+      "bundesland": "Baden-Württemberg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Urweltmuseum Neiderhell",
+      "ort": "Raubling",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Urwelt-Museum Oberfranken",
+      "ort": "Bayreuth",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Südostbayerisches Naturkunde- und Mammut-Museum Siegsdorf",
+      "ort": "Siegsdorf",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Dinosaurier-Museum Altmühltal",
+      "ort": "Denkendorf",
+      "bundesland": "Bayern",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Freilichtmuseum Zeitsprung",
+      "ort": "Klinge",
+      "bundesland": "Brandenburg",
+      "staat": "Deutschland"
+    },
+    {
+      "institution": "Mammutmuseum Niederweningen",
+      "ort": "Niederweningen",
+      "bundesland": "",
+      "staat": "Schweiz"
+    },
+    {
+      "institution": "Museo dei fossili del Monte San Giorgio",
+      "ort": "Meride",
+      "bundesland": "",
+      "staat": "Schweiz"
+    },
+    {
+      "institution": "Paläontologisches Museum Zürich",
+      "ort": "Zürich",
+      "bundesland": "",
+      "staat": "Schweiz"
+    },
+    {
+      "institution": "Sauriermuseum Aathal",
+      "ort": "Aathal",
+      "bundesland": "",
+      "staat": "Schweiz"
+    },
+    {
+      "institution": "Sauriermuseum Frick",
+      "ort": "Frick",
+      "bundesland": "",
+      "staat": "Schweiz"
+    }
+  ],
+  "meta": {
+    "title": "Paläontologische Museen in Deutschland und der Schweiz - Free Download",
+    "description": "Museen und Sammlungen mit paläontologischem Schwerpunkt (Fossilien, Dinosaurier, Eiszeit) in Deutschland und der Schweiz mit Ort, Bundesland und Staat. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Paläontologische Museen in Deutschland und der Schweiz | ListBase",
+    "seo_description": "Download Paläontologische Museen in Deutschland und der Schweiz — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_paläontologischer_Museen"
+    ]
+  }
+}
