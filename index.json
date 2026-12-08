@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-07T02:15:30.069Z",
-  "total_datasets": 621,
-  "total_records": 1891857,
+  "generated": "2026-12-08T02:09:42.909Z",
+  "total_datasets": 622,
+  "total_records": 1891946,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1090,6 +1090,31 @@
         "xlsx": {
           "name": "de-ch-groesste-unternehmen_DE.xlsx",
           "size": 31393
+        }
+      }
+    },
+    {
+      "id": "de-dax-jahresschlussstaende",
+      "name": "DAX-Jahresschlussstände seit 1937",
+      "category": "economy",
+      "record_count": 89,
+      "columns": [
+        "jahr",
+        "schlussstand_punkte",
+        "veraenderung_punkte",
+        "veraenderung_prozent"
+      ],
+      "source": "https://de.wikipedia.org/wiki/DAX",
+      "updated": "2026-12",
+      "size": 14405,
+      "files": {
+        "csv": {
+          "name": "de-dax-jahresschlussstaende_DE.csv",
+          "size": 2995
+        },
+        "xlsx": {
+          "name": "de-dax-jahresschlussstaende_DE.xlsx",
+          "size": 9213
         }
       }
     },

@@ -1,0 +1,580 @@
+{
+  "id": "de-dax-jahresschlussstaende",
+  "name": "DAX-Jahresschlussstände seit 1937",
+  "title": "DAX-Jahresschlussstände seit 1937",
+  "description": "Schlussstand des Deutschen Aktienindex DAX (rückgerechnet vor 1988) am Ende jedes Jahres seit 1937 in Punkten sowie die Veränderung gegenüber dem Vorjahr in Punkten und Prozent.",
+  "category": "economy",
+  "source": "https://de.wikipedia.org/wiki/DAX",
+  "source_url": "https://de.wikipedia.org/wiki/DAX",
+  "updated": "2026-12",
+  "record_count": 89,
+  "columns": [
+    {
+      "key": "jahr",
+      "label": "Jahr",
+      "type": "number"
+    },
+    {
+      "key": "schlussstand_punkte",
+      "label": "Schlussstand Punkte",
+      "type": "number"
+    },
+    {
+      "key": "veraenderung_punkte",
+      "label": "Veraenderung Punkte",
+      "type": "number"
+    },
+    {
+      "key": "veraenderung_prozent",
+      "label": "Veraenderung Prozent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "jahr": 1937,
+      "schlussstand_punkte": 56.89,
+      "veraenderung_punkte": "",
+      "veraenderung_prozent": ""
+    },
+    {
+      "jahr": 1938,
+      "schlussstand_punkte": 55.47,
+      "veraenderung_punkte": -1.42,
+      "veraenderung_prozent": -2.5
+    },
+    {
+      "jahr": 1939,
+      "schlussstand_punkte": 63.01,
+      "veraenderung_punkte": 7.54,
+      "veraenderung_prozent": 13.59
+    },
+    {
+      "jahr": 1940,
+      "schlussstand_punkte": 84.69,
+      "veraenderung_punkte": 21.68,
+      "veraenderung_prozent": 34.41
+    },
+    {
+      "jahr": 1941,
+      "schlussstand_punkte": 91.72,
+      "veraenderung_punkte": 7.03,
+      "veraenderung_prozent": 8.3
+    },
+    {
+      "jahr": 1942,
+      "schlussstand_punkte": 102.54,
+      "veraenderung_punkte": 10.82,
+      "veraenderung_prozent": 11.8
+    },
+    {
+      "jahr": 1943,
+      "schlussstand_punkte": 106.95,
+      "veraenderung_punkte": 4.41,
+      "veraenderung_prozent": 4.3
+    },
+    {
+      "jahr": 1944,
+      "schlussstand_punkte": 110.37,
+      "veraenderung_punkte": 3.42,
+      "veraenderung_prozent": 3.2
+    },
+    {
+      "jahr": 1945,
+      "schlussstand_punkte": 89.84,
+      "veraenderung_punkte": -20.53,
+      "veraenderung_prozent": -18.6
+    },
+    {
+      "jahr": 1946,
+      "schlussstand_punkte": 89.39,
+      "veraenderung_punkte": -0.45,
+      "veraenderung_prozent": -0.5
+    },
+    {
+      "jahr": 1947,
+      "schlussstand_punkte": 102.18,
+      "veraenderung_punkte": 12.79,
+      "veraenderung_prozent": 14.31
+    },
+    {
+      "jahr": 1948,
+      "schlussstand_punkte": 12.93,
+      "veraenderung_punkte": -89.25,
+      "veraenderung_prozent": -87.35
+    },
+    {
+      "jahr": 1949,
+      "schlussstand_punkte": 32.6,
+      "veraenderung_punkte": 19.67,
+      "veraenderung_prozent": 152.13
+    },
+    {
+      "jahr": 1950,
+      "schlussstand_punkte": 30.18,
+      "veraenderung_punkte": -2.42,
+      "veraenderung_prozent": -7.42
+    },
+    {
+      "jahr": 1951,
+      "schlussstand_punkte": 65.01,
+      "veraenderung_punkte": 34.83,
+      "veraenderung_prozent": 115.41
+    },
+    {
+      "jahr": 1952,
+      "schlussstand_punkte": 59.75,
+      "veraenderung_punkte": -5.26,
+      "veraenderung_prozent": -8.09
+    },
+    {
+      "jahr": 1953,
+      "schlussstand_punkte": 74.09,
+      "veraenderung_punkte": 14.34,
+      "veraenderung_prozent": 24
+    },
+    {
+      "jahr": 1954,
+      "schlussstand_punkte": 135.28,
+      "veraenderung_punkte": 61.19,
+      "veraenderung_prozent": 82.59
+    },
+    {
+      "jahr": 1955,
+      "schlussstand_punkte": 148.81,
+      "veraenderung_punkte": 13.53,
+      "veraenderung_prozent": 10
+    },
+    {
+      "jahr": 1956,
+      "schlussstand_punkte": 137.8,
+      "veraenderung_punkte": -11.01,
+      "veraenderung_prozent": -7.4
+    },
+    {
+      "jahr": 1957,
+      "schlussstand_punkte": 144.97,
+      "veraenderung_punkte": 7.17,
+      "veraenderung_prozent": 5.2
+    },
+    {
+      "jahr": 1958,
+      "schlussstand_punkte": 232.23,
+      "veraenderung_punkte": 87.26,
+      "veraenderung_prozent": 60.19
+    },
+    {
+      "jahr": 1959,
+      "schlussstand_punkte": 417.79,
+      "veraenderung_punkte": 185.56,
+      "veraenderung_prozent": 79.9
+    },
+    {
+      "jahr": 1960,
+      "schlussstand_punkte": 534.09,
+      "veraenderung_punkte": 116.3,
+      "veraenderung_prozent": 27.84
+    },
+    {
+      "jahr": 1961,
+      "schlussstand_punkte": 489.79,
+      "veraenderung_punkte": -44.3,
+      "veraenderung_prozent": -8.29
+    },
+    {
+      "jahr": 1962,
+      "schlussstand_punkte": 386.32,
+      "veraenderung_punkte": -103.47,
+      "veraenderung_prozent": -21.13
+    },
+    {
+      "jahr": 1963,
+      "schlussstand_punkte": 438.95,
+      "veraenderung_punkte": 52.63,
+      "veraenderung_prozent": 13.62
+    },
+    {
+      "jahr": 1964,
+      "schlussstand_punkte": 477.89,
+      "veraenderung_punkte": 38.94,
+      "veraenderung_prozent": 8.87
+    },
+    {
+      "jahr": 1965,
+      "schlussstand_punkte": 422.36,
+      "veraenderung_punkte": -55.53,
+      "veraenderung_prozent": -11.62
+    },
+    {
+      "jahr": 1966,
+      "schlussstand_punkte": 333.36,
+      "veraenderung_punkte": -89,
+      "veraenderung_prozent": -21.07
+    },
+    {
+      "jahr": 1967,
+      "schlussstand_punkte": 503.22,
+      "veraenderung_punkte": 169.86,
+      "veraenderung_prozent": 50.95
+    },
+    {
+      "jahr": 1968,
+      "schlussstand_punkte": 555.62,
+      "veraenderung_punkte": 52.4,
+      "veraenderung_prozent": 10.41
+    },
+    {
+      "jahr": 1969,
+      "schlussstand_punkte": 622.38,
+      "veraenderung_punkte": 66.76,
+      "veraenderung_prozent": 12.02
+    },
+    {
+      "jahr": 1970,
+      "schlussstand_punkte": 443.86,
+      "veraenderung_punkte": -178.52,
+      "veraenderung_prozent": -28.68
+    },
+    {
+      "jahr": 1971,
+      "schlussstand_punkte": 473.46,
+      "veraenderung_punkte": 29.6,
+      "veraenderung_prozent": 6.67
+    },
+    {
+      "jahr": 1972,
+      "schlussstand_punkte": 536.36,
+      "veraenderung_punkte": 62.9,
+      "veraenderung_prozent": 13.29
+    },
+    {
+      "jahr": 1973,
+      "schlussstand_punkte": 403.88,
+      "veraenderung_punkte": -132.48,
+      "veraenderung_prozent": -24.7
+    },
+    {
+      "jahr": 1974,
+      "schlussstand_punkte": 401.79,
+      "veraenderung_punkte": -2.09,
+      "veraenderung_prozent": -0.52
+    },
+    {
+      "jahr": 1975,
+      "schlussstand_punkte": 563.25,
+      "veraenderung_punkte": 161.46,
+      "veraenderung_prozent": 40.19
+    },
+    {
+      "jahr": 1976,
+      "schlussstand_punkte": 509.02,
+      "veraenderung_punkte": -54.23,
+      "veraenderung_prozent": -9.63
+    },
+    {
+      "jahr": 1977,
+      "schlussstand_punkte": 549.34,
+      "veraenderung_punkte": 40.32,
+      "veraenderung_prozent": 7.92
+    },
+    {
+      "jahr": 1978,
+      "schlussstand_punkte": 575.15,
+      "veraenderung_punkte": 25.81,
+      "veraenderung_prozent": 4.7
+    },
+    {
+      "jahr": 1979,
+      "schlussstand_punkte": 497.79,
+      "veraenderung_punkte": -77.36,
+      "veraenderung_prozent": -13.45
+    },
+    {
+      "jahr": 1980,
+      "schlussstand_punkte": 480.92,
+      "veraenderung_punkte": -16.87,
+      "veraenderung_prozent": -3.39
+    },
+    {
+      "jahr": 1981,
+      "schlussstand_punkte": 490.39,
+      "veraenderung_punkte": 9.47,
+      "veraenderung_prozent": 1.97
+    },
+    {
+      "jahr": 1982,
+      "schlussstand_punkte": 552.77,
+      "veraenderung_punkte": 62.38,
+      "veraenderung_prozent": 12.72
+    },
+    {
+      "jahr": 1983,
+      "schlussstand_punkte": 773.95,
+      "veraenderung_punkte": 221.18,
+      "veraenderung_prozent": 40.01
+    },
+    {
+      "jahr": 1984,
+      "schlussstand_punkte": 820.91,
+      "veraenderung_punkte": 46.96,
+      "veraenderung_prozent": 6.07
+    },
+    {
+      "jahr": 1985,
+      "schlussstand_punkte": 1366.23,
+      "veraenderung_punkte": 545.32,
+      "veraenderung_prozent": 66.43
+    },
+    {
+      "jahr": 1986,
+      "schlussstand_punkte": 1432.25,
+      "veraenderung_punkte": 66.02,
+      "veraenderung_prozent": 4.83
+    },
+    {
+      "jahr": 1987,
+      "schlussstand_punkte": 1000,
+      "veraenderung_punkte": -432.25,
+      "veraenderung_prozent": -30.18
+    },
+    {
+      "jahr": 1988,
+      "schlussstand_punkte": 1327.87,
+      "veraenderung_punkte": 327.87,
+      "veraenderung_prozent": 32.79
+    },
+    {
+      "jahr": 1989,
+      "schlussstand_punkte": 1790.37,
+      "veraenderung_punkte": 462.5,
+      "veraenderung_prozent": 34.83
+    },
+    {
+      "jahr": 1990,
+      "schlussstand_punkte": 1398.23,
+      "veraenderung_punkte": -392.14,
+      "veraenderung_prozent": -21.9
+    },
+    {
+      "jahr": 1991,
+      "schlussstand_punkte": 1577.98,
+      "veraenderung_punkte": 179.75,
+      "veraenderung_prozent": 12.86
+    },
+    {
+      "jahr": 1992,
+      "schlussstand_punkte": 1545.05,
+      "veraenderung_punkte": -32.93,
+      "veraenderung_prozent": -2.09
+    },
+    {
+      "jahr": 1993,
+      "schlussstand_punkte": 2266.68,
+      "veraenderung_punkte": 721.63,
+      "veraenderung_prozent": 46.71
+    },
+    {
+      "jahr": 1994,
+      "schlussstand_punkte": 2106.58,
+      "veraenderung_punkte": -160.1,
+      "veraenderung_prozent": -7.06
+    },
+    {
+      "jahr": 1995,
+      "schlussstand_punkte": 2253.88,
+      "veraenderung_punkte": 147.3,
+      "veraenderung_prozent": 6.99
+    },
+    {
+      "jahr": 1996,
+      "schlussstand_punkte": 2888.69,
+      "veraenderung_punkte": 634.81,
+      "veraenderung_prozent": 28.17
+    },
+    {
+      "jahr": 1997,
+      "schlussstand_punkte": 4249.69,
+      "veraenderung_punkte": 1361,
+      "veraenderung_prozent": 47.11
+    },
+    {
+      "jahr": 1998,
+      "schlussstand_punkte": 5002.39,
+      "veraenderung_punkte": 752.7,
+      "veraenderung_prozent": 17.71
+    },
+    {
+      "jahr": 1999,
+      "schlussstand_punkte": 6958.14,
+      "veraenderung_punkte": 1955.75,
+      "veraenderung_prozent": 39.1
+    },
+    {
+      "jahr": 2000,
+      "schlussstand_punkte": 6433.61,
+      "veraenderung_punkte": -524.53,
+      "veraenderung_prozent": -7.54
+    },
+    {
+      "jahr": 2001,
+      "schlussstand_punkte": 5160.1,
+      "veraenderung_punkte": -1273.51,
+      "veraenderung_prozent": -19.79
+    },
+    {
+      "jahr": 2002,
+      "schlussstand_punkte": 2892.63,
+      "veraenderung_punkte": -2267.47,
+      "veraenderung_prozent": -43.94
+    },
+    {
+      "jahr": 2003,
+      "schlussstand_punkte": 3965.16,
+      "veraenderung_punkte": 1072.53,
+      "veraenderung_prozent": 37.08
+    },
+    {
+      "jahr": 2004,
+      "schlussstand_punkte": 4256.08,
+      "veraenderung_punkte": 290.92,
+      "veraenderung_prozent": 7.34
+    },
+    {
+      "jahr": 2005,
+      "schlussstand_punkte": 5408.26,
+      "veraenderung_punkte": 1152.18,
+      "veraenderung_prozent": 27.07
+    },
+    {
+      "jahr": 2006,
+      "schlussstand_punkte": 6596.92,
+      "veraenderung_punkte": 1188.66,
+      "veraenderung_prozent": 21.98
+    },
+    {
+      "jahr": 2007,
+      "schlussstand_punkte": 8067.32,
+      "veraenderung_punkte": 1470.4,
+      "veraenderung_prozent": 22.29
+    },
+    {
+      "jahr": 2008,
+      "schlussstand_punkte": 4810.2,
+      "veraenderung_punkte": -3257.12,
+      "veraenderung_prozent": -40.37
+    },
+    {
+      "jahr": 2009,
+      "schlussstand_punkte": 5957.43,
+      "veraenderung_punkte": 1147.23,
+      "veraenderung_prozent": 23.85
+    },
+    {
+      "jahr": 2010,
+      "schlussstand_punkte": 6914.19,
+      "veraenderung_punkte": 956.76,
+      "veraenderung_prozent": 16.06
+    },
+    {
+      "jahr": 2011,
+      "schlussstand_punkte": 5898.35,
+      "veraenderung_punkte": -1015.84,
+      "veraenderung_prozent": -14.69
+    },
+    {
+      "jahr": 2012,
+      "schlussstand_punkte": 7612.39,
+      "veraenderung_punkte": 1714.04,
+      "veraenderung_prozent": 29.06
+    },
+    {
+      "jahr": 2013,
+      "schlussstand_punkte": 9552.16,
+      "veraenderung_punkte": 1939.77,
+      "veraenderung_prozent": 24.77
+    },
+    {
+      "jahr": 2014,
+      "schlussstand_punkte": 9805.55,
+      "veraenderung_punkte": 253.39,
+      "veraenderung_prozent": 2.65
+    },
+    {
+      "jahr": 2015,
+      "schlussstand_punkte": 10743.01,
+      "veraenderung_punkte": 937.46,
+      "veraenderung_prozent": 9.56
+    },
+    {
+      "jahr": 2016,
+      "schlussstand_punkte": 11481.06,
+      "veraenderung_punkte": 738.05,
+      "veraenderung_prozent": 6.87
+    },
+    {
+      "jahr": 2017,
+      "schlussstand_punkte": 12917.64,
+      "veraenderung_punkte": 1436.58,
+      "veraenderung_prozent": 12.51
+    },
+    {
+      "jahr": 2018,
+      "schlussstand_punkte": 10558.96,
+      "veraenderung_punkte": -2358.68,
+      "veraenderung_prozent": -18.26
+    },
+    {
+      "jahr": 2019,
+      "schlussstand_punkte": 13249.01,
+      "veraenderung_punkte": 2690.05,
+      "veraenderung_prozent": 25.48
+    },
+    {
+      "jahr": 2020,
+      "schlussstand_punkte": 13718.78,
+      "veraenderung_punkte": 469.77,
+      "veraenderung_prozent": 3.55
+    },
+    {
+      "jahr": 2021,
+      "schlussstand_punkte": 15884.86,
+      "veraenderung_punkte": 2166.08,
+      "veraenderung_prozent": 15.79
+    },
+    {
+      "jahr": 2022,
+      "schlussstand_punkte": 13923.59,
+      "veraenderung_punkte": -1961.27,
+      "veraenderung_prozent": -12.35
+    },
+    {
+      "jahr": 2023,
+      "schlussstand_punkte": 16751.64,
+      "veraenderung_punkte": 2828.05,
+      "veraenderung_prozent": 20.31
+    },
+    {
+      "jahr": 2024,
+      "schlussstand_punkte": 19909.14,
+      "veraenderung_punkte": 3157.5,
+      "veraenderung_prozent": 18.85
+    },
+    {
+      "jahr": 2025,
+      "schlussstand_punkte": 24490.41,
+      "veraenderung_punkte": 4581.27,
+      "veraenderung_prozent": 23.01
+    }
+  ],
+  "meta": {
+    "title": "DAX-Jahresschlussstände seit 1937 - Free Download",
+    "description": "Schlussstand des Deutschen Aktienindex DAX (rückgerechnet vor 1988) am Ende jedes Jahres seit 1937 in Punkten sowie die Veränderung gegenüber dem Vorjahr in Punkten und Prozent. Contains 89 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "DAX-Jahresschlussstände seit 1937 | ListBase",
+    "seo_description": "Download DAX-Jahresschlussstände seit 1937 — 89 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 89 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/DAX"
+    ]
+  }
+}
