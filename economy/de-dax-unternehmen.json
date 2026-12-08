@@ -1,0 +1,421 @@
+{
+  "id": "de-dax-unternehmen",
+  "name": "Unternehmen im DAX (Stand November 2026)",
+  "title": "Unternehmen im DAX (Stand November 2026)",
+  "description": "Die 40 Unternehmen des deutschen Leitindex DAX mit Börsenkürzel, Branche, Indexgewicht nach Streubesitz-Marktkapitalisierung (Stand: 7. November 2026), Datum der (letzten) Aufnahme und Unternehmenssitz.",
+  "category": "economy",
+  "source": "https://de.wikipedia.org/wiki/DAX",
+  "source_url": "https://de.wikipedia.org/wiki/DAX",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "unternehmen",
+      "label": "Unternehmen",
+      "type": "string"
+    },
+    {
+      "key": "symbol",
+      "label": "Symbol",
+      "type": "string"
+    },
+    {
+      "key": "branche",
+      "label": "Branche",
+      "type": "string"
+    },
+    {
+      "key": "indexgewicht_prozent",
+      "label": "Indexgewicht Prozent",
+      "type": "number"
+    },
+    {
+      "key": "letzte_aufnahme",
+      "label": "Letzte Aufnahme",
+      "type": "string"
+    },
+    {
+      "key": "sitz_ort",
+      "label": "Sitz Ort",
+      "type": "string"
+    },
+    {
+      "key": "sitz_land_bundesland",
+      "label": "Sitz Land Bundesland",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "unternehmen": "Adidas",
+      "symbol": "ADS",
+      "branche": "Sportartikel",
+      "indexgewicht_prozent": 1.49,
+      "letzte_aufnahme": "22. Juni 1998",
+      "sitz_ort": "Herzogenaurach",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Airbus",
+      "symbol": "AIR",
+      "branche": "Luftfahrt, Raumfahrt, Rüstung",
+      "indexgewicht_prozent": 7.4,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Leiden",
+      "sitz_land_bundesland": "Niederlande"
+    },
+    {
+      "unternehmen": "Allianz",
+      "symbol": "ALV",
+      "branche": "Versicherungen",
+      "indexgewicht_prozent": 8.16,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "BASF",
+      "symbol": "BAS",
+      "branche": "Chemie",
+      "indexgewicht_prozent": 2.23,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Ludwigshafen am Rhein",
+      "sitz_land_bundesland": "Rheinland-Pfalz"
+    },
+    {
+      "unternehmen": "Bayer",
+      "symbol": "BAYN",
+      "branche": "Chemie, Pharma",
+      "indexgewicht_prozent": 2.53,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Leverkusen",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Beiersdorf",
+      "symbol": "BEI",
+      "branche": "Konsumgüter (Produktion)",
+      "indexgewicht_prozent": 0.88,
+      "letzte_aufnahme": "20. Juni 2022",
+      "sitz_ort": "Hamburg",
+      "sitz_land_bundesland": "Hamburg"
+    },
+    {
+      "unternehmen": "BMW",
+      "symbol": "BMW",
+      "branche": "Automobil (Produktion)",
+      "indexgewicht_prozent": 1.72,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Brenntag",
+      "symbol": "BNR",
+      "branche": "Chemie (Handel)",
+      "indexgewicht_prozent": 0.43,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Essen",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Commerzbank",
+      "symbol": "CBK",
+      "branche": "Banken",
+      "indexgewicht_prozent": 2.06,
+      "letzte_aufnahme": "27. Feb. 2023",
+      "sitz_ort": "Frankfurt am Main",
+      "sitz_land_bundesland": "Hessen"
+    },
+    {
+      "unternehmen": "Continental",
+      "symbol": "CON",
+      "branche": "Automobil (Zulieferer)",
+      "indexgewicht_prozent": 0.67,
+      "letzte_aufnahme": "24. Sep. 2012",
+      "sitz_ort": "Hannover",
+      "sitz_land_bundesland": "Niedersachsen"
+    },
+    {
+      "unternehmen": "Daimler Truck",
+      "symbol": "DTG",
+      "branche": "Nutzfahrzeuge (Produktion)",
+      "indexgewicht_prozent": 1.43,
+      "letzte_aufnahme": "21. März 2022",
+      "sitz_ort": "Stuttgart",
+      "sitz_land_bundesland": "Baden-Württemberg"
+    },
+    {
+      "unternehmen": "Deutsche Bank",
+      "symbol": "DBK",
+      "branche": "Banken",
+      "indexgewicht_prozent": 2.88,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Frankfurt am Main",
+      "sitz_land_bundesland": "Hessen"
+    },
+    {
+      "unternehmen": "Deutsche Börse",
+      "symbol": "DB1",
+      "branche": "Börsen",
+      "indexgewicht_prozent": 2.77,
+      "letzte_aufnahme": "23. Dez. 2002",
+      "sitz_ort": "Frankfurt am Main",
+      "sitz_land_bundesland": "Hessen"
+    },
+    {
+      "unternehmen": "Deutsche Telekom",
+      "symbol": "DTE",
+      "branche": "Telekommunikation",
+      "indexgewicht_prozent": 6.04,
+      "letzte_aufnahme": "18. Nov. 1996",
+      "sitz_ort": "Bonn",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "DHL",
+      "symbol": "DHL",
+      "branche": "Logistik",
+      "indexgewicht_prozent": 3.06,
+      "letzte_aufnahme": "19. März 2001",
+      "sitz_ort": "Bonn",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "E.ON",
+      "symbol": "EOAN",
+      "branche": "Energie (Versorgung)",
+      "indexgewicht_prozent": 2.37,
+      "letzte_aufnahme": "19. Juni 2000 1",
+      "sitz_ort": "Essen",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Fresenius",
+      "symbol": "FRE",
+      "branche": "Medizintechnik, Kliniken",
+      "indexgewicht_prozent": 1.37,
+      "letzte_aufnahme": "23. März 2009",
+      "sitz_ort": "Bad Homburg vor der Höhe",
+      "sitz_land_bundesland": "Hessen"
+    },
+    {
+      "unternehmen": "Fresenius Medical Care",
+      "symbol": "FME",
+      "branche": "Medizintechnik",
+      "indexgewicht_prozent": 0.58,
+      "letzte_aufnahme": "27. Dez. 2024",
+      "sitz_ort": "Hof",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "GEA Group",
+      "symbol": "G1A",
+      "branche": "Maschinenbau",
+      "indexgewicht_prozent": 0.54,
+      "letzte_aufnahme": "22. Sep. 2025",
+      "sitz_ort": "Düsseldorf",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Hannover Rück",
+      "symbol": "HNR1",
+      "branche": "Versicherungen",
+      "indexgewicht_prozent": 1.69,
+      "letzte_aufnahme": "21. März 2022",
+      "sitz_ort": "Hannover",
+      "sitz_land_bundesland": "Niedersachsen"
+    },
+    {
+      "unternehmen": "Heidelberg Materials",
+      "symbol": "HEI",
+      "branche": "Baustoffe",
+      "indexgewicht_prozent": 1.47,
+      "letzte_aufnahme": "21. Juni 2010",
+      "sitz_ort": "Heidelberg",
+      "sitz_land_bundesland": "Baden-Württemberg"
+    },
+    {
+      "unternehmen": "Henkel",
+      "symbol": "HEN3",
+      "branche": "Konsumgüter, Chemie",
+      "indexgewicht_prozent": 0.62,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Düsseldorf",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Hochtief",
+      "symbol": "HOT",
+      "branche": "Bau",
+      "indexgewicht_prozent": 1.25,
+      "letzte_aufnahme": "22. Juni 2026",
+      "sitz_ort": "Essen",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Infineon",
+      "symbol": "IFX",
+      "branche": "Halbleiter",
+      "indexgewicht_prozent": 2.91,
+      "letzte_aufnahme": "21. Sep. 2009",
+      "sitz_ort": "Neubiberg",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Mercedes-Benz Group",
+      "symbol": "MBG",
+      "branche": "Automobil (Produktion)",
+      "indexgewicht_prozent": 1.9,
+      "letzte_aufnahme": "21. Dez. 1998 1",
+      "sitz_ort": "Stuttgart",
+      "sitz_land_bundesland": "Baden-Württemberg"
+    },
+    {
+      "unternehmen": "Merck",
+      "symbol": "MRK",
+      "branche": "Chemie, Pharma",
+      "indexgewicht_prozent": 0.9,
+      "letzte_aufnahme": "18. Juni 2007",
+      "sitz_ort": "Darmstadt",
+      "sitz_land_bundesland": "Hessen"
+    },
+    {
+      "unternehmen": "MTU Aero Engines",
+      "symbol": "MTX",
+      "branche": "Luftfahrt",
+      "indexgewicht_prozent": 0.87,
+      "letzte_aufnahme": "23. Sep. 2019",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Münchener Rück",
+      "symbol": "MUV2",
+      "branche": "Versicherungen",
+      "indexgewicht_prozent": 3.44,
+      "letzte_aufnahme": "23. Sep. 1996",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Qiagen",
+      "symbol": "QIA",
+      "branche": "Biotechnologie",
+      "indexgewicht_prozent": 0.47,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Venlo",
+      "sitz_land_bundesland": "Niederlande"
+    },
+    {
+      "unternehmen": "Rheinmetall",
+      "symbol": "RHM",
+      "branche": "Wehrtechnik, Automobil (Zulieferer)",
+      "indexgewicht_prozent": 1.47,
+      "letzte_aufnahme": "20. März 2023",
+      "sitz_ort": "Düsseldorf",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "RWE",
+      "symbol": "RWE",
+      "branche": "Energie (Versorgung)",
+      "indexgewicht_prozent": 2.04,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Essen",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "SAP",
+      "symbol": "SAP",
+      "branche": "Software",
+      "indexgewicht_prozent": 11.43,
+      "letzte_aufnahme": "18. Sep. 1995",
+      "sitz_ort": "Walldorf",
+      "sitz_land_bundesland": "Baden-Württemberg"
+    },
+    {
+      "unternehmen": "Scout24",
+      "symbol": "G24",
+      "branche": "Online-Marktplätze",
+      "indexgewicht_prozent": 0.3,
+      "letzte_aufnahme": "22. Sep. 2025",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Siemens",
+      "symbol": "SIE",
+      "branche": "Elektrotechnik",
+      "indexgewicht_prozent": 9.89,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Berlin und München",
+      "sitz_land_bundesland": "Berlin und Bayern"
+    },
+    {
+      "unternehmen": "Siemens Energy",
+      "symbol": "ENR",
+      "branche": "Elektrotechnik, Energietechnik",
+      "indexgewicht_prozent": 4.72,
+      "letzte_aufnahme": "19. Sep. 2022",
+      "sitz_ort": "München",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Siemens Healthineers",
+      "symbol": "SHL",
+      "branche": "Medizintechnik",
+      "indexgewicht_prozent": 2.35,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Erlangen",
+      "sitz_land_bundesland": "Bayern"
+    },
+    {
+      "unternehmen": "Symrise",
+      "symbol": "SY1",
+      "branche": "Lebensmittel, Chemie, Kosmetik, Konsumgüter, Duftstoffe, Aromen",
+      "indexgewicht_prozent": 0.63,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Holzminden",
+      "sitz_land_bundesland": "Niedersachsen"
+    },
+    {
+      "unternehmen": "Volkswagen",
+      "symbol": "VOW3",
+      "branche": "Automobil (Produktion)",
+      "indexgewicht_prozent": 1.68,
+      "letzte_aufnahme": "1. Juli 1988",
+      "sitz_ort": "Wolfsburg",
+      "sitz_land_bundesland": "Niedersachsen"
+    },
+    {
+      "unternehmen": "Vonovia",
+      "symbol": "VNA",
+      "branche": "Immobilien",
+      "indexgewicht_prozent": 0.68,
+      "letzte_aufnahme": "21. Sep. 2015",
+      "sitz_ort": "Bochum",
+      "sitz_land_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "unternehmen": "Zalando",
+      "symbol": "ZAL",
+      "branche": "Versandhandel (Mode)",
+      "indexgewicht_prozent": 0.34,
+      "letzte_aufnahme": "20. Sep. 2021",
+      "sitz_ort": "Berlin",
+      "sitz_land_bundesland": "Berlin"
+    }
+  ],
+  "meta": {
+    "title": "Unternehmen im DAX (Stand November 2026) - Free Download",
+    "description": "Die 40 Unternehmen des deutschen Leitindex DAX mit Börsenkürzel, Branche, Indexgewicht nach Streubesitz-Marktkapitalisierung (Stand: 7. November 2026), Datum der (letzten) Aufnahme und Unternehmenssitz. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Unternehmen im DAX (Stand November 2026) | ListBase",
+    "seo_description": "Download Unternehmen im DAX (Stand November 2026) — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/DAX"
+    ]
+  }
+}
