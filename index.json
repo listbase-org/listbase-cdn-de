@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-08T02:09:52.213Z",
-  "total_datasets": 623,
-  "total_records": 1891986,
+  "generated": "2026-12-08T02:10:00.878Z",
+  "total_datasets": 624,
+  "total_records": 1893988,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6718,6 +6718,30 @@
         "xlsx": {
           "name": "de-deutsche-mundarten-gliederung_DE.xlsx",
           "size": 8529
+        }
+      }
+    },
+    {
+      "id": "de-deutsche-woerter-in-anderen-sprachen",
+      "name": "Deutsche Wörter in anderen Sprachen",
+      "category": "language",
+      "record_count": 2002,
+      "columns": [
+        "sprache",
+        "wort",
+        "deutsches_wort_und_bedeutung"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_deutscher_Wörter_in_anderen_Sprachen",
+      "updated": "2026-12",
+      "size": 268952,
+      "files": {
+        "csv": {
+          "name": "de-deutsche-woerter-in-anderen-sprachen_DE.csv",
+          "size": 99073
+        },
+        "xlsx": {
+          "name": "de-deutsche-woerter-in-anderen-sprachen_DE.xlsx",
+          "size": 66336
         }
       }
     },
