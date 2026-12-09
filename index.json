@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-09T02:17:42.001Z",
-  "total_datasets": 627,
-  "total_records": 1894322,
+  "generated": "2026-12-09T02:17:51.401Z",
+  "total_datasets": 628,
+  "total_records": 1894952,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -8001,6 +8001,37 @@
         "xlsx": {
           "name": "de-ministerpraesidenten-laender_DE.xlsx",
           "size": 8487
+        }
+      }
+    },
+    {
+      "id": "de-mitglieder-bundestag-21-wahlperiode",
+      "name": "Mitglieder des 21. Deutschen Bundestages",
+      "category": "politics",
+      "record_count": 630,
+      "columns": [
+        "name",
+        "geburtsjahr",
+        "fraktion_partei",
+        "land",
+        "listenplatz",
+        "wahlkreis",
+        "wahlkreis_nr",
+        "erststimmenanteil_pct",
+        "beruflicher_hintergrund",
+        "mdb_seit"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Mitglieder_des_Deutschen_Bundestages_(21._Wahlperiode)",
+      "updated": "2026-12",
+      "size": 228445,
+      "files": {
+        "csv": {
+          "name": "de-mitglieder-bundestag-21-wahlperiode_DE.csv",
+          "size": 78173
+        },
+        "xlsx": {
+          "name": "de-mitglieder-bundestag-21-wahlperiode_DE.xlsx",
+          "size": 49193
         }
       }
     },
