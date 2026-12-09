@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-09T02:17:33.935Z",
-  "total_datasets": 626,
-  "total_records": 1894298,
+  "generated": "2026-12-09T02:17:42.001Z",
+  "total_datasets": 627,
+  "total_records": 1894322,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -6406,6 +6406,31 @@
         "xlsx": {
           "name": "de-freie-und-reichsstaedte_DE.xlsx",
           "size": 12909
+        }
+      }
+    },
+    {
+      "id": "de-hansestadt-titel-seit-1990",
+      "name": "Städte mit dem Namenszusatz „Hansestadt“ seit 1990",
+      "category": "history",
+      "record_count": 24,
+      "columns": [
+        "stadt",
+        "land",
+        "zeitpunkt",
+        "jahr"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Hansestadt",
+      "updated": "2026-12",
+      "size": 4760,
+      "files": {
+        "csv": {
+          "name": "de-hansestadt-titel-seit-1990_DE.csv",
+          "size": 1284
+        },
+        "xlsx": {
+          "name": "de-hansestadt-titel-seit-1990_DE.xlsx",
+          "size": 7518
         }
       }
     },
