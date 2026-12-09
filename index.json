@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-08T02:10:00.878Z",
-  "total_datasets": 624,
-  "total_records": 1893988,
+  "generated": "2026-12-09T02:17:24.905Z",
+  "total_datasets": 625,
+  "total_records": 1894287,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7741,6 +7741,31 @@
         "xlsx": {
           "name": "de-bundestagswahlen-ergebnisse_DE.xlsx",
           "size": 11772
+        }
+      }
+    },
+    {
+      "id": "de-bundestagswahlkreise-2025",
+      "name": "Bundestagswahlkreise zur Bundestagswahl 2025",
+      "category": "politics",
+      "record_count": 299,
+      "columns": [
+        "nr",
+        "wahlkreis",
+        "land",
+        "gebiet"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Bundestagswahlkreise_2025",
+      "updated": "2026-12",
+      "size": 77589,
+      "files": {
+        "csv": {
+          "name": "de-bundestagswahlkreise-2025_DE.csv",
+          "size": 53481
+        },
+        "xlsx": {
+          "name": "de-bundestagswahlkreise-2025_DE.xlsx",
+          "size": 29493
         }
       }
     },
