@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-09T02:17:24.905Z",
-  "total_datasets": 625,
-  "total_records": 1894287,
+  "generated": "2026-12-09T02:17:33.935Z",
+  "total_datasets": 626,
+  "total_records": 1894298,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7269,6 +7269,41 @@
         "xlsx": {
           "name": "de-staatsanwaltschaften_DE.xlsx",
           "size": 9373
+        }
+      }
+    },
+    {
+      "id": "de-bundesvision-song-contest-ergebnisse",
+      "name": "Bundesvision Song Contest – Sieger und Platzierte (2005–2015)",
+      "category": "music",
+      "record_count": 11,
+      "columns": [
+        "jahr",
+        "datum",
+        "austragungsort",
+        "ausrichtendes_land",
+        "sieger",
+        "sieger_titel",
+        "sieger_bundesland",
+        "punkte",
+        "zweiter",
+        "zweiter_titel",
+        "zweiter_bundesland",
+        "dritter",
+        "dritter_titel",
+        "dritter_bundesland"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Bundesvision_Song_Contest",
+      "updated": "2026-12",
+      "size": 8618,
+      "files": {
+        "csv": {
+          "name": "de-bundesvision-song-contest-ergebnisse_DE.csv",
+          "size": 2458
+        },
+        "xlsx": {
+          "name": "de-bundesvision-song-contest-ergebnisse_DE.xlsx",
+          "size": 8619
         }
       }
     },

@@ -1,0 +1,272 @@
+{
+  "id": "de-bundesvision-song-contest-ergebnisse",
+  "name": "Bundesvision Song Contest – Sieger und Platzierte (2005–2015)",
+  "title": "Bundesvision Song Contest – Sieger und Platzierte (2005–2015)",
+  "description": "Ergebnisse aller Ausgaben des Bundesvision Song Contest 2005–2015: Datum, Austragungsort, Sieger mit Titel, Punkten und vertretenem Bundesland sowie die Zweit- und Drittplatzierten.",
+  "category": "music",
+  "source": "https://de.wikipedia.org/wiki/Bundesvision_Song_Contest",
+  "source_url": "https://de.wikipedia.org/wiki/Bundesvision_Song_Contest",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "jahr",
+      "label": "Jahr",
+      "type": "number"
+    },
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "string"
+    },
+    {
+      "key": "austragungsort",
+      "label": "Austragungsort",
+      "type": "string"
+    },
+    {
+      "key": "ausrichtendes_land",
+      "label": "Ausrichtendes Land",
+      "type": "string"
+    },
+    {
+      "key": "sieger",
+      "label": "Sieger",
+      "type": "string"
+    },
+    {
+      "key": "sieger_titel",
+      "label": "Sieger Titel",
+      "type": "string"
+    },
+    {
+      "key": "sieger_bundesland",
+      "label": "Sieger Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "punkte",
+      "label": "Punkte",
+      "type": "number"
+    },
+    {
+      "key": "zweiter",
+      "label": "Zweiter",
+      "type": "string"
+    },
+    {
+      "key": "zweiter_titel",
+      "label": "Zweiter Titel",
+      "type": "string"
+    },
+    {
+      "key": "zweiter_bundesland",
+      "label": "Zweiter Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "dritter",
+      "label": "Dritter",
+      "type": "string"
+    },
+    {
+      "key": "dritter_titel",
+      "label": "Dritter Titel",
+      "type": "string"
+    },
+    {
+      "key": "dritter_bundesland",
+      "label": "Dritter Bundesland",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jahr": 2005,
+      "datum": "12. Feb. 2005",
+      "austragungsort": "Oberhausen, König-Pilsener-Arena",
+      "ausrichtendes_land": "Nordrhein-Westfalen",
+      "sieger": "Juli",
+      "sieger_titel": "Geile Zeit",
+      "sieger_bundesland": "Hessen",
+      "punkte": 159,
+      "zweiter": "Fettes Brot",
+      "zweiter_titel": "Emanuela",
+      "zweiter_bundesland": "Schleswig-Holstein",
+      "dritter": "Sido mit Brainless Wankers",
+      "dritter_titel": "Mama ist stolz",
+      "dritter_bundesland": "Berlin"
+    },
+    {
+      "jahr": 2006,
+      "datum": "9. Feb. 2006",
+      "austragungsort": "Wetzlar, Mittelhessen-Arena",
+      "ausrichtendes_land": "Hessen",
+      "sieger": "Seeed",
+      "sieger_titel": "Ding",
+      "sieger_bundesland": "Berlin",
+      "punkte": 151,
+      "zweiter": "Revolverheld",
+      "zweiter_titel": "Freunde bleiben",
+      "zweiter_bundesland": "Bremen",
+      "dritter": "In Extremo",
+      "dritter_titel": "Liam",
+      "dritter_bundesland": "Thüringen"
+    },
+    {
+      "jahr": 2007,
+      "datum": "9. Feb. 2007",
+      "austragungsort": "Berlin, Tempodrom",
+      "ausrichtendes_land": "Berlin",
+      "sieger": "Oomph! feat. Marta Jandová",
+      "sieger_titel": "Träumst du",
+      "sieger_bundesland": "Niedersachsen",
+      "punkte": 147,
+      "zweiter": "Jan Delay",
+      "zweiter_titel": "Feuer",
+      "zweiter_bundesland": "Hamburg",
+      "dritter": "Kim Frank",
+      "dritter_titel": "Lara",
+      "dritter_bundesland": "Schleswig-Holstein"
+    },
+    {
+      "jahr": 2008,
+      "datum": "14. Feb. 2008",
+      "austragungsort": "Hannover, TUI Arena",
+      "ausrichtendes_land": "Niedersachsen",
+      "sieger": "Subway to Sally",
+      "sieger_titel": "Auf Kiel",
+      "sieger_bundesland": "Brandenburg",
+      "punkte": 147,
+      "zweiter": "Clueso",
+      "zweiter_titel": "Keinen Zentimeter",
+      "zweiter_bundesland": "Thüringen",
+      "dritter": "Down Below",
+      "dritter_titel": "Sand in meiner Hand",
+      "dritter_bundesland": "Sachsen-Anhalt"
+    },
+    {
+      "jahr": 2009,
+      "datum": "13. Feb. 2009",
+      "austragungsort": "Potsdam, Metropolis-Halle",
+      "ausrichtendes_land": "Brandenburg",
+      "sieger": "Peter Fox",
+      "sieger_titel": "Schwarz zu blau",
+      "sieger_bundesland": "Berlin",
+      "punkte": 174,
+      "zweiter": "Polarkreis 18",
+      "zweiter_titel": "The Colour of Snow",
+      "zweiter_bundesland": "Sachsen",
+      "dritter": "Rage",
+      "dritter_titel": "Gib dich nie auf",
+      "dritter_bundesland": "Nordrhein-Westfalen"
+    },
+    {
+      "jahr": 2010,
+      "datum": "1. Okt. 2010",
+      "austragungsort": "Berlin, Max-Schmeling-Halle",
+      "ausrichtendes_land": "Berlin",
+      "sieger": "Unheilig",
+      "sieger_titel": "Unter deiner Flagge",
+      "sieger_bundesland": "Nordrhein-Westfalen",
+      "punkte": 164,
+      "zweiter": "Silly",
+      "zweiter_titel": "Alles rot",
+      "zweiter_bundesland": "Sachsen-Anhalt",
+      "dritter": "Ich + Ich feat. Mohamed Mounir",
+      "dritter_titel": "Yasmine",
+      "dritter_bundesland": "Berlin"
+    },
+    {
+      "jahr": 2011,
+      "datum": "29. Sep. 2011",
+      "austragungsort": "Köln, Lanxess-Arena",
+      "ausrichtendes_land": "Nordrhein-Westfalen",
+      "sieger": "Tim Bendzko",
+      "sieger_titel": "Wenn Worte meine Sprache wären",
+      "sieger_bundesland": "Berlin",
+      "punkte": 141,
+      "zweiter": "Flo Mega",
+      "zweiter_titel": "Zurück",
+      "zweiter_bundesland": "Bremen",
+      "dritter": "Bosse & Anna Loos",
+      "dritter_titel": "Frankfurt/Oder",
+      "dritter_bundesland": "Niedersachsen"
+    },
+    {
+      "jahr": 2012,
+      "datum": "28. Sep. 2012",
+      "austragungsort": "Berlin, Max-Schmeling-Halle",
+      "ausrichtendes_land": "Berlin",
+      "sieger": "XAVAS",
+      "sieger_titel": "Schau nicht mehr zurück",
+      "sieger_bundesland": "Baden-Württemberg",
+      "punkte": 172,
+      "zweiter": "Laing",
+      "zweiter_titel": "Morgens immer müde",
+      "zweiter_bundesland": "Sachsen",
+      "dritter": "Ich kann fliegen",
+      "dritter_titel": "Mich kann nur Liebe retten",
+      "dritter_bundesland": "Niedersachsen"
+    },
+    {
+      "jahr": 2013,
+      "datum": "26. Sep. 2013",
+      "austragungsort": "Mannheim, SAP-Arena",
+      "ausrichtendes_land": "Baden-Württemberg",
+      "sieger": "Bosse",
+      "sieger_titel": "So oder so",
+      "sieger_bundesland": "Niedersachsen",
+      "punkte": 153,
+      "zweiter": "Johannes Oerding",
+      "zweiter_titel": "Nichts geht mehr",
+      "zweiter_bundesland": "Hamburg",
+      "dritter": "MC Fitti",
+      "dritter_titel": "Fitti mit’m Bart",
+      "dritter_bundesland": "Berlin"
+    },
+    {
+      "jahr": 2014,
+      "datum": "20. Sep. 2014",
+      "austragungsort": "Göttingen, Lokhalle Göttingen",
+      "ausrichtendes_land": "Niedersachsen",
+      "sieger": "Revolverheld",
+      "sieger_titel": "Lass uns gehen",
+      "sieger_bundesland": "Bremen",
+      "punkte": 180,
+      "zweiter": "Jupiter Jones",
+      "zweiter_titel": "Plötzlich hält die Welt an",
+      "zweiter_bundesland": "Rheinland-Pfalz",
+      "dritter": "Teesy",
+      "dritter_titel": "Keine Rosen",
+      "dritter_bundesland": "Sachsen-Anhalt"
+    },
+    {
+      "jahr": 2015,
+      "datum": "29. Aug. 2015",
+      "austragungsort": "Bremen, ÖVB-Arena",
+      "ausrichtendes_land": "Bremen",
+      "sieger": "Mark Forster",
+      "sieger_titel": "Bauch und Kopf",
+      "sieger_bundesland": "Rheinland-Pfalz",
+      "punkte": 170,
+      "zweiter": "Donots",
+      "zweiter_titel": "Dann ohne mich",
+      "zweiter_bundesland": "Nordrhein-Westfalen",
+      "dritter": "Yvonne Catterfeld",
+      "dritter_titel": "Lieber so",
+      "dritter_bundesland": "Thüringen"
+    }
+  ],
+  "meta": {
+    "title": "Bundesvision Song Contest – Sieger und Platzierte (2005–2015) - Free Download",
+    "description": "Ergebnisse aller Ausgaben des Bundesvision Song Contest 2005–2015: Datum, Austragungsort, Sieger mit Titel, Punkten und vertretenem Bundesland sowie die Zweit- und Drittplatzierten. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bundesvision Song Contest – Sieger und Platzierte (2005–2015) | ListBase",
+    "seo_description": "Download Bundesvision Song Contest – Sieger und Platzierte (2005–2015) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Bundesvision_Song_Contest"
+    ]
+  }
+}
