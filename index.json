@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-10T02:09:45.297Z",
-  "total_datasets": 629,
-  "total_records": 1894969,
+  "generated": "2026-12-10T02:09:55.007Z",
+  "total_datasets": 630,
+  "total_records": 1895114,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -7076,6 +7076,32 @@
         "xlsx": {
           "name": "de-bundesminister-der-justiz_DE.xlsx",
           "size": 8692
+        }
+      }
+    },
+    {
+      "id": "de-doppelbesteuerungsabkommen",
+      "name": "Doppelbesteuerungsabkommen Deutschlands",
+      "category": "law",
+      "record_count": 145,
+      "columns": [
+        "abkommenspartner",
+        "abkommensart",
+        "vertragsabschluss",
+        "inkrafttreten",
+        "fundstelle"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Doppelbesteuerungsabkommen",
+      "updated": "2026-12",
+      "size": 37246,
+      "files": {
+        "csv": {
+          "name": "de-doppelbesteuerungsabkommen_DE.csv",
+          "size": 15710
+        },
+        "xlsx": {
+          "name": "de-doppelbesteuerungsabkommen_DE.xlsx",
+          "size": 12986
         }
       }
     },
