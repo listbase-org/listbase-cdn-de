@@ -1,0 +1,632 @@
+{
+  "id": "de-offshore-windparks",
+  "name": "Offshore-Windparks in Deutschland",
+  "title": "Offshore-Windparks in Deutschland",
+  "description": "Deutsche Offshore-Windparks in Nord- und Ostsee mit installierter Leistung (MW), Anlagentyp, Anzahl der Windkraftanlagen, Status, (geplantem) Inbetriebnahmejahr und Koordinaten.",
+  "category": "tech",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Offshore-Windparks",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Offshore-Windparks",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "meer",
+      "label": "Meer",
+      "type": "string"
+    },
+    {
+      "key": "leistung_mw",
+      "label": "Leistung Mw",
+      "type": "number"
+    },
+    {
+      "key": "anlagentyp",
+      "label": "Anlagentyp",
+      "type": "string"
+    },
+    {
+      "key": "anzahl_anlagen",
+      "label": "Anzahl Anlagen",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "inbetriebnahme",
+      "label": "Inbetriebnahme",
+      "type": "number"
+    },
+    {
+      "key": "lat",
+      "label": "Lat",
+      "type": "number"
+    },
+    {
+      "key": "lon",
+      "label": "Lon",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "alpha ventus",
+      "meer": "Nordsee",
+      "leistung_mw": 60.48,
+      "anlagentyp": "6 × REpower 5M (5,08 MW, 126,5 m) 6 × AREVA M5000-116 (5,0 MW, 116,0 m)",
+      "anzahl_anlagen": 12,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2010",
+      "lat": 54.00833,
+      "lon": 6.59833
+    },
+    {
+      "name": "BARD Offshore I",
+      "meer": "Nordsee",
+      "leistung_mw": 400,
+      "anlagentyp": "BARD 5.0 (5,0 MW, 122,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2013",
+      "lat": 54.35833,
+      "lon": 5.975
+    },
+    {
+      "name": "Riffgat",
+      "meer": "Nordsee",
+      "leistung_mw": 113.4,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,78 MW, 120,0 m)",
+      "anzahl_anlagen": 30,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2014",
+      "lat": 53.69,
+      "lon": 6.48
+    },
+    {
+      "name": "Amrumbank West",
+      "meer": "Nordsee",
+      "leistung_mw": 302.4,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,78 MW, 120,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.5,
+      "lon": 7.8
+    },
+    {
+      "name": "Borkum Riffgrund 1",
+      "meer": "Nordsee",
+      "leistung_mw": 312,
+      "anlagentyp": "Siemens SWT-4.0-120 (4,0 MW, 120,0 m)",
+      "anzahl_anlagen": 78,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 53.96667,
+      "lon": 6.55
+    },
+    {
+      "name": "Butendiek",
+      "meer": "Nordsee",
+      "leistung_mw": 288,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,6 MW, 120,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.9,
+      "lon": 7.75
+    },
+    {
+      "name": "DanTysk",
+      "meer": "Nordsee",
+      "leistung_mw": 302.4,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,78 MW, 120,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 55.15,
+      "lon": 7.175
+    },
+    {
+      "name": "Global Tech I",
+      "meer": "Nordsee",
+      "leistung_mw": 400,
+      "anlagentyp": "AREVA Multibrid M5000-116 (5,0 MW, 116,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.5,
+      "lon": 6.35833
+    },
+    {
+      "name": "Meerwind Süd/Ost",
+      "meer": "Nordsee",
+      "leistung_mw": 288,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,6 MW, 120,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.38333,
+      "lon": 7.68333
+    },
+    {
+      "name": "Nordsee Ost",
+      "meer": "Nordsee",
+      "leistung_mw": 295.2,
+      "anlagentyp": "Senvion 6.2M126 (6,15 MW, 126,0 m)",
+      "anzahl_anlagen": 48,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.43333,
+      "lon": 7.68333
+    },
+    {
+      "name": "Trianel Windpark Borkum (Phase 1)",
+      "meer": "Nordsee",
+      "leistung_mw": 200,
+      "anlagentyp": "AREVA Multibrid M5000-116 (5,0 MW, 116,0 m)",
+      "anzahl_anlagen": 40,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.04611,
+      "lon": 6.45694
+    },
+    {
+      "name": "Gode Wind 1",
+      "meer": "Nordsee",
+      "leistung_mw": 346,
+      "anlagentyp": "Siemens SWT-6.0-154 (6,3 MW, 154,0 m)",
+      "anzahl_anlagen": 55,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 54.06667,
+      "lon": 7.03333
+    },
+    {
+      "name": "Gode Wind 2",
+      "meer": "Nordsee",
+      "leistung_mw": 264,
+      "anlagentyp": "Siemens SWT-6.0-154 (6,3 MW, 154,0 m)",
+      "anzahl_anlagen": 42,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 54.05,
+      "lon": 7.01667
+    },
+    {
+      "name": "Nordergründe",
+      "meer": "Nordsee",
+      "leistung_mw": 110.7,
+      "anlagentyp": "Senvion 6.2M126 (6,15 MW, 126,0 m)",
+      "anzahl_anlagen": 18,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 53.83333,
+      "lon": 8.16667
+    },
+    {
+      "name": "Nordsee One",
+      "meer": "Nordsee",
+      "leistung_mw": 332.1,
+      "anlagentyp": "Senvion 6.2M126 (6,15 MW, 126,0 m)",
+      "anzahl_anlagen": 54,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 53.96667,
+      "lon": 6.8
+    },
+    {
+      "name": "Sandbank (Phase 1)",
+      "meer": "Nordsee",
+      "leistung_mw": 288,
+      "anlagentyp": "Siemens SWT-4.0-130 (4,0 MW, 130,0 m)",
+      "anzahl_anlagen": 72,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 55.18333,
+      "lon": 6.85
+    },
+    {
+      "name": "Veja Mate",
+      "meer": "Nordsee",
+      "leistung_mw": 402,
+      "anlagentyp": "Siemens SWT-6.0-154 (6,0 MW, 154,0 m)",
+      "anzahl_anlagen": 67,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 54.31694,
+      "lon": 5.87083
+    },
+    {
+      "name": "Borkum Riffgrund 2",
+      "meer": "Nordsee",
+      "leistung_mw": 464.8,
+      "anlagentyp": "MHI Vestas V164-8.0 MW (8,3 MW, 164,0 m)",
+      "anzahl_anlagen": 56,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2019",
+      "lat": 53.95583,
+      "lon": 6.49583
+    },
+    {
+      "name": "Deutsche Bucht",
+      "meer": "Nordsee",
+      "leistung_mw": 260.4,
+      "anlagentyp": "MHI Vestas V164-8.0 MW (8,4 MW, 164,0 m)",
+      "anzahl_anlagen": 31,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2019",
+      "lat": 54.305,
+      "lon": 5.79889
+    },
+    {
+      "name": "Merkur Offshore",
+      "meer": "Nordsee",
+      "leistung_mw": 396,
+      "anlagentyp": "GE Haliade 150-6 MW (6,0 MW, 151,0 m)",
+      "anzahl_anlagen": 66,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2019",
+      "lat": 54.03333,
+      "lon": 6.55
+    },
+    {
+      "name": "Hohe See",
+      "meer": "Nordsee",
+      "leistung_mw": 521.85,
+      "anlagentyp": "Siemens SWT-7.0-154 (7,35 MW, 154,0 m)",
+      "anzahl_anlagen": 71,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2019",
+      "lat": 54.43333,
+      "lon": 6.31667
+    },
+    {
+      "name": "Albatros (Hohe See Extension)",
+      "meer": "Nordsee",
+      "leistung_mw": 117.6,
+      "anlagentyp": "Siemens SWT-7.0-154 (7,35 MW, 154,0 m)",
+      "anzahl_anlagen": 16,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2020",
+      "lat": 54.5,
+      "lon": 6.4
+    },
+    {
+      "name": "Trianel Windpark Borkum (Phase 2)",
+      "meer": "Nordsee",
+      "leistung_mw": 203.2,
+      "anlagentyp": "Senvion 6.3M152 (6,33 MW, 152,0 m)",
+      "anzahl_anlagen": 32,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2020",
+      "lat": 54.05,
+      "lon": 6.46611
+    },
+    {
+      "name": "Kaskasi",
+      "meer": "Nordsee",
+      "leistung_mw": 342,
+      "anlagentyp": "Siemens Gamesa SG 8.0-167 DD (9,0 MW, 167,0 m)",
+      "anzahl_anlagen": 38,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2023",
+      "lat": 54.48889,
+      "lon": 7.695
+    },
+    {
+      "name": "Gode Wind 3",
+      "meer": "Nordsee",
+      "leistung_mw": 242,
+      "anlagentyp": "Siemens Gamesa SG 11.0-200 DD (11,0 MW, 200,0 m)",
+      "anzahl_anlagen": 23,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2025",
+      "lat": 54.03694,
+      "lon": 7.11
+    },
+    {
+      "name": "Borkum Riffgrund (Phase 3)",
+      "meer": "Nordsee",
+      "leistung_mw": 913,
+      "anlagentyp": "Siemens Gamesa SG 11.0-200 DD (11,0 MW, 200,0 m)",
+      "anzahl_anlagen": 83,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2026",
+      "lat": 54.04694,
+      "lon": 6.23389
+    },
+    {
+      "name": "He dreiht",
+      "meer": "Nordsee",
+      "leistung_mw": 960,
+      "anlagentyp": "Vestas V236-15.0MW (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 64,
+      "status": "in Teilbetrieb",
+      "inbetriebnahme": "(2026)",
+      "lat": 54.365,
+      "lon": 6.18611
+    },
+    {
+      "name": "Nordseecluster A (Flächen N-3.7 und N-3.8)",
+      "meer": "Nordsee",
+      "leistung_mw": 660,
+      "anlagentyp": "Vestas V236-15.0 MW (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 44,
+      "status": "in Teilbetrieb",
+      "inbetriebnahme": "(2027)",
+      "lat": 54.04306,
+      "lon": 7.08111
+    },
+    {
+      "name": "Nordlicht I (Fläche N-7.2)",
+      "meer": "Nordsee",
+      "leistung_mw": 1020,
+      "anlagentyp": "Vestas V236-15.0 MW (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 68,
+      "status": "in Bau",
+      "inbetriebnahme": "(2027)",
+      "lat": 54.285,
+      "lon": 6.30306
+    },
+    {
+      "name": "Nordlicht II (Fläche N-6.6)",
+      "meer": "Nordsee",
+      "leistung_mw": 660,
+      "anlagentyp": "Vestas V236-15.0 MW (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 44,
+      "status": "in Bauvor­bereitung",
+      "inbetriebnahme": "(2028)",
+      "lat": 54.26611,
+      "lon": 5.95
+    },
+    {
+      "name": "Nordseecluster B (Flächen N-3.5 und N-3.6)",
+      "meer": "Nordsee",
+      "leistung_mw": 900,
+      "anlagentyp": "Vestas V236-15.0 MW (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 60,
+      "status": "in Bauvor­bereitung",
+      "inbetriebnahme": "(2029)",
+      "lat": 54.03194,
+      "lon": 6.84306
+    },
+    {
+      "name": "Waterkant (Fläche N-6.7)",
+      "meer": "Nordsee",
+      "leistung_mw": 296,
+      "anlagentyp": "Siemens Gamesa SG 15.0-285 DD (15,5 MW, 285,0 m)",
+      "anzahl_anlagen": 16,
+      "status": "in Planung",
+      "inbetriebnahme": "(2028)",
+      "lat": 54.36111,
+      "lon": 5.845
+    },
+    {
+      "name": "Waterekke (Fläche N-9.3)",
+      "meer": "Nordsee",
+      "leistung_mw": 1500,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2029)",
+      "lat": 54.55,
+      "lon": 5.88
+    },
+    {
+      "name": "Fläche N-11.1",
+      "meer": "Nordsee",
+      "leistung_mw": 2000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2030)",
+      "lat": 54.72611,
+      "lon": 6.37806
+    },
+    {
+      "name": "Nordsee Energies 1 (Fläche N-12.1)",
+      "meer": "Nordsee",
+      "leistung_mw": 2000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2031)",
+      "lat": 54.76806,
+      "lon": 6.16194
+    },
+    {
+      "name": "Fläche N-12.2",
+      "meer": "Nordsee",
+      "leistung_mw": 2000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2030)",
+      "lat": 54.87306,
+      "lon": 6.12111
+    },
+    {
+      "name": "Nordsee Energies 2 (Fläche N-11.2)",
+      "meer": "Nordsee",
+      "leistung_mw": 1500,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2032)",
+      "lat": 54.85611,
+      "lon": 6.37694
+    },
+    {
+      "name": "Dreekant (Fläche N-12.3)",
+      "meer": "Nordsee",
+      "leistung_mw": 1000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2031)",
+      "lat": 54.99,
+      "lon": 6.18389
+    },
+    {
+      "name": "Windbostel Ost (Fläche N-9.1)",
+      "meer": "Nordsee",
+      "leistung_mw": 2000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2031)",
+      "lat": 54.44611,
+      "lon": 5.76889
+    },
+    {
+      "name": "Windbostel West (Fläche N-9.2)",
+      "meer": "Nordsee",
+      "leistung_mw": 2000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2032)",
+      "lat": 54.48694,
+      "lon": 5.67611
+    },
+    {
+      "name": "Nordsee Energies 3 (Fläche N-9.4)",
+      "meer": "Nordsee",
+      "leistung_mw": 1000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2033)",
+      "lat": "",
+      "lon": ""
+    },
+    {
+      "name": "EnBW Baltic 1",
+      "meer": "Ostsee",
+      "leistung_mw": 48.3,
+      "anlagentyp": "Siemens SWT-2.3-93 (2,3 MW, 93,0 m)",
+      "anzahl_anlagen": 21,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2011",
+      "lat": 54.60889,
+      "lon": 12.65111
+    },
+    {
+      "name": "EnBW Baltic 2",
+      "meer": "Ostsee",
+      "leistung_mw": 288,
+      "anlagentyp": "Siemens SWT-3.6-120 (3,6 MW, 120,0 m)",
+      "anzahl_anlagen": 80,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2015",
+      "lat": 54.98194,
+      "lon": 13.16194
+    },
+    {
+      "name": "Wikinger",
+      "meer": "Ostsee",
+      "leistung_mw": 353.5,
+      "anlagentyp": "Adwen AD 5-135 (5,05 MW, 135,0 m)",
+      "anzahl_anlagen": 70,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2017",
+      "lat": 54.83389,
+      "lon": 14.06806
+    },
+    {
+      "name": "Arkona-Becken Südost",
+      "meer": "Ostsee",
+      "leistung_mw": 384,
+      "anlagentyp": "Siemens SWT-6.0-154 (6,4 MW, 154,0 m)",
+      "anzahl_anlagen": 60,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2019",
+      "lat": 54.78194,
+      "lon": 14.12111
+    },
+    {
+      "name": "Arcadis Ost 1",
+      "meer": "Ostsee",
+      "leistung_mw": 257.2,
+      "anlagentyp": "MHI Vestas V174-9.5 MW (9,525 MW, 174,0 m)",
+      "anzahl_anlagen": 27,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2023",
+      "lat": 54.82306,
+      "lon": 13.64306
+    },
+    {
+      "name": "Baltic Eagle",
+      "meer": "Ostsee",
+      "leistung_mw": 476.25,
+      "anlagentyp": "MHI Vestas V174-9.5 MW (9,525 MW, 174,0 m)",
+      "anzahl_anlagen": 50,
+      "status": "in Betrieb",
+      "inbetriebnahme": "2025",
+      "lat": 54.83,
+      "lon": 13.855
+    },
+    {
+      "name": "Windanker (Fläche O-1.3)",
+      "meer": "Ostsee",
+      "leistung_mw": 315,
+      "anlagentyp": "Siemens Gamesa SG 14-236 DD (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 21,
+      "status": "in Teilbetrieb",
+      "inbetriebnahme": "(2026)",
+      "lat": 54.90611,
+      "lon": 14.005
+    },
+    {
+      "name": "Gennaker",
+      "meer": "Ostsee",
+      "leistung_mw": 927,
+      "anlagentyp": "Siemens Gamesa SG 14-236 DD (15,0 MW, 236,0 m)",
+      "anzahl_anlagen": 63,
+      "status": "in Planung",
+      "inbetriebnahme": "(2028)",
+      "lat": 54.61611,
+      "lon": 12.60806
+    },
+    {
+      "name": "OstSee Energies (Fläche O-2.2)",
+      "meer": "Ostsee",
+      "leistung_mw": 1000,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "in Planung",
+      "inbetriebnahme": "(2031)",
+      "lat": 54.84889,
+      "lon": 13.775
+    },
+    {
+      "name": "Wikinger Süd",
+      "meer": "Ostsee",
+      "leistung_mw": 10,
+      "anlagentyp": "",
+      "anzahl_anlagen": "",
+      "status": "Planung eingestellt",
+      "inbetriebnahme": "—",
+      "lat": 54.82306,
+      "lon": 14.12694
+    }
+  ],
+  "meta": {
+    "title": "Offshore-Windparks in Deutschland - Free Download",
+    "description": "Deutsche Offshore-Windparks in Nord- und Ostsee mit installierter Leistung (MW), Anlagentyp, Anzahl der Windkraftanlagen, Status, (geplantem) Inbetriebnahmejahr und Koordinaten. Contains 51 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Offshore-Windparks in Deutschland | ListBase",
+    "seo_description": "Download Offshore-Windparks in Deutschland — 51 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 51 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_deutschen_Offshore-Windparks"
+    ]
+  }
+}
