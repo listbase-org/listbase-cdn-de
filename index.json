@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-10T02:10:03.807Z",
-  "total_datasets": 631,
-  "total_records": 1895165,
+  "generated": "2026-12-10T02:10:12.989Z",
+  "total_datasets": 632,
+  "total_records": 1895281,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -14714,6 +14714,32 @@
         "xlsx": {
           "name": "de-religionsgemeinschaften-mitglieder_DE.xlsx",
           "size": 11319
+        }
+      }
+    },
+    {
+      "id": "de-staedte-mit-berufsfeuerwehr",
+      "name": "Deutsche Städte mit einer Berufsfeuerwehr",
+      "category": "society",
+      "record_count": 116,
+      "columns": [
+        "stadt",
+        "bundesland",
+        "gruendungsjahr_bf",
+        "mitarbeiter_ca",
+        "einwohner"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Städte_mit_einer_Berufsfeuerwehr",
+      "updated": "2026-12",
+      "size": 21294,
+      "files": {
+        "csv": {
+          "name": "de-staedte-mit-berufsfeuerwehr_DE.csv",
+          "size": 6015
+        },
+        "xlsx": {
+          "name": "de-staedte-mit-berufsfeuerwehr_DE.xlsx",
+          "size": 11072
         }
       }
     },

@@ -1,0 +1,863 @@
+{
+  "id": "de-staedte-mit-berufsfeuerwehr",
+  "name": "Deutsche Städte mit einer Berufsfeuerwehr",
+  "title": "Deutsche Städte mit einer Berufsfeuerwehr",
+  "description": "Städte in Deutschland mit einer Berufsfeuerwehr – Bundesland, Gründungsjahr der Berufsfeuerwehr, ungefähre Zahl der Mitarbeiter und Einwohnerzahl.",
+  "category": "society",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Städte_mit_einer_Berufsfeuerwehr",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Städte_mit_einer_Berufsfeuerwehr",
+  "updated": "2026-12",
+  "record_count": 116,
+  "columns": [
+    {
+      "key": "stadt",
+      "label": "Stadt",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "gruendungsjahr_bf",
+      "label": "Gruendungsjahr Bf",
+      "type": "number"
+    },
+    {
+      "key": "mitarbeiter_ca",
+      "label": "Mitarbeiter Ca",
+      "type": "number"
+    },
+    {
+      "key": "einwohner",
+      "label": "Einwohner",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "stadt": "Aachen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1871,
+      "mitarbeiter_ca": 450,
+      "einwohner": 263703
+    },
+    {
+      "stadt": "Altenburg",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1921,
+      "mitarbeiter_ca": 30,
+      "einwohner": 30867
+    },
+    {
+      "stadt": "Augsburg",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1899,
+      "mitarbeiter_ca": 280,
+      "einwohner": 301786
+    },
+    {
+      "stadt": "Baden-Baden",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 2021,
+      "mitarbeiter_ca": 65,
+      "einwohner": 56952
+    },
+    {
+      "stadt": "Bautzen",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 2009,
+      "mitarbeiter_ca": 36,
+      "einwohner": 37306
+    },
+    {
+      "stadt": "Berlin",
+      "bundesland": "Berlin",
+      "gruendungsjahr_bf": 1851,
+      "mitarbeiter_ca": 3900,
+      "einwohner": 3700577
+    },
+    {
+      "stadt": "Bergisch Gladbach",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2023,
+      "mitarbeiter_ca": 210,
+      "einwohner": 111174
+    },
+    {
+      "stadt": "Bielefeld",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1899,
+      "mitarbeiter_ca": 310,
+      "einwohner": 331419
+    },
+    {
+      "stadt": "Bochum",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1901,
+      "mitarbeiter_ca": 523,
+      "einwohner": 358880
+    },
+    {
+      "stadt": "Bonn",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1941,
+      "mitarbeiter_ca": 370,
+      "einwohner": 323587
+    },
+    {
+      "stadt": "Bottrop",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1922,
+      "mitarbeiter_ca": 170,
+      "einwohner": 118482
+    },
+    {
+      "stadt": "Brandenburg an der Havel",
+      "bundesland": "Brandenburg",
+      "gruendungsjahr_bf": 1917,
+      "mitarbeiter_ca": 60,
+      "einwohner": 73945
+    },
+    {
+      "stadt": "Braunschweig",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1875,
+      "mitarbeiter_ca": 462,
+      "einwohner": 252811
+    },
+    {
+      "stadt": "Bremen",
+      "bundesland": "Bremen",
+      "gruendungsjahr_bf": 1870,
+      "mitarbeiter_ca": 700,
+      "einwohner": 588413
+    },
+    {
+      "stadt": "Bremerhaven",
+      "bundesland": "Bremen",
+      "gruendungsjahr_bf": 1893,
+      "mitarbeiter_ca": 300,
+      "einwohner": 118502
+    },
+    {
+      "stadt": "Chemnitz",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1866,
+      "mitarbeiter_ca": 435,
+      "einwohner": 247252
+    },
+    {
+      "stadt": "Cottbus",
+      "bundesland": "Brandenburg",
+      "gruendungsjahr_bf": 1947,
+      "mitarbeiter_ca": 210,
+      "einwohner": 95140
+    },
+    {
+      "stadt": "Cuxhaven",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 2005,
+      "mitarbeiter_ca": 100,
+      "einwohner": 49545
+    },
+    {
+      "stadt": "Darmstadt",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1895,
+      "mitarbeiter_ca": 170,
+      "einwohner": 168253
+    },
+    {
+      "stadt": "Delmenhorst",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 2012,
+      "mitarbeiter_ca": 120,
+      "einwohner": 81274
+    },
+    {
+      "stadt": "Dessau-Roßlau",
+      "bundesland": "Sachsen-Anhalt",
+      "gruendungsjahr_bf": 1923,
+      "mitarbeiter_ca": 100,
+      "einwohner": 75035
+    },
+    {
+      "stadt": "Dortmund",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1901,
+      "mitarbeiter_ca": 1167,
+      "einwohner": 600880
+    },
+    {
+      "stadt": "Dresden",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1868,
+      "mitarbeiter_ca": 945,
+      "einwohner": 562764
+    },
+    {
+      "stadt": "Duisburg",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1904,
+      "mitarbeiter_ca": 600,
+      "einwohner": 500810
+    },
+    {
+      "stadt": "Düsseldorf",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1872,
+      "mitarbeiter_ca": 1100,
+      "einwohner": 619444
+    },
+    {
+      "stadt": "Eberswalde",
+      "bundesland": "Brandenburg",
+      "gruendungsjahr_bf": "1947, Neugründung 2000",
+      "mitarbeiter_ca": 35,
+      "einwohner": 41867
+    },
+    {
+      "stadt": "Eisenach",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1945,
+      "mitarbeiter_ca": 33,
+      "einwohner": 40505
+    },
+    {
+      "stadt": "Erfurt",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1910,
+      "mitarbeiter_ca": 215,
+      "einwohner": 217159
+    },
+    {
+      "stadt": "Essen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1894,
+      "mitarbeiter_ca": 750,
+      "einwohner": 573618
+    },
+    {
+      "stadt": "Flensburg",
+      "bundesland": "Schleswig-Holstein",
+      "gruendungsjahr_bf": 1904,
+      "mitarbeiter_ca": 99,
+      "einwohner": 95568
+    },
+    {
+      "stadt": "Frankfurt am Main",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1874,
+      "mitarbeiter_ca": 1200,
+      "einwohner": 760656
+    },
+    {
+      "stadt": "Frankfurt",
+      "bundesland": "Brandenburg",
+      "gruendungsjahr_bf": 1947,
+      "mitarbeiter_ca": 50,
+      "einwohner": 56586
+    },
+    {
+      "stadt": "Freiburg im Breisgau",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1945,
+      "mitarbeiter_ca": 130,
+      "einwohner": 238299
+    },
+    {
+      "stadt": "Fürth",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1954,
+      "mitarbeiter_ca": 80,
+      "einwohner": 131344
+    },
+    {
+      "stadt": "Gelsenkirchen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1904,
+      "mitarbeiter_ca": 310,
+      "einwohner": 266199
+    },
+    {
+      "stadt": "Gera",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1923,
+      "mitarbeiter_ca": 135,
+      "einwohner": 95162
+    },
+    {
+      "stadt": "Gießen",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1914,
+      "mitarbeiter_ca": 70,
+      "einwohner": 88544
+    },
+    {
+      "stadt": "Görlitz",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1897,
+      "mitarbeiter_ca": 60,
+      "einwohner": 55065
+    },
+    {
+      "stadt": "Gotha",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1945,
+      "mitarbeiter_ca": 35,
+      "einwohner": 45904
+    },
+    {
+      "stadt": "Göttingen",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1908,
+      "mitarbeiter_ca": 140,
+      "einwohner": 130521
+    },
+    {
+      "stadt": "Greifswald",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1876,
+      "mitarbeiter_ca": 60,
+      "einwohner": 56154
+    },
+    {
+      "stadt": "Gütersloh",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2011,
+      "mitarbeiter_ca": 120,
+      "einwohner": 99854
+    },
+    {
+      "stadt": "Hagen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1913,
+      "mitarbeiter_ca": 260,
+      "einwohner": 189983
+    },
+    {
+      "stadt": "Halberstadt",
+      "bundesland": "Sachsen-Anhalt",
+      "gruendungsjahr_bf": "2026 wieder BF, 1991–2025 Hauptamtliche Wache, bis 1991 BF",
+      "mitarbeiter_ca": 34,
+      "einwohner": 36615
+    },
+    {
+      "stadt": "Halle",
+      "bundesland": "Sachsen-Anhalt",
+      "gruendungsjahr_bf": 1889,
+      "mitarbeiter_ca": 160,
+      "einwohner": 226186
+    },
+    {
+      "stadt": "Hamburg",
+      "bundesland": "Hamburg",
+      "gruendungsjahr_bf": 1872,
+      "mitarbeiter_ca": 2600,
+      "einwohner": 1973896
+    },
+    {
+      "stadt": "Hamm",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1975,
+      "mitarbeiter_ca": 270,
+      "einwohner": 179108
+    },
+    {
+      "stadt": "Hanau",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 2021,
+      "mitarbeiter_ca": 68,
+      "einwohner": 98582
+    },
+    {
+      "stadt": "Hannover",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1880,
+      "mitarbeiter_ca": 750,
+      "einwohner": 522803
+    },
+    {
+      "stadt": "Heidelberg",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1896,
+      "mitarbeiter_ca": 120,
+      "einwohner": 156092
+    },
+    {
+      "stadt": "Heilbronn",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1971,
+      "mitarbeiter_ca": 100,
+      "einwohner": 132516
+    },
+    {
+      "stadt": "Herne",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1975,
+      "mitarbeiter_ca": 150,
+      "einwohner": 156266
+    },
+    {
+      "stadt": "Herten",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2011,
+      "mitarbeiter_ca": 85,
+      "einwohner": 60707
+    },
+    {
+      "stadt": "Hildesheim",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1897,
+      "mitarbeiter_ca": 134,
+      "einwohner": 98207
+    },
+    {
+      "stadt": "Hoyerswerda",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1950,
+      "mitarbeiter_ca": 43,
+      "einwohner": 30458
+    },
+    {
+      "stadt": "Ingolstadt",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1993,
+      "mitarbeiter_ca": 125,
+      "einwohner": 140799
+    },
+    {
+      "stadt": "Iserlohn",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1974,
+      "mitarbeiter_ca": 120,
+      "einwohner": 91317
+    },
+    {
+      "stadt": "Jena",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1947,
+      "mitarbeiter_ca": 167,
+      "einwohner": 109353
+    },
+    {
+      "stadt": "Kaiserslautern",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 1955,
+      "mitarbeiter_ca": 120,
+      "einwohner": 100247
+    },
+    {
+      "stadt": "Karlsruhe",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1926,
+      "mitarbeiter_ca": 250,
+      "einwohner": 309247
+    },
+    {
+      "stadt": "Kassel",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1891,
+      "mitarbeiter_ca": 412,
+      "einwohner": 196799
+    },
+    {
+      "stadt": "Kiel",
+      "bundesland": "Schleswig-Holstein",
+      "gruendungsjahr_bf": 1896,
+      "mitarbeiter_ca": 250,
+      "einwohner": 251842
+    },
+    {
+      "stadt": "Koblenz",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 1910,
+      "mitarbeiter_ca": 120,
+      "einwohner": 113020
+    },
+    {
+      "stadt": "Köln",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1872,
+      "mitarbeiter_ca": 1400,
+      "einwohner": 1025523
+    },
+    {
+      "stadt": "Krefeld",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1890,
+      "mitarbeiter_ca": 250,
+      "einwohner": 230738
+    },
+    {
+      "stadt": "Leipzig",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1865,
+      "mitarbeiter_ca": 640,
+      "einwohner": 615932
+    },
+    {
+      "stadt": "Leverkusen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1976,
+      "mitarbeiter_ca": 234,
+      "einwohner": 168299
+    },
+    {
+      "stadt": "Lübeck",
+      "bundesland": "Schleswig-Holstein",
+      "gruendungsjahr_bf": 1898,
+      "mitarbeiter_ca": 450,
+      "einwohner": 217061
+    },
+    {
+      "stadt": "Ludwigshafen am Rhein",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 1918,
+      "mitarbeiter_ca": 190,
+      "einwohner": 177355
+    },
+    {
+      "stadt": "Lünen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2013,
+      "mitarbeiter_ca": 148,
+      "einwohner": 85844
+    },
+    {
+      "stadt": "Magdeburg",
+      "bundesland": "Sachsen-Anhalt",
+      "gruendungsjahr_bf": 1874,
+      "mitarbeiter_ca": 350,
+      "einwohner": 244494
+    },
+    {
+      "stadt": "Mainz",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 1906,
+      "mitarbeiter_ca": 280,
+      "einwohner": 223888
+    },
+    {
+      "stadt": "Mannheim",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1891,
+      "mitarbeiter_ca": 300,
+      "einwohner": 319536
+    },
+    {
+      "stadt": "Minden",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1990,
+      "mitarbeiter_ca": 130,
+      "einwohner": 83598
+    },
+    {
+      "stadt": "Mönchengladbach",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1901,
+      "mitarbeiter_ca": 400,
+      "einwohner": 267176
+    },
+    {
+      "stadt": "Mühlhausen/Thüringen",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": "1948, Neugründung 2018",
+      "mitarbeiter_ca": 29,
+      "einwohner": 36155
+    },
+    {
+      "stadt": "Mülheim an der Ruhr",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1924,
+      "mitarbeiter_ca": 320,
+      "einwohner": 171674
+    },
+    {
+      "stadt": "München",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1879,
+      "mitarbeiter_ca": 2050,
+      "einwohner": 1505036
+    },
+    {
+      "stadt": "Münster",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1905,
+      "mitarbeiter_ca": 350,
+      "einwohner": 306368
+    },
+    {
+      "stadt": "Neubrandenburg",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1945,
+      "mitarbeiter_ca": 80,
+      "einwohner": 59494
+    },
+    {
+      "stadt": "Neumünster",
+      "bundesland": "Schleswig-Holstein",
+      "gruendungsjahr_bf": 1914,
+      "mitarbeiter_ca": 135,
+      "einwohner": 80145
+    },
+    {
+      "stadt": "Norderstedt",
+      "bundesland": "Schleswig-Holstein",
+      "gruendungsjahr_bf": 2022,
+      "mitarbeiter_ca": 58,
+      "einwohner": 83196
+    },
+    {
+      "stadt": "Nordhausen",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1945,
+      "mitarbeiter_ca": 40,
+      "einwohner": 40301
+    },
+    {
+      "stadt": "Nürnberg",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1875,
+      "mitarbeiter_ca": 460,
+      "einwohner": 531159
+    },
+    {
+      "stadt": "Oberhausen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1910,
+      "mitarbeiter_ca": 250,
+      "einwohner": 213178
+    },
+    {
+      "stadt": "Offenbach am Main",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1921,
+      "mitarbeiter_ca": 130,
+      "einwohner": 133195
+    },
+    {
+      "stadt": "Oldenburg",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1937,
+      "mitarbeiter_ca": 230,
+      "einwohner": 177055
+    },
+    {
+      "stadt": "Osnabrück",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1926,
+      "mitarbeiter_ca": 140,
+      "einwohner": 166257
+    },
+    {
+      "stadt": "Pforzheim",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1975,
+      "mitarbeiter_ca": 95,
+      "einwohner": 134422
+    },
+    {
+      "stadt": "Plauen",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1907,
+      "mitarbeiter_ca": 51,
+      "einwohner": 64893
+    },
+    {
+      "stadt": "Potsdam",
+      "bundesland": "Brandenburg",
+      "gruendungsjahr_bf": 1862,
+      "mitarbeiter_ca": 155,
+      "einwohner": 185137
+    },
+    {
+      "stadt": "Ratingen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2008,
+      "mitarbeiter_ca": 120,
+      "einwohner": 88914
+    },
+    {
+      "stadt": "Regensburg",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1927,
+      "mitarbeiter_ca": 175,
+      "einwohner": 151517
+    },
+    {
+      "stadt": "Remscheid",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1901,
+      "mitarbeiter_ca": 140,
+      "einwohner": 113333
+    },
+    {
+      "stadt": "Reutlingen",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 2004,
+      "mitarbeiter_ca": 70,
+      "einwohner": 119040
+    },
+    {
+      "stadt": "Rostock",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1908,
+      "mitarbeiter_ca": 350,
+      "einwohner": 204929
+    },
+    {
+      "stadt": "Saarbrücken",
+      "bundesland": "Saarland",
+      "gruendungsjahr_bf": 1911,
+      "mitarbeiter_ca": 180,
+      "einwohner": 182859
+    },
+    {
+      "stadt": "Salzgitter",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1943,
+      "mitarbeiter_ca": 210,
+      "einwohner": 104433
+    },
+    {
+      "stadt": "Schwerin",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1869,
+      "mitarbeiter_ca": 220,
+      "einwohner": 97922
+    },
+    {
+      "stadt": "Siegen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 2023,
+      "mitarbeiter_ca": 120,
+      "einwohner": 102450
+    },
+    {
+      "stadt": "Solingen",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1947,
+      "mitarbeiter_ca": 200,
+      "einwohner": 164621
+    },
+    {
+      "stadt": "Stralsund",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1883,
+      "mitarbeiter_ca": 100,
+      "einwohner": 55481
+    },
+    {
+      "stadt": "Stuttgart",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 1891,
+      "mitarbeiter_ca": 600,
+      "einwohner": 609365
+    },
+    {
+      "stadt": "Suhl",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 2019,
+      "mitarbeiter_ca": 50,
+      "einwohner": 33976
+    },
+    {
+      "stadt": "Trier",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 1914,
+      "mitarbeiter_ca": 180,
+      "einwohner": 105054
+    },
+    {
+      "stadt": "Ulm",
+      "bundesland": "Baden-Württemberg",
+      "gruendungsjahr_bf": 2025,
+      "mitarbeiter_ca": 79,
+      "einwohner": 130288
+    },
+    {
+      "stadt": "Weimar",
+      "bundesland": "Thüringen",
+      "gruendungsjahr_bf": 1926,
+      "mitarbeiter_ca": 69,
+      "einwohner": 65566
+    },
+    {
+      "stadt": "Wiesbaden",
+      "bundesland": "Hessen",
+      "gruendungsjahr_bf": 1903,
+      "mitarbeiter_ca": 280,
+      "einwohner": 288584
+    },
+    {
+      "stadt": "Wilhelmshaven",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1940,
+      "mitarbeiter_ca": 140,
+      "einwohner": 75324
+    },
+    {
+      "stadt": "Wismar",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "gruendungsjahr_bf": 1928,
+      "mitarbeiter_ca": 50,
+      "einwohner": 43103
+    },
+    {
+      "stadt": "Witten",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1975,
+      "mitarbeiter_ca": 100,
+      "einwohner": 91474
+    },
+    {
+      "stadt": "Wolfsburg",
+      "bundesland": "Niedersachsen",
+      "gruendungsjahr_bf": 1952,
+      "mitarbeiter_ca": 170,
+      "einwohner": 129813
+    },
+    {
+      "stadt": "Worms",
+      "bundesland": "Rheinland-Pfalz",
+      "gruendungsjahr_bf": 2017,
+      "mitarbeiter_ca": 66,
+      "einwohner": 86921
+    },
+    {
+      "stadt": "Wuppertal",
+      "bundesland": "Nordrhein-Westfalen",
+      "gruendungsjahr_bf": 1892,
+      "mitarbeiter_ca": 500,
+      "einwohner": 357243
+    },
+    {
+      "stadt": "Würzburg",
+      "bundesland": "Bayern",
+      "gruendungsjahr_bf": 1972,
+      "mitarbeiter_ca": 150,
+      "einwohner": 133753
+    },
+    {
+      "stadt": "Zwickau",
+      "bundesland": "Sachsen",
+      "gruendungsjahr_bf": 1904,
+      "mitarbeiter_ca": 176,
+      "einwohner": 86405
+    }
+  ],
+  "meta": {
+    "title": "Deutsche Städte mit einer Berufsfeuerwehr - Free Download",
+    "description": "Städte in Deutschland mit einer Berufsfeuerwehr – Bundesland, Gründungsjahr der Berufsfeuerwehr, ungefähre Zahl der Mitarbeiter und Einwohnerzahl. Contains 116 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deutsche Städte mit einer Berufsfeuerwehr | ListBase",
+    "seo_description": "Download Deutsche Städte mit einer Berufsfeuerwehr — 116 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 116 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_deutschen_Städte_mit_einer_Berufsfeuerwehr"
+    ]
+  }
+}
