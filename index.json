@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-09T02:17:51.401Z",
-  "total_datasets": 628,
-  "total_records": 1894952,
+  "generated": "2026-12-10T02:09:45.297Z",
+  "total_datasets": 629,
+  "total_records": 1894969,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -14499,6 +14499,33 @@
         "xlsx": {
           "name": "de-bundeslaender-hdi_DE.xlsx",
           "size": 7730
+        }
+      }
+    },
+    {
+      "id": "de-bundeslaender-suizidrate-2022",
+      "name": "Deutsche Bundesländer nach Suizidrate (2022)",
+      "category": "society",
+      "record_count": 17,
+      "columns": [
+        "rang",
+        "bundesland",
+        "suizide_anzahl",
+        "suizide_je_100000",
+        "suizide_je_100000_frauen",
+        "suizide_je_100000_maenner"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Bundesländer_nach_Suizidrate",
+      "updated": "2026-12",
+      "size": 5498,
+      "files": {
+        "csv": {
+          "name": "de-bundeslaender-suizidrate-2022_DE.csv",
+          "size": 866
+        },
+        "xlsx": {
+          "name": "de-bundeslaender-suizidrate-2022_DE.xlsx",
+          "size": 7501
         }
       }
     },

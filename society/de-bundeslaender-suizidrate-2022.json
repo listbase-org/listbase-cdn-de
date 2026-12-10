@@ -1,0 +1,192 @@
+{
+  "id": "de-bundeslaender-suizidrate-2022",
+  "name": "Deutsche Bundesländer nach Suizidrate (2022)",
+  "title": "Deutsche Bundesländer nach Suizidrate (2022)",
+  "description": "Anzahl der Suizide und Suizidrate je 100.000 Einwohner (gesamt, Frauen, Männer) in den deutschen Bundesländern im Jahr 2022.",
+  "category": "society",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Bundesländer_nach_Suizidrate",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Bundesländer_nach_Suizidrate",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "rang",
+      "label": "Rang",
+      "type": "number"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "suizide_anzahl",
+      "label": "Suizide Anzahl",
+      "type": "number"
+    },
+    {
+      "key": "suizide_je_100000",
+      "label": "Suizide Je 100000",
+      "type": "number"
+    },
+    {
+      "key": "suizide_je_100000_frauen",
+      "label": "Suizide Je 100000 Frauen",
+      "type": "number"
+    },
+    {
+      "key": "suizide_je_100000_maenner",
+      "label": "Suizide Je 100000 Maenner",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rang": 1,
+      "bundesland": "Sachsen",
+      "suizide_anzahl": 699,
+      "suizide_je_100000": 17.2,
+      "suizide_je_100000_frauen": 9,
+      "suizide_je_100000_maenner": 25.6
+    },
+    {
+      "rang": 2,
+      "bundesland": "Sachsen-Anhalt",
+      "suizide_anzahl": 355,
+      "suizide_je_100000": 16.3,
+      "suizide_je_100000_frauen": 6.4,
+      "suizide_je_100000_maenner": 26.5
+    },
+    {
+      "rang": 3,
+      "bundesland": "Schleswig-Holstein",
+      "suizide_anzahl": 421,
+      "suizide_je_100000": 14.3,
+      "suizide_je_100000_frauen": 8.2,
+      "suizide_je_100000_maenner": 20.7
+    },
+    {
+      "rang": 4,
+      "bundesland": "Brandenburg",
+      "suizide_anzahl": 363,
+      "suizide_je_100000": 14.2,
+      "suizide_je_100000_frauen": 6.8,
+      "suizide_je_100000_maenner": 21.9
+    },
+    {
+      "rang": 5,
+      "bundesland": "Mecklenburg-Vorpommern",
+      "suizide_anzahl": 225,
+      "suizide_je_100000": 13.9,
+      "suizide_je_100000_frauen": 6.2,
+      "suizide_je_100000_maenner": 21.8
+    },
+    {
+      "rang": 6,
+      "bundesland": "Rheinland-Pfalz",
+      "suizide_anzahl": 566,
+      "suizide_je_100000": 13.7,
+      "suizide_je_100000_frauen": 7,
+      "suizide_je_100000_maenner": 20.6
+    },
+    {
+      "rang": 7,
+      "bundesland": "Hamburg",
+      "suizide_anzahl": 257,
+      "suizide_je_100000": 13.7,
+      "suizide_je_100000_frauen": 8.9,
+      "suizide_je_100000_maenner": 18.8
+    },
+    {
+      "rang": 8,
+      "bundesland": "Bayern",
+      "suizide_anzahl": 1811,
+      "suizide_je_100000": 13.6,
+      "suizide_je_100000_frauen": 7.2,
+      "suizide_je_100000_maenner": 20.3
+    },
+    {
+      "rang": 9,
+      "bundesland": "Thüringen",
+      "suizide_anzahl": 276,
+      "suizide_je_100000": 13,
+      "suizide_je_100000_frauen": 6.4,
+      "suizide_je_100000_maenner": 19.9
+    },
+    {
+      "rang": 10,
+      "bundesland": "Hessen",
+      "suizide_anzahl": 818,
+      "suizide_je_100000": 12.9,
+      "suizide_je_100000_frauen": 6.2,
+      "suizide_je_100000_maenner": 19.7
+    },
+    {
+      "rang": 11,
+      "bundesland": "Baden-Württemberg",
+      "suizide_anzahl": 1361,
+      "suizide_je_100000": 12.1,
+      "suizide_je_100000_frauen": 5.9,
+      "suizide_je_100000_maenner": 18.5
+    },
+    {
+      "rang": 12,
+      "bundesland": "Berlin",
+      "suizide_anzahl": 447,
+      "suizide_je_100000": 12,
+      "suizide_je_100000_frauen": 7.9,
+      "suizide_je_100000_maenner": 16.3
+    },
+    {
+      "rang": 13,
+      "bundesland": "Niedersachsen",
+      "suizide_anzahl": 907,
+      "suizide_je_100000": 11.2,
+      "suizide_je_100000_frauen": 5,
+      "suizide_je_100000_maenner": 17.6
+    },
+    {
+      "rang": 14,
+      "bundesland": "Saarland",
+      "suizide_anzahl": 110,
+      "suizide_je_100000": 11.1,
+      "suizide_je_100000_frauen": 5.4,
+      "suizide_je_100000_maenner": 17.1
+    },
+    {
+      "rang": 15,
+      "bundesland": "Bremen",
+      "suizide_anzahl": 61,
+      "suizide_je_100000": 9,
+      "suizide_je_100000_frauen": 4.9,
+      "suizide_je_100000_maenner": 13.1
+    },
+    {
+      "rang": 16,
+      "bundesland": "Nordrhein-Westfalen",
+      "suizide_anzahl": 1442,
+      "suizide_je_100000": 8,
+      "suizide_je_100000_frauen": 4.2,
+      "suizide_je_100000_maenner": 11.9
+    },
+    {
+      "rang": "",
+      "bundesland": "Deutschland",
+      "suizide_anzahl": 10119,
+      "suizide_je_100000": 12.1,
+      "suizide_je_100000_frauen": 6.2,
+      "suizide_je_100000_maenner": 18.2
+    }
+  ],
+  "meta": {
+    "title": "Deutsche Bundesländer nach Suizidrate (2022) - Free Download",
+    "description": "Anzahl der Suizide und Suizidrate je 100.000 Einwohner (gesamt, Frauen, Männer) in den deutschen Bundesländern im Jahr 2022. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deutsche Bundesländer nach Suizidrate (2022) | ListBase",
+    "seo_description": "Download Deutsche Bundesländer nach Suizidrate (2022) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_deutschen_Bundesländer_nach_Suizidrate"
+    ]
+  }
+}
