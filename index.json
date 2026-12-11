@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-11T02:16:42.994Z",
-  "total_datasets": 634,
-  "total_records": 1895397,
+  "generated": "2026-12-11T02:16:51.405Z",
+  "total_datasets": 635,
+  "total_records": 1895519,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -6508,6 +6508,36 @@
         "xlsx": {
           "name": "de-herrscher-brandenburgs_DE.xlsx",
           "size": 12886
+        }
+      }
+    },
+    {
+      "id": "de-historische-salinen",
+      "name": "Salinen in Deutschland",
+      "category": "history",
+      "record_count": 122,
+      "columns": [
+        "name",
+        "bundesland",
+        "kreis",
+        "ort",
+        "beginn",
+        "ende",
+        "salzarten",
+        "heutiger_zustand",
+        "geschichte"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Salinen_Deutschlands",
+      "updated": "2026-12",
+      "size": 99536,
+      "files": {
+        "csv": {
+          "name": "de-historische-salinen_DE.csv",
+          "size": 75832
+        },
+        "xlsx": {
+          "name": "de-historische-salinen_DE.xlsx",
+          "size": 39110
         }
       }
     },
