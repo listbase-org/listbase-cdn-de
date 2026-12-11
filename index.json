@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-11T02:16:34.575Z",
-  "total_datasets": 633,
-  "total_records": 1895330,
+  "generated": "2026-12-11T02:16:42.994Z",
+  "total_datasets": 634,
+  "total_records": 1895397,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -6030,6 +6030,31 @@
         "xlsx": {
           "name": "de-at-gesundheitsminister_DE.xlsx",
           "size": 8540
+        }
+      }
+    },
+    {
+      "id": "de-at-kurorte",
+      "name": "Kurorte in Österreich",
+      "category": "health",
+      "record_count": 67,
+      "columns": [
+        "kurort",
+        "bundesland",
+        "bezeichnung",
+        "anerkennung"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Kurorte_in_Österreich",
+      "updated": "2026-12",
+      "size": 12375,
+      "files": {
+        "csv": {
+          "name": "de-at-kurorte_DE.csv",
+          "size": 4535
+        },
+        "xlsx": {
+          "name": "de-at-kurorte_DE.xlsx",
+          "size": 9120
         }
       }
     },

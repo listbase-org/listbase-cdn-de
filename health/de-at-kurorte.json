@@ -1,0 +1,448 @@
+{
+  "id": "de-at-kurorte",
+  "name": "Kurorte in Österreich",
+  "title": "Kurorte in Österreich",
+  "description": "Liste der anerkannten Kurorte in Österreich mit Bundesland, Prädikat (z. B. Heilbad, Heilklimatischer Kurort, Luftkurort) und Jahr der Anerkennung.",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Kurorte_in_Österreich",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kurorte_in_Österreich",
+  "updated": "2026-12",
+  "record_count": 67,
+  "columns": [
+    {
+      "key": "kurort",
+      "label": "Kurort",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "bezeichnung",
+      "label": "Bezeichnung",
+      "type": "string"
+    },
+    {
+      "key": "anerkennung",
+      "label": "Anerkennung",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kurort": "Aflenz",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1920"
+    },
+    {
+      "kurort": "Altaussee",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1906"
+    },
+    {
+      "kurort": "Althofen",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1977"
+    },
+    {
+      "kurort": "Aspach",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1974"
+    },
+    {
+      "kurort": "Baden (bei Wien)",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Thermalbad, Schwefel, Luftkurort",
+      "anerkennung": "historisch 1903 1969"
+    },
+    {
+      "kurort": "Bad Bleiberg",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser, Heilstollen",
+      "anerkennung": "1978 2010"
+    },
+    {
+      "kurort": "Bad Blumau",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle), Therme",
+      "anerkennung": "2001"
+    },
+    {
+      "kurort": "Bad Deutsch-Altenburg",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Thermalbad, Jod-Schwefel",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "Bad Eisenkappel",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilbad (Heilquelle), Thermalbad, Luftkurort",
+      "anerkennung": "1981"
+    },
+    {
+      "kurort": "Bad Gastein",
+      "bundesland": "Salzburg",
+      "bezeichnung": "Heilbad (Heilquelle), radonhaltige Akratotherme, Thermalbad, Heilstollen",
+      "anerkennung": "historisch 1961"
+    },
+    {
+      "kurort": "Bad Gleichenberg",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1908"
+    },
+    {
+      "kurort": "Bad Hofgastein",
+      "bundesland": "Salzburg",
+      "bezeichnung": "Heilbad (Heilquelle), radonhaltige Akratotherme, Thermalbad",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "Bad Goisern",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Luftkurort",
+      "anerkennung": "1931 1931 1964"
+    },
+    {
+      "kurort": "Bad Hall",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Sole",
+      "anerkennung": "1964"
+    },
+    {
+      "kurort": "Bad Häring",
+      "bundesland": "Tirol",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1996"
+    },
+    {
+      "kurort": "Bad Ischl",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Sole",
+      "anerkennung": "historisch 1960"
+    },
+    {
+      "kurort": "Bad Kleinkirchheim",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser",
+      "anerkennung": "1977"
+    },
+    {
+      "kurort": "Bad Kreuzen",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": ""
+    },
+    {
+      "kurort": "Bad Leonfelden",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilpeloid)",
+      "anerkennung": "1961"
+    },
+    {
+      "kurort": "Bad Loipersdorf",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle), Therme",
+      "anerkennung": "2019"
+    },
+    {
+      "kurort": "Bad Mitterndorf",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser, Moorbad (Heilmoor), Heilklimatischer Kurort",
+      "anerkennung": "2002"
+    },
+    {
+      "kurort": "Bad Pirawarth",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilbad (Heilquelle),",
+      "anerkennung": "1908 2005"
+    },
+    {
+      "kurort": "Bad Radkersburg",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle), Therme",
+      "anerkennung": "1975 2005"
+    },
+    {
+      "kurort": "Bad Sauerbrunn",
+      "bundesland": "Burgenland",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1910"
+    },
+    {
+      "kurort": "Bad Schallerbach",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1963"
+    },
+    {
+      "kurort": "Bad Schönau",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1973"
+    },
+    {
+      "kurort": "Bad Schwanberg",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilmoor)",
+      "anerkennung": "2019"
+    },
+    {
+      "kurort": "Bad Tatzmannsdorf",
+      "bundesland": "Burgenland",
+      "bezeichnung": "Heilbad (Heilquelle)",
+      "anerkennung": "1995"
+    },
+    {
+      "kurort": "Bad Vigaun",
+      "bundesland": "Salzburg",
+      "bezeichnung": "Heilbad (Heilquelle), Therme",
+      "anerkennung": "2001"
+    },
+    {
+      "kurort": "Bad Vöslau",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "Bad Waltersdorf",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser",
+      "anerkennung": "2006"
+    },
+    {
+      "kurort": "Bad Wimsbach-Neydharting",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Moorbad",
+      "anerkennung": "1951"
+    },
+    {
+      "kurort": "Bad Zell",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Heilbad (Heilquelle), kaltes radonhaltiges Heilwasser",
+      "anerkennung": "1976"
+    },
+    {
+      "kurort": "Dellach im Drautal",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Luftkurort, Speleotherapie",
+      "anerkennung": "1965"
+    },
+    {
+      "kurort": "Fischbach",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Höhenluftkurort",
+      "anerkennung": "2003"
+    },
+    {
+      "kurort": "Fresach",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1975"
+    },
+    {
+      "kurort": "Gallspach",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1961"
+    },
+    {
+      "kurort": "Galtür",
+      "bundesland": "Tirol",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1997"
+    },
+    {
+      "kurort": "Gars am Kamp",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2003"
+    },
+    {
+      "kurort": "Gmunden",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1964"
+    },
+    {
+      "kurort": "Großpertholz",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Moorbad",
+      "anerkennung": "1983"
+    },
+    {
+      "kurort": "Gröbming",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "2014"
+    },
+    {
+      "kurort": "Grundlsee",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2017"
+    },
+    {
+      "kurort": "Harbach",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Moorbad",
+      "anerkennung": "1982"
+    },
+    {
+      "kurort": "Krakau",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2003"
+    },
+    {
+      "kurort": "Kötschach-Mauthen",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1976"
+    },
+    {
+      "kurort": "Laßnitzhöhe",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2006"
+    },
+    {
+      "kurort": "Litschau",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2004"
+    },
+    {
+      "kurort": "Mallnitz",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1976"
+    },
+    {
+      "kurort": "Millstatt",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1979"
+    },
+    {
+      "kurort": "Mönichkirchen",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilklimatischer Kurort, Höhenklima",
+      "anerkennung": "1967"
+    },
+    {
+      "kurort": "Obervellach",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1975"
+    },
+    {
+      "kurort": "Pörtschach am Wörther See",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Badeort, Luftkurort",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "Puchberg am Schneeberg",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilklimatischer Kurort, Höhenklima",
+      "anerkennung": "1964"
+    },
+    {
+      "kurort": "Ramsau am Dachstein",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2004"
+    },
+    {
+      "kurort": "Reichenau an der Rax",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1928"
+    },
+    {
+      "kurort": "Sankt Radegund bei Graz",
+      "bundesland": "Steiermark",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1908"
+    },
+    {
+      "kurort": "Sankt Veit im Pongau",
+      "bundesland": "Salzburg",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1989"
+    },
+    {
+      "kurort": "Seeboden am Millstätter See",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1986"
+    },
+    {
+      "kurort": "Semmering",
+      "bundesland": "Niederösterreich",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "St. Wolfgang im Salzkammergut",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1971"
+    },
+    {
+      "kurort": "Warmbad Villach",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilbad (Heilquelle), Akratothermalwasser, Thermalbad",
+      "anerkennung": "historisch"
+    },
+    {
+      "kurort": "Weißensee",
+      "bundesland": "Kärnten",
+      "bezeichnung": "Heilklimatischer Kurort",
+      "anerkennung": "1979"
+    },
+    {
+      "kurort": "Windischgarsten",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1964"
+    },
+    {
+      "kurort": "Weyer",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "2008"
+    },
+    {
+      "kurort": "Wolfsegg am Hausruck",
+      "bundesland": "Oberösterreich",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1965"
+    },
+    {
+      "kurort": "Zell am See",
+      "bundesland": "Salzburg",
+      "bezeichnung": "Luftkurort",
+      "anerkennung": "1961"
+    }
+  ],
+  "meta": {
+    "title": "Kurorte in Österreich - Free Download",
+    "description": "Liste der anerkannten Kurorte in Österreich mit Bundesland, Prädikat (z. B. Heilbad, Heilklimatischer Kurort, Luftkurort) und Jahr der Anerkennung. Contains 67 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kurorte in Österreich | ListBase",
+    "seo_description": "Download Kurorte in Österreich — 67 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 67 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Kurorte_in_Österreich"
+    ]
+  }
+}
