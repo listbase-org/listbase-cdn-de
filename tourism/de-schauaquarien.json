@@ -1,0 +1,610 @@
+{
+  "id": "de-schauaquarien",
+  "name": "Schauaquarien in Deutschland",
+  "title": "Schauaquarien in Deutschland",
+  "description": "Liste öffentlicher Schauaquarien und Großaquarien in Deutschland mit Ort, Eröffnungs- und ggf. Schließungsjahr, Wasservolumen, Anzahl der Schaubecken und Besucherzahlen.",
+  "category": "tourism",
+  "source": "https://de.wikipedia.org/wiki/Liste_von_Schauaquarien_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_von_Schauaquarien_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "eroeffnung",
+      "label": "Eroeffnung",
+      "type": "number"
+    },
+    {
+      "key": "schliessung",
+      "label": "Schliessung",
+      "type": "string"
+    },
+    {
+      "key": "volumen_gesamt_liter",
+      "label": "Volumen Gesamt Liter",
+      "type": "number"
+    },
+    {
+      "key": "volumen_groesstes_becken_liter",
+      "label": "Volumen Groesstes Becken Liter",
+      "type": "number"
+    },
+    {
+      "key": "anzahl_schaubecken",
+      "label": "Anzahl Schaubecken",
+      "type": "number"
+    },
+    {
+      "key": "besucher_pro_jahr_max",
+      "label": "Besucher Pro Jahr Max",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Albaquarium",
+      "ort": "Albstadt",
+      "eroeffnung": "1957",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "22.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 40,
+      "besucher_pro_jahr_max": "8.500",
+      "website": "albaquarium.de"
+    },
+    {
+      "name": "Aquadome Bad Wiessee",
+      "ort": "Bad Wiessee",
+      "eroeffnung": "2010",
+      "schliessung": "2024",
+      "volumen_gesamt_liter": "60.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 5,
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Aquarium Berlin",
+      "ort": "Berlin",
+      "eroeffnung": "1913",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "700.000",
+      "volumen_groesstes_becken_liter": 130000,
+      "anzahl_schaubecken": 79,
+      "besucher_pro_jahr_max": "3.700.000 (2019, Aquarium und Zoo zusammen)",
+      "website": ""
+    },
+    {
+      "name": "Sea Life Berlin",
+      "ort": "Berlin",
+      "eroeffnung": "2003",
+      "schliessung": "Dez. 2024",
+      "volumen_gesamt_liter": "500.000",
+      "volumen_groesstes_becken_liter": 300000,
+      "anzahl_schaubecken": 37,
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com (Memento vom 24. Juli 2024 im Internet Archive)"
+    },
+    {
+      "name": "Biosphaerium Elbtalaue",
+      "ort": "Bleckede",
+      "eroeffnung": "2011",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "70.000",
+      "volumen_groesstes_becken_liter": 32000,
+      "anzahl_schaubecken": 8,
+      "besucher_pro_jahr_max": "29.000",
+      "website": "biosphaerium.de"
+    },
+    {
+      "name": "Tierpark und Fossilium Bochum",
+      "ort": "Bochum",
+      "eroeffnung": "1988",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 189 000",
+      "volumen_groesstes_becken_liter": 170000,
+      "anzahl_schaubecken": 25,
+      "besucher_pro_jahr_max": "",
+      "website": "tierpark-bochum.de"
+    },
+    {
+      "name": "Museum Koenig (Unterwasserlandschaft)",
+      "ort": "Bonn",
+      "eroeffnung": "2017",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 16 000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 18,
+      "besucher_pro_jahr_max": "123.000",
+      "website": "bonn.leibniz-lib.de"
+    },
+    {
+      "name": "Nordseeaquarium",
+      "ort": "Borkum",
+      "eroeffnung": "2016 (komplett erneuert)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": 15000,
+      "anzahl_schaubecken": 16,
+      "besucher_pro_jahr_max": "",
+      "website": "borkum.de"
+    },
+    {
+      "name": "Zoo am Meer",
+      "ort": "Bremerhaven",
+      "eroeffnung": "2013",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "200.000",
+      "volumen_groesstes_becken_liter": 100000,
+      "anzahl_schaubecken": 9,
+      "besucher_pro_jahr_max": "330.000",
+      "website": "zoo-am-meer-bremerhaven.de"
+    },
+    {
+      "name": "Klimahaus Bremerhaven",
+      "ort": "Bremerhaven",
+      "eroeffnung": "2009",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "1.000.000",
+      "volumen_groesstes_becken_liter": 250000,
+      "anzahl_schaubecken": 12,
+      "besucher_pro_jahr_max": "600000",
+      "website": "klimahaus-bremerhaven.de"
+    },
+    {
+      "name": "Meereszentrum Fehmarn",
+      "ort": "Burg",
+      "eroeffnung": "1997",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "4.000.000",
+      "volumen_groesstes_becken_liter": 400000,
+      "anzahl_schaubecken": 40,
+      "besucher_pro_jahr_max": "450.000",
+      "website": "meereszentrum.de"
+    },
+    {
+      "name": "Aquarium am Hafen",
+      "ort": "Büsum",
+      "eroeffnung": "2023",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": 24000,
+      "anzahl_schaubecken": 35,
+      "besucher_pro_jahr_max": "",
+      "website": "aquarium-buesum.de"
+    },
+    {
+      "name": "Sea-Star-Aquarium",
+      "ort": "Coburg",
+      "eroeffnung": "2001",
+      "schliessung": "2011",
+      "volumen_gesamt_liter": "> 130 000",
+      "volumen_groesstes_becken_liter": 130000,
+      "anzahl_schaubecken": 60,
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Sea Life Cuxhaven",
+      "ort": "Cuxhaven",
+      "eroeffnung": "2008",
+      "schliessung": "2008",
+      "volumen_gesamt_liter": "400.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 30,
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Naturmuseum Dortmund",
+      "ort": "Dortmund",
+      "eroeffnung": "2020",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "100.000",
+      "volumen_groesstes_becken_liter": 100000,
+      "anzahl_schaubecken": 1,
+      "besucher_pro_jahr_max": "150000",
+      "website": "dortmund.de"
+    },
+    {
+      "name": "Sea Life Dresden",
+      "ort": "Dresden",
+      "eroeffnung": "2004",
+      "schliessung": "2008",
+      "volumen_gesamt_liter": "400.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 30,
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Aquarium Duisburg",
+      "ort": "Duisburg",
+      "eroeffnung": "1957",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "40.000",
+      "volumen_groesstes_becken_liter": 22000,
+      "anzahl_schaubecken": 30,
+      "besucher_pro_jahr_max": "1000000",
+      "website": "zoo-duisburg.de"
+    },
+    {
+      "name": "Aquazoo-Löbbecke Museum",
+      "ort": "Düsseldorf",
+      "eroeffnung": "2017 (Wiedereröffnung)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "613.000",
+      "volumen_groesstes_becken_liter": 245000,
+      "anzahl_schaubecken": 80,
+      "besucher_pro_jahr_max": "520.000",
+      "website": "duesseldorf.de"
+    },
+    {
+      "name": "Aquarium Erfurt",
+      "ort": "Erfurt",
+      "eroeffnung": "1953",
+      "schliessung": "2017",
+      "volumen_gesamt_liter": "65.000",
+      "volumen_groesstes_becken_liter": 12000,
+      "anzahl_schaubecken": 46,
+      "besucher_pro_jahr_max": "60000",
+      "website": "zoopark-erfurt.de"
+    },
+    {
+      "name": "Exotarium Frankfurt",
+      "ort": "Frankfurt",
+      "eroeffnung": "1957",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "150.000",
+      "volumen_groesstes_becken_liter": 42000,
+      "anzahl_schaubecken": 53,
+      "besucher_pro_jahr_max": "900000",
+      "website": "zoo-frankfurt.de"
+    },
+    {
+      "name": "Legoland Atlantis bei Sea Life",
+      "ort": "Günzburg",
+      "eroeffnung": "2009",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 535 000",
+      "volumen_groesstes_becken_liter": 535000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "legoland.de"
+    },
+    {
+      "name": "Tropen-Aquarium Hagenbeck",
+      "ort": "Hamburg",
+      "eroeffnung": "2007",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "2.000.000",
+      "volumen_groesstes_becken_liter": 1800000,
+      "anzahl_schaubecken": 29,
+      "besucher_pro_jahr_max": "",
+      "website": "hagenbeck.de"
+    },
+    {
+      "name": "Sea Life Hannover",
+      "ort": "Hannover",
+      "eroeffnung": "2007",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 300 000",
+      "volumen_groesstes_becken_liter": 300000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Aquarium Helgoland",
+      "ort": "Helgoland",
+      "eroeffnung": "1902 (Renovierung 1998)",
+      "schliessung": "2015",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 19,
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Naturkundemuseum Karlsruhe",
+      "ort": "Karlsruhe",
+      "eroeffnung": "1962 (Neueröffnung Vivarium)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 240 000",
+      "volumen_groesstes_becken_liter": 240000,
+      "anzahl_schaubecken": 30,
+      "besucher_pro_jahr_max": "150.000",
+      "website": "smnk.de"
+    },
+    {
+      "name": "Aquarium Geomar",
+      "ort": "Kiel",
+      "eroeffnung": "1972",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": 11000,
+      "anzahl_schaubecken": 32,
+      "besucher_pro_jahr_max": "80.000",
+      "website": "aquarium-geomar.de"
+    },
+    {
+      "name": "Aquarium Köln",
+      "ort": "Köln",
+      "eroeffnung": "1971",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "150.000",
+      "volumen_groesstes_becken_liter": 45000,
+      "anzahl_schaubecken": 70,
+      "besucher_pro_jahr_max": "1350000",
+      "website": "koelnerzoo.de"
+    },
+    {
+      "name": "Sea Life Königswinter",
+      "ort": "Königswinter",
+      "eroeffnung": "2005",
+      "schliessung": "2022",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Sea Life Konstanz",
+      "ort": "Konstanz",
+      "eroeffnung": "1999",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 320 000",
+      "volumen_groesstes_becken_liter": 320000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Aquarium Leipzig",
+      "ort": "Leipzig",
+      "eroeffnung": "1910 (Kompl. Sanierung 2022)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "320.000",
+      "volumen_groesstes_becken_liter": 120000,
+      "anzahl_schaubecken": 52,
+      "besucher_pro_jahr_max": "2000000",
+      "website": "zoo-leipzig.de"
+    },
+    {
+      "name": "Aquarium Hellabrunn",
+      "ort": "München",
+      "eroeffnung": "1938 (2012 Renovierung)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "150.000",
+      "volumen_groesstes_becken_liter": 100000,
+      "anzahl_schaubecken": 24,
+      "besucher_pro_jahr_max": "2500000",
+      "website": "hellabrunn.de"
+    },
+    {
+      "name": "Sea Life München",
+      "ort": "München",
+      "eroeffnung": "2006",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "700.000",
+      "volumen_groesstes_becken_liter": 400000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Sea Life Nürnberg",
+      "ort": "Nürnberg",
+      "eroeffnung": "2005",
+      "schliessung": "2007",
+      "volumen_gesamt_liter": "> 250 000",
+      "volumen_groesstes_becken_liter": 250000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": ""
+    },
+    {
+      "name": "Sea Life Oberhausen",
+      "ort": "Oberhausen",
+      "eroeffnung": "2002",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "2.000.000",
+      "volumen_groesstes_becken_liter": 1500000,
+      "anzahl_schaubecken": 50,
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Exotarium Oberhof (Aquariumabteilung)",
+      "ort": "Oberhof",
+      "eroeffnung": "2005",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": 40000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "exotarium-oberhof.de"
+    },
+    {
+      "name": "Meeresaquarium am Fichtelberg",
+      "ort": "Oberwiesenthal",
+      "eroeffnung": "2011",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": 23000,
+      "anzahl_schaubecken": 39,
+      "besucher_pro_jahr_max": "36.000",
+      "website": "meeresaquarium-oberwiesenthal.de"
+    },
+    {
+      "name": "Tetra-Aquarium Osnabrück",
+      "ort": "Osnabrück",
+      "eroeffnung": "1989",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "150.000",
+      "volumen_groesstes_becken_liter": 25000,
+      "anzahl_schaubecken": 22,
+      "besucher_pro_jahr_max": "1000000",
+      "website": "zoo-osnabrueck.de"
+    },
+    {
+      "name": "Sea Life Speyer",
+      "ort": "Speyer",
+      "eroeffnung": "2003",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 320 000",
+      "volumen_groesstes_becken_liter": 320000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Ozeaneum Stralsund",
+      "ort": "Stralsund",
+      "eroeffnung": "2008",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 2 600 000",
+      "volumen_groesstes_becken_liter": 2600000,
+      "anzahl_schaubecken": 50,
+      "besucher_pro_jahr_max": "594.000",
+      "website": "deutsches-meeresmuseum.de"
+    },
+    {
+      "name": "Deutsches Meeresmuseum",
+      "ort": "Stralsund",
+      "eroeffnung": "1975",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 700 000",
+      "volumen_groesstes_becken_liter": 700000,
+      "anzahl_schaubecken": 31,
+      "besucher_pro_jahr_max": "850.000",
+      "website": "deutsches-meeresmuseum.de"
+    },
+    {
+      "name": "Aquarium-Terrarium Wilhelma",
+      "ort": "Stuttgart",
+      "eroeffnung": "1967",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "500.000",
+      "volumen_groesstes_becken_liter": 17000,
+      "anzahl_schaubecken": 71,
+      "besucher_pro_jahr_max": "1800000",
+      "website": "wilhelma.de"
+    },
+    {
+      "name": "Sea Life Timmendorfer Strand",
+      "ort": "Timmendorfer Strand",
+      "eroeffnung": "1996",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 220 000",
+      "volumen_groesstes_becken_liter": 220000,
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "visitsealife.com"
+    },
+    {
+      "name": "Multimar Wattforum",
+      "ort": "Tönning",
+      "eroeffnung": "1999",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "500.000",
+      "volumen_groesstes_becken_liter": 250000,
+      "anzahl_schaubecken": 37,
+      "besucher_pro_jahr_max": "200.000 (etwa)",
+      "website": "multimar-wattforum.de"
+    },
+    {
+      "name": "Ostseestation Travemünde",
+      "ort": "Travemünde",
+      "eroeffnung": "2018 (Neueröffnung)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 25,
+      "besucher_pro_jahr_max": "",
+      "website": "ostseestation-travemuende.de"
+    },
+    {
+      "name": "Tiergarten Ulm",
+      "ort": "Ulm",
+      "eroeffnung": "1966 (Aquarienhaus)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "",
+      "volumen_groesstes_becken_liter": "280.000 (Donautunnel)",
+      "anzahl_schaubecken": 37,
+      "besucher_pro_jahr_max": "",
+      "website": "tiergarten.ulm.de"
+    },
+    {
+      "name": "Müritzeum",
+      "ort": "Waren (Müritz)",
+      "eroeffnung": "2007",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "200.000",
+      "volumen_groesstes_becken_liter": 105000,
+      "anzahl_schaubecken": 26,
+      "besucher_pro_jahr_max": "175.000 (etwa)",
+      "website": "mueritzeum.de"
+    },
+    {
+      "name": "Sylt Aquarium",
+      "ort": "Westerland",
+      "eroeffnung": "2004",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "1000.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": 25,
+      "besucher_pro_jahr_max": "",
+      "website": "syltaquarium.de"
+    },
+    {
+      "name": "Aquarium Wilhelmshaven",
+      "ort": "Wilhelmshaven",
+      "eroeffnung": "2002",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "600.000",
+      "volumen_groesstes_becken_liter": "",
+      "anzahl_schaubecken": "",
+      "besucher_pro_jahr_max": "",
+      "website": "aquarium-wilhelmshaven.de"
+    },
+    {
+      "name": "Erlebnispark Meeresaquarium",
+      "ort": "Zella-Mehlis",
+      "eroeffnung": "2002 (Neueröffnung)",
+      "schliessung": "geöffnet",
+      "volumen_gesamt_liter": "> 1 000 000",
+      "volumen_groesstes_becken_liter": 1000000,
+      "anzahl_schaubecken": 60,
+      "besucher_pro_jahr_max": "ca. 400.000",
+      "website": "meeresaquarium-zella-mehlis.de"
+    }
+  ],
+  "meta": {
+    "title": "Schauaquarien in Deutschland - Free Download",
+    "description": "Liste öffentlicher Schauaquarien und Großaquarien in Deutschland mit Ort, Eröffnungs- und ggf. Schließungsjahr, Wasservolumen, Anzahl der Schaubecken und Besucherzahlen. Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Schauaquarien in Deutschland | ListBase",
+    "seo_description": "Download Schauaquarien in Deutschland — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_von_Schauaquarien_in_Deutschland"
+    ]
+  }
+}

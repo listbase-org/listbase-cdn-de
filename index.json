@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-10T02:10:12.989Z",
-  "total_datasets": 632,
-  "total_records": 1895281,
+  "generated": "2026-12-11T02:16:34.575Z",
+  "total_datasets": 633,
+  "total_records": 1895330,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -17743,6 +17743,36 @@
         "xlsx": {
           "name": "de-naturparks_DE.xlsx",
           "size": 19757
+        }
+      }
+    },
+    {
+      "id": "de-schauaquarien",
+      "name": "Schauaquarien in Deutschland",
+      "category": "tourism",
+      "record_count": 49,
+      "columns": [
+        "name",
+        "ort",
+        "eroeffnung",
+        "schliessung",
+        "volumen_gesamt_liter",
+        "volumen_groesstes_becken_liter",
+        "anzahl_schaubecken",
+        "besucher_pro_jahr_max",
+        "website"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Schauaquarien_in_Deutschland",
+      "updated": "2026-12",
+      "size": 18703,
+      "files": {
+        "csv": {
+          "name": "de-schauaquarien_DE.csv",
+          "size": 5269
+        },
+        "xlsx": {
+          "name": "de-schauaquarien_DE.xlsx",
+          "size": 10433
         }
       }
     },
