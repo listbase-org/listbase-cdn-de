@@ -1,0 +1,220 @@
+{
+  "id": "de-rechtsanwaltskammern",
+  "name": "Rechtsanwaltskammern in Deutschland",
+  "title": "Rechtsanwaltskammern in Deutschland",
+  "description": "Alle Rechtsanwaltskammern in Deutschland mit Sitz, Bundesland und Zuständigkeitsbereich (Oberlandesgerichts- bzw. Landgerichtsbezirke).",
+  "category": "law",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Rechtsanwaltskammern_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Rechtsanwaltskammern_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "sitz",
+      "label": "Sitz",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "zustaendigkeit",
+      "label": "Zustaendigkeit",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Rechtsanwaltskammer bei dem Bundesgerichtshof",
+      "sitz": "Karlsruhe",
+      "bundesland": "Baden-Württemberg",
+      "zustaendigkeit": "zuständig für die beim Bundesgerichtshof zugelassenen Rechtsanwälte"
+    },
+    {
+      "name": "Rechtsanwaltskammer Freiburg",
+      "sitz": "Freiburg im Breisgau",
+      "bundesland": "Baden-Württemberg",
+      "zustaendigkeit": "Landgerichtsbezirke Baden-Baden, Freiburg, Konstanz, Offenburg, Waldshut-Tiengen"
+    },
+    {
+      "name": "Rechtsanwaltskammer Tübingen",
+      "sitz": "Tübingen",
+      "bundesland": "Baden-Württemberg",
+      "zustaendigkeit": "Landgerichtsbezirke Hechingen, Ravensburg, Rottweil, Tübingen"
+    },
+    {
+      "name": "Rechtsanwaltskammer Karlsruhe",
+      "sitz": "Karlsruhe",
+      "bundesland": "Baden-Württemberg",
+      "zustaendigkeit": "OLG Karlsruhe; Landgerichtsbezirke Karlsruhe, Heidelberg, Mannheim, Mosbach."
+    },
+    {
+      "name": "Rechtsanwaltskammer Stuttgart",
+      "sitz": "Stuttgart",
+      "bundesland": "Baden-Württemberg",
+      "zustaendigkeit": "OLG Stuttgart; Landgerichtsbezirke Ellwangen, Heilbronn, Stuttgart, Ulm"
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Bezirk des Oberlandesgerichts Bamberg",
+      "sitz": "Bamberg",
+      "bundesland": "Bayern",
+      "zustaendigkeit": "OLG Bamberg; Landgerichtsbezirke Aschaffenburg, Bamberg, Bayreuth, Coburg, Hof, Schweinfurt, Würzburg."
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk München",
+      "sitz": "München",
+      "bundesland": "Bayern",
+      "zustaendigkeit": "OLG München; Landgerichtsbezirke Augsburg, Deggendorf, Ingolstadt, Kempten, Landshut, Memmingen, München I und München II, Passau, Traunstein."
+    },
+    {
+      "name": "Rechtsanwaltskammer Nürnberg",
+      "sitz": "Nürnberg",
+      "bundesland": "Bayern",
+      "zustaendigkeit": "OLG Nürnberg; Landgerichtsbezirke Amberg, Ansbach, Nürnberg-Fürth, Regensburg, Weiden."
+    },
+    {
+      "name": "Bundesrechtsanwaltskammer",
+      "sitz": "Berlin (ferner in Brüssel)",
+      "bundesland": "Berlin",
+      "zustaendigkeit": "Dachorganisation der 27 regionalen Rechtsanwaltskammern."
+    },
+    {
+      "name": "Rechtsanwaltskammer Berlin",
+      "sitz": "Berlin",
+      "bundesland": "Berlin",
+      "zustaendigkeit": "Kammergericht Berlin; Landgerichtsbezirk Berlin."
+    },
+    {
+      "name": "Brandenburgische Rechtsanwaltskammer",
+      "sitz": "Brandenburg an der Havel",
+      "bundesland": "Brandenburg",
+      "zustaendigkeit": "OLG Brandenburg; Landgerichtsbezirke Cottbus, Frankfurt (Oder), Neuruppin, Potsdam."
+    },
+    {
+      "name": "Hanseatische Rechtsanwaltskammer Bremen",
+      "sitz": "Bremen",
+      "bundesland": "Bremen",
+      "zustaendigkeit": "OLG Bremen; Landgerichtsbezirk Bremen."
+    },
+    {
+      "name": "Hanseatische Rechtsanwaltskammer Hamburg",
+      "sitz": "Hamburg",
+      "bundesland": "Hamburg",
+      "zustaendigkeit": "HansOLG; Landgerichtsbezirk Hamburg."
+    },
+    {
+      "name": "Rechtsanwaltskammer Frankfurt",
+      "sitz": "Frankfurt am Main",
+      "bundesland": "Hessen",
+      "zustaendigkeit": "OLG Frankfurt; Landgerichtsbezirke Darmstadt, Frankfurt, Gießen, Hanau, Limburg, Wiesbaden."
+    },
+    {
+      "name": "Rechtsanwaltskammer Kassel",
+      "sitz": "Kassel",
+      "bundesland": "Hessen",
+      "zustaendigkeit": "Landgerichtsbezirke Fulda, Kassel, Marburg."
+    },
+    {
+      "name": "Rechtsanwaltskammer Mecklenburg-Vorpommern",
+      "sitz": "Schwerin",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "zustaendigkeit": "OLG Rostock; Landgerichtsbezirke Neubrandenburg, Rostock, Schwerin, Stralsund."
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Braunschweig",
+      "sitz": "Braunschweig",
+      "bundesland": "Niedersachsen",
+      "zustaendigkeit": "OLG Braunschweig; Landgerichtsbezirke Braunschweig, Göttingen."
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Celle",
+      "sitz": "Celle",
+      "bundesland": "Niedersachsen",
+      "zustaendigkeit": "OLG Celle; Landgerichtsbezirke Bückeburg, Hannover, Hildesheim, Lüneburg, Stade, Verden."
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Oldenburg",
+      "sitz": "Oldenburg",
+      "bundesland": "Niedersachsen",
+      "zustaendigkeit": "OLG Oldenburg; Landgerichtsbezirke Aurich, Oldenburg, Osnabrück."
+    },
+    {
+      "name": "Rechtsanwaltskammer Düsseldorf",
+      "sitz": "Düsseldorf",
+      "bundesland": "Nordrhein-Westfalen",
+      "zustaendigkeit": "OLG Düsseldorf; Landgerichtsbezirke Düsseldorf, Duisburg, Kleve, Krefeld, Mönchengladbach, Wuppertal."
+    },
+    {
+      "name": "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Hamm",
+      "sitz": "Hamm",
+      "bundesland": "Nordrhein-Westfalen",
+      "zustaendigkeit": "OLG Hamm; Landgerichtsbezirke Arnsberg, Bielefeld, Bochum, Detmold, Dortmund, Essen, Hagen, Münster, Paderborn, Siegen."
+    },
+    {
+      "name": "Rechtsanwaltskammer Köln",
+      "sitz": "Köln",
+      "bundesland": "Nordrhein-Westfalen",
+      "zustaendigkeit": "OLG Köln; Landgerichtsbezirke Aachen, Bonn, Köln."
+    },
+    {
+      "name": "Rechtsanwaltskammer Koblenz",
+      "sitz": "Koblenz",
+      "bundesland": "Rheinland-Pfalz",
+      "zustaendigkeit": "OLG Koblenz; Landgerichtsbezirke Bad Kreuznach, Koblenz, Mainz, Trier."
+    },
+    {
+      "name": "Pfälzische Rechtsanwaltskammer Zweibrücken",
+      "sitz": "Zweibrücken",
+      "bundesland": "Rheinland-Pfalz",
+      "zustaendigkeit": "OLG Pfalz; Landgerichtsbezirke Frankenthal, Kaiserslautern, Landau, Zweibrücken."
+    },
+    {
+      "name": "Rechtsanwaltskammer des Saarlandes",
+      "sitz": "Saarbrücken",
+      "bundesland": "Saarland",
+      "zustaendigkeit": "OLG Saarland; Landgerichtsbezirk Saarbrücken."
+    },
+    {
+      "name": "Rechtsanwaltskammer Sachsen",
+      "sitz": "Dresden",
+      "bundesland": "Sachsen",
+      "zustaendigkeit": "OLG Dresden; Landgerichtsbezirke Bautzen, Chemnitz, Dresden, Görlitz, Leipzig, Zwickau."
+    },
+    {
+      "name": "Rechtsanwaltskammer des Landes Sachsen-Anhalt",
+      "sitz": "Magdeburg",
+      "bundesland": "Sachsen-Anhalt",
+      "zustaendigkeit": "OLG Naumburg; Landgerichtsbezirke Dessau, Halle, Magdeburg, Stendal."
+    },
+    {
+      "name": "Schleswig-Holsteinische Rechtsanwaltskammer",
+      "sitz": "Schleswig",
+      "bundesland": "Schleswig-Holstein",
+      "zustaendigkeit": "OLG Schleswig-Holstein; Landgerichtsbezirke Flensburg, Itzehoe, Kiel, Lübeck."
+    },
+    {
+      "name": "Rechtsanwaltskammer Thüringen",
+      "sitz": "Erfurt",
+      "bundesland": "Thüringen",
+      "zustaendigkeit": "OLG Thüringen; Landgerichtsbezirke Erfurt, Gera, Meiningen, Mühlhausen."
+    }
+  ],
+  "meta": {
+    "title": "Rechtsanwaltskammern in Deutschland - Free Download",
+    "description": "Alle Rechtsanwaltskammern in Deutschland mit Sitz, Bundesland und Zuständigkeitsbereich (Oberlandesgerichts- bzw. Landgerichtsbezirke). Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rechtsanwaltskammern in Deutschland | ListBase",
+    "seo_description": "Download Rechtsanwaltskammern in Deutschland — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Rechtsanwaltskammern_in_Deutschland"
+    ]
+  }
+}

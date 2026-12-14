@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-14T02:20:07.056Z",
-  "total_datasets": 637,
-  "total_records": 1896924,
+  "generated": "2026-12-14T02:20:16.345Z",
+  "total_datasets": 638,
+  "total_records": 1896953,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -7345,6 +7345,31 @@
         "xlsx": {
           "name": "de-praesidenten-bundesgerichtshof_DE.xlsx",
           "size": 7790
+        }
+      }
+    },
+    {
+      "id": "de-rechtsanwaltskammern",
+      "name": "Rechtsanwaltskammern in Deutschland",
+      "category": "law",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "sitz",
+        "bundesland",
+        "zustaendigkeit"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Rechtsanwaltskammern_in_Deutschland",
+      "updated": "2026-12",
+      "size": 8516,
+      "files": {
+        "csv": {
+          "name": "de-rechtsanwaltskammern_DE.csv",
+          "size": 4343
+        },
+        "xlsx": {
+          "name": "de-rechtsanwaltskammern_DE.xlsx",
+          "size": 8664
         }
       }
     },
