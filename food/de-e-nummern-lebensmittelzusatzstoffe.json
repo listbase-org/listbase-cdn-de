@@ -1,0 +1,3016 @@
+{
+  "id": "de-e-nummern-lebensmittelzusatzstoffe",
+  "name": "E-Nummern: Lebensmittelzusatzstoffe in der EU",
+  "title": "E-Nummern: Lebensmittelzusatzstoffe in der EU",
+  "description": "Liste der in der EU zugelassenen bzw. gelisteten Lebensmittelzusatzstoffe mit E-Nummer, INS-Nummer, Stoffklasse (Farbstoff, Konservierungsstoff usw.), Stoffname, Bemerkungen und ADI-Wert (mg/kg Körpergewicht).",
+  "category": "food",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Lebensmittelzusatzstoffe",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Lebensmittelzusatzstoffe",
+  "updated": "2026-12",
+  "record_count": 370,
+  "columns": [
+    {
+      "key": "e_nummer",
+      "label": "E Nummer",
+      "type": "string"
+    },
+    {
+      "key": "ins",
+      "label": "Ins",
+      "type": "number"
+    },
+    {
+      "key": "klasse",
+      "label": "Klasse",
+      "type": "string"
+    },
+    {
+      "key": "stoffname",
+      "label": "Stoffname",
+      "type": "string"
+    },
+    {
+      "key": "bemerkungen",
+      "label": "Bemerkungen",
+      "type": "string"
+    },
+    {
+      "key": "adi_mg_kg",
+      "label": "Adi Mg Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "e_nummer": "E 100",
+      "ins": "100",
+      "klasse": "Farb.",
+      "stoffname": "Curcumin",
+      "bemerkungen": "Naturfarbstoff, orangegelb",
+      "adi_mg_kg": "3"
+    },
+    {
+      "e_nummer": "E 101",
+      "ins": "101",
+      "klasse": "Farb. (Vit.)",
+      "stoffname": "Riboflavine (G): i) Riboflavin ii) Riboflavin-5-phosphat",
+      "bemerkungen": "Vitamin B 2, kommt in der Milch vor, gelb.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 102",
+      "ins": "102",
+      "klasse": "Farb.",
+      "stoffname": "Tartrazin",
+      "bemerkungen": "Synthetischer Azofarbstoff, gelb Lebensmittel, die Tartrazin enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "10"
+    },
+    {
+      "e_nummer": "E 103",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Acid Orange 6",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 104",
+      "ins": "104",
+      "klasse": "Farb.",
+      "stoffname": "Chinolingelb",
+      "bemerkungen": "Synthetischer Farbstoff, grüngelb EU: Lebensmittel, die Chinolingelb enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "0,5"
+    },
+    {
+      "e_nummer": "E 105",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Acid Yellow 9 (Echtgelb)",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 110",
+      "ins": "110",
+      "klasse": "Farb.",
+      "stoffname": "Gelborange S (Sunsetgelb FCF)",
+      "bemerkungen": "Synthetischer Azofarbstoff, gelb-orange EU: Lebensmittel, die E 110 enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "4"
+    },
+    {
+      "e_nummer": "E 111",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Orange GGN",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 120",
+      "ins": "120",
+      "klasse": "Farb.",
+      "stoffname": "Echtes Karmin",
+      "bemerkungen": "Naturfarbstoff, leicht bis leuchtend rot, wird aus Schildläusen hergestellt",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 121",
+      "ins": "182",
+      "klasse": "Farb.",
+      "stoffname": "Orcein",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 122",
+      "ins": "122",
+      "klasse": "Farb.",
+      "stoffname": "Azorubin",
+      "bemerkungen": "Synthetischer Azofarbstoff, rot Lebensmittel, die Azorubin enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "4"
+    },
+    {
+      "e_nummer": "E 123",
+      "ins": "123",
+      "klasse": "Farb.",
+      "stoffname": "Amaranth",
+      "bemerkungen": "Synthetischer Azofarbstoff, rot",
+      "adi_mg_kg": "0,8"
+    },
+    {
+      "e_nummer": "E 124",
+      "ins": "124",
+      "klasse": "Farb.",
+      "stoffname": "Cochenillerot A",
+      "bemerkungen": "Synthetischer Azofarbstoff, rot EU: Lebensmittel, die Cochenillerot A enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 125",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Food Red 2 (Scharlach GN)",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 126",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Ponceau 6R",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 127",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Erythrosin",
+      "bemerkungen": "Synthetischer Farbstoff, rot",
+      "adi_mg_kg": "0,1"
+    },
+    {
+      "e_nummer": "E 128",
+      "ins": "",
+      "klasse": "Farb.",
+      "stoffname": "Acid Red 1",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 129",
+      "ins": "129",
+      "klasse": "Farb.",
+      "stoffname": "Allurarot AC",
+      "bemerkungen": "Synthetischer Farbstoff, rot Lebensmittel, die E 129 enthalten, müssen seit dem 20. Januar 2010 den Hinweis auf dem Etikett tragen: Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen.",
+      "adi_mg_kg": "7"
+    },
+    {
+      "e_nummer": "E 130",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Anthrachinonblau",
+      "bemerkungen": "Indanthrenblau RS, in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 131",
+      "ins": "131",
+      "klasse": "Farb.",
+      "stoffname": "Patentblau V",
+      "bemerkungen": "Synthetischer Triphenylmethanfarbstoff, hellblau",
+      "adi_mg_kg": "15"
+    },
+    {
+      "e_nummer": "E 132",
+      "ins": "132",
+      "klasse": "Farb.",
+      "stoffname": "Indigotin I",
+      "bemerkungen": "Natürlicher, doch leicht veränderter Farbstoff, dunkelblau",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 133",
+      "ins": "133",
+      "klasse": "Farb.",
+      "stoffname": "Brillantblau FCF",
+      "bemerkungen": "Synthetischer Farbstoff, hellblau",
+      "adi_mg_kg": "18"
+    },
+    {
+      "e_nummer": "E 140",
+      "ins": "140",
+      "klasse": "Farb.",
+      "stoffname": "Chlorophyll und Chlorophylline (G)",
+      "bemerkungen": "Blattgrün (Naturfarbstoff)",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 141",
+      "ins": "141",
+      "klasse": "Farb.",
+      "stoffname": "Kupferhaltige Komplexe der Chlorophylle und Chlorophylline (G): i) kupferhaltige Komplexe der Chlorophylle ii) kupferhaltige Komplexe der Chlorophylline",
+      "bemerkungen": "Kupferchlorophylle, Kupferverbindung des Blattgrüns, stabiler als E 140.",
+      "adi_mg_kg": "15"
+    },
+    {
+      "e_nummer": "E 142",
+      "ins": "142",
+      "klasse": "Farb.",
+      "stoffname": "Grün S",
+      "bemerkungen": "Synthetischer Triphenylmethanfarbstoff",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 150a",
+      "ins": "150a",
+      "klasse": "Farb.",
+      "stoffname": "Einfaches Zuckerkulör",
+      "bemerkungen": "",
+      "adi_mg_kg": "300"
+    },
+    {
+      "e_nummer": "E 150b",
+      "ins": "150b",
+      "klasse": "Farb.",
+      "stoffname": "Sulfitlaugen-Zuckerkulör",
+      "bemerkungen": "gebrannter Zucker, Karamell, braun.",
+      "adi_mg_kg": "300"
+    },
+    {
+      "e_nummer": "E 150c",
+      "ins": "150c",
+      "klasse": "Farb.",
+      "stoffname": "Ammoniak-Zuckerkulör",
+      "bemerkungen": "gebrannter Zucker, Karamell, braun.",
+      "adi_mg_kg": "300"
+    },
+    {
+      "e_nummer": "E 150d",
+      "ins": "150d",
+      "klasse": "Farb.",
+      "stoffname": "Ammonsulfit-Zuckerkulör",
+      "bemerkungen": "gebrannter Zucker, Karamell, braun.",
+      "adi_mg_kg": "300"
+    },
+    {
+      "e_nummer": "E 151",
+      "ins": "151",
+      "klasse": "Farb.",
+      "stoffname": "Brillantschwarz BN",
+      "bemerkungen": "Synthetischer Azofarbstoff. Im Zuge der Neubewertung von E 151 im Jahr 2010 sah die EFSA keinen Anlass, etwas an der Bewertung oder der Zulassung von Brillantschwarz zu ändern.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 152",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "Schwarz 7984",
+      "bemerkungen": "Synthetischer Azofarbstoff. In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 153",
+      "ins": "153",
+      "klasse": "Farb.",
+      "stoffname": "Pflanzenkohle",
+      "bemerkungen": "Holzkohle, schwarz",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 154",
+      "ins": "154",
+      "klasse": "Farb.",
+      "stoffname": "Braun FK",
+      "bemerkungen": "Synthetischer Farbstoff. EU: Braun FK war ausschließlich für „ Kipper “, eine britische Räucherherings-Spezialität, zugelassen. Im Zuge der Neubewertung von E 154 im Jahr 2011 wurde entschieden, dass es aufgrund fehlender Daten nicht mehr verwendet werden soll. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": "0,15"
+    },
+    {
+      "e_nummer": "E 155",
+      "ins": "155",
+      "klasse": "Farb.",
+      "stoffname": "Braun HT",
+      "bemerkungen": "Synthetischer Farbstoff für Süßwaren",
+      "adi_mg_kg": "3"
+    },
+    {
+      "e_nummer": "E 160a",
+      "ins": "160a",
+      "klasse": "Farb.",
+      "stoffname": "Carotin i) Gemischte Carotine ii) Beta-Carotin",
+      "bemerkungen": "Pro-Vitamin A, orangegelb natürlich naturidentisch hergestellt.",
+      "adi_mg_kg": "5 zus. mit E 160e und E 160f"
+    },
+    {
+      "e_nummer": "E 160b",
+      "ins": "160b",
+      "klasse": "Farb.",
+      "stoffname": "i) Annatto Bixin ii) Annatto Norbixin",
+      "bemerkungen": "Naturfarbstoff aus Pflanzensamen, gelb bis orange",
+      "adi_mg_kg": "6 (Bixin), 0.3 (Norbixin)"
+    },
+    {
+      "e_nummer": "E 160c",
+      "ins": "160c",
+      "klasse": "Farb.",
+      "stoffname": "Paprikaextrakt (Capsanthin, Capsorubin)",
+      "bemerkungen": "Naturfarbstoff aus Paprika, orangerot",
+      "adi_mg_kg": "24"
+    },
+    {
+      "e_nummer": "E 160d",
+      "ins": "160d",
+      "klasse": "Farb.",
+      "stoffname": "Lycopin",
+      "bemerkungen": "Naturfarbstoff aus Tomaten und anderen roten Obst- und Gemüsesorten, wie Möhren, Hagebutten, Wassermelonen und Papayas",
+      "adi_mg_kg": "0,5"
+    },
+    {
+      "e_nummer": "E 160e",
+      "ins": "160e",
+      "klasse": "Farb.",
+      "stoffname": "Beta-apo-8-Carotinal",
+      "bemerkungen": "Naturidentisch hergestellt, orangerot",
+      "adi_mg_kg": "5 zus. mit E 160a(ii) und E 160f"
+    },
+    {
+      "e_nummer": "E 160f",
+      "ins": "160f",
+      "klasse": "Farb.",
+      "stoffname": "Beta-apo-8-Carotinsäureethylester (C 30)",
+      "bemerkungen": "Ester von E 160e, orangerot bis gelb. Vitaminwirksam. Kommt natürlicherweise in Gemüse, Zitrusfrüchten und Gras vor. In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "5 zus. mit E 160a(ii) und E 160e"
+    },
+    {
+      "e_nummer": "E 161a",
+      "ins": "161a",
+      "klasse": "Farb.",
+      "stoffname": "Flavoxanthin",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 161b",
+      "ins": "161b",
+      "klasse": "Farb. (Vit.)",
+      "stoffname": "Lutein",
+      "bemerkungen": "Gelber Blütenfarbstoff aus der Gruppe der Xanthophylle. Kommt in grünen Pflanzen und Tagetesblüten vor. Verwendung für Süß- und Backwaren sowie Getränke (max. 500 mg/kg).",
+      "adi_mg_kg": "2,0"
+    },
+    {
+      "e_nummer": "E 161c",
+      "ins": "161c",
+      "klasse": "Farb.",
+      "stoffname": "Kryptoxanthin",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 161d",
+      "ins": "161d",
+      "klasse": "Farb.",
+      "stoffname": "Rubixanthin",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 161e",
+      "ins": "161e",
+      "klasse": "Farb.",
+      "stoffname": "Violaxanthin",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 161f",
+      "ins": "161f",
+      "klasse": "Farb.",
+      "stoffname": "Rhodoxanthin",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 161g",
+      "ins": "161g",
+      "klasse": "Farb.",
+      "stoffname": "Canthaxanthin",
+      "bemerkungen": "Naturidentisch hergestellt, orangerot EU: Canthaxanthin ist ausschließlich für die französische Wurstsorte Saucisses de Strasbourg (max. 15 mg/kg) zugelassen. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": "0,03"
+    },
+    {
+      "e_nummer": "E 162",
+      "ins": "162",
+      "klasse": "Farb.",
+      "stoffname": "Betanin (Betenrot)",
+      "bemerkungen": "Aus Roten Beten gewonnen, rotviolett",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 163",
+      "ins": "163",
+      "klasse": "Farb.",
+      "stoffname": "Anthocyane (G)",
+      "bemerkungen": "Aus Rotwein- Trestern gewonnen: rot, blau und braun",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 170",
+      "ins": "170",
+      "klasse": "Farb., Fest., Säu-Reg., Stab., Mehl., Trenn. (Min.)",
+      "stoffname": "i.) Calciumcarbonat",
+      "bemerkungen": "Mineralstoff, Kreide, Kalk, weiß.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 171",
+      "ins": "171",
+      "klasse": "Farb.",
+      "stoffname": "Titandioxid",
+      "bemerkungen": "Weißes Farbpigment. Mit jeweils 6 Monaten Übergangsfrist seit 7. Januar 2022 in der EU und 15. März 2022 in der Schweiz verboten.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 172",
+      "ins": "172",
+      "klasse": "Farb.",
+      "stoffname": "Eisenoxide und -hydroxide (G)",
+      "bemerkungen": "Gelbe, rote und schwarze Farbpigmente",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 173",
+      "ins": "173",
+      "klasse": "Farb.",
+      "stoffname": "Aluminium",
+      "bemerkungen": "Metall-Pigmente",
+      "adi_mg_kg": "0,14"
+    },
+    {
+      "e_nummer": "E 174",
+      "ins": "174",
+      "klasse": "Farb.",
+      "stoffname": "Silber",
+      "bemerkungen": "Metall-Pigmente",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 175",
+      "ins": "175",
+      "klasse": "Farb.",
+      "stoffname": "Gold",
+      "bemerkungen": "Metall-Pigmente",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 180",
+      "ins": "180",
+      "klasse": "Farb.",
+      "stoffname": "Litholrubin BK",
+      "bemerkungen": "Rotes Farbpigment, nur für Käserinde",
+      "adi_mg_kg": "1,5"
+    },
+    {
+      "e_nummer": "E 181",
+      "ins": "-",
+      "klasse": "Farb.",
+      "stoffname": "gebrannte Schwarzerde",
+      "bemerkungen": "Färbung von Käserinden. In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 200",
+      "ins": "200",
+      "klasse": "Kons.",
+      "stoffname": "Sorbinsäure",
+      "bemerkungen": "Sorbinsäure, die natürlicherweise in den Früchten der Eberesche / Vogelbeere (Sorbus aucuparia) enthalten ist, hemmt das Wachstum von Hefen, Schimmelpilzen und einigen Bakterien.",
+      "adi_mg_kg": "25 (Summe E 200, E 202 und E 203)"
+    },
+    {
+      "e_nummer": "E 201",
+      "ins": "201",
+      "klasse": "Kons.",
+      "stoffname": "Natriumsorbat",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "25 (Summe E 200, E 202 und E 203)"
+    },
+    {
+      "e_nummer": "E 202",
+      "ins": "202",
+      "klasse": "Kons.",
+      "stoffname": "Kaliumsorbat",
+      "bemerkungen": "Salze der Sorbinsäure E 200. Hemmen das Wachstum von Hefen, Schimmelpilzen und einigen Bakterien.",
+      "adi_mg_kg": "25 (Summe E 200, E 202 und E 203)"
+    },
+    {
+      "e_nummer": "E 203",
+      "ins": "203",
+      "klasse": "Kons.",
+      "stoffname": "Calciumsorbat",
+      "bemerkungen": "In der EU nicht mehr zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 210",
+      "ins": "210",
+      "klasse": "Kons.",
+      "stoffname": "Benzoesäure",
+      "bemerkungen": "Benzoesäure ist als organische Säure in Preiselbeeren, Heidelbeeren und vielen anderen Früchten enthalten. Sie hemmt in sauren Lebensmitteln das Wachstum von Hefen und Bakterien.",
+      "adi_mg_kg": "5 (Summe E 210, E 211, E 212 und E 213)"
+    },
+    {
+      "e_nummer": "E 211",
+      "ins": "211",
+      "klasse": "Kons.",
+      "stoffname": "Natriumbenzoat",
+      "bemerkungen": "Salze der Benzoesäure E 210",
+      "adi_mg_kg": "5 (Summe E 210, E 211, E 212 und E 213)"
+    },
+    {
+      "e_nummer": "E 212",
+      "ins": "212",
+      "klasse": "Kons.",
+      "stoffname": "Kaliumbenzoat",
+      "bemerkungen": "Salze der Benzoesäure E 210",
+      "adi_mg_kg": "5 (Summe E 210, E 211, E 212 und E 213)"
+    },
+    {
+      "e_nummer": "E 213",
+      "ins": "213",
+      "klasse": "Kons.",
+      "stoffname": "Calciumbenzoat",
+      "bemerkungen": "Salze der Benzoesäure E 210",
+      "adi_mg_kg": "5 (Summe E 210, E 211, E 212 und E 213)"
+    },
+    {
+      "e_nummer": "E 214",
+      "ins": "214",
+      "klasse": "Kons.",
+      "stoffname": "4-Hydroxybenzoesäure ­ethylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 215",
+      "ins": "215",
+      "klasse": "Kons.",
+      "stoffname": "Natrium-4-hydroxybenzoesäure­ethylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 216",
+      "ins": "216",
+      "klasse": "Kons.",
+      "stoffname": "4-Hydroxybenzoesäure ­propylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 217",
+      "ins": "217",
+      "klasse": "Kons.",
+      "stoffname": "Natrium-4-hydroxybenzoesäure­propylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 218",
+      "ins": "218",
+      "klasse": "Kons.",
+      "stoffname": "4-Hydroxybenzoesäure ­methylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 219",
+      "ins": "219",
+      "klasse": "Kons.",
+      "stoffname": "Natrium-4-hydroxybenzoesäure­methylester",
+      "bemerkungen": "Ester der Para-Hydroxybenzoesäure sowie deren Natriumsalze hemmen das Wachstum von Hefen und Schimmel. EU: Seit 2006 sind E 216 und E 217 nicht mehr in der EU als Lebensmittelzusatzstoffe zugelassen. Schweiz: E 216 und E 217 sind nicht zugelassen.",
+      "adi_mg_kg": "10 (Summe PHB-Methyl- und Ethylester)"
+    },
+    {
+      "e_nummer": "E 220",
+      "ins": "220",
+      "klasse": "Anti., Bleich., Farb-St., Kons., Mehl.",
+      "stoffname": "Schwefeldioxid / Schweflige Säure",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 221",
+      "ins": "221",
+      "klasse": "Anti., Bleich., Farb-St., Kons., Mehl.",
+      "stoffname": "Natriumsulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 222",
+      "ins": "222",
+      "klasse": "Anti., Farb-St., Kons.",
+      "stoffname": "Natriumhydrogensulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 223",
+      "ins": "223",
+      "klasse": "Anti., Bleich., Farb-St., Kons., Mehl.",
+      "stoffname": "Natriumdisulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 224",
+      "ins": "224",
+      "klasse": "Anti., Bleich., Farb-St., Kons., Mehl.",
+      "stoffname": "Kaliumdisulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 225",
+      "ins": "-",
+      "klasse": "Kons.",
+      "stoffname": "Calciumdisulfit / Calciumpyrosulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 226",
+      "ins": "226",
+      "klasse": "Anti., Farb-St., Kons.",
+      "stoffname": "Calciumsulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 227",
+      "ins": "227",
+      "klasse": "Anti., Farb-St., Kons.",
+      "stoffname": "Calciumhydrogensulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 228",
+      "ins": "228",
+      "klasse": "Anti., Farb-St., Kons.",
+      "stoffname": "Kaliumhydrogensulfit",
+      "bemerkungen": "Schweflige Säure und deren Salze wirken gegen Hefen, Pilze und Bakterien. Sie reagieren auf verschiedene Weise mit vielen Lebensmittelinhaltsstoffen und wirken beispielsweise dem Abbau von Farbstoffen, Vitaminen und Aromen durch Sauerstoffeinfluss entgegen. Thiamin wird durch Sulfite zerstört. E 225 in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 230",
+      "ins": "230",
+      "klasse": "Kons.",
+      "stoffname": "Biphenyl",
+      "bemerkungen": "In der EU und der Schweiz nicht mehr zugelassen",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 231",
+      "ins": "231",
+      "klasse": "Kons.",
+      "stoffname": "Orthophenylphenol",
+      "bemerkungen": "EU: Ausschließlich zur Oberflächenbehandlung von Zitrusfrüchten (max. 12 mg/kg) zugelassen. Gemäß der Richtlinie 2003/114/EG gehört 2-Phenylphenol (Orthophenylphenol und Natriumorthophenylphenol) seit November 2014 nicht mehr zu den Lebensmittelzusatzstoffen, sondern wird den gesetzlichen Regelungen der Pflanzenschutzmittel unterworfen. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 232",
+      "ins": "232",
+      "klasse": "Kons.",
+      "stoffname": "Natrium­orthophenylphenol",
+      "bemerkungen": "EU: Ausschließlich zur Oberflächenbehandlung von Zitrusfrüchten (max. 12 mg/kg) zugelassen. Gemäß der Richtlinie 2003/114/EG gehört 2-Phenylphenol (Orthophenylphenol und Natriumorthophenylphenol) seit November 2014 nicht mehr zu den Lebensmittelzusatzstoffen, sondern wird den gesetzlichen Regelungen der Pflanzenschutzmittel unterworfen. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 233",
+      "ins": "233",
+      "klasse": "Kons.",
+      "stoffname": "Thiabendazol",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 234",
+      "ins": "234",
+      "klasse": "Kons.",
+      "stoffname": "Nisin",
+      "bemerkungen": "Natürlich vorkommendes Antibiotikum. Wirkt gegen die gefährlichen Clostridien und eine Reihe von Bakterien, die in der Milch- und Käseherstellung Fehlaromen hervorrufen können.",
+      "adi_mg_kg": "0,13"
+    },
+    {
+      "e_nummer": "E 235",
+      "ins": "235",
+      "klasse": "Kons.",
+      "stoffname": "Natamycin",
+      "bemerkungen": "Ein von Schimmelpilzen gebildeter Wirkstoff, der antibiotisch auf Hefen und Schimmelpilze, nicht jedoch Bakterien wirkt.",
+      "adi_mg_kg": "0,3"
+    },
+    {
+      "e_nummer": "E 236",
+      "ins": "236",
+      "klasse": "Kons.",
+      "stoffname": "Ameisensäure",
+      "bemerkungen": "EU: Ameisensäure sowie ihr Natrium- und Kaliumsalz sind in der EU nicht mehr als Lebensmittelzusatzstoffe zugelassen, werden jedoch weiterhin in Kosmetika und bei der Haltbarmachung von Tierfutter eingesetzt. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 237",
+      "ins": "237",
+      "klasse": "Kons.",
+      "stoffname": "Natriumformiat",
+      "bemerkungen": "EU: Ameisensäure sowie ihr Natrium- und Kaliumsalz sind in der EU nicht mehr als Lebensmittelzusatzstoffe zugelassen, werden jedoch weiterhin in Kosmetika und bei der Haltbarmachung von Tierfutter eingesetzt. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 238",
+      "ins": "238",
+      "klasse": "Kons.",
+      "stoffname": "Kaliumformiat",
+      "bemerkungen": "EU: Ameisensäure sowie ihr Natrium- und Kaliumsalz sind in der EU nicht mehr als Lebensmittelzusatzstoffe zugelassen, werden jedoch weiterhin in Kosmetika und bei der Haltbarmachung von Tierfutter eingesetzt. Schweiz: Nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 239",
+      "ins": "239",
+      "klasse": "Kons.",
+      "stoffname": "Hexamethylentetramin",
+      "bemerkungen": "Wirkt gegen Bakterien, jedoch kaum gegen Hefen und Schimmel. Hexamethylentetramin ist ausschließlich für die italienische Käsesorte Provolone zugelassen.",
+      "adi_mg_kg": "0,15 (JECFA, 1974)"
+    },
+    {
+      "e_nummer": "E 242",
+      "ins": "242",
+      "klasse": "Kons.",
+      "stoffname": "Dimethyldicarbonat, auch DMDC",
+      "bemerkungen": "Tötet Mikroorganismen in kurzer Zeit – zur Verhinderung von Gärhefen bei Getränkeabfüllung.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 243",
+      "ins": "243",
+      "klasse": "Kons.",
+      "stoffname": "Ethyllaurylarginat, auch LAE",
+      "bemerkungen": "EU: Zur Verbesserung der mikrobiologischen Qualität wärmebehandelter verarbeiteter Fleischerzeugnisse und zur Verhinderung des Wachstums schädlicher Mikroorganismen wie etwa Listeria monocytogenes.",
+      "adi_mg_kg": "0,5"
+    },
+    {
+      "e_nummer": "E 249",
+      "ins": "249",
+      "klasse": "Farb-St., Kons.",
+      "stoffname": "Kaliumnitrit",
+      "bemerkungen": "Zur Nitritpökelsalzherstellung. Nitrite töten verschiedene Bakterienarten, unter anderem Clostridium botulinum, das das hochgiftige Botulinumtoxin produziert.",
+      "adi_mg_kg": "0,07 (als Gesamtnitritgehalt)"
+    },
+    {
+      "e_nummer": "E 250",
+      "ins": "250",
+      "klasse": "Farb-St., Kons.",
+      "stoffname": "Natriumnitrit",
+      "bemerkungen": "Zur Nitritpökelsalzherstellung. Nitrite töten verschiedene Bakterienarten, unter anderem Clostridium botulinum, das das hochgiftige Botulinumtoxin produziert.",
+      "adi_mg_kg": "0,07 (als Gesamtnitritgehalt)"
+    },
+    {
+      "e_nummer": "E 251",
+      "ins": "251",
+      "klasse": "Farb-St., Kons.",
+      "stoffname": "Natriumnitrat",
+      "bemerkungen": "Salpeter zum Pökeln. Als Lebensmittelzusatzstoff wird es gegen Bakterien, insbesondere Clostridium botulinum, den Botulismus-Erreger, eingesetzt.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 252",
+      "ins": "252",
+      "klasse": "Farb-St., Kons.",
+      "stoffname": "Kaliumnitrat",
+      "bemerkungen": "Salpeter zum Pökeln. Als Lebensmittelzusatzstoff wird es gegen Bakterien, insbesondere Clostridium botulinum, den Botulismus-Erreger, eingesetzt.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 260",
+      "ins": "260",
+      "klasse": "Kons., Säu., Säu-Reg.",
+      "stoffname": "Essigsäure",
+      "bemerkungen": "Essigsäure ist die wichtigste der natürlich vorkommenden organischen Säuren. Sie macht Lebensmittel saurer, senkt also ihren pH-Wert soweit ab, dass das Wachstum von Hefen und Bakterien gehemmt wird.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 261",
+      "ins": "261",
+      "klasse": "Kons., Säu-Reg.",
+      "stoffname": "Kaliumacetate (G)",
+      "bemerkungen": "Salze der Essigsäure E 260. Acetate werden vor allem als Säureregulatoren eingesetzt: sie mildern allzu starken sauren Geschmack.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 262",
+      "ins": "262",
+      "klasse": "Kons., Kompl., Säu-Reg.",
+      "stoffname": "Natriumacetate (G): i) Natriumacetat ii) Natriumdiacetat",
+      "bemerkungen": "Salze der Essigsäure E 260. Acetate werden vor allem als Säureregulatoren eingesetzt: sie mildern allzu starken sauren Geschmack.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 263",
+      "ins": "263",
+      "klasse": "Fest., Kons., Säu-Reg., Stab.",
+      "stoffname": "Calciumacetat",
+      "bemerkungen": "Salze der Essigsäure E 260. Acetate werden vor allem als Säureregulatoren eingesetzt: sie mildern allzu starken sauren Geschmack.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 270",
+      "ins": "270",
+      "klasse": "Farb-St.,Kons, Säu., Säu-Reg.",
+      "stoffname": "Milchsäure",
+      "bemerkungen": "Milchsäure senkt den Säuregrad der Lebensmittel und wirkt gegen einige, vorwiegend anaerob (ohne Luftsauerstoff) lebende Bakterien direkt. Wird als Säuerungsmittel in Getränken, Süßwaren und Sauerkonserven zur Abrundung des Geschmacks eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 280",
+      "ins": "280",
+      "klasse": "Kons.",
+      "stoffname": "Propionsäure",
+      "bemerkungen": "Propionsäure und deren Salze wirken gegen bestimmte Bakterien-, Hefe- und Schimmelarten. Nur zur Konservierung von abgepacktem Schnittbrot und anderen Backwaren.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 281",
+      "ins": "281",
+      "klasse": "Kons.",
+      "stoffname": "Natriumpropionat",
+      "bemerkungen": "Propionsäure und deren Salze wirken gegen bestimmte Bakterien-, Hefe- und Schimmelarten. Nur zur Konservierung von abgepacktem Schnittbrot und anderen Backwaren.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 282",
+      "ins": "282",
+      "klasse": "Kons.",
+      "stoffname": "Calciumpropionat",
+      "bemerkungen": "Propionsäure und deren Salze wirken gegen bestimmte Bakterien-, Hefe- und Schimmelarten. Nur zur Konservierung von abgepacktem Schnittbrot und anderen Backwaren.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 283",
+      "ins": "283",
+      "klasse": "Kons.",
+      "stoffname": "Kaliumpropionat",
+      "bemerkungen": "Propionsäure und deren Salze wirken gegen bestimmte Bakterien-, Hefe- und Schimmelarten. Nur zur Konservierung von abgepacktem Schnittbrot und anderen Backwaren.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 284",
+      "ins": "-",
+      "klasse": "Kons.",
+      "stoffname": "Borsäure",
+      "bemerkungen": "Borsäure und Natriumtetraborat sind ausschließlich für echten Kaviar (Störrogen) zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 285",
+      "ins": "-",
+      "klasse": "Kons.",
+      "stoffname": "Natriumtetraborat",
+      "bemerkungen": "Borsäure und Natriumtetraborat sind ausschließlich für echten Kaviar (Störrogen) zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 290",
+      "ins": "290",
+      "klasse": "Kons., P-Gas, Säu., Sch-Mit., T-Gas",
+      "stoffname": "Kohlendioxid",
+      "bemerkungen": "Als Kohlensäure, Treib- und Packgas.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 296",
+      "ins": "296",
+      "klasse": "Farb-St.,Kons., Kompl., Säu., Säu-Reg.",
+      "stoffname": "Äpfelsäure",
+      "bemerkungen": "Natürlich vorkommende Fruchtsäure, synthetisch hergestellt. Äpfelsäure unterstützt die Wirkung von Antioxidantien und hemmt Enzyme, die bei geschnittenem Obst und Gemüse eine Braunverfärbung verursachen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 297",
+      "ins": "297",
+      "klasse": "Kons., Säu-Reg.",
+      "stoffname": "Fumarsäure",
+      "bemerkungen": "Säuerungsmittel, natürlich vorkommende Fruchtsäure, synthetisch hergestellt.",
+      "adi_mg_kg": "6"
+    },
+    {
+      "e_nummer": "E 300",
+      "ins": "300",
+      "klasse": "Anti., Farb-St., Kompl., Mehl. (Vit.)",
+      "stoffname": "Ascorbinsäure",
+      "bemerkungen": "Vitamin C. Ascorbinsäure und ihre Salze verhindern die Entstehung freier Radikale.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 301",
+      "ins": "301",
+      "klasse": "Amti., Farb-St., Mehl. (Vit.)",
+      "stoffname": "Natriumascorbat",
+      "bemerkungen": "Vitamin C. Ascorbinsäure und ihre Salze verhindern die Entstehung freier Radikale.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 302",
+      "ins": "302",
+      "klasse": "Amti., Farb-St., Mehl. (Vit.)",
+      "stoffname": "Calciumascorbat",
+      "bemerkungen": "Vitamin C. Ascorbinsäure und ihre Salze verhindern die Entstehung freier Radikale.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 303",
+      "ins": "-",
+      "klasse": "Anti.",
+      "stoffname": "Ascorbyldiacetat",
+      "bemerkungen": "Vitamin C. Ascorbinsäure und ihre Salze verhindern die Entstehung freier Radikale.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 304",
+      "ins": "304, 305",
+      "klasse": "Anti., Emul. Farb-St. (Vit.)",
+      "stoffname": "Fettsäureester der Ascorbinsäure (G): Ascorbylpalmitat, Ascorbylstearat",
+      "bemerkungen": "Fettsäureester von Ascorbinsäure, löslich und wirksam in Fetten.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 306",
+      "ins": "-",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "Stark tocopherolhaltige Extrakte (G)",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 307",
+      "ins": "307a",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "d-α- Tocopherol",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 307",
+      "ins": "307b",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "α- Tocopherol, Konzentrat gemischt",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 307",
+      "ins": "307c",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "d/l-α- Tocopherol",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 308",
+      "ins": "308",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "γ-Tocopherol, synthetisch",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 309",
+      "ins": "309",
+      "klasse": "Anti., Farb-St. (Vit.)",
+      "stoffname": "δ-Tocopherol, synthetisch",
+      "bemerkungen": "Vitamin E, natürliche oder naturidentische Antioxidantien. Es schützt Fette, Vitamine und einige natürliche Farbstoffe.",
+      "adi_mg_kg": "0,15 bis 0,2 (bezogen auf die als Vitamin wirksamen Tocopherole)"
+    },
+    {
+      "e_nummer": "E 310",
+      "ins": "310",
+      "klasse": "Anti.",
+      "stoffname": "Propylgallat",
+      "bemerkungen": "Verbindungen der Gallussäure, synthetische Antioxidantien. Gallate verhindern, dass Fette verderben und ranzig werden.",
+      "adi_mg_kg": "0,5"
+    },
+    {
+      "e_nummer": "E 311",
+      "ins": "311",
+      "klasse": "Anti.",
+      "stoffname": "Octylgallat",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 312",
+      "ins": "312",
+      "klasse": "Anti.",
+      "stoffname": "Dodecylgallat",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 315",
+      "ins": "315",
+      "klasse": "Anti., Farb-St., Kompl.",
+      "stoffname": "Isoascorbinsäure",
+      "bemerkungen": "Isomere der Ascorbinsäure, nur geringe Vitaminwirkung, wirkt Farb- und Geschmacksverlusten entgegen.",
+      "adi_mg_kg": "6"
+    },
+    {
+      "e_nummer": "E 316",
+      "ins": "316",
+      "klasse": "Anti., Farb-St., Kompl.",
+      "stoffname": "Natriumisoascorbat",
+      "bemerkungen": "Isomere der Ascorbinsäure, nur geringe Vitaminwirkung, wirkt Farb- und Geschmacksverlusten entgegen.",
+      "adi_mg_kg": "6"
+    },
+    {
+      "e_nummer": "E 319",
+      "ins": "319",
+      "klasse": "Anti.",
+      "stoffname": "tert-Butylhydrochinon (TBHQ)",
+      "bemerkungen": "Antioxidans für verschiedene tierische Fette.",
+      "adi_mg_kg": "0,7"
+    },
+    {
+      "e_nummer": "E 320",
+      "ins": "320",
+      "klasse": "Anti.",
+      "stoffname": "Butylhydroxyanisol (BHA)",
+      "bemerkungen": "Die antioxidativen Eigenschaften des chemisch sehr stabilen BHA und BHT bleiben auch nach dem Backen oder Frittieren in den Lebensmitteln erhalten.",
+      "adi_mg_kg": "0,5"
+    },
+    {
+      "e_nummer": "E 321",
+      "ins": "321",
+      "klasse": "Anti.",
+      "stoffname": "Butylhydroxytoluol (BHT)",
+      "bemerkungen": "Die antioxidativen Eigenschaften des chemisch sehr stabilen BHA und BHT bleiben auch nach dem Backen oder Frittieren in den Lebensmitteln erhalten.",
+      "adi_mg_kg": "0,05"
+    },
+    {
+      "e_nummer": "E 322",
+      "ins": "322",
+      "klasse": "Anti., Emul.,Stab.",
+      "stoffname": "Lecithin",
+      "bemerkungen": "Emulgator und Mehlbehandlungsmittel. Lecithin verbessert die Knet- und Formeigenschaften von Teigen und verlangsamt das Altbackenwerden von Gebäck. In Margarine sorgt Lecithin dafür, dass sie in der Pfanne nicht spritzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 325",
+      "ins": "325",
+      "klasse": "Anti., Emul., Fest., Feucht., Füll., Säu-Reg., S-Salz, Verd.",
+      "stoffname": "Natriumlactat",
+      "bemerkungen": "Salze der Milchsäure E 270. Lactate werden zur Regulation des Säuregrades eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 326",
+      "ins": "326",
+      "klasse": "Anti., Emul., Fest., Feucht., Säu-Reg., S-Salz",
+      "stoffname": "Kaliumlactat",
+      "bemerkungen": "Salze der Milchsäure E 270. Lactate werden zur Regulation des Säuregrades eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 327",
+      "ins": "327",
+      "klasse": "Fest., Mehl., Säu-Reg., S-Salz, Verd.",
+      "stoffname": "Calciumlactat",
+      "bemerkungen": "Salze der Milchsäure E 270. Lactate werden zur Regulation des Säuregrades eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 330",
+      "ins": "330",
+      "klasse": "Anti., Farb-St., Kompl., Säu., Säu-Reg.",
+      "stoffname": "Citronensäure",
+      "bemerkungen": "Fruchtsäure, wird mikrobiologisch gewonnen. Erhält Fette, Farben, Aromen und Vitamingehalt vieler Lebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 331",
+      "ins": "331",
+      "klasse": "Emul., Farb-St., Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Natriumcitrate (G): Mononatriumcitrat, Dinatriumcitrat, Trinatriumcitrat",
+      "bemerkungen": "Salze der Citronensäure E 330. Citrate werden insbesondere als Regulatoren für Geliervorgänge mit Pektin und als Festigungsmittel für Früchte und Gemüse eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 332",
+      "ins": "332",
+      "klasse": "Farb-St.,Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Kaliumcitrate (G): Monokaliumcitrat, Trikaliumcitrat",
+      "bemerkungen": "Salze der Citronensäure E 330. Citrate werden insbesondere als Regulatoren für Geliervorgänge mit Pektin und als Festigungsmittel für Früchte und Gemüse eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 333",
+      "ins": "333",
+      "klasse": "Fest., Farb-St., Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Calciumcitrate (G): Monocalciumcitrat, Dicalciumcitrat, Tricalciumcitrat",
+      "bemerkungen": "Salze der Citronensäure E 330. Citrate werden insbesondere als Regulatoren für Geliervorgänge mit Pektin und als Festigungsmittel für Früchte und Gemüse eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 334",
+      "ins": "334",
+      "klasse": "Anti., Farb-St., GV, Kompl., Säu., Säu-Reg.",
+      "stoffname": "L -(+)- Weinsäure",
+      "bemerkungen": "Fruchtsäure, aus Weinrückständen gewonnen. Einsatz als Säuerungsmittel und Säureregulator.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 335",
+      "ins": "335",
+      "klasse": "Back., Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Natriumtartrate (G): Mononatriumtartrat, Dinatriumtartrat",
+      "bemerkungen": "Salze der L -(+)-Weinsäure E 334. Natrium- und Kaliumtartrate bilden stabile Komplexe und unterstützen so die Wirkung von Antioxidationsmitteln. Kaliumtartrat ist insbesondere als Säureträger für Backpulver weit verbreitet.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 336",
+      "ins": "336",
+      "klasse": "Back., Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Kaliumtartrate (G): Monokaliumtartrat, Dikaliumtartrat",
+      "bemerkungen": "Salze der L -(+)-Weinsäure E 334. Natrium- und Kaliumtartrate bilden stabile Komplexe und unterstützen so die Wirkung von Antioxidationsmitteln. Kaliumtartrat ist insbesondere als Säureträger für Backpulver weit verbreitet.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 337",
+      "ins": "337",
+      "klasse": "Back., Kompl., Säu-Reg., S-Salz, Stab.",
+      "stoffname": "Kaliumnatriumtartrat",
+      "bemerkungen": "Salze der L -(+)-Weinsäure E 334. Natrium- und Kaliumtartrate bilden stabile Komplexe und unterstützen so die Wirkung von Antioxidationsmitteln. Kaliumtartrat ist insbesondere als Säureträger für Backpulver weit verbreitet.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 338",
+      "ins": "338",
+      "klasse": "Anti., Kompl., Säu., Säu-Reg.",
+      "stoffname": "Phosphorsäure",
+      "bemerkungen": "Orthophosphorsäure, Monophosphorsäure wird vor allem als Säuerungsmittel eingesetzt. Phosphorsäure ist darüber hinaus der Ausgangsstoff für die Herstellung verschiedener Phosphate.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 339",
+      "ins": "339",
+      "klasse": "Anti., Back., Emul., Farb-St., Fest., Feucht., Kompl., Mehl., Säu., Säu-Reg., S-Salz, Stab., Verd.",
+      "stoffname": "Natriumphosphate (G): Mononatriumphosphat, Dinatriumphosphat, Trinatriumphosphat",
+      "bemerkungen": "Phosphate stabilisieren den Säuregrad von Lebensmitteln und unterstützen die Wirkung von Gelier- und Verdickungsmitteln, indem sie Calcium-, Magnesium-, Eisen- und Schwermetallionen in festen Komplexen binden. Ammoniumphoshate haben keine E-Nummer und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 340",
+      "ins": "340",
+      "klasse": "Anti., Emul., Farb-St., Fest., Feucht., Kompl., Mehl., Säu., Säu-Reg., S-Salz, Stab., Verd.",
+      "stoffname": "Kaliumphosphate (G): Monokaliumphosphat, Dikaliumphosphat, Trikaliumphosphat",
+      "bemerkungen": "Phosphate stabilisieren den Säuregrad von Lebensmitteln und unterstützen die Wirkung von Gelier- und Verdickungsmitteln, indem sie Calcium-, Magnesium-, Eisen- und Schwermetallionen in festen Komplexen binden. Ammoniumphoshate haben keine E-Nummer und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 341",
+      "ins": "341",
+      "klasse": "Anti., Back., Farb-St., Fest., Feucht., Kompl., Mehl., Säu., Säu-Reg., S-Salz, Stab., Trenn., Verd.",
+      "stoffname": "Calciumphosphate (G): i) Monocalciumphosphat ii) Dicalciumphosphat iii) Tricalciumphosphat",
+      "bemerkungen": "Phosphate stabilisieren den Säuregrad von Lebensmitteln und unterstützen die Wirkung von Gelier- und Verdickungsmitteln, indem sie Calcium-, Magnesium-, Eisen- und Schwermetallionen in festen Komplexen binden. Ammoniumphoshate haben keine E-Nummer und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 343",
+      "ins": "343",
+      "klasse": "Back., Säu-Reg., S-Salz, Stab., Trenn., Verd.",
+      "stoffname": "Magnesiumphosphate (G): i) Magnesiumdihydrogenphosphat ii) Magnesiumhydrogenphosphat iii) Magnesiumphosphat",
+      "bemerkungen": "Magnesiumphosphate haften sehr gut an Lebensmitteloberflächen und verhindern als Trennmittel das Verkleben, Anbacken und Festwerden.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 350",
+      "ins": "350",
+      "klasse": "Feucht., Säu-Reg.",
+      "stoffname": "Natriummalate (G): i) Natriumhydrogenmalat ii) Natriummalat",
+      "bemerkungen": "Malate sind als Säureregulatoren für Obst- und Gemüsekonserven, Konfitüre, Marmelade, Gelee und Fruchtsäfte zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 351",
+      "ins": "351",
+      "klasse": "Säu-Reg.",
+      "stoffname": "Kaliummalat",
+      "bemerkungen": "Malate sind als Säureregulatoren für Obst- und Gemüsekonserven, Konfitüre, Marmelade, Gelee und Fruchtsäfte zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 352",
+      "ins": "352",
+      "klasse": "Säu-Reg.",
+      "stoffname": "Calciummalate (G): i) Calciumhydrogenmalat ii) Calciummalat",
+      "bemerkungen": "Malate sind als Säureregulatoren für Obst- und Gemüsekonserven, Konfitüre, Marmelade, Gelee und Fruchtsäfte zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 353",
+      "ins": "353",
+      "klasse": "Emul., Kompl., Säu-Reg., Stab., Verd.",
+      "stoffname": "Metaweinsäure",
+      "bemerkungen": "Metaweinsäure ist ausschließlich für Wein, Schaumwein und sogenannten „made wine“, der vollständig aus Traubenmostkonzentrat hergestellt wird, zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 354",
+      "ins": "354",
+      "klasse": "Fest., Kompl., Säu-Reg.",
+      "stoffname": "Calciumtartrat",
+      "bemerkungen": "Salz der Weinsäure E 334. Tartrate bilden mit Eisen- und Schwermetallionen stabile Komplexe und unterstützen so die Wirkung von Antioxidationsmitteln.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 355",
+      "ins": "355",
+      "klasse": "GV, Säu., Säu-Reg.",
+      "stoffname": "Adipinsäure",
+      "bemerkungen": "Säureregulator, Kochsalzersatz und Geschmacksverstärker. Ammoniumadipat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "5 (für die Summe aller Adipate)"
+    },
+    {
+      "e_nummer": "E 356",
+      "ins": "356",
+      "klasse": "GV, Säu., Säu-Reg.",
+      "stoffname": "Natriumadipat",
+      "bemerkungen": "Säureregulator, Kochsalzersatz und Geschmacksverstärker. Ammoniumadipat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "5 (für die Summe aller Adipate)"
+    },
+    {
+      "e_nummer": "E 357",
+      "ins": "357",
+      "klasse": "GV, Säu-Reg.",
+      "stoffname": "Kaliumadipat",
+      "bemerkungen": "Säureregulator, Kochsalzersatz und Geschmacksverstärker. Ammoniumadipat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "5 (für die Summe aller Adipate)"
+    },
+    {
+      "e_nummer": "E 363",
+      "ins": "363",
+      "klasse": "GV, Säu., Säu-Reg.",
+      "stoffname": "Bernsteinsäure",
+      "bemerkungen": "Fruchtsäure, synthetisch hergestellt, Geschmacksverstärker, Säuerungsmittel und Kochsalzersatz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 380",
+      "ins": "380",
+      "klasse": "Farb-St.,Säu-Reg.",
+      "stoffname": "Ammoniumcitrat",
+      "bemerkungen": "Salz der Citronensäure E 330. Ammoniumcitrate werden insbesondere als Regulator für Geliervorgänge mit Pektin eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 385",
+      "ins": "385",
+      "klasse": "Anti., Farb-St., Kompl., Kons.",
+      "stoffname": "Calciumdinatriumethylendiamin-tetraacetat (CaNa 2 EDTA, Calciumdinatriumsalz von EDTA / H 4 EDTA)",
+      "bemerkungen": "Komplexbildner zur Konservierung. Verhütet Verfärbungen bei Gemüsekonserven, Fischen und Garnelen.",
+      "adi_mg_kg": "2,5"
+    },
+    {
+      "e_nummer": "E 392",
+      "ins": "392",
+      "klasse": "Anti., Kons.",
+      "stoffname": "Extrakt aus Rosmarin",
+      "bemerkungen": "Rosmarinextrakt mit einem Gehalt an Carnosolsäure und Carnosol mit zusammen mindestens 90 % des Gesamtgehalts an phenolischen Diterpenen",
+      "adi_mg_kg": "0,3"
+    },
+    {
+      "e_nummer": "E 400",
+      "ins": "400",
+      "klasse": "Emul., Feucht., Füll., Gelm., Kompl., Sch-Mit., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Alginsäure",
+      "bemerkungen": "Gelier-, Verdickungs- und Überzugsmittel, aus Braunalgenarten gewonnen. Alginate sind wasserlöslich aber empfindlich gegen Hitze und Säuren. Im Zusammenspiel mit Calcium-Ionen bildet sie Gele, die koch-, gefrier- und backstabil sind. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 401",
+      "ins": "401",
+      "klasse": "Emul., Feucht., Füll., Gelm., Kompl., Sch-Mit., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Natriumalginat",
+      "bemerkungen": "Gelier-, Verdickungs- und Überzugsmittel, aus Braunalgenarten gewonnen. Alginate sind wasserlöslich aber empfindlich gegen Hitze und Säuren. Im Zusammenspiel mit Calcium-Ionen bildet sie Gele, die koch-, gefrier- und backstabil sind. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 402",
+      "ins": "402",
+      "klasse": "Emul., Feucht., Füll., Gelm., Kompl., Sch-Mit., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Kaliumalginat",
+      "bemerkungen": "Gelier-, Verdickungs- und Überzugsmittel, aus Braunalgenarten gewonnen. Alginate sind wasserlöslich aber empfindlich gegen Hitze und Säuren. Im Zusammenspiel mit Calcium-Ionen bildet sie Gele, die koch-, gefrier- und backstabil sind. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 403",
+      "ins": "403",
+      "klasse": "Emul., Feucht., Füll., Gelm., Kompl., Sch-Mit., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Ammoniumalginat",
+      "bemerkungen": "Gelier-, Verdickungs- und Überzugsmittel, aus Braunalgenarten gewonnen. Alginate sind wasserlöslich aber empfindlich gegen Hitze und Säuren. Im Zusammenspiel mit Calcium-Ionen bildet sie Gele, die koch-, gefrier- und backstabil sind. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 404",
+      "ins": "404",
+      "klasse": "Feucht., Füll., Gelm., Kompl., Sch-Mit., Stab., Sch-Ver., Trä-St., Über., Verd.",
+      "stoffname": "Calciumalginat",
+      "bemerkungen": "Gelier-, Verdickungs- und Überzugsmittel, aus Braunalgenarten gewonnen. Alginate sind wasserlöslich aber empfindlich gegen Hitze und Säuren. Im Zusammenspiel mit Calcium-Ionen bildet sie Gele, die koch-, gefrier- und backstabil sind. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 405",
+      "ins": "405",
+      "klasse": "Emul., Füll., Sch-Mit., Stab., Trä-St., Verd.",
+      "stoffname": "Propylenglycolalginat",
+      "bemerkungen": "Ester der Alginsäure E 400, Emulgator, Stabilisator, Verdickungsmittel. Es ist wasserlöslich und weniger empfindlich gegen Säuren und Calcium als die anderen Alginate. Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "25 zus. mit E 477"
+    },
+    {
+      "e_nummer": "E 406",
+      "ins": "406",
+      "klasse": "Emul., Feucht., Füll., Gelm., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Agar-Agar",
+      "bemerkungen": "Füllstoff, Geliermittel, Verdickungsmittel. Agar-Agar ist ein Bestandteil der Zellwände bestimmter Rotalgen -Arten. Schon in geringer Dosierung bildet es feste Gele, die auch nach einem weiteren Erwärmen wieder stabil werden. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 407",
+      "ins": "407",
+      "klasse": "Emul., Feucht., Füll., Gelm., Stab., Trä-St., Verd.",
+      "stoffname": "Carrageen",
+      "bemerkungen": "Gelier-, Verdickungsmittel. Carrageen ist eine Sammelbezeichnung für eine Gruppe langkettiger Kohlenhydrate (Polysaccharide). Zur Herstellung sehr stabiler Gele oder auch zäher Flüssigkeiten. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "75"
+    },
+    {
+      "e_nummer": "E 407a",
+      "ins": "407a",
+      "klasse": "Emul., Feucht., Füll., Gelm., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Verarbeitete Eucheuma -Algen",
+      "bemerkungen": "Geliermittel, Verdickungsmittel. Ausschließlich aus Euchema-Algen wird ein Extrakt gewonnen, der reich an langkettigen Kohlenhydraten (Polysacchariden) ist. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "75"
+    },
+    {
+      "e_nummer": "E 408",
+      "ins": "",
+      "klasse": "",
+      "stoffname": "Furcelleran, Furcellaran",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 410",
+      "ins": "410",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Johannisbrotkernmehl",
+      "bemerkungen": "Stabilisator, Verdickungsmittel aus Samen der Tropenfrucht Johannisbrot. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden, darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 411",
+      "ins": "437",
+      "klasse": "",
+      "stoffname": "Tamarindenkernmehl",
+      "bemerkungen": "In der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 412",
+      "ins": "412",
+      "klasse": "Emul., Gelm., Mehl., Stab., Verd.",
+      "stoffname": "Guarkernmehl",
+      "bemerkungen": "Füllstoff, Geliermittel, Mehlbehandlungsmittel, Verdickungsmittel aus Samen der tropischen Guarpflanze. Guarkernmehl verstärkt die Wirkung anderer pflanzlicher Verdickungsmittel. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden, darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 413",
+      "ins": "413",
+      "klasse": "Emul., Gelm., Stab., Verd.",
+      "stoffname": "Traganth",
+      "bemerkungen": "Füllstoff, Geliermittel, Verdickungsmittel aus Harzen tropischer Sträucher der Gattung Astragalus. Schon in geringen Mengen macht Traganth Flüssigkeiten stark zähflüssig. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 414",
+      "ins": "414",
+      "klasse": "Emul., Füll., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Gummi arabicum",
+      "bemerkungen": "Füllstoff, Stabilisator, Verdickungsmittel aus Harzen in Afrika beheimateter Akazienarten. Es stabilisiert vor allem Fett-Wasser-Mischungen (Emulsionen) und Schäume. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 415",
+      "ins": "415",
+      "klasse": "Emul., Gelm., Sch-Mit., Stab., Verd.",
+      "stoffname": "Xanthan",
+      "bemerkungen": "Füllstoff, Geliermittel, Verdickungsmittel. Xanthan macht Flüssigkeiten wegen seiner enormen Quell- und Wasserbindungsfähigkeit zu gelartigen Massen. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden, darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 416",
+      "ins": "416",
+      "klasse": "Gelm., Stab., Verd.",
+      "stoffname": "Karaya",
+      "bemerkungen": "Geliermittel, Stabilisator, Verdickungsmittel. Gewonnen aus den Harzen der in Indien beheimateten Stinkbäume (Sterculia). Weil seine Gelierkraft in der Gegenwart von Milcheiweiß zunimmt, eignet es sich vor allem für Milchprodukte. Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden, darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "12,5"
+    },
+    {
+      "e_nummer": "E 417",
+      "ins": "417",
+      "klasse": "Gelm., Stab., Verd.",
+      "stoffname": "Tarakernmehl",
+      "bemerkungen": "Füllstoff, Verdickungsmittel. Aus den Samen des tropischen Tarastrauches (Caesalpinia spinosa). Tarakernmehl unterstützt zudem die gelbildende Wirkung von Agar-Agar (E 406), Carrageen (E 407) und Xanthan (E 415). EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden, darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 418",
+      "ins": "418",
+      "klasse": "Gelm., Stab., Verd.",
+      "stoffname": "Gellan",
+      "bemerkungen": "Geliermittel, Verdickungsmittel. Schon in geringer Konzentration bildet Gellan aus Flüssigkeiten feste, klare Gele, die bei Änderungen des Säuregrads und der Temperatur stabil bleiben. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden. Schweiz: darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 420",
+      "ins": "420",
+      "klasse": "Feucht., Füll., Kompl., Stab., Süßm., Verd.",
+      "stoffname": "Sorbit, Sorbitsirup",
+      "bemerkungen": "Zuckeralkohol der Glucose. Sorbit hat etwa die halbe Süßkraft von Haushaltszucker (Saccharose). Wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 421",
+      "ins": "421",
+      "klasse": "Feucht., Füll., Stab., Süßm., Trenn., Verd.",
+      "stoffname": "Mannit",
+      "bemerkungen": "Zuckeralkohol von Mannose. Mannit hat etwa die halbe Süßkraft des Zuckers. Wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 422",
+      "ins": "422",
+      "klasse": "Feucht., Verd.",
+      "stoffname": "Glycerin",
+      "bemerkungen": "Feuchthaltemittel. Wegen seiner wasserbindenden Eigenschaften wird Glycerin eingesetzt, um das Austrocknen von Lebensmitteln zu verhindern.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 423",
+      "ins": "423",
+      "klasse": "Emul.",
+      "stoffname": "Octenylbernsteinsäuremodifiziertes Gummi arabicum",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 425",
+      "ins": "425",
+      "klasse": "Emul., Feucht., Gelm., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Konjak i) Konjak-Gummi ii) Konjak-Glucomannan",
+      "bemerkungen": "Füllstoff, Geliermittel, Verdickungsmittel. Konjak quillt in Wasser langsam zu mitunter sehr festen Gelen auf, die eine hohe Reiß- und Druckfähigkeit haben. Spezifische Höchstmenge: 10 g/kg Lebensmittel, einzeln oder kombiniert. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden. EU: darf nicht zur Herstellung künstlich getrockneter Lebensmittel verwendet werden, die beim Verzehr aufquellen sollen. Darf nicht in Gelee-Süßwaren verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 426",
+      "ins": "426",
+      "klasse": "Emul., Stab., Trenn., Verd.",
+      "stoffname": "Sojabohnen-Polyose",
+      "bemerkungen": "Emulgator, Verdickungsmittel, Stabilisator, Trennmittel. Stabilisiert Eiweißpartikel in saurem Milieu und sorgt beispielsweise bei Joghurtgetränken für eine gute Geschmacksentfaltung und ein sämiges Gefühl.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 427",
+      "ins": "427",
+      "klasse": "Emul., Gelm., Stab., Verd.",
+      "stoffname": "Cassiagummi",
+      "bemerkungen": "Geliermittel, Verdickungsmittel. Aus den Samen von Cassia tora und Cassia obtusifoli.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 431",
+      "ins": "431",
+      "klasse": "Emul.",
+      "stoffname": "Polyoxyethylen(40)stearat",
+      "bemerkungen": "EU: Nicht zugelassen. Schweiz: Zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 432",
+      "ins": "432",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Polyoxyethylen-sorbitan-monolaurat",
+      "bemerkungen": "Emulgatoren, Stabilisatoren. Synthetisch hergestellte Ether von Fettsäuren mit Sorbit und Polyoxyethylen. Alle Polysorbate sind starke Emulgatoren. Sie stabilisieren die Struktur von Fetten und Schäumen und verhindern, dass Margarine und Frittierfette beim Erhitzen spritzen.",
+      "adi_mg_kg": "10 (als Summe aller Polysorbate)"
+    },
+    {
+      "e_nummer": "E 433",
+      "ins": "433",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Polyoxyethylen-sorbitan-monooleat",
+      "bemerkungen": "Emulgatoren, Stabilisatoren. Synthetisch hergestellte Ether von Fettsäuren mit Sorbit und Polyoxyethylen. Alle Polysorbate sind starke Emulgatoren. Sie stabilisieren die Struktur von Fetten und Schäumen und verhindern, dass Margarine und Frittierfette beim Erhitzen spritzen.",
+      "adi_mg_kg": "10 (als Summe aller Polysorbate)"
+    },
+    {
+      "e_nummer": "E 434",
+      "ins": "434",
+      "klasse": "Emul.",
+      "stoffname": "Polyoxyethylen-sorbitan-monopalmitat",
+      "bemerkungen": "Emulgatoren, Stabilisatoren. Synthetisch hergestellte Ether von Fettsäuren mit Sorbit und Polyoxyethylen. Alle Polysorbate sind starke Emulgatoren. Sie stabilisieren die Struktur von Fetten und Schäumen und verhindern, dass Margarine und Frittierfette beim Erhitzen spritzen.",
+      "adi_mg_kg": "10 (als Summe aller Polysorbate)"
+    },
+    {
+      "e_nummer": "E 435",
+      "ins": "435",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Polyoxyethylen-sorbitan-monostearat",
+      "bemerkungen": "Emulgatoren, Stabilisatoren. Synthetisch hergestellte Ether von Fettsäuren mit Sorbit und Polyoxyethylen. Alle Polysorbate sind starke Emulgatoren. Sie stabilisieren die Struktur von Fetten und Schäumen und verhindern, dass Margarine und Frittierfette beim Erhitzen spritzen.",
+      "adi_mg_kg": "10 (als Summe aller Polysorbate)"
+    },
+    {
+      "e_nummer": "E 436",
+      "ins": "436",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Polyoxyethylen-sorbitan-tristearat",
+      "bemerkungen": "Emulgatoren, Stabilisatoren. Synthetisch hergestellte Ether von Fettsäuren mit Sorbit und Polyoxyethylen. Alle Polysorbate sind starke Emulgatoren. Sie stabilisieren die Struktur von Fetten und Schäumen und verhindern, dass Margarine und Frittierfette beim Erhitzen spritzen.",
+      "adi_mg_kg": "10 (als Summe aller Polysorbate)"
+    },
+    {
+      "e_nummer": "E 440",
+      "ins": "440",
+      "klasse": "Emul., Gelm., Stab., Über., Verd.",
+      "stoffname": "Pektine (G), amidiertes Pektin",
+      "bemerkungen": "Füllstoff, Geliermittel, Stabilisator, Überzugsmittel, Verdickungsmittel. Aus Äpfeln oder Zitrusschalen. Amidpektin bildet schon mit sehr wenig Zucker stabile Gele, die bei Wärme schmelzen. EU/Schweiz: Darf nicht in Gelee-Süßwaren in Minibechern verwendet werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 442",
+      "ins": "442",
+      "klasse": "Emul.",
+      "stoffname": "Ammoniumsalze der Phosphatidsäure (G)",
+      "bemerkungen": "Ihre Emulgator-Wirkung wird zum Beispiel in der Herstellung von Schokolade genutzt, um deren Fließfähigkeit zu verbessern.",
+      "adi_mg_kg": "30"
+    },
+    {
+      "e_nummer": "E 444",
+      "ins": "444",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Saccharoseacetatisobutyrat SAIB",
+      "bemerkungen": "Stabilisator. SAIB ist gut geeignet, um Aromen, Farben und die Verteilung erwünschter Schwebstoffe in Flüssigkeiten stabil zu halten.",
+      "adi_mg_kg": "20"
+    },
+    {
+      "e_nummer": "E 445",
+      "ins": "445",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Glycerinester aus Wurzelharz (G)",
+      "bemerkungen": "Stabilisator. Werden Aromen mit diesen Glycerinestern gemischt, können sie in Flüssigkeiten stabil verteilt werden.",
+      "adi_mg_kg": "12,5"
+    },
+    {
+      "e_nummer": "E 450",
+      "ins": "450",
+      "klasse": "Anti., Back., Emul., Farb-St., Fest., Feucht. Kompl., Säu-Reg., S-Salz, Stab., Verd. (Min.)",
+      "stoffname": "Diphosphate (G): wie Natriumdiphosphat, Dinatriumdiphosphat, Trinatriumdiphosphat, Tetranatriumdisphosphat, Dikaliumdiphosphat, Tetrakaliumdiphosphat, Dicalciumdiphosphat, Calciumdihydrogendiphosphat",
+      "bemerkungen": "Komplexbildner, Säureregulatoren, Schmelzsalze. Salze der Diphosphorsäure. Diphosphate zeichnen sich durch eine besonders starke komplexbildende Wirkung aus und werden daher insbesondere als Kuttermittel und Schmelzsalze eingesetzt. Bremst im Backpulver die CO 2 -Entstehung.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 451",
+      "ins": "451",
+      "klasse": "Anti., Back., Emul., Farb-St., Fest., Feucht., Kompl.,Säu-Reg., S-Salz, Stab., Verd. (Min.)",
+      "stoffname": "Triphosphate (G): Pentanatriumtriphosphat, Pentakaliumtriphosphat",
+      "bemerkungen": "Komplexbildner, Säureregulator, Schmelzsalz, Stabilisator. Salze der Triphosphorsäure. Die Fähigkeit der Triphosphate, Eiweiße zu lösen, ist stärker als bei den Diphosphaten.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 452",
+      "ins": "452",
+      "klasse": "Anti., Back., Emul., Farb-St., Fest., Feucht., Kompl., Säu-Reg., S-Salz, Stab., Verd. (Min.)",
+      "stoffname": "Polyphosphate (G): Natriumpolyphosphat, Kaliumpolyphosphat, Natriumcalciumpolyphosphat, Calciumpolyphosphat",
+      "bemerkungen": "Komplexbildner, Schmelzsalz, Stabilisator. Salze der Polyphosphorsäure. Von allen als Lebensmittelzusatzstoff zugelassenen Phosphaten sind die Polyphosphate die stärksten Eiweißlöser. Sie sind darüber hinaus sehr gut als Schmelzsalze geeignet.",
+      "adi_mg_kg": "70"
+    },
+    {
+      "e_nummer": "E 456",
+      "ins": "456",
+      "klasse": "Stab.",
+      "stoffname": "Kaliumpolyaspartat",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 459",
+      "ins": "459",
+      "klasse": "Kompl., Stab., Trä-St., Verd.",
+      "stoffname": "β-Cyclodextrin",
+      "bemerkungen": "Füllstoff, Komplexbildner, Trägerstoff. Ringförmiges Dextrin, dessen Verbindung auch bei sehr hohen Temperaturen sowie in Gegenwart von Säuren und einigen Enzymen stabil bleibt.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 460",
+      "ins": "460",
+      "klasse": "Emul., Feucht., Füll., Sch-Mit., Stab., Trä-St., Trenn., Über., Verd.",
+      "stoffname": "Cellulose: i) mikrokristalline Cellulose ii) Cellulosepulver",
+      "bemerkungen": "Füllstoff, Stabilisator, Trennmittel. Cellulose ist unverdaulich und wird deshalb gerne in kalorienreduzierten Lebensmitteln eingesetzt, wo sie ein volles, sahniges Gefühl im Mund hervorruft ohne Energie zu liefern. Cellulose ist darüber hinaus als Stabilisator in Soßen oder Sahneerzeugnissen im Einsatz und verhindert die Eiskristallbildung bei Tiefkühlprodukten.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 461",
+      "ins": "461",
+      "klasse": "Emul., Füll., Gelm., Stab., Über., Verd.",
+      "stoffname": "Methylcellulose",
+      "bemerkungen": "Geliermittel, Stabilisator, Überzugsmittel, Verdickungsmittel. Methylcellulose verleiht Flüssigkeiten eine zähflüssige Konsistenz und bildet beim Erhitzen starke Gele aus.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 462",
+      "ins": "462",
+      "klasse": "Emul., Füll., Sch-Mit., Trä-St., Über., Verd.",
+      "stoffname": "Ethylcellulose",
+      "bemerkungen": "Verdickungsmittel, Trägerstoff, Überzugsmittel, Schaummittel. In Lebensmitteln kann Ethylcellulose als Binde- und Füllmittel, in Nahrungsergänzungspräparaten als Schutzüberzug Verwendung finden. Zudem stabilisiert die Ethylcellulose Wasser-Öl-Gemische.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 463",
+      "ins": "463",
+      "klasse": "Emul., Füll., Sch-Mit., Stab., Über., Verd.",
+      "stoffname": "Hydroxypropylcellulose",
+      "bemerkungen": "Emulgator, Füllstoff, Stabilisator, Überzugsmittel, Verdickungsmittel. Sie verleiht Flüssigkeiten eine zähflüssige Konsistenz und bildet beim Erhitzen starke Gele aus.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 463a",
+      "ins": "-",
+      "klasse": "",
+      "stoffname": "Niedrig substituierte Hydroxypropylcellulose (L-HPC)",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 464",
+      "ins": "464",
+      "klasse": "Emul., Füll., Sch-Mit., Stab., Über., Verd.",
+      "stoffname": "Hydroxypropylmethyl­cellulose",
+      "bemerkungen": "Emulgator, Füllstoff, Stabilisator, Verdickungsmittel. Sie verleiht Flüssigkeiten eine zähflüssige Konsistenz und bildet beim Erhitzen starke Gele aus.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 465",
+      "ins": "465",
+      "klasse": "Emul., Sch-Mit., Stab., Über., Verd.",
+      "stoffname": "Ethylmethylcellulose",
+      "bemerkungen": "Füllstoff, Stabilisator, Trägerstoff, Verdickungsmittel. Sie verleiht Flüssigkeiten eine zähflüssige Konsistenz und bildet beim Erhitzen starke Gele aus.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 466",
+      "ins": "466",
+      "klasse": "Emul., Fest., Füll., Gelm., Sch-Mit., Stab., Über., Verd.",
+      "stoffname": "Natriumcarboxymethylcellulosen (CMC)",
+      "bemerkungen": "Trägerstoff, Verdickungsmittel, Überzugsmittel. Zusammen mit Cellulose (E 460) ist Natrium-Carboxymethylcellulose in der Lage, feste Gele auszubilden. Weil sie sehr stabile glatte Filme bildet, wird sie auch als Überzugsmittel eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 468",
+      "ins": "468",
+      "klasse": "Stab., Verd.",
+      "stoffname": "Vernetzte Natriumcarboxymethylcellulose",
+      "bemerkungen": "Füllstoff, Verdickungsmittel. Sie ist in Wasser nicht löslich, quillt jedoch auf, ohne sich dabei feucht oder klebrig anzufühlen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 469",
+      "ins": "469",
+      "klasse": "Stab., Verd.",
+      "stoffname": "enzymatisch hydrolysierte Natriumcarboxymethylcellulose",
+      "bemerkungen": "Füllstoff, Stabilisator. Als Füllstoff in energiereduzierten Lebensmitteln wird die Substanz eingesetzt, um bei weniger Fett die gleiche Konsistenz und Fülle zu erzeugen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 470",
+      "ins": "470",
+      "klasse": "Emul., Stab., Trenn.,",
+      "stoffname": "Al, NH 4 -, Na-, K- und Ca-Salze der Speisefettsäuren (G):",
+      "bemerkungen": "Emulgator, Stabilisator, Trennmittel, Überzugsmittel. Natrium- und Kaliumsalze sind gut dazu geeignet, fettlösliche Substanzen als winzige Tröpfchen in ansonsten wässrigen Lösungen zu verteilen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 470a",
+      "ins": "-",
+      "klasse": "Emul., Sch-Mit., Stab., Trenn., Über.",
+      "stoffname": "Natrium-, Kalium- und Calcium-Salze von Speisefettsäuren",
+      "bemerkungen": "Emulgator, Stabilisator, Trennmittel, Überzugsmittel. Natrium- und Kaliumsalze sind gut dazu geeignet, fettlösliche Substanzen als winzige Tröpfchen in ansonsten wässrigen Lösungen zu verteilen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 470b",
+      "ins": "-",
+      "klasse": "Emul., Sch-Mit., Stab., Trenn., Über., Verd.",
+      "stoffname": "Magnesiumsalz von Speisefettsäuren",
+      "bemerkungen": "Trägerstoff, Trennmittel, Überzugsmittel. Das feine Pulver hat sehr gute Hafteigenschaften und wird deshalb vor allem als Trennmittel eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 471",
+      "ins": "471",
+      "klasse": "Emul., Mehl., Stab., Sch-Ver.",
+      "stoffname": "Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel. In Backwaren gehen MDG Wechselwirkungen mit der enthaltenen Stärke ein, die dazu führen, dass diese ihre Wasserbindungsfähigkeit länger aufrechterhält und die Backwaren weniger schnell altbacken werden.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 472a",
+      "ins": "472a",
+      "klasse": "Emul., Kompl., Mehl., Sch-Mit., Stab., Trä-St., Über.",
+      "stoffname": "Essigsäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgatoren, Trägerstoffe, Überzugsmittel. Verstärken die Wirkung anderer Emulgatoren, in dem sie die Kristallstruktur und Verformbarkeit von Fetten beeinflussen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 472b",
+      "ins": "472b",
+      "klasse": "Emul., Kompl., Mehl., Sch-Mit., Stab.",
+      "stoffname": "Milchsäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel, Stabilisator, Trägerstoff. Sie sind dazu geeignet, Luft in Lebensmitteln zu halten und beeinflussen so die Porenbildung und das Volumen von Backwaren.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 472c",
+      "ins": "472c",
+      "klasse": "Anti., Emul., Kompl., Mehl., Sch-Mit., Stab., Trä-St.",
+      "stoffname": "Citronensäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgatoren, Komplexbildner, Trägerstoffe. Citronensäureester sind in der Lage, Öl-in-Wasser-Emulsionen auszubilden, unterstützen die Wirkung von Antioxidantien und schützen so Fette vor dem Verderb.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 472d",
+      "ins": "472d",
+      "klasse": "Emul., Komp., Stab.",
+      "stoffname": "Weinsäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgatoren, Trägerstoffe. E 472d ist sehr schwer löslich und daher nur von geringer technologischer Bedeutung.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 472e",
+      "ins": "472e",
+      "klasse": "Emul., Komp., Stab.",
+      "stoffname": "Mono- und Diacetylweinsäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgatoren. Weil diese Esterverbindungen mit Proteinen und insbesondere Weizengluten starke Wechselwirkungen eingehen, sind sie vor allem in der Backwarenherstellung von großer Bedeutung.",
+      "adi_mg_kg": "25"
+    },
+    {
+      "e_nummer": "E 472f",
+      "ins": "-",
+      "klasse": "Emul., Mehl., SM",
+      "stoffname": "Gemischte Wein- und Essigsäureester von Mono- und Diglyceride von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgatoren, Mehlbehandlungsmittel. Wirkungen und Anwendungen wie E 472e.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 473",
+      "ins": "473",
+      "klasse": "Emul., Mehl., Sch-Mit., Stab., Über.",
+      "stoffname": "Zuckerester von Speisefettsäuren (G)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel. Zuckerester unterscheiden sich in ihrer Wirksamkeit danach, welche Fettsäure überwiegt und wie groß der Saccharoseanteil ist.",
+      "adi_mg_kg": "40 (für die Summe aus Zuckerester und Zuckerglyceriden E 474)"
+    },
+    {
+      "e_nummer": "E 474",
+      "ins": "474",
+      "klasse": "Emul., Mehl.",
+      "stoffname": "Zuckerglyceride (G)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel. Zuckerester unterscheiden sich in ihrer Wirksamkeit danach, welche Fettsäure überwiegt und wie groß der Saccharoseanteil ist.",
+      "adi_mg_kg": "40 (für die Summe aus Zuckerester und Zuckerglyceriden E 474)"
+    },
+    {
+      "e_nummer": "E 475",
+      "ins": "475",
+      "klasse": "Emul., Stab., Sch-Ver.",
+      "stoffname": "Polyglycerinester von Speisefettsäuren (G)",
+      "bemerkungen": "Backemulgator, Schaumverhüter. Diese Esterverbindungen sind auch bei hohen Temperaturen stabil. Zudem halten sie mit Luft aufgeschlagene Lebensmittel stabil und verhindern das unerwünschte Spritzen von Fetten beim Erhitzen.",
+      "adi_mg_kg": "25"
+    },
+    {
+      "e_nummer": "E 476",
+      "ins": "476",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Polyglycerin-Polyricinoleat (PGPR)",
+      "bemerkungen": "Schokoladenemulgator. Die Verbindung von Polyglycerin und Polyrizinsäure verringert die Zähflüssigkeit von Schokoladenmassen und verbessert ihre Fließfähigkeit.",
+      "adi_mg_kg": "7,5"
+    },
+    {
+      "e_nummer": "E 477",
+      "ins": "477",
+      "klasse": "Emul.",
+      "stoffname": "Propylenglycolester von Speisefettsäuren verestert",
+      "bemerkungen": "Emulgator. Unterstützen die Wirkung anderer Emulgatoren, indem sie die Kristallform von Fetten beeinflussen.",
+      "adi_mg_kg": "25 zus. mit E 405"
+    },
+    {
+      "e_nummer": "E 479b",
+      "ins": "479",
+      "klasse": "Emul., Sch-Ver., Trenn.",
+      "stoffname": "Thermooxidiertes Sojaöl, mit MDG verestert",
+      "bemerkungen": "Backemulgator TOSOM, Schaumverhütungsmittel, Trennmittel. Ein Gemisch, das starke Emulgatoreigenschaften hat.",
+      "adi_mg_kg": "25"
+    },
+    {
+      "e_nummer": "E 481",
+      "ins": "481",
+      "klasse": "Emul., Mehl., Sch-Mit., Stab.",
+      "stoffname": "Natriumstearoyl-2-lactylat (NSL)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel. Wegen seiner Wechselwirkungen mit Gluten verbessert Natriumstearoyl-2-lactylat die Backeigenschaften von Mehlen. Als Emulgator mit den Eiweißen der Milch sorgt E 481 für bessere Schaumbildung.",
+      "adi_mg_kg": "22"
+    },
+    {
+      "e_nummer": "E 482",
+      "ins": "482",
+      "klasse": "Emul., Mehl., Sch-Mit., Stab.",
+      "stoffname": "Calciumstearoyl-2-lactylat (CSL); INS: Calciumlactylate (G)",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel.",
+      "adi_mg_kg": "22"
+    },
+    {
+      "e_nummer": "E 483",
+      "ins": "483",
+      "klasse": "Emul., Mehl.",
+      "stoffname": "Stearyltartrat",
+      "bemerkungen": "Emulgator, Mehlbehandlungsmittel. Stearyltartrat ist in der Lage, Öl-in-Wasser-Emulsionen auszubilden. Weil die Verbindungen mit Proteinen und insbesondere dem Weizengluten Wechselwirkungen eingehen, sind sie vor allem in der Backwarenherstellung von Bedeutung.",
+      "adi_mg_kg": "20"
+    },
+    {
+      "e_nummer": "E 491",
+      "ins": "491",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Sorbitanmonostearat",
+      "bemerkungen": "Emulgatoren. Sorbitane sind die Esterverbindungen des Sorbits (E 420) mit unterschiedlichen Speisefettsäuren. Die Verbindungen wirken emulgierend und haben darüber hinaus eine stabilisierende Wirkung auf die Kristallstruktur fester Fette. Sie begünstigen den Lufteinschluss in Lebensmitteln und sorgen so oftmals für ein schaumiges, lockeres Gefühl im Mund.",
+      "adi_mg_kg": "10 (als Sorbitan, berechnet aus der Summe aller Sorbitanfett­säureester)"
+    },
+    {
+      "e_nummer": "E 492",
+      "ins": "492",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Sorbitantristearat",
+      "bemerkungen": "Emulgatoren. Sorbitane sind die Esterverbindungen des Sorbits (E 420) mit unterschiedlichen Speisefettsäuren. Die Verbindungen wirken emulgierend und haben darüber hinaus eine stabilisierende Wirkung auf die Kristallstruktur fester Fette. Sie begünstigen den Lufteinschluss in Lebensmitteln und sorgen so oftmals für ein schaumiges, lockeres Gefühl im Mund.",
+      "adi_mg_kg": "10 (als Sorbitan, berechnet aus der Summe aller Sorbitanfett­säureester)"
+    },
+    {
+      "e_nummer": "E 493",
+      "ins": "493",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Sorbitanmonolaurat",
+      "bemerkungen": "Emulgatoren. Sorbitane sind die Esterverbindungen des Sorbits (E 420) mit unterschiedlichen Speisefettsäuren. Die Verbindungen wirken emulgierend und haben darüber hinaus eine stabilisierende Wirkung auf die Kristallstruktur fester Fette. Sie begünstigen den Lufteinschluss in Lebensmitteln und sorgen so oftmals für ein schaumiges, lockeres Gefühl im Mund.",
+      "adi_mg_kg": "10 (als Sorbitan, berechnet aus der Summe aller Sorbitanfett­säureester)"
+    },
+    {
+      "e_nummer": "E 494",
+      "ins": "494",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Sorbitanmonooleat",
+      "bemerkungen": "Emulgatoren. Sorbitane sind die Esterverbindungen des Sorbits (E 420) mit unterschiedlichen Speisefettsäuren. Die Verbindungen wirken emulgierend und haben darüber hinaus eine stabilisierende Wirkung auf die Kristallstruktur fester Fette. Sie begünstigen den Lufteinschluss in Lebensmitteln und sorgen so oftmals für ein schaumiges, lockeres Gefühl im Mund.",
+      "adi_mg_kg": "10 (als Sorbitan, berechnet aus der Summe aller Sorbitanfett­säureester)"
+    },
+    {
+      "e_nummer": "E 495",
+      "ins": "495",
+      "klasse": "Emul.",
+      "stoffname": "Sorbitanmonopalmitat",
+      "bemerkungen": "Emulgatoren. Sorbitane sind die Esterverbindungen des Sorbits (E 420) mit unterschiedlichen Speisefettsäuren. Die Verbindungen wirken emulgierend und haben darüber hinaus eine stabilisierende Wirkung auf die Kristallstruktur fester Fette. Sie begünstigen den Lufteinschluss in Lebensmitteln und sorgen so oftmals für ein schaumiges, lockeres Gefühl im Mund.",
+      "adi_mg_kg": "10 (als Sorbitan, berechnet aus der Summe aller Sorbitanfett­säureester)"
+    },
+    {
+      "e_nummer": "E 499",
+      "ins": "499",
+      "klasse": "Emul., Stab.",
+      "stoffname": "Stigmasterinreiche Phytosterine (G)",
+      "bemerkungen": "In der Schweiz nicht zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 500",
+      "ins": "500",
+      "klasse": "Back., Säu-Reg., Stab., Trenn., Verd.",
+      "stoffname": "Natriumcarbonate (G): i) Natriumcarbonat ii) Natriumhydrogencarbonat iii) Natriumsesquicarbonat",
+      "bemerkungen": "Backtriebmittel, Säureregulator, Trägerstoff. Zu den Natriumcarbonaten gehören Soda (Natriumcarbonat, Dinatriumcarbonat), Natron (Natriumhydrogencarbonat, Natriumbicarbonat) und Natriumsesquicarbonat, das ein Mischkristall aus Soda und Natron ist.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 501",
+      "ins": "501",
+      "klasse": "Back., Säu-Reg., Stab., Trenn.",
+      "stoffname": "Kaliumcarbonate (G): i) Kaliumcarbonat (Pottasche) ii) Kaliumhydrogencarbonat",
+      "bemerkungen": "Backtriebmittel, Säureregulator, Trennmittel. Kaliumcarbonate werden durch den Kontakt mit Säuren abgebaut. Dabei wird Kohlendioxid frei, wodurch zum Beispiel Teige ihr Volumen vergrößern.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 503",
+      "ins": "503",
+      "klasse": "Back., Säu-Reg.",
+      "stoffname": "Ammoniumcarbonate (G): i.) Ammoniumcarbonat, ii.) Ammoniumhydrogencarbonat",
+      "bemerkungen": "Salze der Kohlensäure E 290 und der Carbaminsäure. Zu den Ammoniumcarbonaten gehören Ammoniumcarbonat, Ammoniumhydrogencarbonat (Hirschhornsalz) und Ammoniumcarbaminat.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 504",
+      "ins": "504",
+      "klasse": "Farb-St.,Säu-Reg., Trenn., Trä-St.",
+      "stoffname": "Magnesiumcarbonate (G): i) Magnesiumcarbonat ii) Magnesiumhydroxidcarbonat Magnesiumhydrogencarbonat",
+      "bemerkungen": "Magnesiumsalze von E 290. Zu den Magnesiumcarbonaten gehört neben Magnesiumcarbonat (Magnesit) auch Magnesiumhydrogencarbonat. Durch den Kontakt mit Säuren werden sie abgebaut und geben dabei Kohlendioxid frei. Sie dienen zum Aufschluss von Kakao und Milcheiweiß sowie als Säureregulator in Tafelwasser.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 507",
+      "ins": "507",
+      "klasse": "Säu., Säu-Reg.",
+      "stoffname": "Salzsäure",
+      "bemerkungen": "Säureregulator. Salzsäure wird überwiegend zur Einstellung eines erwünschten Säuregrades oder zur gezielten Spaltung von Eiweißen eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 508",
+      "ins": "508",
+      "klasse": "Fest., GV, Säu-Reg., Stab., Trä-St., Verd.",
+      "stoffname": "Kaliumchlorid",
+      "bemerkungen": "Festigungsmittel, Geschmacksverstärker, Säureregulator, Trägerstoff. Salze der Salzsäure E 507. Kaliumchlorid wird vor allem wegen seiner geschmacksverstärkenden Wirkung eingesetzt. Calciumchlorid bildet mit Eiweißen feste Verbindungen, was vor allem in der Käseherstellung erwünscht ist. Zudem können Geliervorgänge mit Pektin (E 440) oder Alginaten (E 400) durch E 509 gesteuert werden. Darüber hinaus wird Calciumchlorid als Festigungsmittel in der Verarbeitung von Obst- und Gemüse eingesetzt. Magnesiumchlorid ist in der Lage, Feuchtigkeit auf der Oberfläche von Obst und Gemüse zu halten. Es wird zudem als Ersatz für Kochsalz eingesetzt. Ammoniumchlorid ist in der EU per Definition kein Zusatzstoff, und wird in der EU und in der Schweiz unter den entsprechenden Aromenverordnungen geführt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 509",
+      "ins": "509",
+      "klasse": "Fest., GV, Säu-Reg., Stab., Verd.",
+      "stoffname": "Calciumchlorid",
+      "bemerkungen": "Festigungsmittel, Geschmacksverstärker, Säureregulator, Trägerstoff. Salze der Salzsäure E 507. Kaliumchlorid wird vor allem wegen seiner geschmacksverstärkenden Wirkung eingesetzt. Calciumchlorid bildet mit Eiweißen feste Verbindungen, was vor allem in der Käseherstellung erwünscht ist. Zudem können Geliervorgänge mit Pektin (E 440) oder Alginaten (E 400) durch E 509 gesteuert werden. Darüber hinaus wird Calciumchlorid als Festigungsmittel in der Verarbeitung von Obst- und Gemüse eingesetzt. Magnesiumchlorid ist in der Lage, Feuchtigkeit auf der Oberfläche von Obst und Gemüse zu halten. Es wird zudem als Ersatz für Kochsalz eingesetzt. Ammoniumchlorid ist in der EU per Definition kein Zusatzstoff, und wird in der EU und in der Schweiz unter den entsprechenden Aromenverordnungen geführt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 511",
+      "ins": "511",
+      "klasse": "Fest., GV, Farb-St., Säu-Reg., Stab.",
+      "stoffname": "Magnesiumchlorid",
+      "bemerkungen": "Festigungsmittel, Geschmacksverstärker, Säureregulator, Trägerstoff. Salze der Salzsäure E 507. Kaliumchlorid wird vor allem wegen seiner geschmacksverstärkenden Wirkung eingesetzt. Calciumchlorid bildet mit Eiweißen feste Verbindungen, was vor allem in der Käseherstellung erwünscht ist. Zudem können Geliervorgänge mit Pektin (E 440) oder Alginaten (E 400) durch E 509 gesteuert werden. Darüber hinaus wird Calciumchlorid als Festigungsmittel in der Verarbeitung von Obst- und Gemüse eingesetzt. Magnesiumchlorid ist in der Lage, Feuchtigkeit auf der Oberfläche von Obst und Gemüse zu halten. Es wird zudem als Ersatz für Kochsalz eingesetzt. Ammoniumchlorid ist in der EU per Definition kein Zusatzstoff, und wird in der EU und in der Schweiz unter den entsprechenden Aromenverordnungen geführt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 512",
+      "ins": "512",
+      "klasse": "Anti., Farb-St., Stab.",
+      "stoffname": "Zinn(II)-chlorid",
+      "bemerkungen": "Zinn-II-chlorid ist ausschließlich für Spargelkonserven in Gläsern oder Dosen zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 513",
+      "ins": "513",
+      "klasse": "Säu.",
+      "stoffname": "Schwefelsäure",
+      "bemerkungen": "Säuerungsmittel. Zur Einstellung des Säuregrades oder zur gezielten Spaltung von Eiweißen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 514",
+      "ins": "514",
+      "klasse": "Fest., Säu-Reg.",
+      "stoffname": "Natriumsulfate (G): i) Natriumsulfat ii) Natriumhydrogensulfat",
+      "bemerkungen": "Glaubersalz. Zu den Natriumsalzen der Schwefelsäure (E 513) gehören Natriumsulfat und Natriumhydrogensulfat.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 515",
+      "ins": "515",
+      "klasse": "Fest., Säu-Reg.",
+      "stoffname": "Kaliumsulfate (G): i) Kaliumsulfat ii) Kaliumhydrogensulfat",
+      "bemerkungen": "Kaliumsalze der Schwefelsäure E 513.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 516",
+      "ins": "516",
+      "klasse": "Fest., Kompl., Mehl., Säu-Reg., Stab.",
+      "stoffname": "Calciumsulfat",
+      "bemerkungen": "Calciumsalz der Schwefelsäure E 513, Gips.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 517",
+      "ins": "517",
+      "klasse": "Mehl., Stab., Trä-St.",
+      "stoffname": "Ammoniumsulfat",
+      "bemerkungen": "EU: Nur als Trägerstoff. Schweiz: Zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 520",
+      "ins": "520",
+      "klasse": "Fest., Stab.",
+      "stoffname": "Aluminiumsulfat",
+      "bemerkungen": "Festigungsmittel, Stabilisator. Aluminiumsulfate verleihen Obst- und Gemüsestücken größere Festigkeit und verfestigt essbare Wursthüllen aus Naturdarm sowie Überzüge aus anderen Geliermitteln.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 521",
+      "ins": "521",
+      "klasse": "Fest., Säu-Reg.",
+      "stoffname": "Aluminiumnatriumsulfat",
+      "bemerkungen": "Salz der Schwefelsäure E 513, Alaune. Wird wie Aluminiumsulfat (E 520) eingesetzt.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 522",
+      "ins": "522",
+      "klasse": "Fest., Säu-Reg., Stab.",
+      "stoffname": "Aluminiumkaliumsulfat",
+      "bemerkungen": "Salze der Schwefelsäure E 513, Alaune. Sie werden wie Aluminiumsulfat (E 520) eingesetzt.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 523",
+      "ins": "523",
+      "klasse": "Back., Fest., Farb-St., Säu-Reg., Stab.",
+      "stoffname": "Aluminiumammoniumsulfat",
+      "bemerkungen": "Alaun, Salze der Schwefelsäure E 513. Es wird wie Aluminiumsulfat (E 520) eingesetzt.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 524",
+      "ins": "524",
+      "klasse": "Säu-Reg.",
+      "stoffname": "Natriumhydroxid",
+      "bemerkungen": "Auch Ätznatron. Natronlauge ist eine starke Base, die zum Einstellen und Stabilisieren gewünschter Säuregrade (pH-Werte) eingesetzt wird.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 525",
+      "ins": "525",
+      "klasse": "Säu-Reg.",
+      "stoffname": "Kaliumhydroxid",
+      "bemerkungen": "Kalilauge ist eine starke Base, die zum Einstellen und Stabilisieren gewünschter Säuregrade (pH-Werte) eingesetzt wird. Kaliumhydroxid ist darüber hinaus zum Aufschluss von Stärke und Eiweiß geeignet.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 526",
+      "ins": "526",
+      "klasse": "Fest., Säu-Reg.",
+      "stoffname": "Calciumhydroxid",
+      "bemerkungen": "Kalkmilch ist eine starke, ätzende Base und wird unter anderem in der Aufbereitung von Trinkwasser eingesetzt. Es dient darüber hinaus dem Aufschluss von Eiweißen und Stärke, was zum Beispiel bei der Gewinnung von Restzuckern aus Melasse genutzt wird.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 527",
+      "ins": "527",
+      "klasse": "Säu-Reg.",
+      "stoffname": "Ammoniumhydroxid",
+      "bemerkungen": "Ammoniumhydroxid ist die wässrige Lösung des Ammoniaks. Weil es in der Lage ist, Säuren zu neutralisieren, wird Ammoniumhydroxid in der Aufbereitung von Trinkwasser eingesetzt. Es dient darüber hinaus dem Aufschluss von Milcheiweiß, Kakaoerzeugnissen und Eiprodukten.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 528",
+      "ins": "528",
+      "klasse": "Farb-St., Säu-Reg.",
+      "stoffname": "Magnesiumhydroxid",
+      "bemerkungen": "Säureregulator, Trennmittel. Magnesiumhydroxid wird zum Einstellen und Stabilisieren gewünschter Säuregrade (pH-Werte) genutzt und vor allem zur Trinkwasseraufbereitung eingesetzt. Darüber hinaus dient E 528 dem Aufschluss von Milcheiweiß und Kakaoerzeugnissen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 529",
+      "ins": "529",
+      "klasse": "Mehl., Säu-Reg.",
+      "stoffname": "Calciumoxid",
+      "bemerkungen": "Calciumoxid wird wegen seiner Herstellung auch Branntkalk genannt. Mit Wasser wird daraus Calciumhydroxid (E 526) hergestellt und entsprechend eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 530",
+      "ins": "530",
+      "klasse": "Säu-Reg., Trenn.",
+      "stoffname": "Magnesiumoxid",
+      "bemerkungen": "Magnesia. Das weiße Pulver wirkt auf Säuren neutralisierend. Es wird unter anderem in der Trinkwasseraufbereitung eingesetzt, dient aber auch zum Aufschluss von Rohkakao und Milcheiweiß. Als Trennmittel sorgt es dafür, dass Pulver und Granulate nicht verklumpen und rieselfähig bleiben.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 534",
+      "ins": "534",
+      "klasse": "Trenn.",
+      "stoffname": "Eisentartrat",
+      "bemerkungen": "Rieselhilfe für Speisesalz",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 535",
+      "ins": "535",
+      "klasse": "Stab., Trenn.",
+      "stoffname": "Natriumferrocyanid",
+      "bemerkungen": "Trennmittel. Ferrocyanide, auch als Blutlaugensalz bekannt, verbessern die Rieselfähigkeit des Speisesalzes, indem sie sich wie eine Hülle um die entstehenden Kristalle legen. Kaliumferrocyanid wird auch als Klärmittel für Wein verwendet. Eisenhexacyanomanganat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,03 (für die Summe aller Ferrocyanide)"
+    },
+    {
+      "e_nummer": "E 536",
+      "ins": "536",
+      "klasse": "Stab., Trenn.",
+      "stoffname": "Kaliumferrocyanid",
+      "bemerkungen": "Trennmittel. Ferrocyanide, auch als Blutlaugensalz bekannt, verbessern die Rieselfähigkeit des Speisesalzes, indem sie sich wie eine Hülle um die entstehenden Kristalle legen. Kaliumferrocyanid wird auch als Klärmittel für Wein verwendet. Eisenhexacyanomanganat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,03 (für die Summe aller Ferrocyanide)"
+    },
+    {
+      "e_nummer": "E 538",
+      "ins": "538",
+      "klasse": "Stab., Trenn.",
+      "stoffname": "Calciumferrocyanid",
+      "bemerkungen": "Trennmittel. Ferrocyanide, auch als Blutlaugensalz bekannt, verbessern die Rieselfähigkeit des Speisesalzes, indem sie sich wie eine Hülle um die entstehenden Kristalle legen. Kaliumferrocyanid wird auch als Klärmittel für Wein verwendet. Eisenhexacyanomanganat hat keine E-Nummer und ist in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "0,03 (für die Summe aller Ferrocyanide)"
+    },
+    {
+      "e_nummer": "E 541",
+      "ins": "541",
+      "klasse": "Back., Emul., Säu-Reg., Stab., Verd.",
+      "stoffname": "Saures Natriumaluminiumphosphat (SALP)",
+      "bemerkungen": "Backtriebmittel. SALP ist ein Abkömmling der Phosphorsäure (E 338). Es wird in Backpulvern als Säureträger eingesetzt.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 551",
+      "ins": "551",
+      "klasse": "Sch-Ver., Trä-St., Trenn.",
+      "stoffname": "Siliciumdioxid",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 552",
+      "ins": "552",
+      "klasse": "Trenn.",
+      "stoffname": "Calciumsilicat",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 553a",
+      "ins": "553",
+      "klasse": "Trenn.",
+      "stoffname": "Magnesiumsilicate (G): Magnesiumsilicat, Magnesiumtrisilicat",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 553b",
+      "ins": "553",
+      "klasse": "Trenn.,Über., Verd.",
+      "stoffname": "Talkum",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 554",
+      "ins": "554",
+      "klasse": "Trenn.",
+      "stoffname": "Natriumaluminiumsilicat",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 555",
+      "ins": "555",
+      "klasse": "Trenn., Trä-St.",
+      "stoffname": "Kaliumaluminiumsilicate",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Als feinste Pulver verhindern Kieselsäure und Silikate das Verklumpen von Pulvern oder das Aneinanderkleben beispielsweise von Süßwaren, Käsescheiben, Kaugummis, Reis und Salz. Bio Suisse hat auch die Zulassung von E 551, wegen Bedenken in Bezug auf die enthaltenen Nanopartikel, auf Anfang 2019 beendet.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 556",
+      "ins": "556",
+      "klasse": "Trenn.",
+      "stoffname": "Calciumaluminiumsilicat",
+      "bemerkungen": "EU: zugelassen bis 31. Mai 2013. In der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 558",
+      "ins": "558",
+      "klasse": "Trenn.",
+      "stoffname": "Bentonit",
+      "bemerkungen": "EU: zugelassen bis 31. Mai 2013",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 559",
+      "ins": "559",
+      "klasse": "Trenn.",
+      "stoffname": "Aluminiumsilicat (Kaolin)",
+      "bemerkungen": "Füllstoff, Trägerstoff, Trennmittel. Schweiz: nicht zugelassen. EU: nur bis 31. Januar 2014 zugelassen",
+      "adi_mg_kg": "1"
+    },
+    {
+      "e_nummer": "E 570",
+      "ins": "570",
+      "klasse": "Emul., Stab., Sch-Ver., Trenn., Über.",
+      "stoffname": "Speise fettsäuren (G)",
+      "bemerkungen": "Fettsäuren sind die Bausteine aller Fette und Öle. Sie sind vor allem als Rohstoffe für die Herstellung verschiedener Emulgatoren von Bedeutung.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 574",
+      "ins": "574",
+      "klasse": "Back., Säu-Reg., Stab.",
+      "stoffname": "Gluconsäure",
+      "bemerkungen": "Milde Säuerungsmittel und Komplexbildner, die die Wirkung von Antioxidantien, Gelier- und Verdickungsmitteln unterstützen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 575",
+      "ins": "575",
+      "klasse": "Back., Kompl., Säu-Reg., Stab.",
+      "stoffname": "Glucono-delta-lacton",
+      "bemerkungen": "Milde Säuerungsmittel und Komplexbildner, die die Wirkung von Antioxidantien, Gelier- und Verdickungsmitteln unterstützen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 576",
+      "ins": "576",
+      "klasse": "Kompl.,Säu-Reg., Stab., Verd.",
+      "stoffname": "Natriumgluconat",
+      "bemerkungen": "Milde Säuerungsmittel und Komplexbildner, die die Wirkung von Antioxidantien, Gelier- und Verdickungsmitteln unterstützen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 577",
+      "ins": "577",
+      "klasse": "Kompl.,Säu-Reg., Stab.",
+      "stoffname": "Kaliumgluconat",
+      "bemerkungen": "Milde Säuerungsmittel und Komplexbildner, die die Wirkung von Antioxidantien, Gelier- und Verdickungsmitteln unterstützen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 578",
+      "ins": "578",
+      "klasse": "Fest., Kompl.,Säu-Reg., Stab.",
+      "stoffname": "Calciumgluconat",
+      "bemerkungen": "Milde Säuerungsmittel und Komplexbildner, die die Wirkung von Antioxidantien, Gelier- und Verdickungsmitteln unterstützen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 579",
+      "ins": "579",
+      "klasse": "Farb., Farb-St.",
+      "stoffname": "Eisengluconat",
+      "bemerkungen": "Eisen-II-gluconat ist ausschließlich zum Schwarzfärben grüner Oliven zugelassen.",
+      "adi_mg_kg": "0,8 (PMTDI)"
+    },
+    {
+      "e_nummer": "E 585",
+      "ins": "585",
+      "klasse": "Farb., Farb-St.",
+      "stoffname": "Eisenlactat",
+      "bemerkungen": "",
+      "adi_mg_kg": "0,8 mg/kg Körpergewicht"
+    },
+    {
+      "e_nummer": "E 586",
+      "ins": "586",
+      "klasse": "Anti., Farb-St.",
+      "stoffname": "4-Hexylresorcin",
+      "bemerkungen": "Antioxidationsmittel für frische, gefrorene und tiefgefrorene Krebstiere, verhindert die Braunfärbung.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 620",
+      "ins": "620",
+      "klasse": "GV",
+      "stoffname": "Glutaminsäure",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 621",
+      "ins": "621",
+      "klasse": "GV",
+      "stoffname": "Natriumglutamat",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 622",
+      "ins": "622",
+      "klasse": "GV",
+      "stoffname": "Monokaliumglutamat",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 623",
+      "ins": "623",
+      "klasse": "GV",
+      "stoffname": "Calciumdiglutamat",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 624",
+      "ins": "624",
+      "klasse": "GV",
+      "stoffname": "Monoammoniumglutamat",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 625",
+      "ins": "625",
+      "klasse": "GV",
+      "stoffname": "Magnesiumdiglutamat",
+      "bemerkungen": "Glutamate, Würzmittel zur Geschmacksverstärkung, Ersatz für Kochsalz.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 626",
+      "ins": "626",
+      "klasse": "GV",
+      "stoffname": "Guanylsäure",
+      "bemerkungen": "Guanylsäure und Guanylate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 627",
+      "ins": "627",
+      "klasse": "GV",
+      "stoffname": "Dinatriumguanylat",
+      "bemerkungen": "Guanylsäure und Guanylate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 628",
+      "ins": "628",
+      "klasse": "GV",
+      "stoffname": "Dikaliumguanylat",
+      "bemerkungen": "Guanylsäure und Guanylate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 629",
+      "ins": "629",
+      "klasse": "GV",
+      "stoffname": "Calciumguanylat",
+      "bemerkungen": "Guanylsäure und Guanylate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 630",
+      "ins": "630",
+      "klasse": "GV",
+      "stoffname": "Inosinsäure",
+      "bemerkungen": "Inosinsäure und Inosinate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 631",
+      "ins": "631",
+      "klasse": "GV",
+      "stoffname": "Dinatriuminosinat",
+      "bemerkungen": "Inosinsäure und Inosinate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 632",
+      "ins": "632",
+      "klasse": "GV",
+      "stoffname": "Dikaliuminosinat",
+      "bemerkungen": "Inosinsäure und Inosinate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 633",
+      "ins": "633",
+      "klasse": "GV",
+      "stoffname": "Calciuminosinat",
+      "bemerkungen": "Inosinsäure und Inosinate wirken in salzhaltigen Lebensmitteln stark geschmacksverstärkend. In Mischungen mit Glutaminsäure (E 620) wird ihre Wirksamkeit erhöht.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 634",
+      "ins": "634",
+      "klasse": "GV",
+      "stoffname": "Calcium-5'-ribonucleotid",
+      "bemerkungen": "Das Hydrolysat dieser Nucleinsäuren enthält unter anderem Guanylsäure (E 626) und Guanylate sowie Inosinsäure (E 630) und Inosinate. Aus diesem Grund wirkt Calcium-5’-ribonucleotid geschmacksverstärkend.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 635",
+      "ins": "635",
+      "klasse": "GV",
+      "stoffname": "Dinatrium-5'-ribonucleotid",
+      "bemerkungen": "Das Hydrolysat dieser Nucleinsäuren enthält unter anderem Guanylsäure (E 626) und Guanylate sowie Inosinsäure (E 630) und Inosinate. Aus diesem Grund wirkt Calcium-5’-ribonucleotid geschmacksverstärkend.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 640",
+      "ins": "640",
+      "klasse": "GV",
+      "stoffname": "Glycin und dessen Natriumsalz (G)",
+      "bemerkungen": "Die selbst leicht süßliche Verbindung sowie ihr Natriumsalz runden den Geschmack von Süßstoffen ab.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 641",
+      "ins": "641",
+      "klasse": "GV",
+      "stoffname": "L-Leucin",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 650",
+      "ins": "650",
+      "klasse": "GV",
+      "stoffname": "Zinkacetat",
+      "bemerkungen": "Zinkacetat ist das Zinksalz der Essigsäure (E 260) und ist ausschließlich für Kaugummi zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 900",
+      "ins": "900a",
+      "klasse": "Emul., Sch-Ver., Trenn.",
+      "stoffname": "Polydimethylsiloxan (PDMS)",
+      "bemerkungen": "In Lebensmitteln verhindert das sogenannte Silikonöl, dass bei der Herstellung von Konfitüren, Obstsäften oder bei Frittiervorgängen unerwünschte Schäume entstehen.",
+      "adi_mg_kg": "1,5"
+    },
+    {
+      "e_nummer": "E 901",
+      "ins": "901",
+      "klasse": "Emul., Stab., Trä-St., Über., Verd.",
+      "stoffname": "Bienenwachs, weiß und gelb",
+      "bemerkungen": "Als Überzugsmittel oder Oberflächenbehandlungsmittel verhindern Wachse zum Beispiel bei Obst den Verlust von Feuchtigkeit durch die Schale. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“. Weiterhin als Überzugsmittel für Süßwaren, mit Schokolade überzogene Backwaren, Nüsse, Knabbererzeugnisse, Kaffeebohnen, Kaumasse für Kaugummi.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 902",
+      "ins": "902",
+      "klasse": "Emul., Trä-St., Über., Verd.",
+      "stoffname": "Candelillawachs",
+      "bemerkungen": "Als Überzugsmittel oder Oberflächenbehandlungsmittel verhindern Wachse zum Beispiel bei Obst den Verlust von Feuchtigkeit durch die Schale. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“. Weiterhin als Überzugsmittel für Süßwaren, mit Schokolade überzogene Backwaren, Nüsse, Knabbererzeugnisse, Kaffeebohnen, Kaumasse für Kaugummi.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 903",
+      "ins": "903",
+      "klasse": "Füll., Säu-Reg., Trenn., Trä-St., Über.",
+      "stoffname": "Carnaubawachs",
+      "bemerkungen": "Als Überzugsmittel oder Oberflächenbehandlungsmittel verhindern Wachse zum Beispiel bei Obst den Verlust von Feuchtigkeit durch die Schale. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“. Weiterhin als Überzugsmittel für Süßwaren, mit Schokolade überzogene Backwaren, Nüsse, Knabbererzeugnisse, Kaffeebohnen, Kaumasse für Kaugummi.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 904",
+      "ins": "904",
+      "klasse": "Über.",
+      "stoffname": "Schellack",
+      "bemerkungen": "Als Überzugsmittel oder Oberflächenbehandlungsmittel verhindern Wachse zum Beispiel bei Obst den Verlust von Feuchtigkeit durch die Schale. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“. Weiterhin als Überzugsmittel für Süßwaren, mit Schokolade überzogene Backwaren, Nüsse, Knabbererzeugnisse, Kaffeebohnen, Kaumasse für Kaugummi.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 905",
+      "ins": "905c",
+      "klasse": "Über.",
+      "stoffname": "Mikrowachs",
+      "bemerkungen": "Das Wachs mit der besonders feinen Kristallstruktur gehört zu den natürlichen Inhaltsstoffen des Erdöls. Ausschließlich zur Oberflächenbehandlung von Süßwaren (außer Schokolade), Kaugummi, Melonen, Mango, Papaya und Avocado.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 907",
+      "ins": "907",
+      "klasse": "Über.",
+      "stoffname": "Hydriertes Poly-1-decen",
+      "bemerkungen": "Schützendes Überzugsmittel ausschließlich für Zuckerwaren und Trockenfrüchte.",
+      "adi_mg_kg": "20"
+    },
+    {
+      "e_nummer": "E 912",
+      "ins": "-",
+      "klasse": "Über.",
+      "stoffname": "Montansäureester",
+      "bemerkungen": "Nur zur Oberflächenbehandlung von frischen Zitrusfrüchten, Melonen, Mangos, Papayas, Avocados und Ananas zugelassen, um sie vor dem Austrocknen zu schützen. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“. EU: Ab dem 1. Oktober 2014 ist Montansäureester in der Europäischen Union nicht mehr als Zusatzstoff zugelassen Schweiz: Zugelassen.",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 914",
+      "ins": "-",
+      "klasse": "Über.",
+      "stoffname": "Polyethylenwachsoxidate",
+      "bemerkungen": "Künstliche Wachse. Überzugsmittel für frische Zitrusfrüchte, Melonen, Mangos, Papayas, Avocados oder Ananas, um sie vor dem Austrocknen zu schützen. Früchte, deren Oberfläche so behandelt wurde, tragen den Hinweis „gewachst“.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 920",
+      "ins": "920",
+      "klasse": "Mehl., GV",
+      "stoffname": "L - Cystein, Cystein hydrochlorid",
+      "bemerkungen": "Mehlbehandlungsmittel. L-Cystein macht Teige elastischer und leichter knetbar. Die Aminosäure verbessert darüber hinaus die Fähigkeit von Teigen, Gas zu halten und sorgt so dafür, dass luftiges Gebäck seine Konsistenz lange hält.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 927b",
+      "ins": "927b",
+      "klasse": "Mehl.",
+      "stoffname": "Carbamid",
+      "bemerkungen": "Ausschließlich zugelassen für Kaugummi ohne Zuckerzusatz. Wird eingesetzt, um den Geschmack abzurunden und Kaueigenschaften zu verbessern.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 938",
+      "ins": "-",
+      "klasse": "T-Gas",
+      "stoffname": "Argon",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 939",
+      "ins": "-",
+      "klasse": "T-Gas",
+      "stoffname": "Helium",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 941",
+      "ins": "941",
+      "klasse": "P-Gas, Sch-Mit., T-Gas",
+      "stoffname": "Stickstoff",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 942",
+      "ins": "942",
+      "klasse": "Anti., P-Gas, Sch-Mit., T-Gas",
+      "stoffname": "Distickstoffmonoxid",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 943a",
+      "ins": "943a",
+      "klasse": "T-Gas",
+      "stoffname": "Butan",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 943b",
+      "ins": "943b",
+      "klasse": "T-Gas",
+      "stoffname": "Isobutan",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 944",
+      "ins": "944",
+      "klasse": "T-Gas",
+      "stoffname": "Propan",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 948",
+      "ins": "-",
+      "klasse": "P-Gas",
+      "stoffname": "Sauerstoff",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 949",
+      "ins": "949",
+      "klasse": "P-Gas",
+      "stoffname": "Wasserstoff",
+      "bemerkungen": "Treibgase, Schutz- und Packgase. Gase werden in die Verpackung besonders sensibler Lebensmittel geblasen, um dort den Sauerstoff zu verdrängen. Auf diese Weise werden sauerstoffbedingte Abbauprozesse, wie der Verlust von Farben, Aromen oder Strukturen, gehemmt. Sauerstoffabhängige Bakterien können in dieser Atmosphäre ebenfalls nicht wachsen. So verpackte Lebensmittel tragen die Aufschrift „Unter Schutzatmosphäre verpackt“. Treibgase werden zur Schaumbildung und als Extraktionslösemittel eingesetzt. Butan ist ausschließlich für gewerblich verwendete Backsprays aus Pflanzenöl zugelassen. Sauerstoff dient beispielsweise dazu, die rote Farbe von Fleisch zu stabilisieren und das Wachstum anaerober Mikroorganismen zu hemmen. Dichlordifluormethan, Chlorpentafluorethan und Octafluorcyclobutan haben keine E-Nummern und sind in der EU und der Schweiz nicht zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 950",
+      "ins": "950",
+      "klasse": "GV, Su",
+      "stoffname": "Acesulfam K",
+      "bemerkungen": "Süßstoff. Acesulfam-K wird vor allem in zuckerreduzierten Lebensmitteln einzeln oder in Kombination mit Aspartam (E951) bzw. anderen Süßstoffen eingesetzt.",
+      "adi_mg_kg": "15"
+    },
+    {
+      "e_nummer": "E 951",
+      "ins": "951",
+      "klasse": "GV, Süßm.",
+      "stoffname": "Aspartam",
+      "bemerkungen": "Süßstoff, etwa 200-mal süßer als Haushaltszucker (Saccharose), verliert die Süßkraft jedoch bei großer Hitze und in Gegenwart von Säuren. Aspartam ist daher nicht zum Kochen und Backen geeignet.",
+      "adi_mg_kg": "40"
+    },
+    {
+      "e_nummer": "E 952",
+      "ins": "952",
+      "klasse": "Süßm.",
+      "stoffname": "Cyclamat i) Cyclohexan­sulfamidsäure ii) Calciumcyclamat iii) Natriumcyclamat",
+      "bemerkungen": "Süßstoffe. Cyclamate verstärken die Wirkung anderer Süßstoffe und Zuckeraustauschstoffe und werden daher oft in Mischungen eingesetzt.",
+      "adi_mg_kg": "7"
+    },
+    {
+      "e_nummer": "E 953",
+      "ins": "953",
+      "klasse": "Füll., Stab., Süßm., Trenn., Über., Verd.",
+      "stoffname": "Isomalt",
+      "bemerkungen": "Zuckeralkohol der Saccharose, Zuckeraustauschstoff. Isomalt ist ein Gemisch aus zwei Stoffen und hat etwa die halbe Süßkraft des Zuckers. Wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 954",
+      "ins": "954",
+      "klasse": "Süßm.",
+      "stoffname": "Saccharin Saccharin-Natrium Saccharin-Calcium Saccharin-Kalium",
+      "bemerkungen": "Süßstoffe. Ihre Süßkraft ist etwa 450–550-mal so groß wie die des Zuckers (Saccharose), haben jedoch einen bitteren bis metallischen Beigeschmack.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 955",
+      "ins": "955",
+      "klasse": "GV, Süßm.",
+      "stoffname": "Sucralose",
+      "bemerkungen": "Künstlicher Süßstoff. Die weißen, leicht wasserlöslichen Kristalle haben eine Süßkraft, die etwa 600-mal stärker ist als die des Zuckers.",
+      "adi_mg_kg": "15"
+    },
+    {
+      "e_nummer": "E 957",
+      "ins": "957",
+      "klasse": "GV, Süßm.",
+      "stoffname": "Thaumatin",
+      "bemerkungen": "Natürlicher Süßstoff und Geschmacksverstärker. Thaumatin ist ein Gemisch aus verschiedenen Eiweißen, das natürlicher Bestandteil des westafrikanischen Katemfe-Strauches (Thaumatococcus daniellii) ist. Die Süße des Thaumatins ist etwa 2500-mal stärker als die des Zuckers.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 959",
+      "ins": "959",
+      "klasse": "Süßm.",
+      "stoffname": "Neohesperidin-Dihydrochalkon",
+      "bemerkungen": "Natürlicher Süßstoff. Neohesperidin-Dihydrochalkon ist ein Abkömmling eines bitter schmeckenden Stoffes aus der Gruppe der Flavonone, der in Zitrusfrüchten vorkommt.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 960a",
+      "ins": "960a",
+      "klasse": "Süßm.",
+      "stoffname": "Steviolglykoside aus Stevia",
+      "bemerkungen": "Der Süßstoff wird als natürlicher Extrakt aus den Blättern der Pflanze Stevia rebaudiana gewonnen und ist mit einem Mindestgehalt von 95 % zugelassen.",
+      "adi_mg_kg": "4"
+    },
+    {
+      "e_nummer": "E 960c",
+      "ins": "-",
+      "klasse": "Süßm.",
+      "stoffname": "Steviolglykoside, Enzymatisch hergestellt",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 961",
+      "ins": "961",
+      "klasse": "GV, Süßm.",
+      "stoffname": "Neotam",
+      "bemerkungen": "Neotam ist ein extrem starkes Süßungsmittel, dessen Süßkraft 7.000–13.000-mal größer ist als die von Saccharose. Verwendung in nichtalkoholischen Getränken, Süßspeisen und Süßwaren.",
+      "adi_mg_kg": "2"
+    },
+    {
+      "e_nummer": "E 962",
+      "ins": "962",
+      "klasse": "Süßm.",
+      "stoffname": "Aspartam-Acesulfam-Salz",
+      "bemerkungen": "Süßstoff, Verbindung von E 950 mit E 951. Die Süßkraft des Salzes ist etwa 350-mal größer als die des Haushaltszuckers und damit auch größer als eine einfache Mischung beider Süßstoffe.",
+      "adi_mg_kg": "15–40"
+    },
+    {
+      "e_nummer": "E 964",
+      "ins": "964",
+      "klasse": "Süßm.",
+      "stoffname": "Polyglycitolsirup",
+      "bemerkungen": "EU: Nicht zugelassen Schweiz: Zugelassen",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 965",
+      "ins": "965",
+      "klasse": "Emul., Feucht., Füll., Stab., Süßm., Verd.",
+      "stoffname": "Maltit Maltitsirup",
+      "bemerkungen": "Zuckeralkohol der Maltose, Zuckeraustauschstoff. Reines Maltit wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel. Maltit-Sirup enthält neben 50–77 % Maltit auch Glucose und kurzkettige Mehrfachzucker. Maltit-Sirup kommt daher für Diabetiker-Lebensmittel nicht in Frage.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 966",
+      "ins": "966",
+      "klasse": "Emul., Füll., Süßm., Verd.",
+      "stoffname": "Lactitol",
+      "bemerkungen": "Zuckeralkohol der Lactose, Zuckeraustauschstoff. Wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 967",
+      "ins": "977",
+      "klasse": "Emul., Feucht., Stab., Süßm., Verd.",
+      "stoffname": "Xylitol",
+      "bemerkungen": "Zuckeralkohol der Xylose. Als einziger Zuckeraustauschstoff ist Xylit auch bei Stoffwechseldefekten gut verträglich. Wird ohne Insulin verstoffwechselt und eignet sich daher für Diabetikerlebensmittel.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 968",
+      "ins": "968",
+      "klasse": "GV, Fest., Feucht., Stab., Süßm., Trä-St.",
+      "stoffname": "Erythrit",
+      "bemerkungen": "Zuckeralkohol der Erythrose, Zuckeraustauschstoff. Wird als Geschmacksverstärker, Trägerstoff, Feuchthaltemittel, Stabilisator, Verdickungsmittel, Füllstoff und Komplexbildner eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 969",
+      "ins": "969",
+      "klasse": "GV, Süßm.",
+      "stoffname": "Advantam",
+      "bemerkungen": "Advantam ist ein extrem starkes Süßungsmittel, dessen Süßkraft bis zu 37.000-mal größer ist als die von Saccharose.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 999",
+      "ins": "999",
+      "klasse": "Emul., Sch-Mit., Stab.",
+      "stoffname": "Quillajaextrakt",
+      "bemerkungen": "Schaummittel, Stabilisator. Quillajaextrakt ist ausschließlich zugelassen für nichtalkoholische aromatisierte Getränke auf der Basis von Wasser sowie Cider.",
+      "adi_mg_kg": "5"
+    },
+    {
+      "e_nummer": "E 1103",
+      "ins": "1103",
+      "klasse": "Feucht., Stab.",
+      "stoffname": "Invertase",
+      "bemerkungen": "Feuchthaltemittel. Invertase wird eingesetzt, um Süßwaren bzw. ihre Füllungen weich zu halten oder gezielt zu verflüssigen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1105",
+      "ins": "1105",
+      "klasse": "Kons.",
+      "stoffname": "Lysozym",
+      "bemerkungen": "Das Enzym Lysozym wirkt gegen bestimmte Mikroorganismen, indem es ein Eiweiß (das Murein) in ihren Zellwänden zerstört. EU: Nicht zugelassen, Schweiz: Zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1200",
+      "ins": "1200",
+      "klasse": "Feucht., Füll., Stab., Über., Verd.",
+      "stoffname": "Polydextrose",
+      "bemerkungen": "Feuchthaltemittel, Füllstoff. Verleiht in Kombination mit Süßstoffen in energiereduzierten Lebensmitteln bei wenig Energie Volumen und Struktur.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1201",
+      "ins": "1201",
+      "klasse": "Emul., Stab., Trenn., Über., Verd.",
+      "stoffname": "Polyvinylpyrrolidon",
+      "bemerkungen": "PVP und PVPP sind ausschließlich für Nahrungsergänzungsmittel, die in Form von Tabletten oder Dragees angeboten werden, zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1202",
+      "ins": "1202",
+      "klasse": "Farb-St.,Mehl., Stab.",
+      "stoffname": "Polyvinylpolypyrrolidon",
+      "bemerkungen": "PVP und PVPP sind ausschließlich für Nahrungsergänzungsmittel, die in Form von Tabletten oder Dragees angeboten werden, zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1203",
+      "ins": "1203",
+      "klasse": "Über., Verd.",
+      "stoffname": "Polyvinylalkohol",
+      "bemerkungen": "Polyvinylalkohol ist als Überzugsmittel ausschließlich für Nahrungsergänzungsmittel zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1204",
+      "ins": "1204",
+      "klasse": "Über., Verd.",
+      "stoffname": "Pullulan",
+      "bemerkungen": "Pullulan wird im Überzug von Nahrungsergänzungsmitteln in Form von Kapseln, Tabletten oder Dragees eingesetzt. Auch in Atemerfrischern in Gestalt von dünnen Blättchen findet der Zusatzstoff Verwendung.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1205",
+      "ins": "1205",
+      "klasse": "Trä-St., Über.",
+      "stoffname": "Basisches Methacrylat-Copolymer",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 1206",
+      "ins": "1206",
+      "klasse": "Über.",
+      "stoffname": "Neutrales Methacrylat-Copolymer",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 1207",
+      "ins": "1207",
+      "klasse": "Über.",
+      "stoffname": "Anionisches Methacrylat-Copolymer",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 1208",
+      "ins": "1208",
+      "klasse": "Über.",
+      "stoffname": "Polyvinylpyrrolidon-Vinylacetat-Copolymer",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 1209",
+      "ins": "1209",
+      "klasse": "Stab., Über.",
+      "stoffname": "Polyvinylalkohol-polyethylenglycol-Propfcopolymer",
+      "bemerkungen": "",
+      "adi_mg_kg": ""
+    },
+    {
+      "e_nummer": "E 1404",
+      "ins": "1404",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Oxidierte Stärke",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1410",
+      "ins": "1410",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Monostärkephosphat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1412",
+      "ins": "1412",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Distärkephosphat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1413",
+      "ins": "1413",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Phosphatiertes Distärkephosphat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1414",
+      "ins": "1414",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Acetyliertes Distärkephosphat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1420",
+      "ins": "1420",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Acetylierte Stärke",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1422",
+      "ins": "1422",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Acetyliertes Distärkeadipat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1440",
+      "ins": "1440",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Hydroxypropylstärke",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1442",
+      "ins": "1422",
+      "klasse": "Emul., Stab., Trenn., Verd.",
+      "stoffname": "Hydroxypropyldistärkephosphat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1450",
+      "ins": "1450",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Stärkenatriumoctenylsuccinat",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1451",
+      "ins": "1451",
+      "klasse": "Emul., Stab., Verd.",
+      "stoffname": "Acetylierte oxidierte Stärke",
+      "bemerkungen": "Chemisch modifizierte Stärken. Bilden zähe Massen aus (Verkleisterung). Modifizierte Stärken erzeugen im Mund ein cremiges Gefühl und werden daher oft als Ersatzstoff für Fett eingesetzt.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1452",
+      "ins": "1452",
+      "klasse": "Trenn.,Trä-St., Stab.",
+      "stoffname": "Stärkealuminiumoctenylsuccinat (SAOS)",
+      "bemerkungen": "SAOS wird als Trennmittel in eingekapselten Vitaminzubereitungen in Nahrungsergänzungsmitteln verwendet. Die Substanz ist wasserabweisend und verhindert die Verklumpung bei der Trocknung unter niedrigen Temperaturen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1505",
+      "ins": "1505",
+      "klasse": "Emul., Kompl., Stab., Trä-St.",
+      "stoffname": "Triethylcitrat",
+      "bemerkungen": "Ester der Citronensäure E 330. Mit Hilfe von Triethylcitrat werden unter anderem Aromen in Lebensmitteln verteilt. Triethylcitrat ist ausschließlich zugelassen für Eiklarpulver und Aromen.",
+      "adi_mg_kg": "20"
+    },
+    {
+      "e_nummer": "E 1517",
+      "ins": "1517",
+      "klasse": "Trä-St.",
+      "stoffname": "Glycerindiacetat (Diacetin)",
+      "bemerkungen": "Trägerstoff. Glycerindiacetat ist ausschließlich für die Herstellung von Aromen zugelassen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1518",
+      "ins": "1518",
+      "klasse": "Emul., Feucht., Trä-St.",
+      "stoffname": "Glycerintriacetat (Triacetin)",
+      "bemerkungen": "Ester des Glycerins E 422 mit Essigsäure E 260. Ausschließlich zugelassen für Kaugummi und Aromen.",
+      "adi_mg_kg": "nicht festgelegt"
+    },
+    {
+      "e_nummer": "E 1519",
+      "ins": "1519",
+      "klasse": "Trä-St.",
+      "stoffname": "Benzylalkohol",
+      "bemerkungen": "Benzylalkohol ist ausschließlich für die Herstellung von Aromen zugelassen, die in den folgenden Lebensmitteln eingesetzt werden sollen: Liköre, aromatisierte weinhaltige Getränke, Cocktails, Süßigkeiten, Schokolade, Kuchen und Kekse.",
+      "adi_mg_kg": "4"
+    },
+    {
+      "e_nummer": "E 1520",
+      "ins": "1520",
+      "klasse": "Feucht., Trä-St., Über., Verd.",
+      "stoffname": "1,2-Propandiol (Propylenglycol)",
+      "bemerkungen": "In Propylenglycol lassen sich viele andere Zusatzstoffe und Enzyme sehr gut lösen. Ausschließlich zugelassen für Kaugummi und Aromen.",
+      "adi_mg_kg": "25"
+    },
+    {
+      "e_nummer": "E 1521",
+      "ins": "1521",
+      "klasse": "Emul., Sch-Ver., Trä-St., Über.",
+      "stoffname": "Polyethylenglykol",
+      "bemerkungen": "Polyethylenglykol ist als Filmüberzugsmittel ausschließlich für Nahrungsergänzungsmittel zugelassen.",
+      "adi_mg_kg": "5–10"
+    }
+  ],
+  "meta": {
+    "title": "E-Nummern: Lebensmittelzusatzstoffe in der EU - Free Download",
+    "description": "Liste der in der EU zugelassenen bzw. gelisteten Lebensmittelzusatzstoffe mit E-Nummer, INS-Nummer, Stoffklasse (Farbstoff, Konservierungsstoff usw.), Stoffname, Bemerkungen und ADI-Wert (mg/kg Körpergewicht). Contains 370 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "E-Nummern: Lebensmittelzusatzstoffe in der EU | ListBase",
+    "seo_description": "Download E-Nummern: Lebensmittelzusatzstoffe in der EU — 370 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 370 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Lebensmittelzusatzstoffe"
+    ]
+  }
+}

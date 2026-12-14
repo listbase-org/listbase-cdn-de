@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-11T02:16:51.405Z",
-  "total_datasets": 635,
-  "total_records": 1895519,
+  "generated": "2026-12-14T02:19:57.886Z",
+  "total_datasets": 636,
+  "total_records": 1895889,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4043,6 +4043,33 @@
         "xlsx": {
           "name": "de-ch-naehrwerte-lebensmittel_DE.xlsx",
           "size": 93040
+        }
+      }
+    },
+    {
+      "id": "de-e-nummern-lebensmittelzusatzstoffe",
+      "name": "E-Nummern: Lebensmittelzusatzstoffe in der EU",
+      "category": "food",
+      "record_count": 370,
+      "columns": [
+        "e_nummer",
+        "ins",
+        "klasse",
+        "stoffname",
+        "bemerkungen",
+        "adi_mg_kg"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Lebensmittelzusatzstoffe",
+      "updated": "2026-12",
+      "size": 147289,
+      "files": {
+        "csv": {
+          "name": "de-e-nummern-lebensmittelzusatzstoffe_DE.csv",
+          "size": 99452
+        },
+        "xlsx": {
+          "name": "de-e-nummern-lebensmittelzusatzstoffe_DE.xlsx",
+          "size": 35640
         }
       }
     },
