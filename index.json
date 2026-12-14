@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-14T02:19:57.886Z",
-  "total_datasets": 636,
-  "total_records": 1895889,
+  "generated": "2026-12-14T02:20:07.056Z",
+  "total_datasets": 637,
+  "total_records": 1896924,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -6925,6 +6925,31 @@
         "xlsx": {
           "name": "de-jugendwort-des-jahres_DE.xlsx",
           "size": 10639
+        }
+      }
+    },
+    {
+      "id": "de-lateinische-lehn-und-fremdwoerter",
+      "name": "Lateinische Lehn- und Fremdwörter im Deutschen",
+      "category": "language",
+      "record_count": 1035,
+      "columns": [
+        "lateinisch",
+        "bedeutung",
+        "deutsche_woerter",
+        "anmerkungen"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_lateinischer_Lehn-_und_Fremdwörter_im_Deutschen",
+      "updated": "2026-12",
+      "size": 273685,
+      "files": {
+        "csv": {
+          "name": "de-lateinische-lehn-und-fremdwoerter_DE.csv",
+          "size": 166337
+        },
+        "xlsx": {
+          "name": "de-lateinische-lehn-und-fremdwoerter_DE.xlsx",
+          "size": 91991
         }
       }
     },
