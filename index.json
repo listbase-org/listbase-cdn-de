@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-14T02:20:16.345Z",
-  "total_datasets": 638,
-  "total_records": 1896953,
+  "generated": "2026-12-15T02:15:26.409Z",
+  "total_datasets": 639,
+  "total_records": 1897080,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -6727,6 +6727,35 @@
         "xlsx": {
           "name": "de-todesopfer-berliner-mauer_DE.xlsx",
           "size": 21954
+        }
+      }
+    },
+    {
+      "id": "de-asterix-mundart-ausgaben",
+      "name": "Asterix-Ausgaben in deutschen Mundarten",
+      "category": "language",
+      "record_count": 127,
+      "columns": [
+        "titel",
+        "dialekt",
+        "hochdeutscher_titel",
+        "band",
+        "uebersetzer",
+        "verlag",
+        "jahr",
+        "nr"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Mundart-Ausgaben_von_Asterix",
+      "updated": "2026-12",
+      "size": 38757,
+      "files": {
+        "csv": {
+          "name": "de-asterix-mundart-ausgaben_DE.csv",
+          "size": 16992
+        },
+        "xlsx": {
+          "name": "de-asterix-mundart-ausgaben_DE.xlsx",
+          "size": 15480
         }
       }
     },

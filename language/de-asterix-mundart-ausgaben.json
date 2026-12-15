@@ -1,0 +1,1336 @@
+{
+  "id": "de-asterix-mundart-ausgaben",
+  "name": "Asterix-Ausgaben in deutschen Mundarten",
+  "title": "Asterix-Ausgaben in deutschen Mundarten",
+  "description": "Liste der Asterix-Bände, die in deutsche Dialekte und Regionalsprachen (z. B. Schwäbisch, Bairisch, Platt, Sächsisch, Kölsch, Schweizerdeutsch) übersetzt wurden – mit Mundart-Titel, Dialekt, hochdeutschem Titel, Bandnummer, Übersetzer, Verlag und Erscheinungsjahr.",
+  "category": "language",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Mundart-Ausgaben_von_Asterix",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Mundart-Ausgaben_von_Asterix",
+  "updated": "2026-12",
+  "record_count": 127,
+  "columns": [
+    {
+      "key": "titel",
+      "label": "Titel",
+      "type": "string"
+    },
+    {
+      "key": "dialekt",
+      "label": "Dialekt",
+      "type": "string"
+    },
+    {
+      "key": "hochdeutscher_titel",
+      "label": "Hochdeutscher Titel",
+      "type": "string"
+    },
+    {
+      "key": "band",
+      "label": "Band",
+      "type": "number"
+    },
+    {
+      "key": "uebersetzer",
+      "label": "Uebersetzer",
+      "type": "string"
+    },
+    {
+      "key": "verlag",
+      "label": "Verlag",
+      "type": "string"
+    },
+    {
+      "key": "jahr",
+      "label": "Jahr",
+      "type": "number"
+    },
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "titel": "Dr große Graba",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 1995,
+      "nr": "1 – Schwäbisch I"
+    },
+    {
+      "titel": "De Törn för nix",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Die Odyssee",
+      "band": 26,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 1996,
+      "nr": "2 – Platt I"
+    },
+    {
+      "titel": "Däm Asterix singe Jung",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Alice Herrwegen, Ingeborg Nitt, Volker Gröbe, Gerd Schuhmacher",
+      "verlag": "Ehapa",
+      "jahr": 1996,
+      "nr": "3 – Kölsch I"
+    },
+    {
+      "titel": "Asterix em Morgaländle",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Asterix im Morgenland",
+      "band": 28,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 1996,
+      "nr": "4 – Schwäbisch II"
+    },
+    {
+      "titel": "Dr gross Grabe",
+      "dialekt": "Schweizerdeutsch (Berndeutsch)",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Hansruedi Lerch",
+      "verlag": "Ehapa",
+      "jahr": 1996,
+      "nr": "5 – Schwyzerdütsch I"
+    },
+    {
+      "titel": "De Rose und’s Schwärd",
+      "dialekt": "Sächsisch",
+      "hochdeutscher_titel": "Asterix und Maestria",
+      "band": 29,
+      "uebersetzer": "Kirsten und Matthias Locke",
+      "verlag": "Ehapa",
+      "jahr": 1996,
+      "nr": "6 – Säggssch I"
+    },
+    {
+      "titel": "Asterix un de Avernerschild",
+      "dialekt": "Pfälzisch",
+      "hochdeutscher_titel": "Asterix und der Arvernerschild",
+      "band": 11,
+      "uebersetzer": "Jochen Kneifeld, Walter Sauer",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "7 – Pälzisch I"
+    },
+    {
+      "titel": "Da grosse Grobn",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Kurt Ostbahn / Ostbahn Kurti (Günter Brödl)",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "8 – Wienerisch I"
+    },
+    {
+      "titel": "Auf geht’s zu de Gotn",
+      "dialekt": "Bairisch",
+      "hochdeutscher_titel": "Asterix und die Goten",
+      "band": 7,
+      "uebersetzer": "Hans Well",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "9 – Boarisch I"
+    },
+    {
+      "titel": "Asterix un de Wikingers",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Asterix und die Normannen",
+      "band": 9,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "10 – Platt II"
+    },
+    {
+      "titel": "Asterix u Obelix uf Irrwäge",
+      "dialekt": "Schweizerdeutsch (Berndeutsch)",
+      "hochdeutscher_titel": "Die Odyssee",
+      "band": 26,
+      "uebersetzer": "Hansruedi Lerch",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "11 – Schwyzerdütsch II"
+    },
+    {
+      "titel": "Asterix bei de Legionär",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "12 – Schwäbisch III"
+    },
+    {
+      "titel": "Brut un Spillcher",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Alice Herwegen, Ingeborg Nitt, Volker Gröbe, Gerd Schumacher",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "13 – Kölsch II"
+    },
+    {
+      "titel": "Hibbe und dribbe",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Jürgen Leber, Henni Nachtsheim, Herbert Heckmann",
+      "verlag": "Ehapa",
+      "jahr": 1997,
+      "nr": "14 – Hessisch I"
+    },
+    {
+      "titel": "Zoff im Pott",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Claus Sprick, Reinhard Stratenwerth",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "15 – Ruhrdeutsch I"
+    },
+    {
+      "titel": "Lütt Obelix op grote Fohrt",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Obelix auf Kreuzfahrt",
+      "band": 30,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "16 – Platt III"
+    },
+    {
+      "titel": "Da Woasoga",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Der Seher",
+      "band": 19,
+      "uebersetzer": "Kurt Ostbahn / Ostbahn Kurti (Günter Brödl)",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "17 – Wienerisch II"
+    },
+    {
+      "titel": "Di Haibtling’ raffm’s raus!",
+      "dialekt": "Ostfränkisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Günter Stössel",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "18 – Fränggisch I"
+    },
+    {
+      "titel": "Em Asterix soi Bobbelsche",
+      "dialekt": "Pfälzisch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Jochen Kneifeld, Walter Sauer",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "19 – Pälzisch II"
+    },
+    {
+      "titel": "Die Platte Jottweedee",
+      "dialekt": "Berlinerisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Silke Knocke, Sven Kugler",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "20 – Berlinerisch I"
+    },
+    {
+      "titel": "Asterix und da Aweanaschüld",
+      "dialekt": "Steirisch",
+      "hochdeutscher_titel": "Asterix und der Arvernerschild",
+      "band": 11,
+      "uebersetzer": "Reinhard P. Gruber",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "21 – Schteirisch I"
+    },
+    {
+      "titel": "Asterix un d’ Emanz’",
+      "dialekt": "Niederalemannisch",
+      "hochdeutscher_titel": "Asterix und Maestria",
+      "band": 29,
+      "uebersetzer": "Martin Schütt",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "22 – Badisch I"
+    },
+    {
+      "titel": "Asterix drendd im Oriendd",
+      "dialekt": "Bairisch",
+      "hochdeutscher_titel": "Asterix im Morgenland",
+      "band": 28,
+      "uebersetzer": "Wolfgang J. Fuchs, Wastl Schuhbeck",
+      "verlag": "Ehapa",
+      "jahr": 1998,
+      "nr": "23 – Boarisch II"
+    },
+    {
+      "titel": "Em Cäsar saa Kränzie",
+      "dialekt": "Moselfränkisch",
+      "hochdeutscher_titel": "Die Lorbeeren des Cäsar",
+      "band": 18,
+      "uebersetzer": "Dieter Zimmer",
+      "verlag": "Ehapa",
+      "jahr": 1999,
+      "nr": "24 – Muhselfränggisch I"
+    },
+    {
+      "titel": "Asterix sein Ulligen",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Claus Sprick, Reinhard Stratenwerth",
+      "verlag": "Ehapa",
+      "jahr": 1999,
+      "nr": "25 – Ruhrdeutsch II"
+    },
+    {
+      "titel": "Ruff un runner",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Obelix auf Kreuzfahrt",
+      "band": 30,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 1999,
+      "nr": "26 – Hessisch II"
+    },
+    {
+      "titel": "Asterix sien Söhn",
+      "dialekt": "Ostfriesisch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Werner und Karina Wilkens, Johannes Diekhoff",
+      "verlag": "Ehapa",
+      "jahr": 1999,
+      "nr": "27 – Ostfriesisch I"
+    },
+    {
+      "titel": "Em Asterix sei groosi Tuur",
+      "dialekt": "Saarländisch",
+      "hochdeutscher_titel": "Die Odyssee",
+      "band": 26,
+      "uebersetzer": "Karin Peter, Horst Lang, Edith Braun",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "28 – Saarlännisch I"
+    },
+    {
+      "titel": "Asterix und es Gscheiderlä",
+      "dialekt": "Ostfränkisch",
+      "hochdeutscher_titel": "Asterix und Maestria",
+      "band": 29,
+      "uebersetzer": "Günter Stössel",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "29 – Fränggisch II"
+    },
+    {
+      "titel": "Obelix und's groaße Gschäft",
+      "dialekt": "Tirolerisch",
+      "hochdeutscher_titel": "Obelix GmbH & Co. KG",
+      "band": 23,
+      "uebersetzer": "Felix Mitterer",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "30 – Tirolarisch I"
+    },
+    {
+      "titel": "Asterix und de Kuopperpott",
+      "dialekt": "Westfälisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Hannes Demming",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "31 – Westfäölsk I"
+    },
+    {
+      "titel": "Da Legionäa Asterix",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "H.C. Artmann",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "32 – Wienerisch III"
+    },
+    {
+      "titel": "Cäsarn sinn Jeschenke",
+      "dialekt": "Thüringisch",
+      "hochdeutscher_titel": "Das Geschenk Cäsars",
+      "band": 21,
+      "uebersetzer": "Anni Karstädt, Gerhard Axt",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "33 – Thieringsch I"
+    },
+    {
+      "titel": "Tour durchs Ländli",
+      "dialekt": "Alemannisch",
+      "hochdeutscher_titel": "Tour de France",
+      "band": 6,
+      "uebersetzer": "Heinz Ehret, Johannes Kaiser, Klaus Poppen",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "34 – Alemannisch I"
+    },
+    {
+      "titel": "Graffd wead!",
+      "dialekt": "Bairisch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Hans Well, Carl-Ludwig Reichert",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "35 – Boarisch III"
+    },
+    {
+      "titel": "Fix un ferdisch",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Asterix bei den Olympischen Spielen",
+      "band": 12,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "36 – Hessisch III"
+    },
+    {
+      "titel": "Asterix ba di Olümpischn Schpüle",
+      "dialekt": "Steirisch",
+      "hochdeutscher_titel": "Asterix bei den Olympischen Spielen",
+      "band": 12,
+      "uebersetzer": "Reinhard P. Gruber",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "37 – Schteirisch II"
+    },
+    {
+      "titel": "Hammonia-City",
+      "dialekt": "Hamburgisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "38 – Hamburgisch I"
+    },
+    {
+      "titel": "Asterix ols Gladiatoa",
+      "dialekt": "Kärntnerisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Armin Assinger",
+      "verlag": "Ehapa",
+      "jahr": 2000,
+      "nr": "39 – Kärntnarisch I"
+    },
+    {
+      "titel": "Dat Köschemetz us Jold",
+      "dialekt": "Düsseldorfer Rheinisch",
+      "hochdeutscher_titel": "Die goldene Sichel",
+      "band": 5,
+      "uebersetzer": "Monika Voss",
+      "verlag": "Ehapa",
+      "jahr": 2001,
+      "nr": "40 – Düsseldorwer Platt I"
+    },
+    {
+      "titel": "Kuddelmuddel ums Kupperdibbe",
+      "dialekt": "Mainzerisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Gudrun Penndorf, Herbert Bonewitz",
+      "verlag": "Ehapa",
+      "jahr": 2001,
+      "nr": "41 – Määnzerisch I"
+    },
+    {
+      "titel": "Asterix dr Gallchor",
+      "dialekt": "Sächsisch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Jürgen Hart",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "42 – Säggssch II"
+    },
+    {
+      "titel": "Dä Hüslibau",
+      "dialekt": "Alemannisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Heinz Ehret, Johannes Kaiser, Klaus Poppen",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "43 – Alemannisch II"
+    },
+    {
+      "titel": "Ozabfd is!",
+      "dialekt": "Münchnerisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Carl-Ludwig Reichert, Udo Wachtveitl",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "44 – Münchnerisch I"
+    },
+    {
+      "titel": "Asterix un es Zuckerschnecksche",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Asterix und Kleopatra",
+      "band": 2,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "45 – Hessisch IV"
+    },
+    {
+      "titel": "De Asterix im Aarmviehteaader",
+      "dialekt": "Saarländisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Karin Peter, Horst Lang, Edith Braun",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "46 – Saarlännisch II"
+    },
+    {
+      "titel": "Am Cäsar sei Lorbeerkränzle",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Die Lorbeeren des Cäsar",
+      "band": 18,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "47 – Schwäbisch IV"
+    },
+    {
+      "titel": "Asterix ba d’r Naia",
+      "dialekt": "Südtirolerisch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Günther Heidegger",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "48 – Sidtiroulerisch I"
+    },
+    {
+      "titel": "Asterix und det Pyramidenluda",
+      "dialekt": "Berlinerisch",
+      "hochdeutscher_titel": "Asterix und Kleopatra",
+      "band": 2,
+      "uebersetzer": "Dieter Hallervorden, Kalle Scherfling",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "49 – Berlinerisch II"
+    },
+    {
+      "titel": "De Zottelbock",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Der Seher",
+      "band": 19,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2002,
+      "nr": "50 – Hessisch V"
+    },
+    {
+      "titel": "Geh fort!",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2003,
+      "nr": "51 – Hessisch VI"
+    },
+    {
+      "titel": "Da Subbnkessl",
+      "dialekt": "Münchnerisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Carl-Ludwig Reichert, Udo Wachtveitl",
+      "verlag": "Ehapa",
+      "jahr": 2003,
+      "nr": "52 – Münchnerisch II"
+    },
+    {
+      "titel": "Asterix isch kesslun",
+      "dialekt": "Südtirolerisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Günther Heidegger",
+      "verlag": "Ehapa",
+      "jahr": 2003,
+      "nr": "53 – Sidtiroulerisch II"
+    },
+    {
+      "titel": "Dour de Frångn",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Tour de France",
+      "band": 6,
+      "uebersetzer": "Kai Fraass, Gunther Schunk, Hans-Dieter Wolf",
+      "verlag": "Ehapa",
+      "jahr": 2003,
+      "nr": "54 – Meefränggisch I"
+    },
+    {
+      "titel": "Asterix un dat Kleo",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Asterix und Kleopatra",
+      "band": 2,
+      "uebersetzer": "Kalle Pohl",
+      "verlag": "Ehapa",
+      "jahr": 2004,
+      "nr": "55 – Kölsch III"
+    },
+    {
+      "titel": "De Bieberer Zwersch",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Asterix plaudert aus der Schule",
+      "band": 32,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2004,
+      "nr": "56 – Hessisch VII"
+    },
+    {
+      "titel": "Di Fråche der Ehre",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Kai Fraass, Gunther Schunk, Hans-Dieter Wolf, Urban Priol",
+      "verlag": "Ehapa",
+      "jahr": 2004,
+      "nr": "57 – Meefränggisch II"
+    },
+    {
+      "titel": "Am Asterix sei Butzawaggele",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 2005,
+      "nr": "58 – Schwäbisch V"
+    },
+    {
+      "titel": "De Zukunftsgugger",
+      "dialekt": "Hunsrückisch",
+      "hochdeutscher_titel": "Der Seher",
+      "band": 19,
+      "uebersetzer": "Gudrun Drexler",
+      "verlag": "Ehapa",
+      "jahr": 2006,
+      "nr": "59 – Hunsrigger Platt I"
+    },
+    {
+      "titel": "Olls Lai Lolli",
+      "dialekt": "Südtirolerisch",
+      "hochdeutscher_titel": "Das Geschenk Cäsars",
+      "band": 21,
+      "uebersetzer": "Günther Heidegger",
+      "verlag": "Ehapa",
+      "jahr": 2006,
+      "nr": "60 – Sidtiroulerisch III"
+    },
+    {
+      "titel": "Då boxe di Beudel",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Kai Fraass, Gunther Schunk, Hans-Dieter Wolf, Urban Priol",
+      "verlag": "Ehapa",
+      "jahr": 2006,
+      "nr": "61 – Meefränggisch III"
+    },
+    {
+      "titel": "Die Sischel vun Gold",
+      "dialekt": "Saarländisch",
+      "hochdeutscher_titel": "Die goldene Sichel",
+      "band": 5,
+      "uebersetzer": "Peter Eckert, Monika Eckert",
+      "verlag": "Ehapa",
+      "jahr": 2007,
+      "nr": "62 – Saarlännisch III"
+    },
+    {
+      "titel": "Asterix da Gladiatoa",
+      "dialekt": "Bairisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Michael Fitz",
+      "verlag": "Ehapa",
+      "jahr": 2008,
+      "nr": "63 – Boarisch IV"
+    },
+    {
+      "titel": "Över’t wiede Water",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Die große Überfahrt",
+      "band": 22,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 2008,
+      "nr": "64 – Platt IV"
+    },
+    {
+      "titel": "Was e Gefuddel!",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2008,
+      "nr": "65 – Hessisch VIII"
+    },
+    {
+      "titel": "Mir strunze net – mir habbe!",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Obelix GmbH & Co. KG",
+      "band": 23,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2011,
+      "nr": "66 – Hessisch IX"
+    },
+    {
+      "titel": "Asterix un di Wengert-Scheer",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Die goldene Sichel",
+      "band": 5,
+      "uebersetzer": "Kai Fraass, Gunther Schunk, Hans-Dieter Wolf",
+      "verlag": "Ehapa",
+      "jahr": 2011,
+      "nr": "67 – Meefränggisch IV"
+    },
+    {
+      "titel": "Die Klaabankestadt",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Ehapa",
+      "jahr": 2014,
+      "nr": "68 – Hessisch X"
+    },
+    {
+      "titel": "Willsch wettn?",
+      "dialekt": "Südtirolerisch",
+      "hochdeutscher_titel": "Die Lorbeeren des Cäsar",
+      "band": 18,
+      "uebersetzer": "Günther Heidegger",
+      "verlag": "Ehapa",
+      "jahr": 2014,
+      "nr": "69 – Sidtiroulerisch IV"
+    },
+    {
+      "titel": "Dr Schtotterschotte",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Asterix bei den Pikten",
+      "band": 35,
+      "uebersetzer": "Klaus-Dieter Mühlsteffen",
+      "verlag": "Ehapa",
+      "jahr": 2014,
+      "nr": "70 – Schwäbisch VI"
+    },
+    {
+      "titel": "De Spökenkieker",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Der Seher",
+      "band": 19,
+      "uebersetzer": "Hartmut Cyriacks, Reinhard Goltz, Peter Nissen",
+      "verlag": "Ehapa",
+      "jahr": 2015,
+      "nr": "71 – Platt V"
+    },
+    {
+      "titel": "Tour de Ruhr",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Tour de France",
+      "band": 6,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2016,
+      "nr": "72 – Ruhrdeutsch III"
+    },
+    {
+      "titel": "Asterix boaie Briedn",
+      "dialekt": "Hamburgisch",
+      "hochdeutscher_titel": "Asterix bei den Briten",
+      "band": 8,
+      "uebersetzer": "Lotto King Karl",
+      "verlag": "Egmont",
+      "jahr": 2017,
+      "nr": "73 – Hamburgisch II"
+    },
+    {
+      "titel": "Asterix un di Schlåchtbladdn",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Asterix und der Arvernerschild",
+      "band": 11,
+      "uebersetzer": "Kai Fraass, Gunther Schunk",
+      "verlag": "Egmont",
+      "jahr": 2017,
+      "nr": "74 – Meefränggisch V"
+    },
+    {
+      "titel": "Dingenskirchen",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2018,
+      "nr": "75 – Ruhrdeutsch IV"
+    },
+    {
+      "titel": "Kööch uman Asterix",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Ernst Molden",
+      "verlag": "Egmont",
+      "jahr": 2018,
+      "nr": "76 – Wienerisch IV"
+    },
+    {
+      "titel": "Neihausn fia Zuagroasde",
+      "dialekt": "Münchnerisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Wolfgang J. Fuchs",
+      "verlag": "Egmont",
+      "jahr": 2018,
+      "nr": "77 – Münchnerisch III"
+    },
+    {
+      "titel": "Sgladschdglei",
+      "dialekt": "Sächsisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Thomas Nicolai",
+      "verlag": "Egmont",
+      "jahr": 2019,
+      "nr": "78 – Säggssch III"
+    },
+    {
+      "titel": "Voll auffe Omme!",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2019,
+      "nr": "79 – Ruhrdeutsch V"
+    },
+    {
+      "titel": "Es Brojeggd",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Die Trabantenstadt",
+      "band": 17,
+      "uebersetzer": "Ernst Molden",
+      "verlag": "Egmont",
+      "jahr": 2020,
+      "nr": "80 – Wienerisch V"
+    },
+    {
+      "titel": "Keine Kohle mehr im Pott",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2020,
+      "nr": "81 – Ruhrdeutsch VI"
+    },
+    {
+      "titel": "Asterix kütt nohm Kommiss",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Hella von Sinnen, Cornelia Scheel, Vera Kettenbach",
+      "verlag": "Egmont",
+      "jahr": 2020,
+      "nr": "82 – Kölsch IV"
+    },
+    {
+      "titel": "Asterix un di Schbessarträuber",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Asterix bei den Belgiern",
+      "band": 24,
+      "uebersetzer": "Kai Fraass, Gunther Schunk",
+      "verlag": "Egmont",
+      "jahr": 2021,
+      "nr": "83 – Meefränggisch VI"
+    },
+    {
+      "titel": "Schwabylon Berlin",
+      "dialekt": "Berlinerisch",
+      "hochdeutscher_titel": "Gallien in Gefahr",
+      "band": 33,
+      "uebersetzer": "Martin Gottschild",
+      "verlag": "Egmont",
+      "jahr": 2021,
+      "nr": "84 – Berlinerisch III"
+    },
+    {
+      "titel": "Asterix d'r Jallier",
+      "dialekt": "Oecher Platt",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Markus Krings",
+      "verlag": "Egmont",
+      "jahr": 2021,
+      "nr": "85 – Oecher Platt I"
+    },
+    {
+      "titel": "Et Baasjezänks",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Hella von Sinnen, Cornelia Scheel, Vera Kettenbach",
+      "verlag": "Egmont",
+      "jahr": 2022,
+      "nr": "86 – Kölsch V"
+    },
+    {
+      "titel": "Dunnerkeil",
+      "dialekt": "Oberfränkisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Stefan Eichner",
+      "verlag": "Egmont",
+      "jahr": 2022,
+      "nr": "87 – Oberfrängisch I"
+    },
+    {
+      "titel": "Die dickste Buxe vom Revier",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Obelix GmbH & Co. KG",
+      "band": 23,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2022,
+      "nr": "88 – Ruhrdeutsch VII"
+    },
+    {
+      "titel": "Asterix und es kupfane Reindl",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Asterix und der Kupferkessel",
+      "band": 13,
+      "uebersetzer": "Ernst Molden",
+      "verlag": "Egmont",
+      "jahr": 2022,
+      "nr": "89 – Wienerisch VI"
+    },
+    {
+      "titel": "Voll Panne, die Römers",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2023,
+      "nr": "90 – Ruhrdeutsch VIII"
+    },
+    {
+      "titel": "Asterix bei die Bieramiden",
+      "dialekt": "Oberfränkisch",
+      "hochdeutscher_titel": "Asterix und Kleopatra",
+      "band": 2,
+      "uebersetzer": "Stefan Eichner",
+      "verlag": "Egmont",
+      "jahr": 2023,
+      "nr": "91 – Oberfrängisch II"
+    },
+    {
+      "titel": "Asterix un di Marktbärbel",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Asterix und Kleopatra",
+      "band": 2,
+      "uebersetzer": "Kai Fraass, Gunther Schunk",
+      "verlag": "Egmont",
+      "jahr": 2023,
+      "nr": "92 – Meefränggisch VII"
+    },
+    {
+      "titel": "Asterix een Botsched",
+      "dialekt": "Oecher Platt",
+      "hochdeutscher_titel": "Asterix und der Arvernerschild",
+      "band": 11,
+      "uebersetzer": "Markus Krings",
+      "verlag": "Egmont",
+      "jahr": 2023,
+      "nr": "93 – Oecher Platt II"
+    },
+    {
+      "titel": "Hühm wie Drühm",
+      "dialekt": "Sächsisch",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Thomas Nicolai",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "94 – Säggssch IV"
+    },
+    {
+      "titel": "Asterix bei der Husdndrubbn",
+      "dialekt": "Oberfränkisch",
+      "hochdeutscher_titel": "Asterix als Legionär",
+      "band": 10,
+      "uebersetzer": "Stefan „Das Eich“ Eichner",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "95 – Oberfrängisch III"
+    },
+    {
+      "titel": "Hummbe bummbe!",
+      "dialekt": "Neuhessisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Jürgen Leber",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "96 – Hessisch XI"
+    },
+    {
+      "titel": "Asterix als Palatinator",
+      "dialekt": "Pfälzisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Chako Habekost",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "97 – Pälzisch III"
+    },
+    {
+      "titel": "Asterix de Gallier",
+      "dialekt": "Nordniederdeutsch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Reinhard Goltz, Peter Nissen",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "98 – Platt VI"
+    },
+    {
+      "titel": "Glück auf, der Gallier kommt!",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "99 – Ruhrdeutsch IX"
+    },
+    {
+      "titel": "Asterix dr Römerschreck",
+      "dialekt": "Schwäbisch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Klaus Mühlsteffen",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "100 – Schwäbisch VII"
+    },
+    {
+      "titel": "Asterix da Wüüde",
+      "dialekt": "Wienerisch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Ernst Molden",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "101 – Wienerisch VII"
+    },
+    {
+      "titel": "Asterix der Aargallier",
+      "dialekt": "Schweizerdeutsch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Jan „Seven“ Dettwyler",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "102 – Schwyzerdütsch III"
+    },
+    {
+      "titel": "Asterix, oana vo uns",
+      "dialekt": "Münchnerisch",
+      "hochdeutscher_titel": "Asterix der Gallier",
+      "band": 1,
+      "uebersetzer": "Udo Wachtveitl",
+      "verlag": "Egmont",
+      "jahr": 2024,
+      "nr": "103 – Münchnerisch IV"
+    },
+    {
+      "titel": "Mander, 's isch Zeit!",
+      "dialekt": "Tirolerisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Markus Koschuh",
+      "verlag": "Egmont",
+      "jahr": 2025,
+      "nr": "104 - Tirolarisch II"
+    },
+    {
+      "titel": "Asterix und as Bäihmische Schüddl",
+      "dialekt": "Oberpfälzisch",
+      "hochdeutscher_titel": "Asterix und der Avernerschild",
+      "band": 13,
+      "uebersetzer": "Christian \"Weiti\" Witt vo Barbari Bavarii",
+      "verlag": "Egmont",
+      "jahr": 2025,
+      "nr": "105 - Owapfölzisch I"
+    },
+    {
+      "titel": "Der Lüücheböüdel",
+      "dialekt": "Unterfränkisch",
+      "hochdeutscher_titel": "Der Seher",
+      "band": 19,
+      "uebersetzer": "Gunther Schunk und Kai Fraass",
+      "verlag": "Egmont",
+      "jahr": 2025,
+      "nr": "106 - Meefränggisch VIII"
+    },
+    {
+      "titel": "Der Mond von Wanne-Eickel",
+      "dialekt": "Ruhrdeutsch",
+      "hochdeutscher_titel": "Der große Graben",
+      "band": 25,
+      "uebersetzer": "Hennes Bender",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "107 - Ruhrdeutsch X"
+    },
+    {
+      "titel": "Edds schebberds",
+      "dialekt": "Oberfränkisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Stefan \"Das Eich\" Eichner",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "108 - Oberfrängisch IV"
+    },
+    {
+      "titel": "Da grouße Wadschndanz",
+      "dialekt": "Niederbayrisch",
+      "hochdeutscher_titel": "Der Kampf der Häuptlinge",
+      "band": 4,
+      "uebersetzer": "Andrea Limmer",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "109 - Niedaboarisch I"
+    },
+    {
+      "titel": "Zores bei de Pälzer",
+      "dialekt": "Pfälzisch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Chako Habekost",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "110 - Pälzisch IV"
+    },
+    {
+      "titel": "Suu a Gwerch um Asterix",
+      "dialekt": "Mittelfränkisch",
+      "hochdeutscher_titel": "Streit um Asterix",
+      "band": 15,
+      "uebersetzer": "Bernd Regenauer",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "111 - Mittelfränkisch I"
+    },
+    {
+      "titel": "Jux, Kies un Edelweiß",
+      "dialekt": "Kölsch",
+      "hochdeutscher_titel": "Asterix bei den Schweizern",
+      "band": 16,
+      "uebersetzer": "Vera Kettenbach, Cornelia Scheel, Hella von Sinnen",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "112 - Kölsch VI"
+    },
+    {
+      "titel": "Asterix bi de Walliser",
+      "dialekt": "Schweizerdeutsch",
+      "hochdeutscher_titel": "Asterix bei den Schweizern",
+      "band": 16,
+      "uebersetzer": "Jan Seven Dettwyler",
+      "verlag": "Egmont",
+      "jahr": 2026,
+      "nr": "113 - Schwyzerdütsch"
+    },
+    {
+      "titel": "De Asterix ān de Olympische Spieler",
+      "dialekt": "Elsässisch",
+      "hochdeutscher_titel": "Asterix bei den Olympischen Spielen",
+      "band": 12,
+      "uebersetzer": "Robert Mazerand",
+      "verlag": "Dargaud",
+      "jahr": 1996,
+      "nr": "1"
+    },
+    {
+      "titel": "Dr Asterix bi de Helvetier",
+      "dialekt": "Schweizerdeutsch (Berndeutsch)",
+      "hochdeutscher_titel": "Asterix bei den Schweizern",
+      "band": 16,
+      "uebersetzer": "Hansruedi Lerch",
+      "verlag": "Dargaud",
+      "jahr": 1998,
+      "nr": "2"
+    },
+    {
+      "titel": "D Rose u ds Schwärt",
+      "dialekt": "Schweizerdeutsch (Berndeutsch)",
+      "hochdeutscher_titel": "Asterix und Maestria",
+      "band": 29,
+      "uebersetzer": "Markus und Barbara Traber",
+      "verlag": "Les Éditions Albert-René",
+      "jahr": 1992,
+      "nr": "1"
+    },
+    {
+      "titel": "Astérix geht wieder dran",
+      "dialekt": "Elsässisch",
+      "hochdeutscher_titel": "Asterix plaudert aus der Schule",
+      "band": 32,
+      "uebersetzer": "Jean-Marie Holterbach",
+      "verlag": "Les Éditions Albert-René",
+      "jahr": 2004,
+      "nr": "2"
+    },
+    {
+      "titel": "Dem Astérix säi Jong",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Der Sohn des Asterix",
+      "band": 27,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editioun Cactus Createam",
+      "jahr": 1987,
+      "nr": "1"
+    },
+    {
+      "titel": "Den Astérix op der Olympiad",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix bei den Olympischen Spielen",
+      "band": 12,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1988,
+      "nr": "2"
+    },
+    {
+      "titel": "Den Astérix beim Dranazàhd",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix im Morgenland",
+      "band": 28,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1988,
+      "nr": "3"
+    },
+    {
+      "titel": "Den Astérix bei de Belsch",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix bei den Belgiern",
+      "band": 24,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1990,
+      "nr": "4"
+    },
+    {
+      "titel": "Dem Astérix séng Odyssee",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Die Odyssee",
+      "band": 26,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1990,
+      "nr": "5"
+    },
+    {
+      "titel": "Den Astérix als Gladiateur",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix als Gladiator",
+      "band": 3,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1991,
+      "nr": "6"
+    },
+    {
+      "titel": "Den Astérix d'Rous an d'Schwert",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix und Maestria",
+      "band": 29,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1991,
+      "nr": "7"
+    },
+    {
+      "titel": "Den Astérix an d'Goten",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix und die Goten",
+      "band": 7,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1993,
+      "nr": "8"
+    },
+    {
+      "titel": "Den Astérix bei den Helveten",
+      "dialekt": "Luxemburgisch",
+      "hochdeutscher_titel": "Asterix bei den Schweizern",
+      "band": 16,
+      "uebersetzer": "Lex Roth",
+      "verlag": "Editions Saint-Paul",
+      "jahr": 1996,
+      "nr": "9"
+    },
+    {
+      "titel": "D'r Papyrus op Platt",
+      "dialekt": "Oecher Platt",
+      "hochdeutscher_titel": "Der Papyrus des Cäsar",
+      "band": 36,
+      "uebersetzer": "Markus Krings",
+      "verlag": "Egmont",
+      "jahr": 2025,
+      "nr": "Oecher Platt III"
+    }
+  ],
+  "meta": {
+    "title": "Asterix-Ausgaben in deutschen Mundarten - Free Download",
+    "description": "Liste der Asterix-Bände, die in deutsche Dialekte und Regionalsprachen (z. B. Schwäbisch, Bairisch, Platt, Sächsisch, Kölsch, Schweizerdeutsch) übersetzt wurden – mit Mundart-Titel, Dialekt, hochdeutschem Titel, Bandnummer, Übersetzer, Verlag und Erscheinungsjahr. Contains 127 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Asterix-Ausgaben in deutschen Mundarten | ListBase",
+    "seo_description": "Download Asterix-Ausgaben in deutschen Mundarten — 127 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 127 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Mundart-Ausgaben_von_Asterix"
+    ]
+  }
+}
