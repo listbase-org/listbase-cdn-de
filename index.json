@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-15T02:15:26.409Z",
-  "total_datasets": 639,
-  "total_records": 1897080,
+  "generated": "2026-12-15T02:15:35.766Z",
+  "total_datasets": 640,
+  "total_records": 1897234,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "economy",
@@ -588,6 +588,32 @@
         "xlsx": {
           "name": "de-hoechste-bauwerke-deutschlands_DE.xlsx",
           "size": 18322
+        }
+      }
+    },
+    {
+      "id": "de-immaterielles-kulturerbe-verzeichnis",
+      "name": "Bundesweites Verzeichnis des immateriellen Kulturerbes in Deutschland",
+      "category": "culture",
+      "record_count": 154,
+      "columns": [
+        "name",
+        "jahr_aufnahme",
+        "bundesland",
+        "bereich",
+        "beschreibung"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Bundesweites_Verzeichnis_des_immateriellen_Kulturerbes",
+      "updated": "2026-12",
+      "size": 79398,
+      "files": {
+        "csv": {
+          "name": "de-immaterielles-kulturerbe-verzeichnis_DE.csv",
+          "size": 60323
+        },
+        "xlsx": {
+          "name": "de-immaterielles-kulturerbe-verzeichnis_DE.xlsx",
+          "size": 31897
         }
       }
     },
