@@ -1,0 +1,566 @@
+{
+  "id": "de-forschungsreaktoren",
+  "name": "Forschungs- und Ausbildungsreaktoren in Deutschland",
+  "title": "Forschungs- und Ausbildungsreaktoren in Deutschland",
+  "description": "Forschungs-, Ausbildungs- und Unterrichtsreaktoren in Deutschland mit Kürzel, Betreiber, Bundesland, Inbetriebnahme, Außerbetriebnahme, Status, thermischer Leistung und Reaktortyp.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Kernreaktoren_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kernreaktoren_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 45,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "kuerzel",
+      "label": "Kuerzel",
+      "type": "string"
+    },
+    {
+      "key": "betreiber",
+      "label": "Betreiber",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "inbetriebnahme",
+      "label": "Inbetriebnahme",
+      "type": "string"
+    },
+    {
+      "key": "ausser_betrieb",
+      "label": "Ausser Betrieb",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "thermische_leistung",
+      "label": "Thermische Leistung",
+      "type": "string"
+    },
+    {
+      "key": "reaktortyp",
+      "label": "Reaktortyp",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Forschungsreaktor München",
+      "kuerzel": "FRM",
+      "betreiber": "TU München",
+      "bundesland": "BY",
+      "inbetriebnahme": "31.10.1957",
+      "ausser_betrieb": "28.07.2000",
+      "status": "Stilllegung am 3. April 2014, in Rückbau",
+      "thermische_leistung": "4 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Rossendorfer Forschungsreaktor",
+      "kuerzel": "RFR",
+      "betreiber": "FZ Rossendorf",
+      "bundesland": "SN",
+      "inbetriebnahme": "16.12.1957",
+      "ausser_betrieb": "27.06.1991",
+      "status": "rückgebaut",
+      "thermische_leistung": "10 MW",
+      "reaktortyp": "LWR"
+    },
+    {
+      "name": "Forschungsreaktor Frankfurt-1",
+      "kuerzel": "FRF-1",
+      "betreiber": "Uni Frankfurt",
+      "bundesland": "HE",
+      "inbetriebnahme": "10.01.1958",
+      "ausser_betrieb": "19.03.1968",
+      "status": "begonnener Umbau zum FRF-2, rückgebaut",
+      "thermische_leistung": "50 kW",
+      "reaktortyp": "homogen (L) /L-54 (L)"
+    },
+    {
+      "name": "Forschungsreaktor Frankfurt-2",
+      "kuerzel": "FRF-2",
+      "betreiber": "Uni Frankfurt",
+      "bundesland": "HE",
+      "inbetriebnahme": "entfällt",
+      "ausser_betrieb": "entfällt",
+      "status": "nicht fertiggestellt, rückgebaut",
+      "thermische_leistung": "1 MW (geplant)",
+      "reaktortyp": "Schwimmbad / TRIGA"
+    },
+    {
+      "name": "Berliner Experimentier-Reaktor I",
+      "kuerzel": "BER I",
+      "betreiber": "Helmholtz-Zentrum Berlin",
+      "bundesland": "BE",
+      "inbetriebnahme": "24.07.1958",
+      "ausser_betrieb": "1972",
+      "status": "im sicheren Einschluss",
+      "thermische_leistung": "50 kW",
+      "reaktortyp": "homogen (L) /L-54 (L)"
+    },
+    {
+      "name": "Forschungsreaktor Geesthacht-1",
+      "kuerzel": "FRG-1",
+      "betreiber": "GKSS",
+      "bundesland": "SH",
+      "inbetriebnahme": "23.10.1958",
+      "ausser_betrieb": "28.06.2010",
+      "status": "im Rückbau bis 2020",
+      "thermische_leistung": "5 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Siemens Argonaut Reaktor",
+      "kuerzel": "SAR",
+      "betreiber": "TU München",
+      "bundesland": "BY",
+      "inbetriebnahme": "23.06.1959",
+      "ausser_betrieb": "31.10.1968",
+      "status": "rückgebaut",
+      "thermische_leistung": "1 kW",
+      "reaktortyp": "Argonaut"
+    },
+    {
+      "name": "AEG-Prüfreaktor",
+      "kuerzel": "PR-10",
+      "betreiber": "Kraftwerk Union",
+      "bundesland": "BY",
+      "inbetriebnahme": "27.01.1961",
+      "ausser_betrieb": "1976",
+      "status": "stillgelegt",
+      "thermische_leistung": "180 Watt",
+      "reaktortyp": "Argonaut"
+    },
+    {
+      "name": "Forschungsreaktor 2",
+      "kuerzel": "FR-2",
+      "betreiber": "FZ Karlsruhe",
+      "bundesland": "BW",
+      "inbetriebnahme": "07.03.1961",
+      "ausser_betrieb": "21.12.1981",
+      "status": "im Rückbau",
+      "thermische_leistung": "44 MW",
+      "reaktortyp": "HWR"
+    },
+    {
+      "name": "Forschungsreaktor Jülich 1 (MERLIN)",
+      "kuerzel": "FRJ-1",
+      "betreiber": "FZ Jülich",
+      "bundesland": "NW",
+      "inbetriebnahme": "23.02.1962",
+      "ausser_betrieb": "22.03.1985",
+      "status": "rückgebaut",
+      "thermische_leistung": "10 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor München",
+      "kuerzel": "SUR-M",
+      "betreiber": "TU München",
+      "bundesland": "BY",
+      "inbetriebnahme": "28.02.1962",
+      "ausser_betrieb": "10.08.1981",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Forschungsreaktor Jülich 2 (DIDO)",
+      "kuerzel": "FRJ-2",
+      "betreiber": "FZ Jülich",
+      "bundesland": "NW",
+      "inbetriebnahme": "14.11.1962",
+      "ausser_betrieb": "02.05.2006",
+      "status": "im Rückbau",
+      "thermische_leistung": "23 MW",
+      "reaktortyp": "Tank/ HWR"
+    },
+    {
+      "name": "Rossendorfer Ringzonenreaktor",
+      "kuerzel": "RRR",
+      "betreiber": "FZ Rossendorf",
+      "bundesland": "SN",
+      "inbetriebnahme": "16.12.1962",
+      "ausser_betrieb": "25.09.1991",
+      "status": "rückgebaut",
+      "thermische_leistung": "1 kW",
+      "reaktortyp": "Argonaut"
+    },
+    {
+      "name": "Schnell-Thermischer Argonaut-Reaktor",
+      "kuerzel": "STARK",
+      "betreiber": "FZ Karlsruhe",
+      "bundesland": "BW",
+      "inbetriebnahme": "11.01.1963",
+      "ausser_betrieb": "03.1976",
+      "status": "rückgebaut",
+      "thermische_leistung": "10 Watt",
+      "reaktortyp": "Argonaut"
+    },
+    {
+      "name": "Forschungsreaktor Geesthacht-2",
+      "kuerzel": "FRG-2",
+      "betreiber": "GKSS",
+      "bundesland": "SH",
+      "inbetriebnahme": "16.03.1963",
+      "ausser_betrieb": "28.01.1993",
+      "status": "im Rückbau",
+      "thermische_leistung": "15 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Berlin",
+      "kuerzel": "SUR-B",
+      "betreiber": "TU Berlin",
+      "bundesland": "BE",
+      "inbetriebnahme": "26.07.1963",
+      "ausser_betrieb": "15.10.2007",
+      "status": "Stilllegung am 16. April 2013",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Darmstadt",
+      "kuerzel": "SUR-DA",
+      "betreiber": "TU Darmstadt",
+      "bundesland": "HE",
+      "inbetriebnahme": "23.09.1963",
+      "ausser_betrieb": "22.02.1985",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Anlage für Nullleistungsexperimente",
+      "kuerzel": "ANEX",
+      "betreiber": "GKSS",
+      "bundesland": "SH",
+      "inbetriebnahme": "05.1964",
+      "ausser_betrieb": "05.02.1975",
+      "status": "rückgebaut",
+      "thermische_leistung": "100 Watt",
+      "reaktortyp": "Nullleistungsreaktor"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Stuttgart",
+      "kuerzel": "SUR-S",
+      "betreiber": "Uni Stuttgart",
+      "bundesland": "BW",
+      "inbetriebnahme": "24.08.1964",
+      "ausser_betrieb": "",
+      "status": "in Betrieb",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Hamburg",
+      "kuerzel": "SUR-HH",
+      "betreiber": "FH Hamburg",
+      "bundesland": "HH",
+      "inbetriebnahme": "15.01.1965",
+      "ausser_betrieb": "08.1992",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Forschungsreaktor Mainz",
+      "kuerzel": "FRMZ",
+      "betreiber": "Uni Mainz",
+      "bundesland": "RP",
+      "inbetriebnahme": "03.08.1965",
+      "ausser_betrieb": "",
+      "status": "in Betrieb",
+      "thermische_leistung": "100 kW",
+      "reaktortyp": "Schwimmbad / TRIGA-II"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Aachen",
+      "kuerzel": "SUR-AA",
+      "betreiber": "RWTH Aachen",
+      "bundesland": "NW",
+      "inbetriebnahme": "22.09.1965",
+      "ausser_betrieb": "2000",
+      "status": "Der Genehmigungsbescheid zur Stilllegung und zum vollständigen Abbau des SUR-AA wurde am 26. Juni 2020 erteilt. Er ist kernbrennstofffrei. Antrag auf Stilllegung 2010 gestellt",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Ulm",
+      "kuerzel": "SUR-U",
+      "betreiber": "Hochschule Ulm",
+      "bundesland": "BW",
+      "inbetriebnahme": "01.12.1965",
+      "ausser_betrieb": "",
+      "status": "in Betrieb",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Kiel",
+      "kuerzel": "SUR-KI",
+      "betreiber": "FH Kiel",
+      "bundesland": "SH",
+      "inbetriebnahme": "29.03.1966",
+      "ausser_betrieb": "11.12.1997",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Karlsruhe",
+      "kuerzel": "SUR-KA",
+      "betreiber": "FZ Karlsruhe",
+      "bundesland": "BW",
+      "inbetriebnahme": "07.03.1966",
+      "ausser_betrieb": "09.1996",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Forschungsreaktor TRIGA Heidelberg I",
+      "kuerzel": "TRIGA HD I",
+      "betreiber": "DKFZ",
+      "bundesland": "BW",
+      "inbetriebnahme": "26.08.1966",
+      "ausser_betrieb": "31.03.1977",
+      "status": "rückgebaut",
+      "thermische_leistung": "250 kW",
+      "reaktortyp": "Schwimmbad / TRIGA-I"
+    },
+    {
+      "name": "Schnelle Nullenergie-Anordnung",
+      "kuerzel": "SNEAK",
+      "betreiber": "FZ Karlsruhe",
+      "bundesland": "BW",
+      "inbetriebnahme": "15.12.1966",
+      "ausser_betrieb": "11.1985",
+      "status": "stillgelegt",
+      "thermische_leistung": "1 kW",
+      "reaktortyp": "Nullleistungsreaktor"
+    },
+    {
+      "name": "Abbrandmessung",
+      "kuerzel": "ADIBKA",
+      "betreiber": "FZ Jülich",
+      "bundesland": "NW",
+      "inbetriebnahme": "18.03.1967",
+      "ausser_betrieb": "30.10.1972",
+      "status": "Stilllegung am 12/1977",
+      "thermische_leistung": "100 Watt",
+      "reaktortyp": "homogen /L77 A"
+    },
+    {
+      "name": "AEG-Nullenergiereaktor",
+      "kuerzel": "TKA",
+      "betreiber": "Kraftwerk Union",
+      "bundesland": "BY",
+      "inbetriebnahme": "23.06.1967",
+      "ausser_betrieb": "1973",
+      "status": "Stilllegung am 21. Dezember 1981",
+      "thermische_leistung": "100 Watt",
+      "reaktortyp": "Tank/ Nullleistungsreaktor"
+    },
+    {
+      "name": "Forschungs- und Messreaktor Braunschweig",
+      "kuerzel": "FMRB",
+      "betreiber": "PTB",
+      "bundesland": "NI",
+      "inbetriebnahme": "03.10.1967",
+      "ausser_betrieb": "19.12.1995",
+      "status": "rückgebaut",
+      "thermische_leistung": "1 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Bremen",
+      "kuerzel": "SUR-HB",
+      "betreiber": "Hochschule Bremen",
+      "bundesland": "HB",
+      "inbetriebnahme": "10.10.1967",
+      "ausser_betrieb": "17.06.1993",
+      "status": "rückgebaut",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Nuklearschiff „Otto Hahn“",
+      "kuerzel": "OH",
+      "betreiber": "GKSS",
+      "bundesland": "SH",
+      "inbetriebnahme": "26.08.1968",
+      "ausser_betrieb": "22.03.1979",
+      "status": "verschrottet",
+      "thermische_leistung": "38 MW",
+      "reaktortyp": "DWR /Schiffsreaktor"
+    },
+    {
+      "name": "Rossendorfer Anordnung für kritische Experimente",
+      "kuerzel": "RAKE",
+      "betreiber": "FZ Rossendorf",
+      "bundesland": "SN",
+      "inbetriebnahme": "03.10.1969",
+      "ausser_betrieb": "26.11.1991",
+      "status": "rückgebaut",
+      "thermische_leistung": "10 Watt",
+      "reaktortyp": "Tank/ Nullleistungsreaktor"
+    },
+    {
+      "name": "Kritisches Experiment",
+      "kuerzel": "KEITER",
+      "betreiber": "FZ Jülich",
+      "bundesland": "NW",
+      "inbetriebnahme": "15.06.1971",
+      "ausser_betrieb": "1982",
+      "status": "Stilllegung am 6/1988",
+      "thermische_leistung": "1 Watt",
+      "reaktortyp": "Nullleistungsreaktor"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Hannover",
+      "kuerzel": "SUR-H",
+      "betreiber": "Uni Hannover",
+      "bundesland": "NI",
+      "inbetriebnahme": "09.12.1971",
+      "ausser_betrieb": "2008",
+      "status": "Stilllegung im September 2019",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Forschungsreaktor Neuherberg",
+      "kuerzel": "FRN",
+      "betreiber": "GSF",
+      "bundesland": "BY",
+      "inbetriebnahme": "23.08.1972",
+      "ausser_betrieb": "16.12.1982",
+      "status": "sicherer Einschluss",
+      "thermische_leistung": "1 MW",
+      "reaktortyp": "Schwimmbad / TRIGA-III"
+    },
+    {
+      "name": "Forschungsreaktor Hannover",
+      "kuerzel": "FRH",
+      "betreiber": "MH Hannover",
+      "bundesland": "NI",
+      "inbetriebnahme": "31.01.1973",
+      "ausser_betrieb": "18.12.1996",
+      "status": "rückgebaut",
+      "thermische_leistung": "250 kW",
+      "reaktortyp": "Schwimmbad / TRIGA-I"
+    },
+    {
+      "name": "Siemens-Unterrichtsreaktor Furtwangen",
+      "kuerzel": "SUR-FW",
+      "betreiber": "Hochschule Furtwangen",
+      "bundesland": "BW",
+      "inbetriebnahme": "28.06.1973",
+      "ausser_betrieb": "",
+      "status": "in Betrieb",
+      "thermische_leistung": "0,1 Watt",
+      "reaktortyp": "homogen (S) / SUR-100"
+    },
+    {
+      "name": "Kritische Anordnung",
+      "kuerzel": "KAHTER",
+      "betreiber": "FZ Jülich",
+      "bundesland": "NW",
+      "inbetriebnahme": "02.07.1973",
+      "ausser_betrieb": "03.02.1984",
+      "status": "Stilllegung am 6/1988",
+      "thermische_leistung": "100 Watt",
+      "reaktortyp": "Nullleistungsreaktor"
+    },
+    {
+      "name": "Berliner Experimentier-Reaktor II",
+      "kuerzel": "BER II",
+      "betreiber": "Helmholtz-Zentrum Berlin",
+      "bundesland": "BE",
+      "inbetriebnahme": "09.12.1973",
+      "ausser_betrieb": "11.12.2019",
+      "status": "im Rückbau bis 2033",
+      "thermische_leistung": "10 MW",
+      "reaktortyp": "Schwimmbad / MTR"
+    },
+    {
+      "name": "Forschungsreaktor TRIGA Heidelberg II",
+      "kuerzel": "TRIGA HD II",
+      "betreiber": "DKFZ",
+      "bundesland": "BW",
+      "inbetriebnahme": "28.02.1978",
+      "ausser_betrieb": "30.11.1999",
+      "status": "rückgebaut",
+      "thermische_leistung": "250 kW",
+      "reaktortyp": "Schwimmbad / TRIGA-I"
+    },
+    {
+      "name": "Ausbildungskernreaktor Dresden-1",
+      "kuerzel": "AKR-1",
+      "betreiber": "TU Dresden",
+      "bundesland": "SN",
+      "inbetriebnahme": "28.07.1978",
+      "ausser_betrieb": "03.2004",
+      "status": "ersetzt durch AKR 2",
+      "thermische_leistung": "2 Watt",
+      "reaktortyp": "homogen / SUR-Typ"
+    },
+    {
+      "name": "Zittauer Lehr- und Forschungsreaktor",
+      "kuerzel": "ZLFR",
+      "betreiber": "Hochschule Zittau",
+      "bundesland": "SN",
+      "inbetriebnahme": "25.05.1979",
+      "ausser_betrieb": "24.03.2005",
+      "status": "rückgebaut",
+      "thermische_leistung": "10 Watt",
+      "reaktortyp": "HWR"
+    },
+    {
+      "name": "Forschungsreaktor München II",
+      "kuerzel": "FRM II",
+      "betreiber": "TU München",
+      "bundesland": "BY",
+      "inbetriebnahme": "02.03.2004",
+      "ausser_betrieb": "",
+      "status": "in Betrieb",
+      "thermische_leistung": "20 MW",
+      "reaktortyp": "Schwimmbad / HWR"
+    },
+    {
+      "name": "Ausbildungskernreaktor Dresden-2",
+      "kuerzel": "AKR-2",
+      "betreiber": "TU Dresden",
+      "bundesland": "SN",
+      "inbetriebnahme": "22.03.2005",
+      "ausser_betrieb": "",
+      "status": "in Betrieb, ersetzt AKR 1",
+      "thermische_leistung": "2 Watt",
+      "reaktortyp": "homogen / SUR-Typ"
+    }
+  ],
+  "meta": {
+    "title": "Forschungs- und Ausbildungsreaktoren in Deutschland - Free Download",
+    "description": "Forschungs-, Ausbildungs- und Unterrichtsreaktoren in Deutschland mit Kürzel, Betreiber, Bundesland, Inbetriebnahme, Außerbetriebnahme, Status, thermischer Leistung und Reaktortyp. Contains 45 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Forschungs- und Ausbildungsreaktoren in Deutschland | ListBase",
+    "seo_description": "Download Forschungs- und Ausbildungsreaktoren in Deutschland — 45 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 45 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Kernreaktoren_in_Deutschland"
+    ]
+  }
+}

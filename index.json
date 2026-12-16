@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-16T02:15:19.250Z",
-  "total_datasets": 641,
-  "total_records": 1897271,
+  "generated": "2026-12-16T02:19:34.343Z",
+  "total_datasets": 642,
+  "total_records": 1897316,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -14342,6 +14342,36 @@
         "xlsx": {
           "name": "de-deutscher-zukunftspreis-preistraeger_DE.xlsx",
           "size": 10216
+        }
+      }
+    },
+    {
+      "id": "de-forschungsreaktoren",
+      "name": "Forschungs- und Ausbildungsreaktoren in Deutschland",
+      "category": "science",
+      "record_count": 45,
+      "columns": [
+        "name",
+        "kuerzel",
+        "betreiber",
+        "bundesland",
+        "inbetriebnahme",
+        "ausser_betrieb",
+        "status",
+        "thermische_leistung",
+        "reaktortyp"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Kernreaktoren_in_Deutschland",
+      "updated": "2026-12",
+      "size": 17626,
+      "files": {
+        "csv": {
+          "name": "de-forschungsreaktoren_DE.csv",
+          "size": 6265
+        },
+        "xlsx": {
+          "name": "de-forschungsreaktoren_DE.xlsx",
+          "size": 10483
         }
       }
     },
