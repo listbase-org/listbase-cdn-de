@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-12-15T02:15:35.766Z",
-  "total_datasets": 640,
-  "total_records": 1897234,
+  "generated": "2026-12-16T02:15:19.250Z",
+  "total_datasets": 641,
+  "total_records": 1897271,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -420,6 +420,31 @@
         "xlsx": {
           "name": "de-weinanbaugebiete_DE.xlsx",
           "size": 7188
+        }
+      }
+    },
+    {
+      "id": "de-weinbaumuseen-dach",
+      "name": "Weinbaumuseen in Deutschland, Österreich und der Schweiz",
+      "category": "agriculture",
+      "record_count": 37,
+      "columns": [
+        "institution",
+        "ort",
+        "region",
+        "land"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Weinbaumuseen",
+      "updated": "2026-12",
+      "size": 7275,
+      "files": {
+        "csv": {
+          "name": "de-weinbaumuseen-dach_DE.csv",
+          "size": 2686
+        },
+        "xlsx": {
+          "name": "de-weinbaumuseen-dach_DE.xlsx",
+          "size": 8258
         }
       }
     },
