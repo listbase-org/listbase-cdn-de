@@ -1,0 +1,163 @@
+{
+  "id": "de-at-kaesesorten",
+  "name": "Käsesorten aus Österreich",
+  "title": "Käsesorten aus Österreich",
+  "description": "Österreichische Käsesorten mit Herkunftsregion, Milchart, Käsetyp und Angabe, ob die Sorte als geschützte Ursprungsbezeichnung (g.U.) eingetragen ist.",
+  "category": "food",
+  "source": "https://de.wikipedia.org/wiki/Liste_von_Käsesorten_aus_Österreich",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_von_Käsesorten_aus_Österreich",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "milch",
+      "label": "Milch",
+      "type": "string"
+    },
+    {
+      "key": "geschuetzte_ursprungsbezeichnung",
+      "label": "Geschuetzte Ursprungsbezeichnung",
+      "type": "boolean"
+    },
+    {
+      "key": "typ",
+      "label": "Typ",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Gailtaler Almkäse",
+      "region": "Gailtaler Almen",
+      "milch": "Kuh und Ziege",
+      "geschuetzte_ursprungsbezeichnung": true,
+      "typ": "Hartkäse"
+    },
+    {
+      "name": "Glundner Käse",
+      "region": "Kärnten",
+      "milch": "Kuhmilch",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Sauermilchkäse"
+    },
+    {
+      "name": "Mondseer",
+      "region": "Oberösterreich, Salzburgerland",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Rotschmierkäse"
+    },
+    {
+      "name": "Montafoner Sauerkäse",
+      "region": "Vorarlberg",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Sauermilchkäse"
+    },
+    {
+      "name": "Mostviertler Schofkas",
+      "region": "Mostviertel",
+      "milch": "Schaf",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Frischkäse"
+    },
+    {
+      "name": "Pinzgauer Bierkäse",
+      "region": "Pinzgau",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "magerer Schnittkäse"
+    },
+    {
+      "name": "Räßkäse",
+      "region": "Vorarlberg",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Halbfester Hartkäse (Schnittkäse)"
+    },
+    {
+      "name": "Schlierbacher Schlosskäse",
+      "region": "Schlierbach",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Rotschmierkäse"
+    },
+    {
+      "name": "Murtaler Steirerkäse",
+      "region": "Murtal",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Sauermilchkäse"
+    },
+    {
+      "name": "Ennstaler Steirerkäse",
+      "region": "Ennstal",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "Sauermilchkäse"
+    },
+    {
+      "name": "Tennengauer Almkäse",
+      "region": "Tennengau",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "halbfester Hartkäse (Schnittkäse)"
+    },
+    {
+      "name": "Tiroler Almkäse oder Tiroler Alpkäse",
+      "region": "Nord- und Osttirol",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": true,
+      "typ": "halbfester Hartkäse (Schnittkäse)"
+    },
+    {
+      "name": "Tiroler Bergkäse",
+      "region": "Nord- und Osttirol",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": true,
+      "typ": "Hartkäse"
+    },
+    {
+      "name": "Tiroler Graukäse",
+      "region": "Nord- und Osttirol",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": true,
+      "typ": "Sauermilchkäse"
+    },
+    {
+      "name": "Vorarlberger Bergkäse",
+      "region": "Bregenzerwald, Kleinwalsertal, Großwalsertal, Leiblachtal, Rheintal",
+      "milch": "Kuh",
+      "geschuetzte_ursprungsbezeichnung": true,
+      "typ": "Hartkäse"
+    },
+    {
+      "name": "Waldviertler Selchkas",
+      "region": "",
+      "milch": "Schafskäse",
+      "geschuetzte_ursprungsbezeichnung": false,
+      "typ": "halbfester Hartkäse (Schnittkäse, geräuchert)"
+    }
+  ],
+  "meta": {
+    "title": "Käsesorten aus Österreich - Free Download",
+    "description": "Österreichische Käsesorten mit Herkunftsregion, Milchart, Käsetyp und Angabe, ob die Sorte als geschützte Ursprungsbezeichnung (g.U.) eingetragen ist. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Käsesorten aus Österreich | ListBase",
+    "seo_description": "Download Käsesorten aus Österreich — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_von_Käsesorten_aus_Österreich"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-16T02:19:34.343Z",
-  "total_datasets": 642,
-  "total_records": 1897316,
+  "generated": "2026-12-17T02:14:27.612Z",
+  "total_datasets": 643,
+  "total_records": 1897332,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3895,6 +3895,32 @@
         "xlsx": {
           "name": "de-wuppertal-banken_DE.xlsx",
           "size": 7859
+        }
+      }
+    },
+    {
+      "id": "de-at-kaesesorten",
+      "name": "Käsesorten aus Österreich",
+      "category": "food",
+      "record_count": 16,
+      "columns": [
+        "name",
+        "region",
+        "milch",
+        "geschuetzte_ursprungsbezeichnung",
+        "typ"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Käsesorten_aus_Österreich",
+      "updated": "2026-12",
+      "size": 4849,
+      "files": {
+        "csv": {
+          "name": "de-at-kaesesorten_DE.csv",
+          "size": 1333
+        },
+        "xlsx": {
+          "name": "de-at-kaesesorten_DE.xlsx",
+          "size": 7501
         }
       }
     },
