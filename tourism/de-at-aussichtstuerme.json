@@ -1,0 +1,1771 @@
+{
+  "id": "de-at-aussichtstuerme",
+  "name": "Aussichtstürme in Österreich",
+  "title": "Aussichtstürme in Österreich",
+  "description": "Aussichtstürme in Österreich mit Ort, Bundesland, Baujahr, Gesamthöhe, Aufzug und Bauwerkstyp.",
+  "category": "tourism",
+  "source": "https://de.wikipedia.org/wiki/Liste_von_Aussichtstürmen_in_Österreich",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_von_Aussichtstürmen_in_Österreich",
+  "updated": "2026-12",
+  "record_count": 190,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "baujahr",
+      "label": "Baujahr",
+      "type": "number"
+    },
+    {
+      "key": "gesamthoehe_m",
+      "label": "Gesamthoehe M",
+      "type": "number"
+    },
+    {
+      "key": "aufzug",
+      "label": "Aufzug",
+      "type": "string"
+    },
+    {
+      "key": "bauwerkstyp",
+      "label": "Bauwerkstyp",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Donauturm",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1964,
+      "gesamthoehe_m": 252,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "DC Tower 1",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 2014,
+      "gesamthoehe_m": 250,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Stephansdom",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": "1433 1578",
+      "gesamthoehe_m": 136.44,
+      "aufzug": "Nein Ja",
+      "bauwerkstyp": "Kirchtürme"
+    },
+    {
+      "name": "Aussichtsturm Pyramidenkogel",
+      "ort": "Pyramidenkogel",
+      "bundesland": "K",
+      "baujahr": 2013,
+      "gesamthoehe_m": 100,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Holz-Stahl-Konstruktion"
+    },
+    {
+      "name": "Aussichtswindrad Bruck an der Leitha",
+      "ort": "Bruck an der Leitha",
+      "bundesland": "NÖ",
+      "baujahr": 2000,
+      "gesamthoehe_m": 100,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlrohrturm"
+    },
+    {
+      "name": "E-66 Windkraftanlage Lichtenegg",
+      "ort": "Lichtenegg",
+      "bundesland": "NÖ",
+      "baujahr": 2003,
+      "gesamthoehe_m": 99,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlrohrturm"
+    },
+    {
+      "name": "Stadtpfarrturm (Villach)",
+      "ort": "Villach",
+      "bundesland": "K",
+      "baujahr": "14. Jh.",
+      "gesamthoehe_m": 93.87,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Kirchturm"
+    },
+    {
+      "name": "Pfarrkirche Klagenfurt-St. Egid",
+      "ort": "Klagenfurt am Wörthersee",
+      "bundesland": "K",
+      "baujahr": 1709,
+      "gesamthoehe_m": 91.7,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Kirchturm"
+    },
+    {
+      "name": "Klangturm",
+      "ort": "St. Pölten",
+      "bundesland": "NÖ",
+      "baujahr": 1997,
+      "gesamthoehe_m": 77,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Schrottenturm",
+      "ort": "Klagenfurt",
+      "bundesland": "K",
+      "baujahr": "19. Jh.",
+      "gesamthoehe_m": 67,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Wasserturm Favoriten",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": "1898/99",
+      "gesamthoehe_m": 67,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Bahnorama",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 2010,
+      "gesamthoehe_m": 66.72,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Wiener Riesenrad",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1897,
+      "gesamthoehe_m": 64.75,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Riesenrad"
+    },
+    {
+      "name": "Stadtturm (Enns)",
+      "ort": "Enns",
+      "bundesland": "OÖ",
+      "baujahr": 1568,
+      "gesamthoehe_m": 60,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Wehrturm",
+      "ort": "Perchtoldsdorf",
+      "bundesland": "NÖ",
+      "baujahr": 1521,
+      "gesamthoehe_m": 59.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Alter Aussichtsturm Pyramidenkogel",
+      "ort": "Pyramidenkogel",
+      "bundesland": "K",
+      "baujahr": 1968,
+      "gesamthoehe_m": 54,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Stadtturm (Innsbruck)",
+      "ort": "Innsbruck",
+      "bundesland": "T",
+      "baujahr": 1450,
+      "gesamthoehe_m": 51,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Funkturm Troppberg",
+      "ort": "Gablitz",
+      "bundesland": "NÖ",
+      "baujahr": 1991,
+      "gesamthoehe_m": 50.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkturm"
+    },
+    {
+      "name": "Bergiselschanze",
+      "ort": "Innsbruck",
+      "bundesland": "T",
+      "baujahr": 2003,
+      "gesamthoehe_m": 50,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Blumenrad",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1993,
+      "gesamthoehe_m": 45,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Riesenrad"
+    },
+    {
+      "name": "Turm im Gebirge",
+      "ort": "Seckau",
+      "bundesland": "ST",
+      "baujahr": 1999,
+      "gesamthoehe_m": 42,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm Zwilling"
+    },
+    {
+      "name": "Pilgerkreuz",
+      "ort": "Veitsch",
+      "bundesland": "ST",
+      "baujahr": 2004,
+      "gesamthoehe_m": 40.6,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Frutten-Gießelsdorf",
+      "ort": "Frutten-Gießelsdorf",
+      "bundesland": "ST",
+      "baujahr": 1988,
+      "gesamthoehe_m": 40,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Erlebnisturm Baumkronenweg Kopfing",
+      "ort": "Kopfing im Innkreis",
+      "bundesland": "OÖ",
+      "baujahr": 2005,
+      "gesamthoehe_m": 40,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Hilmwarte",
+      "ort": "Graz",
+      "bundesland": "ST",
+      "baujahr": 1888,
+      "gesamthoehe_m": 40,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm, Forschung statt Aussichtspunkt"
+    },
+    {
+      "name": "Aussichtsturm Baumwipfelpfad Salzkammergut",
+      "ort": "Gmunden",
+      "bundesland": "OÖ",
+      "baujahr": 2018,
+      "gesamthoehe_m": 39,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion mit Stahlstreben"
+    },
+    {
+      "name": "Aussichtsturm Attergau",
+      "ort": "Straß im Attergau",
+      "bundesland": "OÖ",
+      "baujahr": 2003,
+      "gesamthoehe_m": 38,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Jauerling",
+      "ort": "Maria Laach am Jauerling",
+      "bundesland": "NÖ",
+      "baujahr": 1991,
+      "gesamthoehe_m": 38,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm (geschlossene Bauweise)"
+    },
+    {
+      "name": "Bergfried Schloss Bruck",
+      "ort": "Lienz",
+      "bundesland": "T",
+      "baujahr": "13. Jh.",
+      "gesamthoehe_m": 37,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Papstwarte",
+      "ort": "Doberndorf",
+      "bundesland": "NÖ",
+      "baujahr": 1983,
+      "gesamthoehe_m": 36.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Dambergwarte",
+      "ort": "St. Ulrich bei Steyr",
+      "bundesland": "OÖ",
+      "baujahr": 1972,
+      "gesamthoehe_m": 36,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Göblberg",
+      "ort": "Frankenburg am Hausruck",
+      "bundesland": "OÖ",
+      "baujahr": 2006,
+      "gesamthoehe_m": 35,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Wildwiesenwarte",
+      "ort": "Miesenbach bei Birkfeld",
+      "bundesland": "ST",
+      "baujahr": 1992,
+      "gesamthoehe_m": 35,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Franz-Bichler-Warte",
+      "ort": "Berndorf",
+      "bundesland": "NÖ",
+      "baujahr": 1991,
+      "gesamthoehe_m": 34,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Kneipp-Bewegungsturm",
+      "ort": "Großhart / Auffen",
+      "bundesland": "ST",
+      "baujahr": 2005,
+      "gesamthoehe_m": 33,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm (geschlossene Bauweise)"
+    },
+    {
+      "name": "Aussichtsturm Luisenhöhe",
+      "ort": "Haag am Hausruck",
+      "bundesland": "OÖ",
+      "baujahr": 2005,
+      "gesamthoehe_m": 32.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtsturm Kleeberg",
+      "ort": "Labuch",
+      "bundesland": "ST",
+      "baujahr": 2002,
+      "gesamthoehe_m": 32,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbeton-/Stahlkonstruktion"
+    },
+    {
+      "name": "Jubiläumswarte",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1956,
+      "gesamthoehe_m": 31,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Margarethenwarte",
+      "ort": "Lockenhaus",
+      "bundesland": "B",
+      "baujahr": 2000,
+      "gesamthoehe_m": 31,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Dr.-Erwin-Pröll-Warte",
+      "ort": "Semmering",
+      "bundesland": "NÖ",
+      "baujahr": 1999,
+      "gesamthoehe_m": 30.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Kobernaußerwaldwarte",
+      "ort": "Lohnsburg am Kobernaußerwald",
+      "bundesland": "OÖ",
+      "baujahr": 1969,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Betonturm"
+    },
+    {
+      "name": "Fronbergwarte",
+      "ort": "Schardenberg",
+      "bundesland": "OÖ",
+      "baujahr": 1886,
+      "gesamthoehe_m": 30,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holz; 1931 gemauert"
+    },
+    {
+      "name": "Bergfried Burg Schauenstein",
+      "ort": "Pölla",
+      "bundesland": "NÖ",
+      "baujahr": "13. Jh.",
+      "gesamthoehe_m": 30,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Jahrtausendlebensturm",
+      "ort": "Siebenlinden",
+      "bundesland": "NÖ",
+      "baujahr": 2001,
+      "gesamthoehe_m": 30,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Kreuzbergwarte",
+      "ort": "Eichberg-Trautenburg",
+      "bundesland": "ST",
+      "baujahr": 1994,
+      "gesamthoehe_m": 30,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzskelettbau mit Stahltreppe"
+    },
+    {
+      "name": "Ringwarte",
+      "ort": "Hartberg",
+      "bundesland": "ST",
+      "baujahr": 1906,
+      "gesamthoehe_m": 30,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Verjüngend zulaufender viereckiger Holzturm auf gemauertem Steinsockel aufgesetzt"
+    },
+    {
+      "name": "Jakobskreuz (Buchensteinwand)",
+      "ort": "St. Jakob in Haus",
+      "bundesland": "T",
+      "baujahr": 2014,
+      "gesamthoehe_m": 29.7,
+      "aufzug": "Ja",
+      "bauwerkstyp": "Stahlkonstruktion mit Holzverkleidung"
+    },
+    {
+      "name": "Aussichtswarte Sterngartl -Blick",
+      "ort": "Haibach im Mühlkreis",
+      "bundesland": "OÖ",
+      "baujahr": 2001,
+      "gesamthoehe_m": 29.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Rudolfswarte",
+      "ort": "Purkersdorf",
+      "bundesland": "NÖ",
+      "baujahr": 1977,
+      "gesamthoehe_m": 28.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Bad Sauerbrunn",
+      "ort": "Bad Sauerbrunn",
+      "bundesland": "B",
+      "baujahr": 2007,
+      "gesamthoehe_m": 28,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Baumstamm mit Stahlwendeltreppe"
+    },
+    {
+      "name": "Aussichtsturm Hafenpark Linz",
+      "ort": "Linz",
+      "bundesland": "OÖ",
+      "baujahr": 2023,
+      "gesamthoehe_m": "",
+      "aufzug": "Ja",
+      "bauwerkstyp": ""
+    },
+    {
+      "name": "Weinwarte St. Peter am Ottersbach",
+      "ort": "Sankt Peter am Ottersbach",
+      "bundesland": "ST",
+      "baujahr": 2004,
+      "gesamthoehe_m": 28,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aubergwarte",
+      "ort": "Großgöttfritz",
+      "bundesland": "NÖ",
+      "baujahr": 1992,
+      "gesamthoehe_m": 27.55,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Murturm",
+      "ort": "Gosdorf",
+      "bundesland": "ST",
+      "baujahr": 2010,
+      "gesamthoehe_m": 27.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Araburg-Aussichtsturm",
+      "ort": "Kaumberg",
+      "bundesland": "NÖ",
+      "baujahr": "12. Jh.",
+      "gesamthoehe_m": 27,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Habsburgwarte",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1889,
+      "gesamthoehe_m": 27,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Wasserturm Weinleiten",
+      "ort": "Gamlitz",
+      "bundesland": "ST",
+      "baujahr": 2019,
+      "gesamthoehe_m": 27,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Donau am Berg",
+      "ort": "Kirchberg ob der Donau",
+      "bundesland": "OÖ",
+      "baujahr": 2020,
+      "gesamthoehe_m": 26,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Europawarte – St. Benedikt",
+      "ort": "Schrattenthal",
+      "bundesland": "NÖ",
+      "baujahr": 1980,
+      "gesamthoehe_m": 26,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Stainzer Warte",
+      "ort": "Stainz",
+      "bundesland": "ST",
+      "baujahr": 1902,
+      "gesamthoehe_m": 26,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion auf gemauerter Basis"
+    },
+    {
+      "name": "Johann Giefing Aussichtsturm",
+      "ort": "Schwarzenbach",
+      "bundesland": "NÖ",
+      "baujahr": 1999,
+      "gesamthoehe_m": 25.7,
+      "aufzug": "Ja",
+      "bauwerkstyp": "?"
+    },
+    {
+      "name": "Aussichtsturm Grünberg",
+      "ort": "Silz",
+      "bundesland": "T",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": 25,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Bergfried Burgruine Rauheneck",
+      "ort": "Baden",
+      "bundesland": "NÖ",
+      "baujahr": "12. Jh",
+      "gesamthoehe_m": 25,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Ameisbergwarte",
+      "ort": "Atzesberg",
+      "bundesland": "OÖ",
+      "baujahr": 1903,
+      "gesamthoehe_m": 24,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtsturm Burgstall",
+      "ort": "Kirchberg ob der Donau",
+      "bundesland": "OÖ",
+      "baujahr": 2000,
+      "gesamthoehe_m": 24,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Kärntner Sonnenturm",
+      "ort": "Bad St. Leonhard im Lavanttal",
+      "bundesland": "K",
+      "baujahr": 1986,
+      "gesamthoehe_m": 24,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Koliskowarte",
+      "ort": "Hollabrunn",
+      "bundesland": "NÖ",
+      "baujahr": 1935,
+      "gesamthoehe_m": 24,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm mit aufgesetzter Stahlkonstruktion"
+    },
+    {
+      "name": "Moldaublick",
+      "ort": "Ulrichsberg",
+      "bundesland": "OÖ",
+      "baujahr": 1967,
+      "gesamthoehe_m": 24,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkkonstruktion"
+    },
+    {
+      "name": "Aussichtswarte Demmerkogel",
+      "ort": "Sankt Andrä-Höch",
+      "bundesland": "ST",
+      "baujahr": 2023,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Metall- und Holzbau"
+    },
+    {
+      "name": "Blockheideturm",
+      "ort": "Gmünd",
+      "bundesland": "NÖ",
+      "baujahr": 2003,
+      "gesamthoehe_m": 23.2,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtsturm Oberleis",
+      "ort": "Ernstbrunn",
+      "bundesland": "NÖ",
+      "baujahr": 1970,
+      "gesamthoehe_m": 23,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Paulinenwarte",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1888,
+      "gesamthoehe_m": 23,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Schlossbergwarte",
+      "ort": "Schloßberg",
+      "bundesland": "ST",
+      "baujahr": 1995,
+      "gesamthoehe_m": 23,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Schlossturm Ulmerfeld",
+      "ort": "Ulmerfeld",
+      "bundesland": "NÖ",
+      "baujahr": "13. Jh.",
+      "gesamthoehe_m": 23,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Marienwarte",
+      "ort": "Thalheim bei Wels",
+      "bundesland": "OÖ",
+      "baujahr": 1892,
+      "gesamthoehe_m": 22.8,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtsturm Königswarte",
+      "ort": "Wolfsthal",
+      "bundesland": "NÖ",
+      "baujahr": 2001,
+      "gesamthoehe_m": 22.7,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Dachberg-Warte",
+      "ort": "Emmersdorf an der Donau",
+      "bundesland": "NÖ",
+      "baujahr": 1975,
+      "gesamthoehe_m": 22.7,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Bergfried Burgruine Khünburg",
+      "ort": "Hermagor",
+      "bundesland": "K",
+      "baujahr": "um 1200",
+      "gesamthoehe_m": 22.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Buchbergwarte",
+      "ort": "Maria Anzbach",
+      "bundesland": "NÖ",
+      "baujahr": 2004,
+      "gesamthoehe_m": 22.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Hubertuswarte",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1937,
+      "gesamthoehe_m": 22.4,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Amonwarte",
+      "ort": "Kirchschlag bei Linz",
+      "bundesland": "OÖ",
+      "baujahr": 1980,
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlturm"
+    },
+    {
+      "name": "Aussichtsturm Oberhaus",
+      "ort": "St. Jakob in Defereggen",
+      "bundesland": "T",
+      "baujahr": 2019,
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion, mit Holzstämmen verkleidet"
+    },
+    {
+      "name": "Bergfried Burgruine Kirchschlag",
+      "ort": "Kirchschlag in der Buckligen Welt",
+      "bundesland": "NÖ",
+      "baujahr": "12. Jh.",
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Kernstockwarte (Hutwisch)",
+      "ort": "Hochneukirchen-Gschaidt",
+      "bundesland": "NÖ",
+      "baujahr": 1978,
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Stephaniewarte",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1887,
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Venedigerwarte",
+      "ort": "Lienz",
+      "bundesland": "T",
+      "baujahr": 1967,
+      "gesamthoehe_m": 22,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Riesenrad Böhmischer Prater",
+      "ort": "Wien",
+      "bundesland": "W",
+      "baujahr": 1988,
+      "gesamthoehe_m": 21.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Riesenrad"
+    },
+    {
+      "name": "Erzherzog-Johann-Aussichtswarte",
+      "ort": "Mariazell",
+      "bundesland": "ST",
+      "baujahr": 1908,
+      "gesamthoehe_m": 21,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Betonturm"
+    },
+    {
+      "name": "Gobelwarte",
+      "ort": "Grein",
+      "bundesland": "OÖ",
+      "baujahr": 2018,
+      "gesamthoehe_m": 21,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Harzbergturm",
+      "ort": "Bad Vöslau",
+      "bundesland": "NÖ",
+      "baujahr": 1898,
+      "gesamthoehe_m": 21,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Kamptalwarte",
+      "ort": "Langenlois",
+      "bundesland": "NÖ",
+      "baujahr": 1897,
+      "gesamthoehe_m": 21,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Natursteinturm"
+    },
+    {
+      "name": "Kreuttaler Aussichtsturm",
+      "ort": "Unterolberndorf",
+      "bundesland": "NÖ",
+      "baujahr": 1985,
+      "gesamthoehe_m": 21,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Panoramaturm Wurbauerkogel",
+      "ort": "Rosenau am Hengstpaß",
+      "bundesland": "OÖ",
+      "baujahr": 2005,
+      "gesamthoehe_m": 21,
+      "aufzug": "Ja",
+      "bauwerkstyp": "vollverglaste Stahlkonstruktion"
+    },
+    {
+      "name": "Franz-Josefs-Warte",
+      "ort": "Linz",
+      "bundesland": "OÖ",
+      "baujahr": 1889,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Fürstenstand",
+      "ort": "am Plabutsch, Graz",
+      "bundesland": "ST",
+      "baujahr": 2024,
+      "gesamthoehe_m": 20,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stein; 2010? gesperrt, 2024 Holz/Metall-Aufbau"
+    },
+    {
+      "name": "Kaiser-Jubiläumswarte",
+      "ort": "Gaaden",
+      "bundesland": "NÖ",
+      "baujahr": 2021,
+      "gesamthoehe_m": 20,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Karl-Weichselbaumer-Aussichtswarte",
+      "ort": "Rechberg",
+      "bundesland": "OÖ",
+      "baujahr": 1983,
+      "gesamthoehe_m": 20,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Sternsteinwarte",
+      "ort": "Vorderweißenbach",
+      "bundesland": "OÖ",
+      "baujahr": 1898,
+      "gesamthoehe_m": 20,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Himmelsleiter",
+      "ort": "Schrems",
+      "bundesland": "NÖ",
+      "baujahr": 2002,
+      "gesamthoehe_m": 19.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzbauweise mit Stahltreppe"
+    },
+    {
+      "name": "Aussichtsturm Aguntum",
+      "ort": "Dölsach",
+      "bundesland": "T",
+      "baujahr": 1997,
+      "gesamthoehe_m": 18.9,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Elisabethwarte",
+      "ort": "Weistrach",
+      "bundesland": "NÖ",
+      "baujahr": 1900,
+      "gesamthoehe_m": 18.7,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Theresienwarte",
+      "ort": "Baden",
+      "bundesland": "NÖ",
+      "baujahr": 2016,
+      "gesamthoehe_m": 18.48,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Alexanderwarte",
+      "ort": "Arbesbach",
+      "bundesland": "NÖ",
+      "baujahr": 1884,
+      "gesamthoehe_m": 18,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtsturm Hohe Wand",
+      "ort": "Hohe Wand",
+      "bundesland": "NÖ",
+      "baujahr": 2004,
+      "gesamthoehe_m": 18,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Ahrenberg (Korkenzieher)",
+      "ort": "Sitzenberg-Reidling",
+      "bundesland": "NÖ",
+      "baujahr": 2006,
+      "gesamthoehe_m": 18,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Stephanienwarte",
+      "ort": "Graz",
+      "bundesland": "ST",
+      "baujahr": 1880,
+      "gesamthoehe_m": 18,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Susi-Wallner-Warte",
+      "ort": "St. Leonhard bei Freistadt",
+      "bundesland": "OÖ",
+      "baujahr": 1962,
+      "gesamthoehe_m": 18,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Giselawarte",
+      "ort": "Lichtenberg",
+      "bundesland": "OÖ",
+      "baujahr": 1857,
+      "gesamthoehe_m": 17.54,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtsturm Fossilienwelt Weinviertel",
+      "ort": "Stetten",
+      "bundesland": "NÖ",
+      "baujahr": 2009,
+      "gesamthoehe_m": 17,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Matraswarte",
+      "ort": "Brand-Laaben",
+      "bundesland": "NÖ",
+      "baujahr": 1898,
+      "gesamthoehe_m": 17,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Prochenberg",
+      "ort": "Prochenberg",
+      "bundesland": "NÖ",
+      "baujahr": 1989,
+      "gesamthoehe_m": 16,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Raiffeisen-Jubiläumswarte",
+      "ort": "Eisenstadt",
+      "bundesland": "B",
+      "baujahr": 2012,
+      "gesamthoehe_m": 16,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Urlingerwarte",
+      "ort": "Scheibbs",
+      "bundesland": "NÖ",
+      "baujahr": 1903,
+      "gesamthoehe_m": 16,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter verputzter Turm"
+    },
+    {
+      "name": "Weiglwarte",
+      "ort": "Dürnstein",
+      "bundesland": "NÖ",
+      "baujahr": 1901,
+      "gesamthoehe_m": 15.6,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtswarte in der Hölle",
+      "ort": "Illmitz",
+      "bundesland": "B",
+      "baujahr": 2004,
+      "gesamthoehe_m": 15.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Unterlamm",
+      "ort": "Unterlamm",
+      "bundesland": "ST",
+      "baujahr": 2023,
+      "gesamthoehe_m": 15.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Wörterberg",
+      "ort": "Wörterberg",
+      "bundesland": "B",
+      "baujahr": 2004,
+      "gesamthoehe_m": 15,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Sonnenbergwarte",
+      "ort": "Hornstein",
+      "bundesland": "B",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": 15,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Wilhelm-Kisser-Jubiläumswarte",
+      "ort": "Asperhofen",
+      "bundesland": "NÖ",
+      "baujahr": 2001,
+      "gesamthoehe_m": 15,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Burg Sommeregg",
+      "ort": "Treffling",
+      "bundesland": "K",
+      "baujahr": "13. Jh.",
+      "gesamthoehe_m": 14.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauertes Bauwerk"
+    },
+    {
+      "name": "Tempelbergwarte",
+      "ort": "St. Andrä-Wördern",
+      "bundesland": "NÖ",
+      "baujahr": 1908,
+      "gesamthoehe_m": 14.3,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Geisterturm",
+      "ort": "Gernkogel",
+      "bundesland": "S",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Donauwarte",
+      "ort": "Krems an der Donau",
+      "bundesland": "NÖ",
+      "baujahr": 1884,
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Gfiederwarte",
+      "ort": "Pottschach",
+      "bundesland": "NÖ",
+      "baujahr": 2004,
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Alte Gobelwarte",
+      "ort": "Grein",
+      "bundesland": "OÖ",
+      "baujahr": 1894,
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Sina-Warte",
+      "ort": "Alland",
+      "bundesland": "NÖ",
+      "baujahr": 1856,
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Viereckiger Steinturm"
+    },
+    {
+      "name": "Tressensteinwarte",
+      "ort": "Bad Aussee",
+      "bundesland": "ST",
+      "baujahr": 2013,
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Wehrturm (Palterndorf)",
+      "ort": "Palterndorf",
+      "bundesland": "NÖ",
+      "baujahr": "12. Jh.",
+      "gesamthoehe_m": 14,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter, verputzter Turm"
+    },
+    {
+      "name": "Kreuzkogelwarte",
+      "ort": "Kaindorf an der Sulm",
+      "bundesland": "ST",
+      "baujahr": 1849,
+      "gesamthoehe_m": 13.2,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm mit Holzaufbau"
+    },
+    {
+      "name": "Aussichtsplattform DrAUENland (Spittal)",
+      "ort": "Spittal an der Drau",
+      "bundesland": "K",
+      "baujahr": 2005,
+      "gesamthoehe_m": 13,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Meyringer-Warte",
+      "ort": "Furth an der Triesting",
+      "bundesland": "NÖ",
+      "baujahr": 1974,
+      "gesamthoehe_m": 13,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Pyramide Etzinger Hügel",
+      "ort": "St. Agatha",
+      "bundesland": "OÖ",
+      "baujahr": 2015,
+      "gesamthoehe_m": 13,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtswarte Lautenberg",
+      "ort": "Bad Loipersdorf",
+      "bundesland": "ST",
+      "baujahr": 2023,
+      "gesamthoehe_m": 13,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion mit Holzverkleidung"
+    },
+    {
+      "name": "Jelinekwarte",
+      "ort": "Scheibbs",
+      "bundesland": "NÖ",
+      "baujahr": 1953,
+      "gesamthoehe_m": 12.3,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtsturm Weidmoos",
+      "ort": "Lamprechtshausen",
+      "bundesland": "S",
+      "baujahr": 2007,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtsturm Geschriebenstein",
+      "ort": "Rechnitz",
+      "bundesland": "B",
+      "baujahr": 1913,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Buchkogelwarte",
+      "ort": "Stotzing",
+      "bundesland": "B",
+      "baujahr": 1993,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkturm"
+    },
+    {
+      "name": "Josefswarte",
+      "ort": "Perchtoldsdorf",
+      "bundesland": "NÖ",
+      "baujahr": 1891,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkturm"
+    },
+    {
+      "name": "Kaiser-Franz-Joseph-Warte",
+      "ort": "Hof am Leithaberge",
+      "bundesland": "NÖ",
+      "baujahr": 1889,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm mit Holzaufsatz"
+    },
+    {
+      "name": "Peilstein-Warte",
+      "ort": "Weissenbach an der Triesting",
+      "bundesland": "NÖ",
+      "baujahr": 2013,
+      "gesamthoehe_m": 12,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkturm"
+    },
+    {
+      "name": "Aussichtsturm Viehofner Seen",
+      "ort": "St. Pölten",
+      "bundesland": "NÖ",
+      "baujahr": 2006,
+      "gesamthoehe_m": 11.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzstamm mit Stahltreppe"
+    },
+    {
+      "name": "Seekopfturm",
+      "ort": "Rossatz-Arnsdorf",
+      "bundesland": "NÖ",
+      "baujahr": 2021,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion mit teilweiser Holzverkleidung"
+    },
+    {
+      "name": "Kronprinz-Rudolf-Warte",
+      "ort": "Graz",
+      "bundesland": "ST",
+      "baujahr": 1879,
+      "gesamthoehe_m": 11,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlfachwerkturm auf gemauertem Sockel"
+    },
+    {
+      "name": "Troppbergwarte",
+      "ort": "Gablitz",
+      "bundesland": "NÖ",
+      "baujahr": 1870,
+      "gesamthoehe_m": 11,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Starhembergwarte",
+      "ort": "Dürnstein",
+      "bundesland": "NÖ",
+      "baujahr": 1895,
+      "gesamthoehe_m": 10.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtswarte Engabrunn",
+      "ort": "Grafenegg",
+      "bundesland": "NÖ",
+      "baujahr": 2004,
+      "gesamthoehe_m": 10,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Hochbärneck",
+      "ort": "Sankt Anton an der Jeßnitz",
+      "bundesland": "NÖ",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": 10,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Heidbergwarte",
+      "ort": "Alberndorf im Pulkautal",
+      "bundesland": "NÖ",
+      "baujahr": 1998,
+      "gesamthoehe_m": 10,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Julienturm",
+      "ort": "Kaltenleutgeben",
+      "bundesland": "NÖ",
+      "baujahr": 1880,
+      "gesamthoehe_m": 10,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Wilhelmswarte",
+      "ort": "Gaaden",
+      "bundesland": "NÖ",
+      "baujahr": 1887,
+      "gesamthoehe_m": 10,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Hoh-Haus",
+      "ort": "Lasberg",
+      "bundesland": "OÖ",
+      "baujahr": 2011,
+      "gesamthoehe_m": 9.3,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Klesheim-Warte",
+      "ort": "Pfaffstätten",
+      "bundesland": "NÖ",
+      "baujahr": 1914,
+      "gesamthoehe_m": 9,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Hochkar",
+      "ort": "Wildalpen",
+      "bundesland": "ST",
+      "baujahr": 2015,
+      "gesamthoehe_m": 8.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtswarte Aschau",
+      "ort": "Aschau im Burgenland",
+      "bundesland": "B",
+      "baujahr": 2012,
+      "gesamthoehe_m": 8,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Plannerwarte",
+      "ort": "St. Aegyd am Neuwalde",
+      "bundesland": "NÖ",
+      "baujahr": 1983,
+      "gesamthoehe_m": 7.5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtsplattform DrAUENland (Dellach)",
+      "ort": "Dellach im Drautal",
+      "bundesland": "K",
+      "baujahr": 2007,
+      "gesamthoehe_m": 6.9,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Sittner-Warte",
+      "ort": "Hinterbrühl",
+      "bundesland": "NÖ",
+      "baujahr": 1929,
+      "gesamthoehe_m": 6.6,
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Albrechtswarte",
+      "ort": "Bairisch Kölldorf",
+      "bundesland": "ST",
+      "baujahr": 1840,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm mit Holzaufbau"
+    },
+    {
+      "name": "Aussichtsplattform DrAUENblick (Berg)",
+      "ort": "Berg im Drautal",
+      "bundesland": "K",
+      "baujahr": 2005,
+      "gesamthoehe_m": 5.9,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Rüfikopf",
+      "ort": "Lech",
+      "bundesland": "V",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": 5,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Gams- und Gipfelblick",
+      "ort": "Bad Bleiberg",
+      "bundesland": "K",
+      "baujahr": 2014,
+      "gesamthoehe_m": 3,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion mit Holzbohlen"
+    },
+    {
+      "name": "Adlerhorst Rofan",
+      "ort": "Maurach am Achensee",
+      "bundesland": "T",
+      "baujahr": 2007,
+      "gesamthoehe_m": 2.6,
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Adlerhorst",
+      "ort": "Imst",
+      "bundesland": "T",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Rote Wand",
+      "ort": "Villach",
+      "bundesland": "K",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion mit Holzdielen"
+    },
+    {
+      "name": "Skywalk am Kirchenberg",
+      "ort": "Kirchberg an der Pielach",
+      "bundesland": "NÖ",
+      "baujahr": 2014,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahl-Holzkonstruktion"
+    },
+    {
+      "name": "Skywalk Hohe Wand",
+      "ort": "Hohe Wand",
+      "bundesland": "NÖ",
+      "baujahr": 2002,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "5 Fingers",
+      "ort": "Obertraun",
+      "bundesland": "OÖ",
+      "baujahr": 2006,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Triassic Park",
+      "ort": "Waidring",
+      "bundesland": "T",
+      "baujahr": 2008,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplattform Walmendingerhorn",
+      "ort": "Mittelberg",
+      "bundesland": "V",
+      "baujahr": 2006,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Aussichtsplatzl Hengstberg",
+      "ort": "Eschenau im Hausruckkreis",
+      "bundesland": "OÖ",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauertes Türmchen"
+    },
+    {
+      "name": "Aussichtsturm Hungerburg",
+      "ort": "Innsbruck",
+      "bundesland": "T",
+      "baujahr": 1912,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Aussichtsturm Schwarzenberg",
+      "ort": "Bad Großpertholz",
+      "bundesland": "NÖ",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Aussichtswarte Merkenstein",
+      "ort": "Gainfarn",
+      "bundesland": "NÖ",
+      "baujahr": 1811,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm mit Holzaufbau"
+    },
+    {
+      "name": "Dachstein Skywalk",
+      "ort": "Ramsau am Dachstein",
+      "bundesland": "OÖ",
+      "baujahr": 2005,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Doppelreiterwarte",
+      "ort": "Semmering",
+      "bundesland": "NÖ",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Glockenturm St. Pongratzen",
+      "ort": "Großradl",
+      "bundesland": "ST",
+      "baujahr": 1655,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Kernstockwarte (Graz)",
+      "ort": "Graz",
+      "bundesland": "ST",
+      "baujahr": 1929,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Kernstockwarte (Kirchberg)",
+      "ort": "Kirchberg am Wechsel",
+      "bundesland": "NÖ",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Kirchturm Oswaldibergkirche",
+      "ort": "Villach",
+      "bundesland": "K",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzturm"
+    },
+    {
+      "name": "Leopold-Figl-Warte",
+      "ort": "Tulbinger Kogel",
+      "bundesland": "NÖ",
+      "baujahr": 1967,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlbetonturm"
+    },
+    {
+      "name": "Mayrhofbergwarte",
+      "ort": "Stroheim",
+      "bundesland": "OÖ",
+      "baujahr": 1884,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Peter-Bergner-Warte",
+      "ort": "Mürzzuschlag",
+      "bundesland": "ST",
+      "baujahr": 1964,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Silberberger Aussichtswarte",
+      "ort": "Leibnitz",
+      "bundesland": "ST",
+      "baujahr": 1871,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "gemauerter Turm"
+    },
+    {
+      "name": "Siriuskogelwarte",
+      "ort": "Bad Ischl",
+      "bundesland": "OÖ",
+      "baujahr": 1885,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion auf Steinsockel"
+    },
+    {
+      "name": "Top Of Tyrol",
+      "ort": "Sölden",
+      "bundesland": "T",
+      "baujahr": 2009,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Weinbergwarte",
+      "ort": "Bad Gams",
+      "bundesland": "ST",
+      "baujahr": "0 0 0?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Weinviertelwarte",
+      "ort": "Röschitz",
+      "bundesland": "NÖ",
+      "baujahr": 2012,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Stahlkonstruktion"
+    },
+    {
+      "name": "Wilhelm-Swarovski-Beobachtungswarte",
+      "ort": "Kaiser-Franz-Josefs-Höhe",
+      "bundesland": "K",
+      "baujahr": 1998,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holz/Glas-Konstruktion"
+    },
+    {
+      "name": "Wittingwarte",
+      "ort": "Schönberg im Stubaital",
+      "bundesland": "T",
+      "baujahr": 1890,
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    },
+    {
+      "name": "Aussichtswarte Burgauberg",
+      "ort": "Burgauberg-Neudauberg",
+      "bundesland": "B",
+      "baujahr": "?",
+      "gesamthoehe_m": "",
+      "aufzug": "Nein",
+      "bauwerkstyp": "Holzkonstruktion"
+    }
+  ],
+  "meta": {
+    "title": "Aussichtstürme in Österreich - Free Download",
+    "description": "Aussichtstürme in Österreich mit Ort, Bundesland, Baujahr, Gesamthöhe, Aufzug und Bauwerkstyp. Contains 190 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Aussichtstürme in Österreich | ListBase",
+    "seo_description": "Download Aussichtstürme in Österreich — 190 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 190 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_von_Aussichtstürmen_in_Österreich"
+    ]
+  }
+}

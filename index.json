@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-17T02:14:27.612Z",
-  "total_datasets": 643,
-  "total_records": 1897332,
+  "generated": "2026-12-17T02:21:06.422Z",
+  "total_datasets": 644,
+  "total_records": 1897522,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -17802,6 +17802,34 @@
         "xlsx": {
           "name": "de-wochentage-quartale-aeren_DE.xlsx",
           "size": 7578
+        }
+      }
+    },
+    {
+      "id": "de-at-aussichtstuerme",
+      "name": "Aussichtstürme in Österreich",
+      "category": "tourism",
+      "record_count": 190,
+      "columns": [
+        "name",
+        "ort",
+        "bundesland",
+        "baujahr",
+        "gesamthoehe_m",
+        "aufzug",
+        "bauwerkstyp"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Aussichtstürmen_in_Österreich",
+      "updated": "2026-12",
+      "size": 44042,
+      "files": {
+        "csv": {
+          "name": "de-at-aussichtstuerme_DE.csv",
+          "size": 15769
+        },
+        "xlsx": {
+          "name": "de-at-aussichtstuerme_DE.xlsx",
+          "size": 16678
         }
       }
     },
