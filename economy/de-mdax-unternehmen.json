@@ -1,0 +1,401 @@
+{
+  "id": "de-mdax-unternehmen",
+  "name": "MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung)",
+  "title": "MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung)",
+  "description": "Liste der im deutschen Aktienindex MDAX enthaltenen Unternehmen mit Branche, Indexgewichtung (%), Streubesitz-Marktkapitalisierung (Mio. €) und Unternehmenssitz.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "index_weight_pct",
+      "label": "Index Weight Pct",
+      "type": "number"
+    },
+    {
+      "key": "free_float_market_cap_eur_m",
+      "label": "Free Float Market Cap Eur M",
+      "type": "number"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Aixtron SE",
+      "sector": "Maschinenbau, Halbleitertechnik",
+      "index_weight_pct": 1.08,
+      "free_float_market_cap_eur_m": 3340,
+      "headquarters": "Herzogenrath"
+    },
+    {
+      "name": "Aroundtown S.A.",
+      "sector": "Immobilien",
+      "index_weight_pct": 0.61,
+      "free_float_market_cap_eur_m": 1872,
+      "headquarters": "Luxemburg ( Luxemburg )"
+    },
+    {
+      "name": "Aumovio SE",
+      "sector": "Automobilzulieferer",
+      "index_weight_pct": 1.02,
+      "free_float_market_cap_eur_m": 3132,
+      "headquarters": "Frankfurt am Main"
+    },
+    {
+      "name": "Aurubis AG",
+      "sector": "Rohstoffe",
+      "index_weight_pct": 1.92,
+      "free_float_market_cap_eur_m": 5290,
+      "headquarters": "Hamburg"
+    },
+    {
+      "name": "Auto1 Group SE",
+      "sector": "Elektronischer Handel",
+      "index_weight_pct": 1.27,
+      "free_float_market_cap_eur_m": 3918,
+      "headquarters": "München , Berlin"
+    },
+    {
+      "name": "Bechtle AG",
+      "sector": "IT-Dienstleistung",
+      "index_weight_pct": 1.36,
+      "free_float_market_cap_eur_m": 4208,
+      "headquarters": "Neckarsulm"
+    },
+    {
+      "name": "Bilfinger SE",
+      "sector": "Industriedienstleistungen",
+      "index_weight_pct": 0.73,
+      "free_float_market_cap_eur_m": 2257,
+      "headquarters": "Mannheim"
+    },
+    {
+      "name": "CTS Eventim AG & Co. KGaA",
+      "sector": "Ticketvertrieb",
+      "index_weight_pct": 1.93,
+      "free_float_market_cap_eur_m": 5956,
+      "headquarters": "München"
+    },
+    {
+      "name": "Delivery Hero SE",
+      "sector": "Onlinedienste, Lieferdienst",
+      "index_weight_pct": 3.64,
+      "free_float_market_cap_eur_m": 11239,
+      "headquarters": "Berlin"
+    },
+    {
+      "name": "Deutsche Lufthansa AG",
+      "sector": "Fluggesellschaft",
+      "index_weight_pct": 3.28,
+      "free_float_market_cap_eur_m": 10106,
+      "headquarters": "Köln"
+    },
+    {
+      "name": "Deutz AG",
+      "sector": "Motorenhersteller",
+      "index_weight_pct": 0.46,
+      "free_float_market_cap_eur_m": 1406,
+      "headquarters": "Köln"
+    },
+    {
+      "name": "DWS Group GmbH & Co. KGaA",
+      "sector": "Banken und Versicherungen",
+      "index_weight_pct": 4.24,
+      "free_float_market_cap_eur_m": 13070,
+      "headquarters": "Frankfurt am Main"
+    },
+    {
+      "name": "Elmos Semiconductor SE",
+      "sector": "Halbleiterhersteller",
+      "index_weight_pct": 0.62,
+      "free_float_market_cap_eur_m": 1916,
+      "headquarters": "Leverkusen"
+    },
+    {
+      "name": "Evonik Industries AG",
+      "sector": "Spezial-Chemieprodukte",
+      "index_weight_pct": 3.2,
+      "free_float_market_cap_eur_m": 9881,
+      "headquarters": "Essen"
+    },
+    {
+      "name": "Flatexdegiro AG",
+      "sector": "Finanztechnologie",
+      "index_weight_pct": 0.78,
+      "free_float_market_cap_eur_m": 2418,
+      "headquarters": "Frankfurt am Main"
+    },
+    {
+      "name": "Fraport AG",
+      "sector": "Flughafenbetreiber",
+      "index_weight_pct": 2.04,
+      "free_float_market_cap_eur_m": 6297,
+      "headquarters": "Frankfurt am Main"
+    },
+    {
+      "name": "Freenet AG",
+      "sector": "Telekommunikation",
+      "index_weight_pct": 0.89,
+      "free_float_market_cap_eur_m": 2760,
+      "headquarters": "Büdelsdorf"
+    },
+    {
+      "name": "Fuchs SE",
+      "sector": "Chemie",
+      "index_weight_pct": 0.97,
+      "free_float_market_cap_eur_m": 2986,
+      "headquarters": "Mannheim"
+    },
+    {
+      "name": "Hella GmbH & Co. KGaA",
+      "sector": "Automobilzulieferer",
+      "index_weight_pct": 2.39,
+      "free_float_market_cap_eur_m": 7367,
+      "headquarters": "Lippstadt"
+    },
+    {
+      "name": "Hensoldt AG",
+      "sector": "Luft- und Raumfahrttechnik, Rüstungsindustrie",
+      "index_weight_pct": 2.91,
+      "free_float_market_cap_eur_m": 8967,
+      "headquarters": "Taufkirchen (bei München)"
+    },
+    {
+      "name": "Ionos Group SE",
+      "sector": "Internetdienstanbieter",
+      "index_weight_pct": 1.55,
+      "free_float_market_cap_eur_m": 4787,
+      "headquarters": "Montabaur"
+    },
+    {
+      "name": "Jenoptik AG",
+      "sector": "Photonik",
+      "index_weight_pct": 0.65,
+      "free_float_market_cap_eur_m": 2019,
+      "headquarters": "Jena"
+    },
+    {
+      "name": "K+S AG",
+      "sector": "Düngemittel, Salze",
+      "index_weight_pct": 0.77,
+      "free_float_market_cap_eur_m": 2380,
+      "headquarters": "Kassel"
+    },
+    {
+      "name": "Kion Group AG",
+      "sector": "Flurfördergeräte",
+      "index_weight_pct": 1.47,
+      "free_float_market_cap_eur_m": 4524,
+      "headquarters": "Frankfurt am Main"
+    },
+    {
+      "name": "Knorr-Bremse AG",
+      "sector": "Bremssysteme, Schienenfahrzeug-Komponenten",
+      "index_weight_pct": 4.91,
+      "free_float_market_cap_eur_m": 15161,
+      "headquarters": "München"
+    },
+    {
+      "name": "Krones AG",
+      "sector": "Maschinenbau",
+      "index_weight_pct": 1.16,
+      "free_float_market_cap_eur_m": 3570,
+      "headquarters": "Neutraubling"
+    },
+    {
+      "name": "Lanxess AG",
+      "sector": "Chemie",
+      "index_weight_pct": 0.37,
+      "free_float_market_cap_eur_m": 1141,
+      "headquarters": "Köln"
+    },
+    {
+      "name": "LEG Immobilien AG",
+      "sector": "Immobilien",
+      "index_weight_pct": 1.26,
+      "free_float_market_cap_eur_m": 3873,
+      "headquarters": "Düsseldorf"
+    },
+    {
+      "name": "Nemetschek SE",
+      "sector": "Software (Bauindustrie)",
+      "index_weight_pct": 2.43,
+      "free_float_market_cap_eur_m": 7511,
+      "headquarters": "München"
+    },
+    {
+      "name": "Nordex SE",
+      "sector": "Anlagenbau",
+      "index_weight_pct": 3.23,
+      "free_float_market_cap_eur_m": 9978,
+      "headquarters": "Hamburg"
+    },
+    {
+      "name": "Porsche AG",
+      "sector": "Automobilhersteller",
+      "index_weight_pct": 6.91,
+      "free_float_market_cap_eur_m": 21317,
+      "headquarters": "Stuttgart"
+    },
+    {
+      "name": "Porsche Automobil Holding SE",
+      "sector": "Holding",
+      "index_weight_pct": 1.3,
+      "free_float_market_cap_eur_m": 4026,
+      "headquarters": "Stuttgart"
+    },
+    {
+      "name": "Puma SE",
+      "sector": "Sportartikel",
+      "index_weight_pct": 1.28,
+      "free_float_market_cap_eur_m": 3935,
+      "headquarters": "Herzogenaurach"
+    },
+    {
+      "name": "Rational AG",
+      "sector": "Industrie",
+      "index_weight_pct": 2.31,
+      "free_float_market_cap_eur_m": 7123,
+      "headquarters": "Landsberg am Lech"
+    },
+    {
+      "name": "Renk Group",
+      "sector": "Maschinenbau, Rüstungsindustrie",
+      "index_weight_pct": 1.13,
+      "free_float_market_cap_eur_m": 3485,
+      "headquarters": "Augsburg"
+    },
+    {
+      "name": "RTL Group S.A.",
+      "sector": "Medien",
+      "index_weight_pct": 1.65,
+      "free_float_market_cap_eur_m": 5091,
+      "headquarters": "Luxemburg ( Luxemburg ), Köln"
+    },
+    {
+      "name": "Salzgitter AG",
+      "sector": "Stahlindustrie",
+      "index_weight_pct": 0.84,
+      "free_float_market_cap_eur_m": 2602,
+      "headquarters": "Salzgitter"
+    },
+    {
+      "name": "Sartorius AG",
+      "sector": "Labortechnologie",
+      "index_weight_pct": 3.27,
+      "free_float_market_cap_eur_m": 10088,
+      "headquarters": "Göttingen"
+    },
+    {
+      "name": "Schaeffler AG",
+      "sector": "Automobil- und Maschinenbauzulieferer",
+      "index_weight_pct": 1.68,
+      "free_float_market_cap_eur_m": 5197,
+      "headquarters": "Herzogenaurach"
+    },
+    {
+      "name": "Siltronic AG",
+      "sector": "Halbleiterindustrie",
+      "index_weight_pct": 0.54,
+      "free_float_market_cap_eur_m": 1658,
+      "headquarters": "München"
+    },
+    {
+      "name": "Ströer SE & Co. KGaA",
+      "sector": "Medien",
+      "index_weight_pct": 0.7,
+      "free_float_market_cap_eur_m": 2161,
+      "headquarters": "Köln"
+    },
+    {
+      "name": "Suss Microtec SE",
+      "sector": "Halbleiter",
+      "index_weight_pct": 0.27,
+      "free_float_market_cap_eur_m": 845,
+      "headquarters": "Garching bei München"
+    },
+    {
+      "name": "TAG Immobilien AG",
+      "sector": "Immobilien",
+      "index_weight_pct": 0.72,
+      "free_float_market_cap_eur_m": 2224,
+      "headquarters": "Hamburg"
+    },
+    {
+      "name": "Talanx AG",
+      "sector": "Versicherungen",
+      "index_weight_pct": 10.9,
+      "free_float_market_cap_eur_m": 33634,
+      "headquarters": "Hannover"
+    },
+    {
+      "name": "Thyssenkrupp AG",
+      "sector": "Mischkonzern",
+      "index_weight_pct": 2.37,
+      "free_float_market_cap_eur_m": 7312,
+      "headquarters": "Essen , Duisburg"
+    },
+    {
+      "name": "TKMS AG & Co. KGaA",
+      "sector": "Werft",
+      "index_weight_pct": 1.61,
+      "free_float_market_cap_eur_m": 4974,
+      "headquarters": "Kiel"
+    },
+    {
+      "name": "Traton SE",
+      "sector": "Nutzfahrzeuge",
+      "index_weight_pct": 5.48,
+      "free_float_market_cap_eur_m": 16910,
+      "headquarters": "München"
+    },
+    {
+      "name": "TUI AG",
+      "sector": "Touristik",
+      "index_weight_pct": 1.24,
+      "free_float_market_cap_eur_m": 3825,
+      "headquarters": "Berlin , Hannover"
+    },
+    {
+      "name": "United Internet AG",
+      "sector": "Internet-Provider, Dienstleistungen",
+      "index_weight_pct": 1.38,
+      "free_float_market_cap_eur_m": 4259,
+      "headquarters": "Montabaur"
+    },
+    {
+      "name": "Wacker Chemie AG",
+      "sector": "Chemie",
+      "index_weight_pct": 1.27,
+      "free_float_market_cap_eur_m": 3917,
+      "headquarters": "München"
+    }
+  ],
+  "meta": {
+    "title": "MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung) - Free Download",
+    "description": "Liste der im deutschen Aktienindex MDAX enthaltenen Unternehmen mit Branche, Indexgewichtung (%), Streubesitz-Marktkapitalisierung (Mio. €) und Unternehmenssitz. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung) | ListBase",
+    "seo_description": "Download MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung) — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

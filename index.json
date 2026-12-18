@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-17T02:21:43.125Z",
-  "total_datasets": 644,
-  "total_records": 1897522,
+  "generated": "2026-12-18T02:24:41.778Z",
+  "total_datasets": 645,
+  "total_records": 1897572,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1327,6 +1327,32 @@
         "xlsx": {
           "name": "de-groesste-unternehmen-wertschoepfung_DE.xlsx",
           "size": 12726
+        }
+      }
+    },
+    {
+      "id": "de-mdax-unternehmen",
+      "name": "MDAX-Unternehmen (Branche, Indexgewichtung und Marktkapitalisierung)",
+      "category": "economy",
+      "record_count": 50,
+      "columns": [
+        "name",
+        "sector",
+        "index_weight_pct",
+        "free_float_market_cap_eur_m",
+        "headquarters"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11461,
+      "files": {
+        "csv": {
+          "name": "de-mdax-unternehmen_DE.csv",
+          "size": 3335
+        },
+        "xlsx": {
+          "name": "de-mdax-unternehmen_DE.xlsx",
+          "size": 9357
         }
       }
     },
