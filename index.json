@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-18T02:24:41.778Z",
-  "total_datasets": 645,
-  "total_records": 1897572,
+  "generated": "2026-12-18T02:24:54.232Z",
+  "total_datasets": 646,
+  "total_records": 1897654,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -16378,6 +16378,34 @@
         "xlsx": {
           "name": "de-emoji-namen_DE.xlsx",
           "size": 100598
+        }
+      }
+    },
+    {
+      "id": "de-fernseh-und-fernmeldetuerme",
+      "name": "Höchste Fernseh- und Fernmeldetürme in Deutschland",
+      "category": "tech",
+      "record_count": 82,
+      "columns": [
+        "rank",
+        "height_m",
+        "name",
+        "location",
+        "state",
+        "tower_type",
+        "built_year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19788,
+      "files": {
+        "csv": {
+          "name": "de-fernseh-und-fernmeldetuerme_DE.csv",
+          "size": 7228
+        },
+        "xlsx": {
+          "name": "de-fernseh-und-fernmeldetuerme_DE.xlsx",
+          "size": 11132
         }
       }
     },

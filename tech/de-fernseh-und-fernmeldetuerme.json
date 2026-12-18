@@ -1,0 +1,799 @@
+{
+  "id": "de-fernseh-und-fernmeldetuerme",
+  "name": "Höchste Fernseh- und Fernmeldetürme in Deutschland",
+  "title": "Höchste Fernseh- und Fernmeldetürme in Deutschland",
+  "description": "Rangliste der höchsten Fernseh- und Fernmeldetürme in Deutschland mit Gesamthöhe (m), Standort, Bundesland, Turmtyp und Baujahr.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "height_m",
+      "label": "Height M",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "tower_type",
+      "label": "Tower Type",
+      "type": "string"
+    },
+    {
+      "key": "built_year",
+      "label": "Built Year",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "height_m": 368,
+      "name": "Berliner Fernsehturm",
+      "location": "Berlin",
+      "state": "BE",
+      "tower_type": "Fernsehturm",
+      "built_year": 1969
+    },
+    {
+      "rank": 2,
+      "height_m": 337.5,
+      "name": "Europaturm",
+      "location": "Frankfurt am Main",
+      "state": "HE",
+      "tower_type": "Fernsehturm",
+      "built_year": 1979
+    },
+    {
+      "rank": 3,
+      "height_m": 292.8,
+      "name": "Fernmeldeturm Nürnberg",
+      "location": "Nürnberg",
+      "state": "BY",
+      "tower_type": "Fernsehturm",
+      "built_year": 1980
+    },
+    {
+      "rank": 4,
+      "height_m": 291.3,
+      "name": "Olympiaturm",
+      "location": "München",
+      "state": "BY",
+      "tower_type": "Fernsehturm",
+      "built_year": 1968
+    },
+    {
+      "rank": 5,
+      "height_m": 282.2,
+      "name": "Telemax",
+      "location": "Hannover",
+      "state": "NI",
+      "tower_type": "Fernsehturm",
+      "built_year": 1992
+    },
+    {
+      "rank": 6,
+      "height_m": 276.5,
+      "name": "Heinrich-Hertz-Turm",
+      "location": "Hamburg",
+      "state": "HH",
+      "tower_type": "Fernsehturm",
+      "built_year": 1968
+    },
+    {
+      "rank": 7,
+      "height_m": 266,
+      "name": "Colonius",
+      "location": "Köln",
+      "state": "NW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1981
+    },
+    {
+      "rank": 8,
+      "height_m": 265.5,
+      "name": "Fernmeldeturm Koblenz",
+      "location": "Koblenz ( Kühkopf )",
+      "state": "RP",
+      "tower_type": "Fernsehturm",
+      "built_year": 1976
+    },
+    {
+      "rank": 9,
+      "height_m": 252,
+      "name": "Fernsehturm Dresden",
+      "location": "Dresden ( Dresdner Elbhänge )",
+      "state": "SN",
+      "tower_type": "Fernsehturm",
+      "built_year": 1969
+    },
+    {
+      "rank": 10,
+      "height_m": 240.5,
+      "name": "Rheinturm",
+      "location": "Düsseldorf",
+      "state": "NW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1982
+    },
+    {
+      "rank": 11,
+      "height_m": 235.7,
+      "name": "Fernmeldeturm Bremen",
+      "location": "Bremen",
+      "state": "HB",
+      "tower_type": "Fernsehturm",
+      "built_year": 1986
+    },
+    {
+      "rank": 12,
+      "height_m": 229.5,
+      "name": "Friedrich-Clemens-Gerke-Turm",
+      "location": "Cuxhaven",
+      "state": "NI",
+      "tower_type": "Fernsehturm",
+      "built_year": 1991
+    },
+    {
+      "rank": 13,
+      "height_m": 229.5,
+      "name": "Fernmeldeturm Münster",
+      "location": "Münster",
+      "state": "NW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1986
+    },
+    {
+      "rank": 14,
+      "height_m": 226.9,
+      "name": "Fernmeldeturm Kiel",
+      "location": "Kiel",
+      "state": "SH",
+      "tower_type": "Fernsehturm",
+      "built_year": 1975
+    },
+    {
+      "rank": 15,
+      "height_m": 217.8,
+      "name": "Fernmeldeturm Mannheim",
+      "location": "Mannheim",
+      "state": "BW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1975
+    },
+    {
+      "rank": 16,
+      "height_m": 216.6,
+      "name": "Stuttgarter Fernsehturm",
+      "location": "Stuttgart ( Bopser )",
+      "state": "BW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1955
+    },
+    {
+      "rank": 17,
+      "height_m": 212,
+      "name": "Fernmeldeturm Berlin-Schäferberg",
+      "location": "Berlin ( Schäferberg )",
+      "state": "BE",
+      "tower_type": "Fernsehturm",
+      "built_year": 1964
+    },
+    {
+      "rank": 18,
+      "height_m": 208.6,
+      "name": "Florianturm",
+      "location": "Dortmund ( Dortmunder Rücken )",
+      "state": "NW",
+      "tower_type": "Fernsehturm",
+      "built_year": 1959
+    },
+    {
+      "rank": 19,
+      "height_m": 206,
+      "name": "Sender Hornisgrinde",
+      "location": "Sasbachwalden ( Hornisgrinde )",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1972
+    },
+    {
+      "rank": 20,
+      "height_m": 204.8,
+      "name": "Sender Donnersberg",
+      "location": "Dannenfels ( Donnersberg )",
+      "state": "RP",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1962
+    },
+    {
+      "rank": 21,
+      "height_m": 203.2,
+      "name": "Fernmeldeturm Helpterberg",
+      "location": "Woldegk ( Helpter Berge )",
+      "state": "MV",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1981
+    },
+    {
+      "rank": 22,
+      "height_m": 195,
+      "name": "Sender Bleßberg",
+      "location": "Neuhaus am Rennweg - Siegmundsburg ( Bleßberg )",
+      "state": "TH",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1976
+    },
+    {
+      "rank": 23,
+      "height_m": 192.9,
+      "name": "Sender Geyer",
+      "location": "Geyer ( Geyerscher Wald )",
+      "state": "SN",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1973
+    },
+    {
+      "rank": 24,
+      "height_m": 192.4,
+      "name": "Stuttgarter Fernmeldeturm",
+      "location": "Stuttgart ( Frauenkopf )",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1972
+    },
+    {
+      "rank": 25,
+      "height_m": 190.7,
+      "name": "Funkturm Leipzig",
+      "location": "Leipzig",
+      "state": "SN",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 2015
+    },
+    {
+      "rank": 26,
+      "height_m": 190,
+      "name": "Fernmeldeturm Calau",
+      "location": "Calau",
+      "state": "BB",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1982
+    },
+    {
+      "rank": 26,
+      "height_m": 190,
+      "name": "Sender Ochsenkopf",
+      "location": "Warmensteinacher Forst-Nord ( Ochsenkopf )",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1958
+    },
+    {
+      "rank": 27,
+      "height_m": 186,
+      "name": "Fernmeldeturm Habichtswald",
+      "location": "Ehlen (nahe Kassel ) ( Essigberg )",
+      "state": "HE",
+      "tower_type": "Fernmeldeturm (FMT 3/72)",
+      "built_year": 1975
+    },
+    {
+      "rank": 28,
+      "height_m": 185.5,
+      "name": "Fernmeldeturm Lüneburg-Neu Wendhausen",
+      "location": "Lüneburg -Neu Wendhausen",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm",
+      "built_year": ""
+    },
+    {
+      "rank": 29,
+      "height_m": 184.5,
+      "name": "Fernsehturm Dequede",
+      "location": "Osterburg",
+      "state": "ST",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1959
+    },
+    {
+      "rank": 30,
+      "height_m": 179,
+      "name": "Fernmeldeturm Bungsberg",
+      "location": "Schönwalde am Bungsberg ( Bungsberg )",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 2/73)",
+      "built_year": 1977
+    },
+    {
+      "rank": 30,
+      "height_m": 179,
+      "name": "Sender Bad Mergentheim",
+      "location": "Bad Mergentheim",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 2000
+    },
+    {
+      "rank": 32,
+      "height_m": 174.2,
+      "name": "Sender Pfaffenberg",
+      "location": "Oberbessenbach ( Pfaffenberg )",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 2008
+    },
+    {
+      "rank": 33,
+      "height_m": 174,
+      "name": "Fernmeldeturm Freienwill",
+      "location": "Flensburg",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 2/73)",
+      "built_year": 1975
+    },
+    {
+      "rank": 34,
+      "height_m": 173,
+      "name": "Fernmeldeturm Bödefeld",
+      "location": "Schmallenberg ( Hunau )",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 3)",
+      "built_year": 1968
+    },
+    {
+      "rank": 35,
+      "height_m": 171,
+      "name": "Fernsehturm Angelburg",
+      "location": "Eschenburg ( Angelburg )",
+      "state": "HE",
+      "tower_type": "Fernmeldeturm (FMT 3)",
+      "built_year": 1968
+    },
+    {
+      "rank": 35,
+      "height_m": 171,
+      "name": "Fernmeldeturm Lamstedt",
+      "location": "Lamstedt",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 2/81)",
+      "built_year": ""
+    },
+    {
+      "rank": 37,
+      "height_m": 168,
+      "name": "Sender Hohe Linie",
+      "location": "Regensburg (Keilberg)",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1998
+    },
+    {
+      "rank": 38,
+      "height_m": 167,
+      "name": "Sender Eifel-Bärbelkreuz",
+      "location": "Hellenthal (Bärbelkreuz)",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1985
+    },
+    {
+      "rank": 38,
+      "height_m": 167,
+      "name": "Fernmeldeturm Neverstaven",
+      "location": "Grabau (Klingberg)",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 2/81)",
+      "built_year": ""
+    },
+    {
+      "rank": 40,
+      "height_m": 164,
+      "name": "Fernmeldeturm Hünenburg",
+      "location": "Bielefeld (Hünenberg)",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 3/72)",
+      "built_year": 1972
+    },
+    {
+      "rank": 41,
+      "height_m": 163,
+      "name": "Fernmeldeturm Moers",
+      "location": "Moers",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1989
+    },
+    {
+      "rank": 41,
+      "height_m": 163,
+      "name": "Fernmeldeturm Schiffdorf",
+      "location": "Schiffdorf",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 2/73)",
+      "built_year": ""
+    },
+    {
+      "rank": 43,
+      "height_m": 162,
+      "name": "Fernmeldeturm Schafberg",
+      "location": "Löbau ( Schafberg )",
+      "state": "SN",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1988
+    },
+    {
+      "rank": 44,
+      "height_m": 161,
+      "name": "Sender Ederkopf",
+      "location": "Netphen ( Oberste Henn )",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1981
+    },
+    {
+      "rank": 44,
+      "height_m": 161,
+      "name": "Fernmeldeturm Rosengarten",
+      "location": "Langenrehm",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm",
+      "built_year": ""
+    },
+    {
+      "rank": 46,
+      "height_m": 160.5,
+      "name": "Funkturm Halle",
+      "location": "Halle",
+      "state": "ST",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 2005
+    },
+    {
+      "rank": 47,
+      "height_m": 160,
+      "name": "Sender Magdeburg (Stadt)",
+      "location": "Magdeburg",
+      "state": "ST",
+      "tower_type": "Fernmeldeturm",
+      "built_year": ""
+    },
+    {
+      "rank": 47,
+      "height_m": 160,
+      "name": "Fernmeldeturm Leer-Nüttermoor",
+      "location": "Leer",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1976
+    },
+    {
+      "rank": 47,
+      "height_m": 160,
+      "name": "Sender Pfaffenhofen (Ilm)",
+      "location": "Pfaffenhofen an der Ilm",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT D)",
+      "built_year": 1966
+    },
+    {
+      "rank": 50,
+      "height_m": 159,
+      "name": "Fernmeldeturm Solling",
+      "location": "Espol",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT D)",
+      "built_year": 1962
+    },
+    {
+      "rank": 51,
+      "height_m": 158.8,
+      "name": "Sender Hohenpeißenberg",
+      "location": "Hohenpeißenberg ( Hoher Peißenberg )",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1978
+    },
+    {
+      "rank": 52,
+      "height_m": 158.5,
+      "name": "Fernmeldeturm Schnaitsee",
+      "location": "Schnaitsee",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT 2/72)",
+      "built_year": 1981
+    },
+    {
+      "rank": 52,
+      "height_m": 158.5,
+      "name": "Sender Welden",
+      "location": "Heretsried (Buchberg)",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT 2/72)",
+      "built_year": 1983
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Burgsalach",
+      "location": "Burgsalach",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": ""
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Stade-Haddorf",
+      "location": "Haddorf",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": ""
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Heide",
+      "location": "Heide",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1976
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Hennstedt",
+      "location": "Hennstedt",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 2)",
+      "built_year": 1973
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm „Langer Heinrich“",
+      "location": "Wesel",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1983
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Lindern",
+      "location": "Lindern",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": ""
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Lingen",
+      "location": "Lingen (Schepsdorf)",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1975
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Meschede",
+      "location": "Meschede (Arnsberger Wald)",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1983
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Miltenberg",
+      "location": "Miltenberg",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": ""
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Mülheim-Speldorf",
+      "location": "Mülheim an der Ruhr",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1974
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Plettenberg",
+      "location": "Dotternhausen ( Plettenberg )",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1980
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Schinkelturm",
+      "location": "Osnabrück (Schinkelberg)",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1977
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Sender Schönebeck",
+      "location": "Schönebeck ( Frohser Berg )",
+      "state": "ST",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1996
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Schwerte",
+      "location": "Schwerte ( Schwerter Wald )",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1977
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Stockelsdorf",
+      "location": "Stockelsdorf",
+      "state": "SH",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1975
+    },
+    {
+      "rank": 54,
+      "height_m": 158,
+      "name": "Fernmeldeturm Uelzen",
+      "location": "Uelzen",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1979
+    },
+    {
+      "rank": 70,
+      "height_m": 157.5,
+      "name": "Fernsehturm Essen",
+      "location": "Essen",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": ""
+    },
+    {
+      "rank": 71,
+      "height_m": 155,
+      "name": "Fernmeldeturm Vogtsburg-Totenkopf",
+      "location": "Totenkopf",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1985
+    },
+    {
+      "rank": 71,
+      "height_m": 155,
+      "name": "Fernmeldeturm Bovenden",
+      "location": "Göttingen (Osterberg)",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 2)",
+      "built_year": 1972
+    },
+    {
+      "rank": 73,
+      "height_m": 154.7,
+      "name": "Fernmeldeturm Braunschweig-Broitzem",
+      "location": "Broitzem (Steinberg)",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 2)",
+      "built_year": 1971
+    },
+    {
+      "rank": 74,
+      "height_m": 154.6,
+      "name": "Sender Ulm-Ermingen",
+      "location": "Ulm",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm (FMT D)",
+      "built_year": 1964
+    },
+    {
+      "rank": 75,
+      "height_m": 154,
+      "name": "Fernmeldeturm Heckenbach-Schöneberg",
+      "location": "Heckenbach (Schöneberg)",
+      "state": "RP",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1974
+    },
+    {
+      "rank": 76,
+      "height_m": 153,
+      "name": "Sender Burgwindheim",
+      "location": "Burgwindheim",
+      "state": "BY",
+      "tower_type": "Fernmeldeturm (FMT 13)",
+      "built_year": 1984
+    },
+    {
+      "rank": 77,
+      "height_m": 151,
+      "name": "Fernmeldeturm Bornberg",
+      "location": "Eßweiler ( Bornberg )",
+      "state": "RP",
+      "tower_type": "Fernmeldeturm (FMT 16)",
+      "built_year": ""
+    },
+    {
+      "rank": 78,
+      "height_m": 150,
+      "name": "Fernmeldeturm Barsinghausen",
+      "location": "Deister Lauenau (Großer Hals)",
+      "state": "NI",
+      "tower_type": "Fernmeldeturm (FMT 2)",
+      "built_year": 1969
+    },
+    {
+      "rank": 78,
+      "height_m": 150,
+      "name": "Fernmeldeturm Ebbegebirge",
+      "location": "Lüdenscheid ( Waldberg )",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1983
+    },
+    {
+      "rank": 78,
+      "height_m": 150,
+      "name": "Sender Nordhelle",
+      "location": "Meinerzhagen ( Nordhelle )",
+      "state": "NW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 1984
+    },
+    {
+      "rank": 78,
+      "height_m": 150,
+      "name": "Sender Waldenburg-Friedrichsberg",
+      "location": "Waldenburg (Friedrichsberg)",
+      "state": "BW",
+      "tower_type": "Fernmeldeturm",
+      "built_year": 2009
+    }
+  ],
+  "meta": {
+    "title": "Höchste Fernseh- und Fernmeldetürme in Deutschland - Free Download",
+    "description": "Rangliste der höchsten Fernseh- und Fernmeldetürme in Deutschland mit Gesamthöhe (m), Standort, Bundesland, Turmtyp und Baujahr. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Höchste Fernseh- und Fernmeldetürme in Deutschland | ListBase",
+    "seo_description": "Download Höchste Fernseh- und Fernmeldetürme in Deutschland — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
