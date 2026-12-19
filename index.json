@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-18T02:24:54.232Z",
-  "total_datasets": 646,
-  "total_records": 1897654,
+  "generated": "2026-12-19T02:21:28.286Z",
+  "total_datasets": 647,
+  "total_records": 1898569,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -7675,6 +7675,30 @@
         "xlsx": {
           "name": "de-eurovision-teilnahmen_DE.xlsx",
           "size": 13263
+        }
+      }
+    },
+    {
+      "id": "de-komponisten-klassischer-musik",
+      "name": "Deutsche Komponisten klassischer Musik",
+      "category": "music",
+      "record_count": 915,
+      "columns": [
+        "name",
+        "life_dates",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 92466,
+      "files": {
+        "csv": {
+          "name": "de-komponisten-klassischer-musik_DE.csv",
+          "size": 33589
+        },
+        "xlsx": {
+          "name": "de-komponisten-klassischer-musik_DE.xlsx",
+          "size": 32755
         }
       }
     },
