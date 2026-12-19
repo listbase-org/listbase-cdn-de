@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-12-19T02:21:28.286Z",
-  "total_datasets": 647,
-  "total_records": 1898569,
+  "generated": "2026-12-19T02:21:37.529Z",
+  "total_datasets": 648,
+  "total_records": 1898579,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -181,6 +181,35 @@
         "xlsx": {
           "name": "de-at-weinbaugebiete-hauptrebsorten_DE.xlsx",
           "size": 11303
+        }
+      }
+    },
+    {
+      "id": "de-fuehrende-rebsorten-anbauflaeche",
+      "name": "Führende Rebsorten in Deutschland nach Anbaufläche",
+      "category": "agriculture",
+      "record_count": 10,
+      "columns": [
+        "variety",
+        "synonym",
+        "wine_color",
+        "share_2022_pct",
+        "share_2008_pct",
+        "area_2008_ha",
+        "area_2005_ha",
+        "area_2001_ha"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4587,
+      "files": {
+        "csv": {
+          "name": "de-fuehrende-rebsorten-anbauflaeche_DE.csv",
+          "size": 805
+        },
+        "xlsx": {
+          "name": "de-fuehrende-rebsorten-anbauflaeche_DE.xlsx",
+          "size": 7506
         }
       }
     },
