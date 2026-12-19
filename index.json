@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-19T02:21:37.529Z",
-  "total_datasets": 648,
-  "total_records": 1898579,
+  "generated": "2026-12-19T02:21:45.543Z",
+  "total_datasets": 649,
+  "total_records": 1898676,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2727,6 +2727,31 @@
         "xlsx": {
           "name": "de-tv-sender-unterhaltung_DE.xlsx",
           "size": 12039
+        }
+      }
+    },
+    {
+      "id": "de-arboreten",
+      "name": "Arboreten in Deutschland",
+      "category": "environment",
+      "record_count": 97,
+      "columns": [
+        "state",
+        "name",
+        "location",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18564,
+      "files": {
+        "csv": {
+          "name": "de-arboreten_DE.csv",
+          "size": 9723
+        },
+        "xlsx": {
+          "name": "de-arboreten_DE.xlsx",
+          "size": 12018
         }
       }
     },
