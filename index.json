@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-20T02:23:55.019Z",
-  "total_datasets": 650,
-  "total_records": 1898991,
+  "generated": "2026-12-20T02:24:04.474Z",
+  "total_datasets": 651,
+  "total_records": 1899014,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14581,6 +14581,32 @@
         "xlsx": {
           "name": "de-fraunhofer-institute_DE.xlsx",
           "size": 10330
+        }
+      }
+    },
+    {
+      "id": "de-giftpflanze-des-jahres",
+      "name": "Giftpflanze des Jahres",
+      "category": "science",
+      "record_count": 23,
+      "columns": [
+        "year",
+        "german_name",
+        "scientific_name",
+        "group",
+        "main_active_compounds"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6289,
+      "files": {
+        "csv": {
+          "name": "de-giftpflanze-des-jahres_DE.csv",
+          "size": 2027
+        },
+        "xlsx": {
+          "name": "de-giftpflanze-des-jahres_DE.xlsx",
+          "size": 8337
         }
       }
     },

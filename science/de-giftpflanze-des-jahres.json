@@ -1,0 +1,212 @@
+{
+  "id": "de-giftpflanze-des-jahres",
+  "name": "Giftpflanze des Jahres",
+  "title": "Giftpflanze des Jahres",
+  "description": "Die Giftpflanzen des Jahres in Deutschland seit 2005 mit deutschem und wissenschaftlichem Namen, Pflanzengruppe und Hauptwirkstoffen.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "german_name",
+      "label": "German Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "main_active_compounds",
+      "label": "Main Active Compounds",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2005",
+      "german_name": "Blauer Eisenhut",
+      "scientific_name": "Aconitum napellus",
+      "group": "Staude",
+      "main_active_compounds": "Aconitin"
+    },
+    {
+      "year": "2006",
+      "german_name": "Pfaffenhütchen",
+      "scientific_name": "Euonymus europaeus",
+      "group": "Gehölz",
+      "main_active_compounds": "Evonin , Herzglykoside ( Evonosid )"
+    },
+    {
+      "year": "2007",
+      "german_name": "Roter Fingerhut",
+      "scientific_name": "Digitalis purpurea",
+      "group": "zweijährige Pflanze",
+      "main_active_compounds": "Digitoxin"
+    },
+    {
+      "year": "2008",
+      "german_name": "Riesen-Bärenklau",
+      "scientific_name": "Heracleum mantegazzianum",
+      "group": "Staude",
+      "main_active_compounds": "Furocumarine , Psoralen ( Xanthotoxin , Bergapten )"
+    },
+    {
+      "year": "2009",
+      "german_name": "Tabak",
+      "scientific_name": "Nicotiana sp.",
+      "group": "einjährige Pflanze",
+      "main_active_compounds": "Nikotin"
+    },
+    {
+      "year": "2010",
+      "german_name": "Herbstzeitlose",
+      "scientific_name": "Colchicum autumnale",
+      "group": "Staude",
+      "main_active_compounds": "Colchizin"
+    },
+    {
+      "year": "2011",
+      "german_name": "Eibe",
+      "scientific_name": "Taxus baccata",
+      "group": "Gehölz",
+      "main_active_compounds": "Taxin"
+    },
+    {
+      "year": "2012",
+      "german_name": "Gemeiner Goldregen",
+      "scientific_name": "Laburnum anagyroides",
+      "group": "Gehölz",
+      "main_active_compounds": "Cytisin"
+    },
+    {
+      "year": "2013",
+      "german_name": "Kirschlorbeer",
+      "scientific_name": "Prunus laurocerasus",
+      "group": "Gehölz",
+      "main_active_compounds": "Prunasin"
+    },
+    {
+      "year": "2014",
+      "german_name": "Maiglöckchen",
+      "scientific_name": "Convallaria majalis",
+      "group": "Krautige Pflanze",
+      "main_active_compounds": "Convallatoxin , Convallatoxol , Convallosid und Desglucocheirotoxin"
+    },
+    {
+      "year": "2015",
+      "german_name": "Rittersporn",
+      "scientific_name": "Delphinium sp.",
+      "group": "Hahnenfußgewächse",
+      "main_active_compounds": "Diterpenoide , häufig Methyllycaconitin"
+    },
+    {
+      "year": "2016",
+      "german_name": "Kalifornischer Mohn",
+      "scientific_name": "Eschscholzia californica",
+      "group": "Mohngewächse",
+      "main_active_compounds": "Alkaloide"
+    },
+    {
+      "year": "2017",
+      "german_name": "Tränendes Herz",
+      "scientific_name": "Lamprocapnos spectabilis",
+      "group": "Mohngewächse",
+      "main_active_compounds": "Isochinolin - Alkaloide , insbesondere Protopin , Sanguinarin , Chelerythrin und Cularin"
+    },
+    {
+      "year": "2018",
+      "german_name": "Wunderbaum",
+      "scientific_name": "Ricinus communis",
+      "group": "Wolfsmilchgewächse",
+      "main_active_compounds": "Rizin"
+    },
+    {
+      "year": "2019",
+      "german_name": "Aronstab",
+      "scientific_name": "Arum sp.",
+      "group": "Aronstabgewächse",
+      "main_active_compounds": "Oxalat , Saponin , Coniin"
+    },
+    {
+      "year": "2020",
+      "german_name": "Schwarze Tollkirsche",
+      "scientific_name": "Atropa belladonna",
+      "group": "Nachtschattengewächse",
+      "main_active_compounds": "Hyoscyamin , Scopolamin"
+    },
+    {
+      "year": "2021",
+      "german_name": "Schlafmohn",
+      "scientific_name": "Papaver somniferum",
+      "group": "Mohngewächse",
+      "main_active_compounds": "Morphin , Codein"
+    },
+    {
+      "year": "2022",
+      "german_name": "Kartoffel",
+      "scientific_name": "Solanum tuberosum",
+      "group": "Nachtschattengewächse",
+      "main_active_compounds": "Solanin"
+    },
+    {
+      "year": "2023",
+      "german_name": "Petersilie",
+      "scientific_name": "Petroselinum crispum",
+      "group": "Doldenblütler",
+      "main_active_compounds": "Apiol , Myristicin"
+    },
+    {
+      "year": "2024",
+      "german_name": "Blauregen",
+      "scientific_name": "Wisteria floribunda/sinensis",
+      "group": "Hülsenfrüchtler",
+      "main_active_compounds": "Wistarin , Allantoinsäure"
+    },
+    {
+      "year": "2025",
+      "german_name": "Cashewbaum",
+      "scientific_name": "Anacardium occidentale",
+      "group": "Sumachgewächse",
+      "main_active_compounds": "Cardol"
+    },
+    {
+      "year": "2026",
+      "german_name": "Gartenbohne",
+      "scientific_name": "Phaseolus vulgaris",
+      "group": "Schmetterlingsblütler",
+      "main_active_compounds": "Phasin"
+    },
+    {
+      "year": "2027",
+      "german_name": "Aprikose",
+      "scientific_name": "Prunus armeniaca",
+      "group": "Rosengewächse",
+      "main_active_compounds": "Amygdalin , Prunasin"
+    }
+  ],
+  "meta": {
+    "title": "Giftpflanze des Jahres - Free Download",
+    "description": "Die Giftpflanzen des Jahres in Deutschland seit 2005 mit deutschem und wissenschaftlichem Namen, Pflanzengruppe und Hauptwirkstoffen. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Giftpflanze des Jahres | ListBase",
+    "seo_description": "Download Giftpflanze des Jahres — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
