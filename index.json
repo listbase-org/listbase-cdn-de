@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-19T02:21:45.543Z",
-  "total_datasets": 649,
-  "total_records": 1898676,
+  "generated": "2026-12-20T02:23:55.019Z",
+  "total_datasets": 650,
+  "total_records": 1898991,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -6346,6 +6346,32 @@
         "xlsx": {
           "name": "de-gesetzliche-krankenkassen_DE.xlsx",
           "size": 13619
+        }
+      }
+    },
+    {
+      "id": "de-heilpflanzen-liste",
+      "name": "Liste der Heilpflanzen",
+      "category": "health",
+      "record_count": 315,
+      "columns": [
+        "botanical_name",
+        "common_name",
+        "latin_name",
+        "drug_group",
+        "monograph"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 61631,
+      "files": {
+        "csv": {
+          "name": "de-heilpflanzen-liste_DE.csv",
+          "size": 22100
+        },
+        "xlsx": {
+          "name": "de-heilpflanzen-liste_DE.xlsx",
+          "size": 21771
         }
       }
     },
