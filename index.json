@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-20T02:24:04.474Z",
-  "total_datasets": 651,
-  "total_records": 1899014,
+  "generated": "2026-12-21T02:40:39.715Z",
+  "total_datasets": 652,
+  "total_records": 1900902,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -7582,6 +7582,30 @@
         "xlsx": {
           "name": "de-rechtsanwaltskammern_DE.xlsx",
           "size": 8664
+        }
+      }
+    },
+    {
+      "id": "de-rechtsnormen-gesetze-abkuerzungen",
+      "name": "Liste der Rechtsnormen der Bundesrepublik Deutschland – Gesetze und ihre Abkürzungen",
+      "category": "law",
+      "record_count": 1888,
+      "columns": [
+        "abbreviation",
+        "law_title",
+        "letter"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Rechtsnormen_der_Bundesrepublik_Deutschland/Gesetze",
+      "updated": "2026-12",
+      "size": 377969,
+      "files": {
+        "csv": {
+          "name": "de-rechtsnormen-gesetze-abkuerzungen_DE.csv",
+          "size": 240131
+        },
+        "xlsx": {
+          "name": "de-rechtsnormen-gesetze-abkuerzungen_DE.xlsx",
+          "size": 95861
         }
       }
     },
