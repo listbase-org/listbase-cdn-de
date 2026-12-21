@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-21T02:40:39.715Z",
-  "total_datasets": 652,
-  "total_records": 1900902,
+  "generated": "2026-12-21T02:40:51.891Z",
+  "total_datasets": 653,
+  "total_records": 1900941,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "reference",
@@ -8072,6 +8072,37 @@
         "xlsx": {
           "name": "de-weihnachtslieder_DE.xlsx",
           "size": 32593
+        }
+      }
+    },
+    {
+      "id": "de-at-bundeskanzler-oesterreich",
+      "name": "Bundeskanzler der Republik Österreich (1918–heute)",
+      "category": "politics",
+      "record_count": 39,
+      "columns": [
+        "chancellor",
+        "life_dates",
+        "party",
+        "term_start",
+        "term_end",
+        "term",
+        "governments",
+        "coalition_parties",
+        "vice_chancellor",
+        "period"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Bundeskanzler_der_Republik_%C3%96sterreich",
+      "updated": "2026-12",
+      "size": 20108,
+      "files": {
+        "csv": {
+          "name": "de-at-bundeskanzler-oesterreich_DE.csv",
+          "size": 9274
+        },
+        "xlsx": {
+          "name": "de-at-bundeskanzler-oesterreich_DE.xlsx",
+          "size": 11053
         }
       }
     },
