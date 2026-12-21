@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-21T02:40:51.891Z",
-  "total_datasets": 653,
-  "total_records": 1900941,
+  "generated": "2026-12-21T02:41:03.306Z",
+  "total_datasets": 654,
+  "total_records": 1900965,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -6533,6 +6533,35 @@
         "xlsx": {
           "name": "de-universitaetsklinika_DE.xlsx",
           "size": 10787
+        }
+      }
+    },
+    {
+      "id": "de-at-erzherzoge-von-oesterreich",
+      "name": "Liste der Erzherzoge von Österreich",
+      "category": "history",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "house",
+        "other_titles",
+        "relationship",
+        "from",
+        "from_note",
+        "to",
+        "to_note"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Erzherzoge_von_%C3%96sterreich",
+      "updated": "2026-12",
+      "size": 10845,
+      "files": {
+        "csv": {
+          "name": "de-at-erzherzoge-von-oesterreich_DE.csv",
+          "size": 5258
+        },
+        "xlsx": {
+          "name": "de-at-erzherzoge-von-oesterreich_DE.xlsx",
+          "size": 9183
         }
       }
     },

@@ -1,0 +1,306 @@
+{
+  "id": "de-at-erzherzoge-von-oesterreich",
+  "name": "Liste der Erzherzoge von Österreich",
+  "title": "Liste der Erzherzoge von Österreich",
+  "description": "Die Erzherzoge von Österreich aus dem Haus Habsburg mit weiteren Titeln, Verwandtschaft und Regierungszeit.",
+  "category": "history",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Erzherzoge_von_%C3%96sterreich",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Erzherzoge_von_%C3%96sterreich",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "house",
+      "label": "House",
+      "type": "string"
+    },
+    {
+      "key": "other_titles",
+      "label": "Other Titles",
+      "type": "string"
+    },
+    {
+      "key": "relationship",
+      "label": "Relationship",
+      "type": "string"
+    },
+    {
+      "key": "from",
+      "label": "From",
+      "type": "string"
+    },
+    {
+      "key": "from_note",
+      "label": "From Note",
+      "type": "string"
+    },
+    {
+      "key": "to",
+      "label": "To",
+      "type": "string"
+    },
+    {
+      "key": "to_note",
+      "label": "To Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ladislaus Postumus",
+      "house": "Habsburg",
+      "other_titles": "König von Böhmen, Ungarn (V.)",
+      "relationship": "Sohn von Albrecht V.",
+      "from": "6. Jänner 1453",
+      "from_note": "Bestätigung des Titels, ist Herzog von Geburt am 22. Februar 1440 an",
+      "to": "23. November 1457",
+      "to_note": "†"
+    },
+    {
+      "name": "Friedrich V. , der Friedfertige",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (III.)",
+      "relationship": "Großneffe von Albrecht III.",
+      "from": "23. November 1457",
+      "from_note": "*; war vorher schon seit 27. Oktober 1439 interimistisch und seit 22. Februar 1440 als Vormund Regent",
+      "to": "26. Dezember 1462",
+      "to_note": "Ende der Belagerung von Wien durch Albrecht"
+    },
+    {
+      "name": "Albrecht VI. , der Freigiebige",
+      "house": "Habsburg",
+      "other_titles": "seit 6. Jänner 1453 Erzherzog",
+      "relationship": "Bruder des Vorgängers",
+      "from": "21. August 1458",
+      "from_note": "Hausvertrag mit Friedrich, Regierungsantritt in Österr. o.d.Enns",
+      "to": "2. Dezember 1463",
+      "to_note": "†"
+    },
+    {
+      "name": "Friedrich V. (fortgesetzte Amtszeit)",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (III.)",
+      "relationship": "",
+      "from": "2. Dezember 1463",
+      "from_note": "*; residiert 1484–1493 zu Linz",
+      "to": "19. August 1493",
+      "to_note": "†"
+    },
+    {
+      "name": "Matthias Corvinus",
+      "house": "Hunyadi",
+      "other_titles": "(Gegen-)König in Böhmen, Ungarn",
+      "relationship": "",
+      "from": "1. Juni 1485",
+      "from_note": "Einnahme von Wien, beansprucht den Herzogstitel (Beginn des Feldzugs 1477)",
+      "to": "6. April 1490",
+      "to_note": "†; 29. August 1490 Rückeroberung Wiens durch Maximilian"
+    },
+    {
+      "name": "Maximilian I. , der letzte Ritter",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser",
+      "relationship": "Sohn von Friedrich V.",
+      "from": "19. August 1493",
+      "from_note": "*",
+      "to": "12. Jänner 1519",
+      "to_note": "†"
+    },
+    {
+      "name": "Karl I.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (V., 1520–56), König von Spanien (I.), bd.Sizilien, Ungarn (III.) etc., d.Balearen, kan.u.ind. Inseln u.jenseits d.Ozeans",
+      "relationship": "Enkel des Vorgängers",
+      "from": "12. Jänner 1519",
+      "from_note": "*",
+      "to": "28. April 1521",
+      "to_note": "Reichstag zu Worms , Einsetzung eines Reichsregiment, Wormser Erbteilungsvertrag ebenda"
+    },
+    {
+      "name": "Ferdinand I.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (V., ab 1558), König von Böhmen, Ungarn (ab 1526/27) etc.",
+      "relationship": "Bruder des Vorgängers",
+      "from": "28. April 1521",
+      "from_note": "Regentschaftsübergabe im Wormser Vertrag",
+      "to": "25. Juli 1564",
+      "to_note": "†"
+    },
+    {
+      "name": "Maximilian II.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser, König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "25. Juli 1564",
+      "from_note": "*",
+      "to": "12. Oktober 1576",
+      "to_note": "†"
+    },
+    {
+      "name": "Rudolf V.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (II.), König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "12. Oktober 1576",
+      "from_note": "*",
+      "to": "25. Juni 1608",
+      "to_note": "Frieden von Lieben , Verzicht auf Österr. ua., † 20. Jänner 1612"
+    },
+    {
+      "name": "Matthias [I.]",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser, König von Böhmen, Ungarn etc.",
+      "relationship": "Bruder des Vorgängers",
+      "from": "25. Juni 1608",
+      "from_note": "Frieden von Lieben , September 1578 Beginn des Bruderzwists, seit 1593 Statthalter in Österr.",
+      "to": "20. März 1619",
+      "to_note": "†"
+    },
+    {
+      "name": "Ferdinand II.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser, König von Böhmen , Ungarn etc.",
+      "relationship": "Neffe von Maximilian II.",
+      "from": "20. März 1619",
+      "from_note": "*",
+      "to": "15. Februar 1637",
+      "to_note": "†"
+    },
+    {
+      "name": "Ferdinand III.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser, König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "15. Februar 1637",
+      "from_note": "*",
+      "to": "2. April 1657",
+      "to_note": "†"
+    },
+    {
+      "name": "Leopold V.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (I.), König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "2. April 1657",
+      "from_note": "*",
+      "to": "5. Mai 1705",
+      "to_note": "†"
+    },
+    {
+      "name": "Joseph I.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser, König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "5. Mai 1705",
+      "from_note": "*",
+      "to": "17. April 1711",
+      "to_note": "†"
+    },
+    {
+      "name": "Karl II.",
+      "house": "Habsburg",
+      "other_titles": "römisch-deutscher Kaiser (VI.), König von Böhmen (II.), Ungarn (III.) etc.",
+      "relationship": "Bruder des Vorgängers",
+      "from": "17. April 1711",
+      "from_note": "*",
+      "to": "20. Oktober 1740",
+      "to_note": "†"
+    },
+    {
+      "name": "Maria Theresia",
+      "house": "Habsburg",
+      "other_titles": "Königin von Böhmen, Ungarn etc., ab 1745 als Ehefrau Franz I. Kaiserin",
+      "relationship": "Tochter des Vorgängers",
+      "from": "20. Oktober 1740",
+      "from_note": "*",
+      "to": "29. November 1780",
+      "to_note": "†"
+    },
+    {
+      "name": "Karl (III.)",
+      "house": "Wittelsbach",
+      "other_titles": "römisch-deutscher Kaiser (VII., 1742–45), Kurfürst, Herzog von Bayern, (Gegen-)König von Böhmen",
+      "relationship": "",
+      "from": "2. Oktober 1741",
+      "from_note": "Österreichischer Erbfolgekrieg , besetzt September 1741 Österreich ob der Enns und unter dem Manhartsberg ; Erbhuldigung zu Linz 1741",
+      "to": "16. April 1742",
+      "to_note": "Einberufung des Landtags nach Linz; Januar 1742 Rückeroberung von Linz, 25. Juni 1743 Erbhuldigung für M. Th. zu Prag, † 20. Jänner 1745"
+    },
+    {
+      "name": "Joseph II.",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "römisch-deutscher Kaiser (seit 1765), König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn von Maria Theresia",
+      "from": "29. November 1780",
+      "from_note": "*; Mitregent seit 1763",
+      "to": "20. Februar 1790",
+      "to_note": "†"
+    },
+    {
+      "name": "Leopold VI.",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "römisch-deutscher Kaiser (II.), König von Böhmen, Ungarn etc.",
+      "relationship": "Bruder des Vorgängers",
+      "from": "20. Februar 1790",
+      "from_note": "*",
+      "to": "1. März 1792",
+      "to_note": "†"
+    },
+    {
+      "name": "Franz I.",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "römisch-deutscher Kaiser (II., bis 1806), Kaiser von Österreich (I., ab 1804), König von Böhmen, Ungarn etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "1. März 1792",
+      "from_note": "*",
+      "to": "2. März 1835",
+      "to_note": "†"
+    },
+    {
+      "name": "Ferdinand IV. , der Gütige",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "Kaiser von Österreich (I.), König von Böhmen (V.), Ungarn (V.) etc.",
+      "relationship": "Sohn des Vorgängers",
+      "from": "2. März 1835",
+      "from_note": "*",
+      "to": "2. Dezember 1848",
+      "to_note": "Regierungsübergabe"
+    },
+    {
+      "name": "Franz Joseph I.",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "Kaiser von Österreich (I.), König von Ungarn, Böhmen etc.",
+      "relationship": "Neffe des Vorgängers",
+      "from": "2. Dezember 1848",
+      "from_note": "Regierungsübergabe",
+      "to": "21. November 1916",
+      "to_note": "†"
+    },
+    {
+      "name": "Karl (III.)",
+      "house": "Habsburg-Lothringen",
+      "other_titles": "Kaiser von Österreich (I.), König von Ungarn (IV.), Böhmen etc.",
+      "relationship": "Großneffe des Vorgängers",
+      "from": "21. November 1916",
+      "from_note": "*",
+      "to": "11. November 1918",
+      "to_note": "Verzicht auf die Regierungsgeschäfte; 24. März 1919 Exil, 10. April 1919 Landesverweisung lt. Habsburgergesetz , † 1. April 1922"
+    }
+  ],
+  "meta": {
+    "title": "Liste der Erzherzoge von Österreich - Free Download",
+    "description": "Die Erzherzoge von Österreich aus dem Haus Habsburg mit weiteren Titeln, Verwandtschaft und Regierungszeit. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Liste der Erzherzoge von Österreich | ListBase",
+    "seo_description": "Download Liste der Erzherzoge von Österreich — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Erzherzoge_von_%C3%96sterreich"
+    ]
+  }
+}
