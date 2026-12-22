@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-22T02:30:10.066Z",
-  "total_datasets": 656,
-  "total_records": 1901430,
+  "generated": "2026-12-22T02:30:13.296Z",
+  "total_datasets": 657,
+  "total_records": 1901552,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -14925,6 +14925,30 @@
         "xlsx": {
           "name": "de-planetarien_DE.xlsx",
           "size": 13690
+        }
+      }
+    },
+    {
+      "id": "de-sternwarten",
+      "name": "Sternwarten und Volkssternwarten in Deutschland",
+      "category": "science",
+      "record_count": 122,
+      "columns": [
+        "name",
+        "description",
+        "wikipedia_url"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 37556,
+      "files": {
+        "csv": {
+          "name": "de-sternwarten_DE.csv",
+          "size": 27255
+        },
+        "xlsx": {
+          "name": "de-sternwarten_DE.xlsx",
+          "size": 15705
         }
       }
     },

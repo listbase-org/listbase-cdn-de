@@ -1,0 +1,651 @@
+{
+  "id": "de-sternwarten",
+  "name": "Sternwarten und Volkssternwarten in Deutschland",
+  "title": "Sternwarten und Volkssternwarten in Deutschland",
+  "description": "Sternwarten, Volkssternwarten, Schulsternwarten und Observatorien in Deutschland mit Kurzbeschreibung aus der deutschsprachigen Wikipedia.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 122,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "wikipedia_url",
+      "label": "Wikipedia Url",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Allgäuer Volkssternwarte Ottobeuren",
+      "description": "Die Allgäuer Volkssternwarte Ottobeuren e.V. (AVSO) ist die älteste und größte Volkssternwarte in Mittelschwaben und dem im Süden angrenzenden Allgäu.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Allg%C3%A4uer_Volkssternwarte_Ottobeuren"
+    },
+    {
+      "name": "Alte Sternwarte (Bonn)",
+      "description": "Die Alte Sternwarte in Bonn ist eine historische Sternwarte aus dem 19. Jahrhundert.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Alte_Sternwarte_%28Bonn%29"
+    },
+    {
+      "name": "Alte Sternwarte (Münster)",
+      "description": "Die Alte Sternwarte der Universität Münster im Münsteraner Stadtteil Gievenbeck bestand von 1968 bis in die 1980er Jahre.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Alte_Sternwarte_%28M%C3%BCnster%29"
+    },
+    {
+      "name": "Archenhold-Sternwarte",
+      "description": "Die Archenhold-Sternwarte ist eine Ende des 19. Jahrhunderts eingerichtete Volkssternwarte im Treptower Park im Berliner Ortsteil Alt-Treptow, Adresse Alt-Treptow 1. Sie beherbergt den Großen Refraktor, das längste bewegliche Linsenfernrohr der Welt (auch Himmelskanone genannt), das Ursache für ihre Errichtung war.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Archenhold-Sternwarte"
+    },
+    {
+      "name": "Astronomische Station „Samuel Heinrich Schwabe“",
+      "description": "Die Astronomische Station „Samuel Heinrich Schwabe“ befindet sich auf dem Gelände des Gymnasiums „Walter Gropius“ – Europaschule in Dessau-Roßlau und besteht aus einem Planetarium und einer Beobachtungskuppel.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Astronomische_Station_%E2%80%9ESamuel_Heinrich_Schwabe%E2%80%9C"
+    },
+    {
+      "name": "Astronomische Station „Tycho Brahe“",
+      "description": "Die Astronomische Station „Tycho Brahe“ umfasst eine Sternwarte und ein Planetarium in Rostock, die seit 1965 im Stadtteil Gartenstadt/Stadtweide besteht.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Astronomische_Station_%E2%80%9ETycho_Brahe%E2%80%9C"
+    },
+    {
+      "name": "Astronomisches Zentrum Schkeuditz",
+      "description": "Das Astronomische Zentrum Schkeuditz ist ein Planetarium und Observatorium in der Stadt Schkeuditz, es befindet sich in der Bergbreite 1. Die astronomische Gestaltung erfolgt durch den Verein Freundeskreis Planetarium e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Astronomisches_Zentrum_Schkeuditz"
+    },
+    {
+      "name": "Astropeiler Stockert",
+      "description": "Der Astropeiler Stockert bei Bad Münstereifel-Eschweiler im nordrhein-westfälischen Kreis Euskirchen ist ein Radioteleskop mit 25 m Spiegeldurchmesser auf dem Berg Stockert in der Eifel.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Astropeiler_Stockert"
+    },
+    {
+      "name": "Astrophysikalisches Institut und Universitäts-Sternwarte Jena",
+      "description": "Das Astrophysikalische Institut und Universitäts-Sternwarte Jena (AIU Jena) ist eine Sternwarte der Friedrich-Schiller-Universität Jena inmitten Jenas.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Astrophysikalisches_Institut_und_Universit%C3%A4ts-Sternwarte_Jena"
+    },
+    {
+      "name": "Bayerische Volkssternwarte München",
+      "description": "Die Bayerische Volkssternwarte München e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Bayerische_Volkssternwarte_M%C3%BCnchen"
+    },
+    {
+      "name": "Berliner Sternwarte",
+      "description": "Die Berliner Sternwarte war eine astronomische Forschungseinrichtung, die in Verbindung mit der Kurfürstlich-Brandenburgischen Societät der Wissenschaften gegründet und unter der nachfolgenden Königlich Preußischen Sozietät beziehungsweise der Königlich-Preußischen Akademie der Wissenschaften als Königliche Sternwarte zu Berlin betrieben wurde.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Berliner_Sternwarte"
+    },
+    {
+      "name": "Bruno-H.-Bürgel-Sternwarte",
+      "description": "Die Bruno-H.-Bürgel-Sternwarte ist eine Volkssternwarte im Berliner Ortsteil Staaken des Bezirks Spandau.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Bruno-H.-B%C3%BCrgel-Sternwarte"
+    },
+    {
+      "name": "Donausternwarte",
+      "description": "Die Donausternwarte ist eine Volkssternwarte im Ort Sausthal, auf dem Gemeindegebiet von Ihrlerstein.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Donausternwarte"
+    },
+    {
+      "name": "Dr.-Remeis-Sternwarte",
+      "description": "Die Dr.-Karl-Remeis-Sternwarte ist eine Sternwarte in Bamberg, die 1886 mit Mitteln aus dem Nachlass des Juristen und Amateurastronomen Karl Remeis gegründet wurde.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Dr.-Remeis-Sternwarte"
+    },
+    {
+      "name": "EXPO-Sternwarte Melle",
+      "description": "Anlässlich der Expo 2000 wurde in Melle-Oberholsten eine zweite Volkssternwarte errichtet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/EXPO-Sternwarte_Melle"
+    },
+    {
+      "name": "Elsterland-Sternwarte",
+      "description": "",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Elsterland-Sternwarte"
+    },
+    {
+      "name": "Fraunhofer-Teleskop",
+      "description": "Das Fraunhofer-Teleskop am Observatorium Wendelstein oder auch Wendelstein-Observatorium ist ein optisches und Nahinfrarot-Spiegelteleskop der Universitäts-Sternwarte München mit 2 m Spiegeldurchmesser im Ritchey-Chrétien-System mit einem f/8-Strahlengang, azimutaler Montierung und zwei aktiven, automatisch umschaltbaren Nasmyth-Fokusstationen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Fraunhofer-Teleskop"
+    },
+    {
+      "name": "Fritz-Weithas-Sternwarte",
+      "description": "Die Fritz-Weithas-Sternwarte ist eine Vereins- und Volkssternwarte in Neumarkt in der Oberpfalz, die ehrenamtlich vom Verein Bayerische Volkssternwarte Neumarkt betrieben wird.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Fritz-Weithas-Sternwarte"
+    },
+    {
+      "name": "Hamburger Sternwarte",
+      "description": "Die Hamburger Sternwarte ist eine von der Universität Hamburg betriebene historische Forschungssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Hamburger_Sternwarte"
+    },
+    {
+      "name": "Hans-Haffner-Sternwarte",
+      "description": "Die Hans-Haffner-Sternwarte befindet sich in der Nähe von Hettstadt im Landkreis Würzburg in Bayern.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Hans-Haffner-Sternwarte"
+    },
+    {
+      "name": "Hans-Ludwig-Neumann-Sternwarte",
+      "description": "Die Hans-Ludwig-Neumann-Sternwarte (HLN), auch Neumann-Sternwarte genannt, bei Glashütten im südhessischen Hochtaunuskreis gelegen, ist eine 1998 eröffnete Sternwarte auf dem Kleinen Feldberg im Mittelgebirge Taunus.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Hans-Ludwig-Neumann-Sternwarte"
+    },
+    {
+      "name": "Hans-Nüchter-Sternwarte",
+      "description": "Die Hans-Nüchter-Sternwarte ist eine Volks- und Schulsternwarte in Fulda in Osthessen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Hans-N%C3%BCchter-Sternwarte"
+    },
+    {
+      "name": "Heinz-Reinhardt-Sternwarte St. Ottilien",
+      "description": "Die Heinz-Reinhardt-Sternwarte St.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Heinz-Reinhardt-Sternwarte_St._Ottilien"
+    },
+    {
+      "name": "Johann-Kern-Sternwarte Wertheim",
+      "description": "Die oberhalb der Eichgrundsiedlung des Wertheimer Stadtteils Reicholzheim gelegene Johann-Kern-Sternwarte ist durch ihre Aluminium-Kuppel schon von Weitem sichtbar.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Johann-Kern-Sternwarte_Wertheim"
+    },
+    {
+      "name": "Landessternwarte Heidelberg-Königstuhl",
+      "description": "Die Landessternwarte Heidelberg-Königstuhl ist eine von der Universität Heidelberg betriebene, vor allem historisch bedeutsame Forschungssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Landessternwarte_Heidelberg-K%C3%B6nigstuhl"
+    },
+    {
+      "name": "Mannheimer Sternwarte",
+      "description": "Die Mannheimer Sternwarte befand sich in dem von 1772 bis 1774 gebauten Sternwartenturm und blieb bis 1880 in Betrieb.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Mannheimer_Sternwarte"
+    },
+    {
+      "name": "Observatorium Hoher List",
+      "description": "Das Observatorium Hoher List ist ein Observatorium etwa 60 km südsüdwestlich von Bonn nahe der Stadt Daun auf dem in der Eifel gelegenen Berg Hoher List (549 m ü.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Observatorium_Hoher_List"
+    },
+    {
+      "name": "Observatorium Wildberg",
+      "description": "Das Observatorium Wildberg ist eine private Sternwarte am Stadtrand von Wildberg im Landkreis Calw in Baden-Württemberg.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Observatorium_Wildberg"
+    },
+    {
+      "name": "Observatorium für Solare Radioastronomie",
+      "description": "Das Observatorium für Solare Radioastronomie Tremsdorf (OSRA) ist ein 1954 entstandenes Radioteleskop-Observatorium in der Nähe von Tremsdorf im Landkreis Potsdam-Mittelmark, das zum Forschungsbereich Solare Radiophysik des Leibniz-Institut für Astrophysik Potsdam (AIP) gehört.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Observatorium_f%C3%BCr_Solare_Radioastronomie"
+    },
+    {
+      "name": "Planetarium mit Sternwarte Ursensollen",
+      "description": "Das Planetarium mit Sternwarte Ursensollen ist ein öffentliches Planetarium mit angeschlossener Sternwarte im bayerischen Landkreis Amberg-Sulzbach.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Planetarium_mit_Sternwarte_Ursensollen"
+    },
+    {
+      "name": "Radiosternwarte Kiel",
+      "description": "Die Radiosternwarte Kiel war eine Einrichtung der Christian-Albrechts-Universität und zwischen ca.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Radiosternwarte_Kiel"
+    },
+    {
+      "name": "Radioteleskop Effelsberg",
+      "description": "Das Radioteleskop Effelsberg ist ein Radioteleskop im Eifelteil Ahrgebirge.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Radioteleskop_Effelsberg"
+    },
+    {
+      "name": "Regiomontanus-Sternwarte",
+      "description": "Die Regiomontanus-Sternwarte Nürnberg ist eine Volkssternwarte und dient primär der astronomischen Volksbildung.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Regiomontanus-Sternwarte"
+    },
+    {
+      "name": "Robert-Mayer-Volks- und Schulsternwarte Heilbronn",
+      "description": "Die Robert-Mayer-Volks- und Schulsternwarte Heilbronn (RMS) ist eine Volkssternwarte und Schulsternwarte in Heilbronn, die sich auf dem Dach eines der Flügel des Robert-Mayer-Gymnasiums befindet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Robert-Mayer-Volks-_und_Schulsternwarte_Heilbronn"
+    },
+    {
+      "name": "Rudolf-Römer-Sternwarte",
+      "description": "Die Rudolf-Römer-Sternwarte ist eine Volkssternwarte in Duisburg-Rheinhausen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Rudolf-R%C3%B6mer-Sternwarte"
+    },
+    {
+      "name": "Schulsternwarte „Johannes Franz“",
+      "description": "Die Schulsternwarte „Johannes Franz“ in Bautzen ist eine der größten und ältesten Schulsternwarten Deutschlands.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Schulsternwarte_%E2%80%9EJohannes_Franz%E2%80%9C"
+    },
+    {
+      "name": "Seeberg-Sternwarte",
+      "description": "Die Seeberg-Sternwarte in Gotha war einer der ersten speziellen Sternwarte-Bauten Europas.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Seeberg-Sternwarte"
+    },
+    {
+      "name": "Starkenburg-Sternwarte",
+      "description": "Die Starkenburg-Sternwarte e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Starkenburg-Sternwarte"
+    },
+    {
+      "name": "Sternwarte Aalen",
+      "description": "Die Schul- und Volkssternwarte Aalen wird von der Astronomischen Arbeitsgemeinschaft Aalen geleitet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Aalen"
+    },
+    {
+      "name": "Sternwarte Altona",
+      "description": "Die Sternwarte Altona in der Palmaille 9 im heutigen Hamburg-Altona wurde 1823 von Heinrich Christian Schumacher gegründet und nach seinem Tod 1850 noch bis 1871 weiterbetrieben.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Altona"
+    },
+    {
+      "name": "Sternwarte Bergedorf",
+      "description": "",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Bergedorf"
+    },
+    {
+      "name": "Sternwarte Bernau",
+      "description": "Die Sternwarte Bernau ist eine von einer amateurastronomischen Vereinigung betreute Volkssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Bernau"
+    },
+    {
+      "name": "Sternwarte Bochum",
+      "description": "Die Sternwarte Bochum, von den Bochumern in Anspielung auf das US-amerikanische Raumfahrtzentrum Cape Caneveral und den Gründer der Sternwarte Bochum, Heinz Kaminski, auch gerne als „Kap Kaminski“ bezeichnet, ist eine durch Privatinitiative entstandene Einrichtung in Bochum.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Bochum"
+    },
+    {
+      "name": "Sternwarte Bothkamp",
+      "description": "Die Sternwarte Bothkamp war eine historische astronomische Forschungseinrichtung.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Bothkamp"
+    },
+    {
+      "name": "Sternwarte Calden",
+      "description": "Die Sternwarte Calden war eine von einer amateurastronomischen Vereinigung betreute Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Calden"
+    },
+    {
+      "name": "Sternwarte Diedorf",
+      "description": "Die Sternwarte Diedorf ist eine von einer amateurastronomischen Vereinigung – der Astronomischen Vereinigung Augsburg – betreute Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Diedorf"
+    },
+    {
+      "name": "Sternwarte Düsseldorf",
+      "description": "Die Düsseldorfer Sternwarte (auch als Sternwarte Bilk oder Sternwarte Charlottenruhe bezeichnet) war eine astronomische Forschungseinrichtung.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_D%C3%BCsseldorf"
+    },
+    {
+      "name": "Sternwarte Eilenburg",
+      "description": "Die Sternwarte „Juri Gagarin“ Eilenburg ist ein Observatorium mit angeschlossenem Planetarium in der sächsischen Stadt Eilenburg.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Eilenburg"
+    },
+    {
+      "name": "Sternwarte Feuerstein",
+      "description": "Die Sternwarte Feuerstein befindet sich auf der Langen Meile, einer Region Oberfrankens etwa 35 km nördlich von Nürnberg.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Feuerstein"
+    },
+    {
+      "name": "Sternwarte Glashütte",
+      "description": "Die Sternwarte Glashütte (vormals Urania Sternwarte Glashütte, heute Sternwarte WEMPE Glashütte) ist ein Wahrzeichen der sächsischen Uhrenstadt Glashütte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Glash%C3%BCtte"
+    },
+    {
+      "name": "Sternwarte Gotha",
+      "description": "Die Sternwarte Gotha war eine herzogliche Stiftung zum Zweck der astronomischen Forschung.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Gotha"
+    },
+    {
+      "name": "Sternwarte Greifswald",
+      "description": "Die Sternwarte Greifswald ist eine seit 1924 an der Universität Greifswald bestehende Sternwarte, die von ihrer Einrichtung bis zum Zweiten Weltkrieg für wissenschaftliche Forschung genutzt wurde.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Greifswald"
+    },
+    {
+      "name": "Sternwarte Göttingen",
+      "description": "Die Universitätssternwarte Göttingen ist eine 1751 eingerichtete historische Forschungseinrichtung der Georg-August-Universität Göttingen und nach den Gründungen von Wien und Graz die dritte Universitätssternwarte des deutschen Sprachraums.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_G%C3%B6ttingen"
+    },
+    {
+      "name": "Sternwarte Halle",
+      "description": "Die Sternwarte Halle wurde 1788 errichtet und befindet sich auf dem Gelände des Botanischen Gartens der Stadt Halle (Saale).",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Halle"
+    },
+    {
+      "name": "Sternwarte Heringsdorf",
+      "description": "Die Sternwarte Heringsdorf, auch als Volkssternwarte „Manfred von Ardenne“ bezeichnet, ist eine Volkssternwarte im Ostseebad Heringsdorf in Mecklenburg-Vorpommern.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Heringsdorf"
+    },
+    {
+      "name": "Sternwarte Herne",
+      "description": "Die Sternwarte Herne ist eine von der „Astronomischen Arbeitsgemeinschaft Wanne-Eickel/Herne e.V.“ errichtete und betriebene Volkssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Herne"
+    },
+    {
+      "name": "Sternwarte Karlsruhe",
+      "description": "Die Sternwarte Karlsruhe ist eine von einer amateurastronomischen Vereinigung betreute Volkssternwarte, deren Instrumente früher teilweise der Universitätssternwarte und später einer Schulsternwarte dienten.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Karlsruhe"
+    },
+    {
+      "name": "Sternwarte Kassel",
+      "description": "Die Sternwarte Kassel ist eine auf dem Dach des Schülerforschungszentrums der Universität Kassel errichtete Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Kassel"
+    },
+    {
+      "name": "Sternwarte Kiel",
+      "description": "Die Sternwarte Kiel ist eine von der HAW Kiel unterhaltene Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Kiel"
+    },
+    {
+      "name": "Sternwarte Leipzig",
+      "description": "Eine Sternwarte Leipzig existierte ab 1794 als Einrichtung der Universität nacheinander an zwei Standorten in Leipzig.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Leipzig"
+    },
+    {
+      "name": "Sternwarte Lilienthal",
+      "description": "Die Sternwarte Lilienthal war eine astronomische Forschungseinrichtung, die 1782 von Johann Hieronymus Schroeter im Dorf Lilienthal bei Bremen gegründet wurde.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Lilienthal"
+    },
+    {
+      "name": "Sternwarte Limburg",
+      "description": "Die Sternwarte Limburg e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Limburg"
+    },
+    {
+      "name": "Sternwarte Lübeck",
+      "description": "Die Sternwarte Lübeck ist eine Schul- und Volkssternwarte, die vom Arbeitskreis Sternfreunde Lübeck e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_L%C3%BCbeck"
+    },
+    {
+      "name": "Sternwarte Neanderhöhe Hochdahl",
+      "description": "Die Sternwarte Neanderhöhe Hochdahl e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Neanderh%C3%B6he_Hochdahl"
+    },
+    {
+      "name": "Sternwarte Neuenhaus",
+      "description": "Die Sternwarte und das Planetarium Neuenhaus ist eine von der amateurastronomischen Vereinigung „Astronomischer Verein der Grafschaft Bentheim e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Neuenhaus"
+    },
+    {
+      "name": "Sternwarte Neumünster",
+      "description": "Die vhs-Sternwarte ist eine Institution der Volkshochschule Neumünster und besteht seit 1971. Betreut wird die vhs-Sternwarte durch die Astronomie AG der vhs, deren Mitglieder sich „Sternkieker“ nennen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Neum%C3%BCnster"
+    },
+    {
+      "name": "Sternwarte Peterberg",
+      "description": "Die Sternwarte Peterberg ist eine Vereins- und Volkssternwarte auf dem Peterberg im nördlichen Saarland.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Peterberg"
+    },
+    {
+      "name": "Sternwarte Remplin",
+      "description": "Der Turm der Sternwarte Remplin, baulicher Rest eines ursprünglich größeren Gebäudes, ist heute der älteste erhaltene Sternwartenbau Mecklenburgs und befindet sich im Schlosspark von Remplin.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Remplin"
+    },
+    {
+      "name": "Sternwarte Riesa",
+      "description": "Die Sternwarte Riesa ist eine von der Stadt Riesa (Sachsen) und den Sternfreunden Riesa betriebene Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Riesa"
+    },
+    {
+      "name": "Sternwarte Sankt Andreasberg",
+      "description": "Die Sternwarte Sankt Andreasberg ist ein Projekt des 2008 gegründeten gemeinnützigen Vereins Sternwarte Sankt Andreasberg e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Sankt_Andreasberg"
+    },
+    {
+      "name": "Sternwarte Sohland/Spree",
+      "description": "Die Sternwarte „Bruno-H.-Bürgel“ Sohland/Spree liegt im Süden des Landkreises Bautzen in Sohland an der Spree am Hohberg und ist nach dem „Arbeiter-Astronomen“ Bruno H. Bürgel benannt.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Sohland/Spree"
+    },
+    {
+      "name": "Sternwarte Solingen",
+      "description": "Die Sternwarte Solingen war eine der ältesten Volkssternwarten Deutschlands.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Solingen"
+    },
+    {
+      "name": "Sternwarte Sonneberg",
+      "description": "Die Sternwarte Sonneberg steht auf dem 638 m hohen Erbisbühl in Neufang, einem Ortsteil von Sonneberg.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Sonneberg"
+    },
+    {
+      "name": "Sternwarte Stuttgart",
+      "description": "Die Sternwarte Stuttgart ist eine Anfang des 20. Jahrhunderts erbaute Vereins- und Volkssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Stuttgart"
+    },
+    {
+      "name": "Sternwarte Tirschenreuth",
+      "description": "Die Gerhard-Franz-Volkssternwarte Tirschenreuth ist eine 1964 durch Gerhard Franz gegründete Sternwarte und war damals die einzige öffentliche Volkssternwarte in Nordostbayern.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Tirschenreuth"
+    },
+    {
+      "name": "Sternwarte Traunstein",
+      "description": "Die Sternwarte Traunstein ist eine private Sternwarte im Bildungshaus St.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Traunstein"
+    },
+    {
+      "name": "Sternwarte Triebenberg",
+      "description": "",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Triebenberg"
+    },
+    {
+      "name": "Sternwarte Tübingen",
+      "description": "Die heutige Volkssternwarte Tübingen ist eine von der Stadt Tübingen unterhaltene Sternwarte, die früher ein bedeutendes Forschungsinstitut der Eberhard Karls Universität Tübingen war.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_T%C3%BCbingen"
+    },
+    {
+      "name": "Sternwarte Violau",
+      "description": "Die Sternwarte Violau im schwäbischen Landkreis Augsburg ist eine gut ausgestattete Sternwarte, angeschlossen an das Bruder-Klaus-Heim in Violau.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Violau"
+    },
+    {
+      "name": "Sternwarte Weikersheim",
+      "description": "Die Sternwarte Weikersheim befindet sich unweit der Landesgrenze zwischen Baden-Württemberg und Bayern.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Weikersheim"
+    },
+    {
+      "name": "Sternwarte Welzheim",
+      "description": "Die Sternwarte Welzheim steht im Naturpark Schwäbisch-Fränkischer Wald in der Markung Langenberg, nahe dem Luftkurort Stadt Welzheim.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Welzheim"
+    },
+    {
+      "name": "Sternwarte Wiesbaden",
+      "description": "Die Sternwarte Wiesbaden ist eine Schul- und Volkssternwarte, die von einem amateurastronomischen Verein – der Astronomischen Gesellschaft Urania e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Wiesbaden"
+    },
+    {
+      "name": "Sternwarte Zollern-Alb",
+      "description": "Die Sternwarte Zollern-Alb liegt am südwestlichen Rand von Brittheim, einem Stadtteil von Rosenfeld im Zollernalbkreis im Vorland der Schwäbischen Alb.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_Zollern-Alb"
+    },
+    {
+      "name": "Sternwarte und Planetarium Reutlingen",
+      "description": "Die Sternwarte Reutlingen ist eine Volkssternwarte mit angeschlossenem Planetarium in der württembergischen Stadt Reutlingen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_und_Planetarium_Reutlingen"
+    },
+    {
+      "name": "Sternwarte und Planetarium „Sigmund Jähn“ Rodewisch",
+      "description": "Die Sternwarte Rodewisch wurde Anfang der 1950er Jahre als Schulsternwarte auf dem örtlichen Gymnasium im vogtländischen Rodewisch gegründet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarte_und_Planetarium_%E2%80%9ESigmund_J%C3%A4hn%E2%80%9C_Rodewisch"
+    },
+    {
+      "name": "Sternwarten des ehemaligen Forschungsinstituts Manfred von Ardenne",
+      "description": "Als Sternwarten des ehemaligen Forschungsinstituts Manfred von Ardenne werden zwei Sternwarten bezeichnet, die dem früheren Forschungsinstitut Manfred von Ardenne zugeordnet waren.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Sternwarten_des_ehemaligen_Forschungsinstituts_Manfred_von_Ardenne"
+    },
+    {
+      "name": "Thüringer Landessternwarte Tautenburg",
+      "description": "Die Thüringer Landessternwarte Tautenburg ist eine Sternwarte im Tautenburger Wald in Thüringen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Th%C3%BCringer_Landessternwarte_Tautenburg"
+    },
+    {
+      "name": "Universitäts-Sternwarte München",
+      "description": "Die Universitäts-Sternwarte München (USM) in Bogenhausen liegt sechs Kilometer nordöstlich des Stadtzentrums und wurde 1816 als Königliche Sternwarte gegründet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Universit%C3%A4ts-Sternwarte_M%C3%BCnchen"
+    },
+    {
+      "name": "Universitätssternwarte Bützow",
+      "description": "Die herzogliche Universitätssternwarte Bützow war eine astronomische Einrichtung der Friedrichs-Universität Bützow.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Universit%C3%A4tssternwarte_B%C3%BCtzow"
+    },
+    {
+      "name": "Universitätssternwarte Pfaffenwald",
+      "description": "Die Universitätssternwarte Pfaffenwald (seltener auch: Pfaffenwaldsternwarte) ist eine seit 1934 im hochgelegenen Stuttgarter Stadtbezirk Vaihingen bestehende Sternwarte, die 1972 durch eine Schenkung der Universität Stuttgart angegliedert wurde.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Universit%C3%A4tssternwarte_Pfaffenwald"
+    },
+    {
+      "name": "Volkssternwarte Aachen",
+      "description": "Die Volkssternwarte Aachen ist eine denkmalgeschützte Sternwarte im Süden der Stadt Aachen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Aachen"
+    },
+    {
+      "name": "Volkssternwarte Adolph Diesterweg",
+      "description": "Die Volkssternwarte „Adolph Diesterweg“ beziehungsweise Sternwarte Radebeul (Radebeul Observatory, A72) ist eine von der sächsischen Stadt Radebeul betriebene Sternwarte nebst Planetarium.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Adolph_Diesterweg"
+    },
+    {
+      "name": "Volkssternwarte Bad Kreuznach",
+      "description": "Die Volkssternwarte Bad Kreuznach ist eine von einer amateurastronomischen Vereinigung betreute Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Bad_Kreuznach"
+    },
+    {
+      "name": "Volkssternwarte Bonn",
+      "description": "Die Volkssternwarte Bonn ist eine ehrenamtlich betriebene Sternwarte in Bonn.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Bonn"
+    },
+    {
+      "name": "Volkssternwarte Buchloe",
+      "description": "Die Volkssternwarte Buchloe ist eine von einer amateurastronomischen Vereinigung betreute Sternwarte (IAU Observatory Code #215).",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Buchloe"
+    },
+    {
+      "name": "Volkssternwarte Darmstadt",
+      "description": "Die Volkssternwarte Darmstadt ist ein gemeinnütziger Verein mit dem Ziel, das allgemeine Interesse an Astronomie und Raumfahrt zu fördern.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Darmstadt"
+    },
+    {
+      "name": "Volkssternwarte Dortmund",
+      "description": "Die Volkssternwarte Dortmund ist eine kleine Sternwarte in Dortmund.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Dortmund"
+    },
+    {
+      "name": "Volkssternwarte Drebach",
+      "description": "Die Volkssternwarte Drebach umfasst das Zeiss Planetarium sowie die Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Drebach"
+    },
+    {
+      "name": "Volkssternwarte Ennepetal",
+      "description": "Die Volkssternwarte Ennepetal ist eine von einem gemeinnützigen Verein betriebene Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Ennepetal"
+    },
+    {
+      "name": "Volkssternwarte Hagen",
+      "description": "Die Volkssternwarte Hagen ist eine ehrenamtlich betriebene Sternwarte in Hagen, östliches Ruhrgebiet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Hagen"
+    },
+    {
+      "name": "Volkssternwarte Hannover",
+      "description": "Die Volkssternwarte Hannover ist eine vom gemeinnützigen Verein Volkssternwarte Geschwister Herschel Hannover e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Hannover"
+    },
+    {
+      "name": "Volkssternwarte Hattingen",
+      "description": "Die Volkssternwarte Hattingen e.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Hattingen"
+    },
+    {
+      "name": "Volkssternwarte Kempten",
+      "description": "Die Volkssternwarte Kempten befand sich neben der ehemaligen Jugendherberge Kempten auf einem Höhenrücken im Osten der Stadt und wurde von dem gleichnamigen gemeinnützigen Verein betrieben.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Kempten"
+    },
+    {
+      "name": "Volkssternwarte Kirchheim",
+      "description": "Die Volkssternwarte Kirchheim ist eine Volkssternwarte in Kirchheim, etwa 15 Kilometer südlich der Thüringer Landeshauptstadt Erfurt.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Kirchheim"
+    },
+    {
+      "name": "Volkssternwarte Köln",
+      "description": "Die Volkssternwarte Köln ist eine ehrenamtlich betriebene Sternwarte im Stadtteil Köln-Sülz, der zum Stadtbezirk Köln-Lindenthal gehört.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_K%C3%B6ln"
+    },
+    {
+      "name": "Volkssternwarte Mainz",
+      "description": "Die Volkssternwarte Mainz ist eine von der Volkshochschule der Stadt Mainz unterhaltene Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Mainz"
+    },
+    {
+      "name": "Volkssternwarte Melle",
+      "description": "In Melle befinden sich zwei Sternwarten, die für die Öffentlichkeit zugänglich sind.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Melle"
+    },
+    {
+      "name": "Volkssternwarte Paderborn",
+      "description": "Die Volkssternwarte Paderborn ist eine Volkssternwarte in der Stadt Paderborn in Ostwestfalen-Lippe.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Paderborn"
+    },
+    {
+      "name": "Volkssternwarte Prenzlau",
+      "description": "Die Volkssternwarte Prenzlau wurde am 22. April 1962 eröffnet.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Prenzlau"
+    },
+    {
+      "name": "Volkssternwarte Regensburg",
+      "description": "Die Volkssternwarte Regensburg ist eine der ältesten Volkssternwarten Deutschlands, nach eigenen Angaben die älteste durchgehend bestehende Volkssternwarte Süddeutschlands.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Regensburg"
+    },
+    {
+      "name": "Volkssternwarte Rothwesten",
+      "description": "Die Volkssternwarte Rothwesten befindet sich bei Rothwesten im nordhessischen Landkreis Kassel.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Rothwesten"
+    },
+    {
+      "name": "Volkssternwarte Singen",
+      "description": "Die Astronomische Arbeitsgemeinschaft der Volkssternwarte Singen e.V. (VSS) ist eine von einer Gruppe Amateurastronomen 1983 gegründete Volkssternwarte in Singen am Hohentwiel.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Singen"
+    },
+    {
+      "name": "Volkssternwarte Ubbedissen",
+      "description": "Die Volkssternwarte Ubbedissen ist eine vom Naturwissenschaftlichen Verein Bielefeld betriebene Volkssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Ubbedissen"
+    },
+    {
+      "name": "Volkssternwarte Urania Jena",
+      "description": "Die Volkssternwarte Urania Jena ist eine von einem gleichnamigen gemeinnützigen Verein betriebene Sternwarte in Nachfolge der Zeiss-Werkssternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Urania_Jena"
+    },
+    {
+      "name": "Volkssternwarte Wetterau",
+      "description": "Die Volkssternwarte Wetterau ist eine von einer amateurastronomischen Vereinigung betreute Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Wetterau"
+    },
+    {
+      "name": "Volkssternwarte Würzburg",
+      "description": "Die Volkssternwarte Würzburg ist eine von einer amateurastronomischen Vereinigung betreute Sternwarte auf dem Gelände der Johannes-Kepler-Schule im Würzburger Stadtteil Keesburg.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_W%C3%BCrzburg"
+    },
+    {
+      "name": "Volkssternwarte Zweibrücken",
+      "description": "Die Volkssternwarte Zweibrücken ist eine vom Naturwissenschaftlichen Verein Zweibrücken unterhaltene Sternwarte.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_Zweibr%C3%BCcken"
+    },
+    {
+      "name": "Volkssternwarte mit Planetarium Dieterskirchen",
+      "description": "Die Volkssternwarte mit Planetarium Dieterskirchen ist eine öffentliche Sternwarte mit angeschlossenem Planetarium im ostbayerischen Landkreis Schwandorf.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Volkssternwarte_mit_Planetarium_Dieterskirchen"
+    },
+    {
+      "name": "Walter-Hohmann-Sternwarte",
+      "description": "Die Walter-Hohmann-Sternwarte im Essener Stadtteil Schuir ist eine von einem gemeinnützigen Verein betriebene Volkssternwarte, die sich auch an der Planetoiden-Forschung beteiligt.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Walter-Hohmann-Sternwarte"
+    },
+    {
+      "name": "Walter-Stein-Sternwarte",
+      "description": "",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Walter-Stein-Sternwarte"
+    },
+    {
+      "name": "Westfälische Volkssternwarte",
+      "description": "Die Westfälische Volkssternwarte Recklinghausen ist eine Sternwarte im Nordwesten der Stadt Recklinghausen.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Westf%C3%A4lische_Volkssternwarte"
+    },
+    {
+      "name": "Willi-Hüll-Sternwarte",
+      "description": "Die Willi-Hüll-Sternwarte ist eine Volkssternwarte, die vom Astronomieverein in Heidenheim an der Brenz betrieben wird.",
+      "wikipedia_url": "https://de.wikipedia.org/wiki/Willi-H%C3%BCll-Sternwarte"
+    }
+  ],
+  "meta": {
+    "title": "Sternwarten und Volkssternwarten in Deutschland - Free Download",
+    "description": "Sternwarten, Volkssternwarten, Schulsternwarten und Observatorien in Deutschland mit Kurzbeschreibung aus der deutschsprachigen Wikipedia. Contains 122 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sternwarten und Volkssternwarten in Deutschland | ListBase",
+    "seo_description": "Download Sternwarten und Volkssternwarten in Deutschland — 122 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 122 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
