@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-21T02:41:15.201Z",
-  "total_datasets": 655,
-  "total_records": 1901143,
+  "generated": "2026-12-22T02:30:10.066Z",
+  "total_datasets": 656,
+  "total_records": 1901430,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -18181,6 +18181,34 @@
         "xlsx": {
           "name": "de-at-unesco-welterbe_DE.xlsx",
           "size": 11757
+        }
+      }
+    },
+    {
+      "id": "de-automuseen",
+      "name": "Automuseen in Deutschland",
+      "category": "tourism",
+      "record_count": 287,
+      "columns": [
+        "status",
+        "museum",
+        "place",
+        "description",
+        "cars_exhibited",
+        "as_of",
+        "notable_cars"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 102415,
+      "files": {
+        "csv": {
+          "name": "de-automuseen_DE.csv",
+          "size": 58420
+        },
+        "xlsx": {
+          "name": "de-automuseen_DE.xlsx",
+          "size": 33930
         }
       }
     },

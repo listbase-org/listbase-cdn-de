@@ -1,0 +1,2644 @@
+{
+  "id": "de-automuseen",
+  "name": "Automuseen in Deutschland",
+  "title": "Automuseen in Deutschland",
+  "description": "Bestehende und ehemalige Automuseen in Deutschland mit Ort, Beschreibung und Anzahl ausgestellter Pkw.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 287,
+  "columns": [
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "museum",
+      "label": "Museum",
+      "type": "string"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "cars_exhibited",
+      "label": "Cars Exhibited",
+      "type": "number"
+    },
+    {
+      "key": "as_of",
+      "label": "As Of",
+      "type": "number"
+    },
+    {
+      "key": "notable_cars",
+      "label": "Notable Cars",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "status": "bestehend",
+      "museum": "Technik-Museum Sinsheim",
+      "place": "Sinsheim",
+      "description": "Technikmuseum",
+      "cars_exhibited": "211",
+      "as_of": "2018",
+      "notable_cars": "American La France 1908, Columbia Electric 1900, Françon , Maybach DSH 1934, Mercedes 22/50 PS 1912, Mors 1898, Porsche 597 Jagdwagen 1955, Presto 9/30 PS Typ D 1924 und Vector 1992"
+    },
+    {
+      "status": "bestehend",
+      "museum": "EFA Mobile Zeiten",
+      "place": "Amerang",
+      "description": "Autos, Schwerpunkt deutsche Automarken",
+      "cars_exhibited": "204",
+      "as_of": "2010",
+      "notable_cars": "Adler 10/50 PS 1925, AGA 6/20 PS Typ C 1924, Apollo C 1912–1914, Benz 27/70 PS 1922, Brennabor 1 Liter Typ C 1931, Dixi 3/15 PS 1927–1928, Elite 12/40 PS Typ E 12 1919, Glas 1700 1965–1967, Hanomag 3/16 PS 1929–1930, Horch 853 1937, K.A.N. Type A 1911–1915, Kleinschnittger F 125 , Maico MC 500/4 1956–1958, Maybach Zeppelin 8 Liter Typ DS 1931, NAG 10/45 PS Typ C 4 b Monza 1923, Presto 9/40 PS Typ E 1926, Protos 10/30 PS Typ C 1918–1924, Sachsenring P 240 1956–1959, Stoewer Sedina 1937–1940 und Thurner RS 1969–1974"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Dauphin-Fahrzeugsammlung",
+      "place": "Hersbruck",
+      "description": "Autos und Motorräder, Besichtigung nur im Rahmen einer Veranstaltung",
+      "cars_exhibited": "151",
+      "as_of": "2011",
+      "notable_cars": "Adler Trumpf Junior 1935, mehrere Alfa Romeo , Aston Martin DB 4 GT 1961, Bitter CD 1976, Borgward Isabella 1961, Bugatti 35 und 57, Cisitalia 202, mehrere Ferrari , Lamborghini Miura , Maserati Mistral 1970, OSCA 1953, Steyr-Puch 650 TR 1968 und Wanderer W 25 K"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeugmuseum Marxzell",
+      "place": "Marxzell",
+      "description": "Autos, Motorräder, Traktoren, Lokomotiven, Straßenbahnen, Fahrräder",
+      "cars_exhibited": "151",
+      "as_of": "2018",
+      "notable_cars": "Adler Trumpf Junior 1936, Audi 3,2 Liter Typ 920 , Dixi 1928, Fuldamobil N-2 , S-1 und S-7 , Gutbrod Superior , Hanomag 2/10 PS 1925, Hansa 1100 1934–1939, Maico MC 400/H und MC 500/4 , Mathis EMY 4 1932–1935, Mauser Einspurauto, Millot , Mochet CM 100, Piccolo 7 PS 1907–1908, Tornax Rex 1934–1936 und Villard"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Volkswagen",
+      "place": "Wolfsburg",
+      "description": "Werksmuseum mit Autos, Schwerpunkt VW",
+      "cars_exhibited": "150",
+      "as_of": "2014",
+      "notable_cars": "VW 181 , 411 , Caddy , Fridolin , Gol , Golf , Iltis , Jetta , Käfer , Karmann-Ghia , Passat , Polo , Rabbit , Santana , Scirocco , Schwimmwagen , Transporter , Touareg und Typ 3"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Melle",
+      "place": "Melle",
+      "description": "Autos und Motorräder, wechselnde Ausstellung",
+      "cars_exhibited": "148",
+      "as_of": "2019",
+      "notable_cars": "Autobianchi Primula , Bitter CD 1976, Bond Bug 1972, Cameron Model 15, Detroit Electric 1930, Dürkopp Knipperdolling, FMR Tg 500 1958–1959, Goggomobil Dart Roadster, Isuzu Piazza , Le Zèbre 1918, Monotrace 1925, Packard Twin Six 1916, Panhard & Levassor Dynamic 1936, Renault Type KJ , Schacht Invincible 1909, Solo 750 , SPA 25 HP, Veritas Nürburgring und Willys-Overland-Crossley Austin Seven Nippy Roadster"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Fahrzeugmuseum Fichtelberg",
+      "place": "Fichtelberg",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "132",
+      "as_of": "2018",
+      "notable_cars": "Baur TC 3 1987, Bond Bug 1971, DeLorean DMC-12 1981–1982, Ginetta G 20 2002, Iso Fidia und Grifo , Lamborghini Espada , Maserati Indy , Kyalami und Quattroporte , Panhard & Levassor 1897 und Whippet Four 96 1929"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zylinderhaus",
+      "place": "Bernkastel-Kues",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "121",
+      "as_of": "2019",
+      "notable_cars": "Adler Trumpf Junior , Apal Buggy, AWZ P 70 , Benarrow PB 5, Colani GT, DKW 3=6 , 4=8 , F 1 , F 2 , F 3 , F 4 , F 5 , F 7 , F 8 , F 12 , F 102 , Junior und Sonderklasse , DKW-Vemag Fissore, Glas Isar , Gutbrod Superior , Hanomag Rekord , 1100 und 1700 , Maier , Puma GT 1600, Steyr 50 und 220 , Thurner RS , Tornax Rex, Trojan 200, Victoria Spatz und VW SP 2"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Nationales Automuseum – The Loh Collection",
+      "place": "Dietzhölztal - Ewersbach",
+      "description": "Autos, Schwerpunkt Sport- und Rennwagen",
+      "cars_exhibited": "118",
+      "as_of": "2026",
+      "notable_cars": "Bentley 4 ½ Litre , Benz Victoria Phaeton , Bucciali TAV 8-32, Bugatti Type 50 und Type 57 Atalante, Citroën 2CV Sahara 4×4, Ferrari 288 GTO , Ferrari F1-2000 , Lamborghini Miura SV, Lincoln Continental , Maybach Exelero , Maybach Zeppelin DS 8 , McLaren MP4/5 , McLaren MP4/14 , Mercedes-Benz 300 S Cabriolet A, 300 SL Coupé Alu, Mercedes-Benz Typ 500 K Spezial-Roadster 710 SSK , Mercedes-Benz Typ 770 K , Mercedes-Benz CLK GTR , Talbot-Lago Type 26 Grand Sport Coupé Saoutchik und Voisin C 14"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Autosammlung Steim",
+      "place": "Schramberg",
+      "description": "Autos und Feuerwehrfahrzeuge",
+      "cars_exhibited": "117",
+      "as_of": "2018",
+      "notable_cars": "Aero 18 1932 und 1934, American Austin 1931, Auburn 1932, Brasier CM 2 1910, Duesenberg Model A 1923, Marmon 1922 und 1927, mehrere Maybach , Mercer 1922, Nash 431 1929, Saxon Four 1915, Studebaker Little 6 1926, Stutz Bearcat 1923 und Wills Sainte Claire A 68 1921"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Museum Verkehrszentrum",
+      "place": "München",
+      "description": "Verkehrsabteilung des Technikmuseums",
+      "cars_exhibited": "107",
+      "as_of": "2018",
+      "notable_cars": "Adler 4 PS 1901, Austro-Daimler ADR 1928, Auto Union Rennwagen Typ C 1936, Baker 1908, Benz Patent-Motorwagen Nummer 1 1886, Cyklon Cyklonette 1904, Daimler Riemenwagen 1895, Lancia Lambda 1923, Léon Bollée 1896, Loreley 6/10 PS 1907, Minerva 32 CV Type AKS 1931, Mobile Dampfwagen 1900, Opel Lutzmann 1899, Protos 17/35 PS 1908, Rumpler 10/30 PS Tropfenwagen 1922, Serpollet Dampfwagen 1891, Slaby-Beringer Elektrowagen 1920, Vindelica Dreirad 1899 und Wanderer 5/12 PS Typ W 1 1911"
+    },
+    {
+      "status": "bestehend",
+      "museum": "August Horch Museum",
+      "place": "Zwickau",
+      "description": "Autos, Schwerpunkt Horch und Trabant",
+      "cars_exhibited": "107",
+      "as_of": "2022",
+      "notable_cars": "Audi Typ B , Typ M und Typ SS , AWZ P 70 , DKW F 1 , F 2 , F 4 , F 7 und Sonderklasse 1001 , Horch 12/28 PS, 8 16/80 PS , 830 , 853 , 930 V und 951 A , IFA F 8 und F 9 , Sachsenring P 240 1969, Trabant -Prototypen, Wanderer W 22 und W 25"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Opel Classic",
+      "place": "Rüsselsheim am Main",
+      "description": "Opel -Sammlung, nur im Rahmen einer Werksbesichtigung zugänglich",
+      "cars_exhibited": "106",
+      "as_of": "2019",
+      "notable_cars": "Opel 1,2 Liter , 1,3 Liter , 1,8 Liter , 10/35 PS , 4/8 PS , 6/16 PS , Admiral , Dieselweltrekord GT , GT , Kadett A , Kapitän , Olympia , Olympia Rekord , Patentmotorwagen „System Lutzmann“ , Rekord P 2 und Super 6"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Citroën-Sammlung Peters",
+      "place": "Mainburg -Sandelzhausen",
+      "description": "Fahrzeuge von Citroën , Besichtigung nach Vereinbarung",
+      "cars_exhibited": "94",
+      "as_of": "2018",
+      "notable_cars": "Citroën 2 CV , Acadiane , Ami 6 , Ami 8 , Berlingo , BX , CX , DS , Dyane , GS , Pony , SM , Traction Avant , Visa und XM"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Merks Motor Museum",
+      "place": "Nürnberg",
+      "description": "Autos und Motorräder sowie Telefone, Schreibmaschinen und Radios",
+      "cars_exhibited": "93",
+      "as_of": "2019",
+      "notable_cars": "Amilcar Type C 5 , Autobianchi A 112 1974, Bristol 400 1948, Chevrolet Coach 1927, DAF 44 1974, Fiat Uno 1991, Ford P3 , Jaguar XK 140 OTS 1955, Jensen-Healey , Lloyd Alexander TS , Mercedes-Benz 220 S Cabriolet 1957 und 280 SL Pagode , Neckar Jagst 2, Panhard 24 bt 1965, Renault 4 und Triumph Herald"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Mercedes-Benz Museum",
+      "place": "Stuttgart",
+      "description": "Werksmuseum mit Autos, Schwerpunkt Benz, Daimler, Mercedes und Mercedes-Benz",
+      "cars_exhibited": "93",
+      "as_of": "2018",
+      "notable_cars": "Benz Blitzen-Benz , Dos-à-Dos , Modell 1 , Velo und Victoria , Daimler Phoenix, Riemenwagen und Stahlradwagen, Mercedes 10/40/65 PS, 16/45 PS, 21/35 PS und Simplex, Mercedes-Benz 600 und C 111"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Silberhorn Classics",
+      "place": "Nürnberg",
+      "description": "Autos und Motorräder, Schwerpunkt BMW",
+      "cars_exhibited": "90",
+      "as_of": "2024",
+      "notable_cars": "BMW 3/15 , 3/20 , 321 , 328 , 501/502 , 535i , E9 , i8 , Isetta , M1 und Z8"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Siku-Museum",
+      "place": "Stadtlohn",
+      "description": "Autos, überwiegend Audi , und Modellautos",
+      "cars_exhibited": "90",
+      "as_of": "2020",
+      "notable_cars": "Audi 50 , 60 und 75 , 80 , 90 , 100 , 200 , 5000 , Coupé , Quattro und V8 , Auto Union 1000 , DKW Junior , Munga und Sonderklasse , VW Golf , Käfer , Passat , Polo und Scirocco , Sonderkarosserien von Artz , Bischofberger, Crayford , Audi A6 Pollmann Bestattungswagen und Treser"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimermuseum Nottuln",
+      "place": "Nottuln",
+      "description": "überwiegend deutsche und englische Sportwagen",
+      "cars_exhibited": "88",
+      "as_of": "2024",
+      "notable_cars": "Alvis TA 21 , Alvis TD 21 , Armstrong Siddeley Sapphire 346 , Austin-Healey 100 , Bitter SC , Bristol 411 , Daimler DB 18, Hillman Minx , Jensen 541 , Jensen-Healey , Le Mans Milano, Morgan 4/4, Panther Kallista , Reliant Scimitar SS , Riley RM E, Singer Gazelle , Vanden Plas Princess 3 Litre und Wolseley 6/90"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Erfinderzeiten",
+      "place": "Schramberg",
+      "description": "Autos, Schwerpunkt Kleinwagen, Motorräder und Uhren",
+      "cars_exhibited": "88",
+      "as_of": "2018",
+      "notable_cars": "AWS Shopper , Brütsch Mopetta 1957 und Brütsch V-2 1957, Champion 250 und 400 H , Fend Flitzer 1950, Fuldamobil S-4 und S-7 , mehrere Goggomobile , Goliath GP 700 1956, Gutbrod Superior 1952, Hanomag Rekord 1934, Kleinschnittger F 125 1951, Kroboth Allwetterroller 1954, mehrere Lloyd , Maico 500 Sport 1957–1958, Meyra 48 1950, Mini Comtesse Break 1981, mehrere NSU , Petri + Lehr 1953, Steinwinter Junior 50 1981, Urbanix 1972 (Prototyp), Wendax WL 250 Lieferwagen 1948 und Zündapp Janus 1957"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technik-Museum Speyer",
+      "place": "Speyer",
+      "description": "Technikmuseum",
+      "cars_exhibited": "85",
+      "as_of": "2018",
+      "notable_cars": "Aston Martin DBS , Benz 14/30 PS , De Dion-Bouton Type IS 1922, Detroit Electric , Lancia Lambda , Maybach Zeppelin DS 7 , Opel 4/16 PS 1928, Peugeot Typ 143 1912, und Wanderer W 24 1938"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Auto & Traktor Museum",
+      "place": "Uhldingen-Mühlhofen",
+      "description": "Pkw und Traktoren",
+      "cars_exhibited": "83",
+      "as_of": "2018",
+      "notable_cars": "AGA 6/20 PS, Ardex , Austin 7 , Berkeley B 95 , Bond Minicar , BSA 9 HP, Goggomobil , Goliath Pionier , Hanomag 2/10 PS , 3/16 PS und 4/20 PS , Kleinschnittger F 125 , Lancia Lambda , Mathis P, Mochet , Norsjö , Piccolo , Reliant Regal , Rolux WB 59, Rovin D 4, Spatz , Steyr 200 , Torrelaro , Vespa 400 und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Wolfegg",
+      "place": "Wolfegg",
+      "description": "Autos, Einradanhänger und motorisierte Zweiräder",
+      "cars_exhibited": "77",
+      "as_of": "2018",
+      "notable_cars": "Autobianchi A 112 , Benz 8/20 PS , Dixi 3/15 PS, DKW F 2 , Fiat 850 Quattro Porte von Lombardi, Honda N 600 , Lancia Fulvia , NSU Ro 80 , Opel Kapitän , Trabant 601 und Vauxhall Viva"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Audi museum mobile",
+      "place": "Ingolstadt",
+      "description": "Werksmuseum mit Autos und Motorrädern, Schwerpunkt Audi , DKW , Horch, NSU und Wanderer",
+      "cars_exhibited": "76",
+      "as_of": "2018",
+      "notable_cars": "Audi 50 , 72 , 80 , 100 , Quattro , Typ C , Typ G , Typ M und V8 , Auto Union 1000 Sp und V16 Bergrennwagen , DKW F 1 , F 5 , F 89 , F 91 , F 102 , Junior und 4=8 Schwebeklasse , Horch 10/12 PS, 10/35 PS , 12 6 Liter und 855 , NSU Ro 80 und Wanderer W 25 K"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Toyota Collection",
+      "place": "Köln",
+      "description": "Autos von Toyota",
+      "cars_exhibited": "76",
+      "as_of": "2022",
+      "notable_cars": "Lexus LC 500 und LS 400 , Toyota Aygo , 2000 GT , Celica , Century , Corolla , Corona , Cressida , Crown , GT 86 , IQ , land Cruiser , Mark II , Mirai , Model F , MR 2 , Prius , RAV 4 , Sera , Sprinter , Starlet , Supra , Tercel und Yaris"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Porsche-Museum",
+      "place": "Stuttgart",
+      "description": "Werksmuseum mit Autos, Schwerpunkt Porsche",
+      "cars_exhibited": "71",
+      "as_of": "2018",
+      "notable_cars": "Austro-Daimler Sascha 1922, Egger-Lohner 1898, Porsche 356 , 550 , 597 , 904 , 911 , 917 , 924 , 928 , 944 , 959 , Boxster und Cayenne"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Streicher Fahrzeug- und Kunstmuseum",
+      "place": "Lalling",
+      "description": "Autos",
+      "cars_exhibited": "70",
+      "as_of": "2001",
+      "notable_cars": "Amilcar Type CGS 1924, Bugatti 35 A 1926 und 57 1938, Facel Vega HK 500 1959, Gatsby ca. 1985, Glas Isar 1961, Goliath Pionier 1932, Gutbrod Superior Sport Roadster 1950 und Porsche 959"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Autovision",
+      "place": "Altlußheim",
+      "description": "Autos, Motorräder, Zweiradgeschichte ab 1817, Schwerpunkte Bugatti und NSU",
+      "cars_exhibited": "67",
+      "as_of": "2018",
+      "notable_cars": "Audi A4 Avant Duo , Ayrton & Perry Electric Tricycle 1882 (Nachbau), Bugatti Type 57 , Citroën GS Birotor und M 35 , Detroit Electric 1909, Ford Think , Hotzenblitz , Jenatzy 1899 (Nachbau), Kohlmus Scirocco 1969–1972, Mazda Cosmo , Eunos Cosmo und RX-2 , NSU 5/15 PS , 5/25 PS, 7/34 PS, 8/15 PS, 10/22 PS, 1200, Prinz , Ro 80 und Wankel-Spider , Pöhlmann 1984, Sinclair C 5 und Tesla 2012"
+    },
+    {
+      "status": "bestehend",
+      "museum": "1. Niederbayerisches Automobil- und Motorradmuseum",
+      "place": "Adlkofen",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "63",
+      "as_of": "2018",
+      "notable_cars": "Lamborghini Espada 1970 und Jarama 1973, Lotus Europa 1968, Maserati 3500 GT , Ghibli , Indy , Merak und Quattroporte , Matra M 530 und Tatra 57"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Braunschweig",
+      "place": "Braunschweig",
+      "description": "Autos und Motorräder, Schwerpunkt VW",
+      "cars_exhibited": "61",
+      "as_of": "2014",
+      "notable_cars": "Auto Union 1000 , BMW 700 , DKW F 11 , Glas Isar , SAS-968 , Škoda 1000 MB , VW 412 , Country Buggy , Golf , Käfer , SP 2 , Plattformwagen und Typ 181"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Mobile Welt des Ostens",
+      "place": "Calau",
+      "description": "Fahrzeuge aus Osteuropa",
+      "cars_exhibited": "60",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , BMW 326 , DKW F 5 , EMW 325 , 327 und 340 , Ford Modell T , GAZ-12 ZIM , GAZ-13 Tschaika , GAZ-14 Tschaika GAZ-24 Wolga , GAZ-67 , GAZ-69 und GAZ-M1 , IFA F 9 , P 2 M und P 3 , LuAZ-967 , Moskwitsch-403 und Moskwitsch-408 , Sachsenring P 240 , SAS-965 und SAS-968 , Škoda 110 , 1000 MB , 1101 , 1200 , Felicia , Octavia und VOS , Tatra 600 und 603 , Trabant P 50 und 601 , Velorex , Wartburg 311 und ZIS-110"
+    },
+    {
+      "status": "bestehend",
+      "museum": "1. Deutsches Polizeioldtimer-Museum",
+      "place": "Marburg",
+      "description": "Polizeiautos",
+      "cars_exhibited": "60",
+      "as_of": "2022",
+      "notable_cars": "BMW Isetta 1961, NSU Prinz , Opel Kapitän 1960, Amphi-Ranger 2800 SR 1983, Trabant 601 , Volvo 340 , VW 412 1973 und Wartburg 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technik-Museum Pütnitz",
+      "place": "Ribnitz-Damgarten",
+      "description": "Technikmuseum",
+      "cars_exhibited": "60",
+      "as_of": "2019",
+      "notable_cars": "Aro 24, Dacia 1300 , FSO Warszawa , GAZ-12 ZIM , GAZ-14 Tschaika , GAZ-M20 Pobeda , IFA F 9 , mehrere Lada und Moskwitsch , Polski Fiat 125p und 126 , SAS-965 , SAS-966 , SAS-968 , mehrere Škoda und SMS SZD"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zeithaus in der Autostadt Wolfsburg",
+      "place": "Wolfsburg",
+      "description": "Autos",
+      "cars_exhibited": "59",
+      "as_of": "2014",
+      "notable_cars": "Audi 100 , Bentley 3 Litre , Benz Velo , Borgward Hansa 1500 , Bugatti EB 118 , Citroën M 35 , DKW F 1 , Gutbrod Superior , Hanomag 2/10 PS , Horch 12 , Lamborghini 350 GT , Lancia Dilambda , Lincoln Zephyr , Oldsmobile Toronado , 411 , Golf und Käfer"
+    },
+    {
+      "status": "bestehend",
+      "museum": "DDR-Museum Dargen / Usedom",
+      "place": "Dargen",
+      "description": "Autos und Motorräder, Schwerpunkt osteuropäische Marken",
+      "cars_exhibited": "58",
+      "as_of": "2019",
+      "notable_cars": "Aro 24, AWZ P 70 , Dacia 1300 und 1310 , FSM Syrena 105, FSO Polonez und Warszawa , IFA F 8 und F 9 , mehrere Lada und Moskwitsch , Polski Fiat 125p und 126p , SAS-965 , SAS-968 , Škoda Octavia , Tatra 603-2 und 613 , Trabant P 60 und Velorex Dreirad"
+    },
+    {
+      "status": "bestehend",
+      "museum": "PS-Speicher",
+      "place": "Einbeck",
+      "description": "Autos und Motorräder in der Ausstellung im Hauptgebäude. Abseits gelegen gibt es weitere Sammlungen für Automobile, Kleinwagen, Motorräder, Nutzfahrzeuge und Luxusfahrzeuge (deren Fahrzeuge sind in dieser Tabelle nicht enthalten)",
+      "cars_exhibited": "57",
+      "as_of": "2014",
+      "notable_cars": "AC Petite , Adler 8/15 PS, Bond Minicar , Brütsch Mopetta , Champion 400 und Ch-2 , Fend Flitzer , Fuldamobil N-2 und S-7 , Glas Isar , Hanomag 2/10 PS , Hansa 1700, Horch 8 , IFA F 9 , Kroboth Allwetterroller , Mochet CM 125 Y, Opel 1,2 Liter , Panhard & Levassor Type B1/B2 , Rovin D 4, SAS-965 , Vespa 400 , Victoria Spatz und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automobilsammlung Volkswagen Osnabrück",
+      "place": "Osnabrück",
+      "description": "Werksmuseum mit Autos der ehemaligen Karmann-Sammlung, Besichtigung nur im Rahmen einer Veranstaltung",
+      "cars_exhibited": "57",
+      "as_of": "2013",
+      "notable_cars": "Adler Diplomat 1937, DKW Sonderklasse 1953, Hanomag Partner 1951, Karmann SUC, Volkswagen Karmann-Ghia Prototyp 1953, Typ 3 Karmann-Ghia 1968 und SP 2"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zündmagnet Wurzen",
+      "place": "Wurzen",
+      "description": "Sammlung von Autos und Motorrädern mit Schwerpunkt auf Auto Union",
+      "cars_exhibited": "57",
+      "as_of": "2022",
+      "notable_cars": "Audi 225 , 920 und Front , DKW 4=8 , F 5 , F 7 und F 8 , Horch 670 , 780 , 830 , 851, 853, 855 und 951 , Magnet Selbstfahrer, Phänomobil , Polyphon , Stoewer 10/50 PS, Wanderer W 8 , W 22 , W 23 , W 24 , W 25 , W 26 und W 40"
+    },
+    {
+      "status": "bestehend",
+      "museum": "automobile welt eisenach",
+      "place": "Eisenach",
+      "description": "Autos, Schwerpunkt Dixi, EMW und Wartburg",
+      "cars_exhibited": "56",
+      "as_of": "2022",
+      "notable_cars": "Austin 7 , BMW 3/15 , 3/20 , 309 , 320 und 328 , Dixi 3/15 PS, 6/24 PS, 9/40 PS, R 8 6/14 PS und R 9 8/21 PS, EMW 321 , 325 , 327 und 340-2 , IFA F 9 , Melkus RS 1000 und Wartburg-Motorwagen 1899"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Kleinwagen Oldtimersammlung St. Ingbert",
+      "place": "St. Ingbert",
+      "description": "Kleinwagen und Motorroller, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "55",
+      "as_of": "2009",
+      "notable_cars": "AWS Shopper , Bond Minicar Mk. A , Fuldamobil NWF 200 , Goggomobil TS 250 Coupé 1964, Gutbrod Superior , Heinkel Kabine , Inter Kabinenroller, Kleinschnittger F 125 , Kover , Lloyd Alexander TS , Maico MC 500/4 , NSU Wankel-Spider , NSU-Fiat Weinsberg Coupé, Rolux , Rovin , Spatz , Trojan 200 Kabinenroller, Vignale Gamine und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Curioseum",
+      "place": "Willingen - Usseln",
+      "description": "auch Autos",
+      "cars_exhibited": "55",
+      "as_of": "2019",
+      "notable_cars": "Arola 14, AWS Shopper , Biscúter , Casalini Sulky, Diavolino , Ferves Ranger, Flipper I, Fuldamobil S-7 , Heinkel Kabine 1957, mehrere Mini Comtesse und Mochet , Norsjö , Reliant Regal 1969, Steinwinter Junior 50, Velorex , Victoria Spatz 1957 und Willam A 3 1972"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Vehikelsammlung Eppelheim",
+      "place": "Eppelheim",
+      "description": "Autos, Motorräder und Versehrtenfahrzeuge, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "54",
+      "as_of": "2010",
+      "notable_cars": "Albrecht Behindertenfahrzeug 1953, Amphicar 770 , Bond Bug 700 ES , Brütsch Mopetta 1958, Champion 400 1951, Frisky Family Three, Fuldamobil N-2 1953, Grewe & Schulte-Derne S 54 1954, Hurst 250 1951, Kleinschnittger F 125 1951, mehrere Meyra , Mochet CM 1951, P. Vallée Chantecler, Petri + Lehr Typ 57, Rovin D 2 1948, Scootacar , Siata Spring, Velorex 16/350 1968, Vignale Gamine 1969 und Westfalia Lizenz Meyra Behindertenfahrzeug"
+    },
+    {
+      "status": "bestehend",
+      "museum": "BMW Museum",
+      "place": "München",
+      "description": "Werksmuseum mit Autos, Schwerpunkt BMW",
+      "cars_exhibited": "54",
+      "as_of": "2018",
+      "notable_cars": "BMW 3/15 PS , 315/1 , 328 , 507 , 1500 , 2002 , 3.0 CS , Isetta , M 1 , Z 1 , Z 3 und Z 8"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Renault Museum Philipp",
+      "place": "Sinsheim",
+      "description": "Fahrzeuge von Renault und Alpine , nur für Gruppen nach Vereinbarung geöffnet",
+      "cars_exhibited": "52",
+      "as_of": "2018",
+      "notable_cars": "A 106 , A 108 , A 110 , A 310 und V6 , Dinalpin 1971, Renault 4 , 4 CV , 5 , 6 , 8 , 10 , 12 , 14 , 16 , 17 , 18 , 25 , Alliance , Avantime , Clio , Colorale , Dauphine , Espace , Floride , Frégate , Fuego , Laguna , Primaquatre , Spider , Type AI , Type AX , Type KZ und Type NN"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Mazda-Museum Augsburg",
+      "place": "Augsburg",
+      "description": "Autos von Mazda",
+      "cars_exhibited": "48",
+      "as_of": "2018",
+      "notable_cars": "Autozam AZ-1 , Eunos Cosmo , Mazda 1000 , 121 , 323 , 616 , 626 , 929 , Bongo , Chantez , Cosmo , Luce , MX-3 , MX-5 , RX-2 , RX-3 , RX-4 , RX-7 , RX-8 und Pathfinder"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum d. kleine Lemgoer",
+      "place": "Lemgo",
+      "description": "Autos, Schwerpunkt Porsche",
+      "cars_exhibited": "48",
+      "as_of": "2016",
+      "notable_cars": "BMW 315/1 1934, Porsche 356 , 597 Jagdwagen , 911 , 912 , 924 und 928 und VW-Porsche 914/6 1969"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Walters Oldtimer",
+      "place": "Knittlingen",
+      "description": "Autos, Motorräder, Traktoren",
+      "cars_exhibited": "46",
+      "as_of": "2022",
+      "notable_cars": "Adler Trumpf Junior , Aero 18 , Auto Union 1000 , BMW Isetta , Borgward Isabella , Citroën Ami 6 , Ford Taunus , Fram-King , Goggomobil , Heinkel Kabine , Lloyd 600 , NSU Prinz , Petri & Lehr Krankenfahrstuhl, Renault Dauphine , Simca 5 und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Dr. Carl Benz",
+      "place": "Ladenburg",
+      "description": "Autos, Schwerpunkt Benz und Mercedes-Benz",
+      "cars_exhibited": "46",
+      "as_of": "2025",
+      "notable_cars": "Amilcar Type CC 1921, Benz 6/18 PS 1921, 8/20 PS 1914, 10/30 PS 1914, 14/30 PS 1910, Modell 1 1886, Velo 1898 und Victoria 1893, C. Benz Söhne 8/25 PS 1924, Lux 1901, Mercedes-Benz 170 H 1937, 170 S 1950 und 600 1967, Sears K 1906 und Stoewer 8/32 PS 1923"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimermuseum Zollernalb",
+      "place": "Hechingen",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "45",
+      "as_of": "2018",
+      "notable_cars": "Alfa Romeo Giulia, Alpine A 110 , Bentley Mark VI , Cadillac DeVille Cabriolet 1970, Chevrolet Impala 1960, DKW F 7 , Ford 12 M , Mercedes-Benz W 15 Cabriolet, NSU Wankel Spider , Opel Ascona A , Renault Caravelle , Rolls-Royce Phantom I und VW Fridolin"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automobil- und Spielzeugmuseum Nordsee",
+      "place": "Norden",
+      "description": "Autos",
+      "cars_exhibited": "41",
+      "as_of": "2006",
+      "notable_cars": "Albar Jet 1978, Bitter CD 1977, Glas 2600 V8 1966, Hillman Minx 1946, Kelmark GT Coupé 1973, Oakland Six 1928, Puma GT-V Coupé 1992 und Riley 12/4 HP 1935"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Automuseum",
+      "place": "Langenburg",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "38",
+      "as_of": "2018",
+      "notable_cars": "Alvis 12/60 HP 1931, Baker 1901, DKW F 5 , Hanomag 2/10 PS , Lancia Lambda , Riley 9 HP Monaco 1935, Sizaire-Naudin 1910 und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Da Capo Oldtimermuseum & Eventhalle",
+      "place": "Leipzig",
+      "description": "Autos",
+      "cars_exhibited": "38",
+      "as_of": "2011",
+      "notable_cars": "Buick Special 1958, Cadillac De Ville 1968, EMW 340 , Erskine 51 1928, GAZ M-21 Wolga 1965, IFA F 8 , mehrere Lincoln , Packard Clipper 1953 und Praga Piccolo 1933"
+    },
+    {
+      "status": "bestehend",
+      "museum": "PACE Automobil Museum",
+      "place": "Dortmund",
+      "description": "Autos und Rennwagen",
+      "cars_exhibited": "37",
+      "as_of": "2024",
+      "notable_cars": "Cadillac Fleetwood , Chevrolet Caprice , Dodge Viper , Ferrari Monza SP , Ford Mustang , Lamborghini Aventador , Talbot-Matra Murena , Toyota Supra und VW Golf I von Artz"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeug- und Technikmuseum Alte Feuerwache",
+      "place": "Ibbenbüren",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "37",
+      "as_of": "2022",
+      "notable_cars": "AWS Shopper , BMW Isetta , BSA Scout 1938, Chevrolet Corvette , Goggomobil , Mercedes-Benz 190 SL , MG B , Opel Ascona A , Rolls-Royce Silver Shadow , Triumph TR 3 und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Kraftwagen + Krafträder",
+      "place": "Satteldorf -Ellrichshausen",
+      "description": "Autos und Motorräder, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "36",
+      "as_of": "2003",
+      "notable_cars": "BMW 3/15 PS , 315/1, 501 , 600 und 700 , Kleinschnittger F 125 , Mercedes-Benz 170 S und 190 SL , NSU Sport-Prinz , Spatz und VW 411"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Verkehrsmuseum Karlsruhe",
+      "place": "Karlsruhe",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "34",
+      "as_of": "2018",
+      "notable_cars": "Adler 5/9 PS, Bergmann/SAF Liliput 4 PS 1904, Mercedes-Benz 500 K , NAG 10/40 PS Typ C 4 1924 und Tatra 57 1938"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer Museum Rügen",
+      "place": "Prora auf Rügen",
+      "description": "Technikmuseum",
+      "cars_exhibited": "34",
+      "as_of": "2004",
+      "notable_cars": "BMW 328 1938, Chevrolet Impala 1960, DeSoto 1947, Dixi 3/15 PS 1928, EMW 340-2 1952, Ford Köln 1933, GAZ-12 ZIM 1957, IFA F 8 und F 9 , Lotus Elite 1974 und Whippet 1930"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Blaulichtmuseum Beuster",
+      "place": "Beuster",
+      "description": "Polizeiautos",
+      "cars_exhibited": "33",
+      "as_of": "2016",
+      "notable_cars": "GAZ-13 Tschaika , GAZ M-21 Wolga , GAZ-24 Wolga GAZ-69 , Lada 1600, LuAZ-967 , Trabant P 50 , Volvo 245 und Wartburg 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Wanner",
+      "place": "Weil im Schönbuch",
+      "description": "Autos, Schwerpunkt Mercedes-Benz, und Motorräder",
+      "cars_exhibited": "31",
+      "as_of": "2010",
+      "notable_cars": "BMW 502 , Borgward Isabella 1957, Goggomobil 1959, Mercedes-Benz 300 1959, Opel P 4 1935, Seat 850 , Steinwinter 250 L 1975 und Trojan Kabinenroller"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Nossen",
+      "place": "Nossen",
+      "description": "Autos, Schwerpunkt Renault",
+      "cars_exhibited": "30",
+      "as_of": "2022",
+      "notable_cars": "AHK Bugatti , Austin A125 , Austin-Healey Sprite , Dacia 1300 1974, Excalibur Series III , Hanomag 4/23 PS Typ N 63 1931, Renault Caravelle , Fuego , Monaquatre , Monastella und Rodéo , SAS-965 1967, Simca Aronde 1957, Studebaker Dictator 1928 und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Mitsubishi Museum",
+      "place": "Rettenberg",
+      "description": "Autos der Marke Mitsubishi",
+      "cars_exhibited": "30",
+      "as_of": "2018",
+      "notable_cars": "Mitsubishi 3000 GT , Celeste , Colt , Cordia , Debonair , Diamante , Eclipse , FTO , Galant , Lancer , Pajero , Sapporo , Sigma , Space Star , Space Wagon , Starion und Tredia"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Auto- und Spielzeugmuseum Boxenstop",
+      "place": "Tübingen",
+      "description": "Autos, Schwerpunkt Sport- und Rennwagen, und Spielsachen",
+      "cars_exhibited": "30",
+      "as_of": "2018",
+      "notable_cars": "Austin-Healey 100/6 BN 1956, Ferrari 250 GT 1960, Lister 1957–1959, Lotus Eleven 1957, Maserati 4 CL, MG TD 1950, Morgan Threewheeler 1933 und Porsche 906 1966"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Erwin-Hymer-Museum",
+      "place": "Bad Waldsee",
+      "description": "Autos, Wohnwagen und Wohnmobile",
+      "cars_exhibited": "29",
+      "as_of": "2012",
+      "notable_cars": "Borgward Isabella Coupé 1960, DKW F 8 1939, Dornier Delta Prototyp 1955, Edsel Ranger 1958, Goggomobil T 250 1967, Lamborghini Espada 1969, NSU Ro 80 1969, Opel Kadett 1938, Praga Piccolo 1939 und Volvo 244 1978"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Rosengart-Museum",
+      "place": "Bedburg",
+      "description": "Autos der Marke Rosengart",
+      "cars_exhibited": "29",
+      "as_of": "2021",
+      "notable_cars": "Rosengart Ariette 1952, LR 2, LR 4, LR 4 N 2, LR 4 PL, LR 44, LR 49, LR 505, LR 539 und LR 70"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Trabiparadies Kölleda",
+      "place": "Kölleda",
+      "description": "Autos der Marke Trabant",
+      "cars_exhibited": "29",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , Trabant 600 , 601 und 1.1"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Technikmuseum",
+      "place": "Berlin",
+      "description": "Technikmuseum",
+      "cars_exhibited": "28",
+      "as_of": "2016",
+      "notable_cars": "Amphicar 770 , Colani GT 1964, De Dion-Bouton Type E , Grade 4/16 PS 1922, Rumpler Tropfen-Auto 1923, Slaby-Beringer 1921 und Zündapp Janus 1958"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer-Museum Guben",
+      "place": "Guben",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "28",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , Bentley 4 ½ Litre , BMW Isetta , Dixi 3/15, DKW F 7 , EMW 327 und 340 , IFA F 8 und F 9 , Jaguar E-Type , XK 120 und XK 8 , Opel 1,2 Liter , Peugeot Typ 172 , Škoda 130 , VW Typ 4 und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad- und Kleinwagenausstellung in Brand",
+      "place": "Haundorf -Brand",
+      "description": "Autos, Schwerpunkt Kleinwagen, und Motorräder",
+      "cars_exhibited": "27",
+      "as_of": "2013",
+      "notable_cars": "AWS Shopper , BMW Isetta , Fuldamobil N-2 , S-4 und S-7 , Glas Isar , Gutbrod Superior , Heinkel Kabinenroller, Kleinschnittger F 125 , Lion-Peugeot 1913, Maico MC 500/4 , Meyra 25 1958, Velorex und Zündapp Janus 1958"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Verkehrsmuseum Dresden",
+      "place": "Dresden",
+      "description": "Technikmuseum",
+      "cars_exhibited": "26",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , Baker Electric 1910, EMW 340-2 1952, Framo Piccolo 1935, Goliath Pionier , Phänomobil , Pilot 6/30 PS 1926, Röhr 8 13/75 PS Typ F 1933, Schöche Dampfwagen Nr. 1 , Simson-Supra 8/40 PS Typ So 1925 und Wanderer Prototyp 1904"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Ringwerk",
+      "place": "Nürburg",
+      "description": "Rennsportmuseum am Nürburgring mit einigen Pkw",
+      "cars_exhibited": "26",
+      "as_of": "2019",
+      "notable_cars": "Alfa Romeo 1900 , Bentley 6 ½ Litre , Dino 246 GT, Ford Granada , Lancia Aurelia und OM 665 SS"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motormuseum Öhringen",
+      "place": "Öhringen",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "26",
+      "as_of": "2018",
+      "notable_cars": "Aston Martin DB2/4 1958, Bentley R-Type 1953, BMW 503 1957, Borgward Hansa 2400 1956, Cadillac 62 1949, Delahaye Type 135 MS 1948, Hotchkiss Antheor 1951, Maserati 3500 GT 1960, Packard Clipper 1946, Talbot-Lago Record T 26 1949 und Triumph 2000 1951"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeugmuseum Suhl",
+      "place": "Suhl",
+      "description": "einige Autos, mehr Motorräder",
+      "cars_exhibited": "26",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , BMW 3/20 1932, Dixi 3/15 1928, EMW 327 und 340 , Hotzenblitz Elektrowagen, Melkus RS 1000 , Opel 4/8 PS , Simson Supra 8/40 PS und 18/90 PS, Wanderer W 52 , Wartburg 311 und 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Halle 77",
+      "place": "Dortmund",
+      "description": "Autos und Motorräder, Schwerpunkt Fahrzeugtuning",
+      "cars_exhibited": "24",
+      "as_of": "2024",
+      "notable_cars": "Alfa Romeo 75 , Audi 50 , BMW 02 , Ford Sierra , Lada , Lancia Delta , Opel Ascona , Manta , Olympia Rekord , Omega und Rekord P 2 , VW Golf I und Scirocco I"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Das Andere Museum der 50er und 60er Jahre",
+      "place": "Horrheim",
+      "description": "Autos und Gegenstände der 1950er und 1960er Jahre",
+      "cars_exhibited": "24",
+      "as_of": "2010",
+      "notable_cars": "AWS Shopper , DKW Junior de Luxe 1962, Ford FK 1000 Kleinbus 1960, mehrere Goggomobile , Lloyd Arabella, NSU 1200 C 1970 und SAS-965 1968"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Meininger Zweirad Museum",
+      "place": "Meiningen",
+      "description": "Fahrzeuge der Deutschen Volkspolizei (DDR), wenige Autos und 115 Motorräder",
+      "cars_exhibited": "24",
+      "as_of": "2010",
+      "notable_cars": "GAZ-69 , IFA F 9 , Lada , Moskwitsch , Sachsenring P 3 , UAZ und Wartburg"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Thüringer Kloßmuseum",
+      "place": "Heichelheim",
+      "description": "Regionalmuseum mit einigen Autos",
+      "cars_exhibited": "23",
+      "as_of": "2024",
+      "notable_cars": "Barkas B 1000 , EMW 340 , IFA P3 , Trabant P 50 , Wartburg 1.3 , 311 , 312 und 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Grafs Oldtimertenne",
+      "place": "Issing bei Vilgertshofen",
+      "description": "Kleinwagen und Motorräder",
+      "cars_exhibited": "23",
+      "as_of": "2010",
+      "notable_cars": "Amphicat 1969–1971, Ardex 1952–1955, AWS Shopper 1974, Bond Minicar 1958, Fuldamobil S-7 , Glas Isar 1961, Goggomobil 1958 und 1961, Hansa 1100 1959, Heinkel Kabinenroller 1958, Kroboth Allwetterroller 1954, mehrere Lloyd , Maico MC 500/4 1957, Victoria Spatz 1957 und Zündapp Janus 1957"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Historische Maschinen & Fahrzeuge",
+      "place": "Leisnig",
+      "description": "auch Autos",
+      "cars_exhibited": "23",
+      "as_of": "2022",
+      "notable_cars": "BMW 3/15 , Citroën 2 CV , City-El , EMW 340 , IFA F 8 und F 9 , Moskwitsch-408 , NSU-Fiat 500, Opel Kadett , Sachsenring P 240 , Škoda Felicia und Octavia , Trabant 601 , VW Käfer und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Irmscher Museum",
+      "place": "Remshalden",
+      "description": "Werksmuseum von Irmscher Automobilbau",
+      "cars_exhibited": "22",
+      "as_of": "2018",
+      "notable_cars": "Irmscher 7, Inspiro und Selectra, Opel Ascona B , Ascona C , Astra H , Commodore A , Commodore B , Corsa A , GT , GT Roadster , Kadett C , Kadett E , Manta B , Monza , Senator und Signum"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Renault Museum Fritz Schweier",
+      "place": "Fellbach -Schmiden",
+      "description": "Fahrzeuge von Renault",
+      "cars_exhibited": "21",
+      "as_of": "2018",
+      "notable_cars": "Alpine A 310 , Renault 4 , 4 CV , 6 , 8 , 14 , 16 , Caravelle , Dauphine , Frégate , Fuego , Juvaquatre , Monaquatre , Primaquatre , Primastella und Vivaquatre"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimermuseum Culitzsch",
+      "place": "Wilkau-Haßlau",
+      "description": "Autos",
+      "cars_exhibited": "21",
+      "as_of": "2022",
+      "notable_cars": "GAZ M-21 Wolga , GAZ-24 Wolga , Horch 853 , Lada 2103 , LuAZ-967 , Polski Fiat 125p , Škoda 100 , Tatra 603 und 613 , Trabant 601 , UAZ-469 , Wartburg 311 und 353 , Zastava 101 und ZIL-115"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum für sächsische Fahrzeuge",
+      "place": "Chemnitz",
+      "description": "Autos, Motorräder und Fahrräder",
+      "cars_exhibited": "20",
+      "as_of": "2022",
+      "notable_cars": "AWZ P 70 , DKW F 1 , F 2 , F 4 , F 5 , F 8 und F 9 , Framo Piccolo, Hataz , Moll Mollmobil, Polymobil , Wanderer W 2 , W 10 und W 11 Feuerwehr 1929"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Central Garage",
+      "place": "Bad Homburg vor der Höhe",
+      "description": "Autos, wechselnde Ausstellung",
+      "cars_exhibited": "19",
+      "as_of": "2024",
+      "notable_cars": "Adler 35 PS, Benz Patent-Motorwagen Victoria , BMW E3 , Brasier und Mercedes-Simplex"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeugmuseum Krackow",
+      "place": "Krackow",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "19",
+      "as_of": "2019",
+      "notable_cars": "AWZ P 70 , Ford Modell T , IFA F 8 , SAS-968 , Škoda 1000 MB , Wartburg 311 und Wolseley 4/44"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Industriekultur",
+      "place": "Nürnberg",
+      "description": "einige Autos, mehr Motorräder",
+      "cars_exhibited": "19",
+      "as_of": "2018",
+      "notable_cars": "BMW 600 1958, Dornier Delta 1954, Faun 6/30 PS Typ K 3 1927, Mars 6/7 PS 1903, mehrere Maurer-Union , Victoria 5 PS Motorwagen 1902, Victoria Spatz und Zündapp Janus 1958"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fränkische Kleinwagensammlung Bittner",
+      "place": "Stopfenheim bei Ellingen",
+      "description": "Kleinwagen",
+      "cars_exhibited": "19",
+      "as_of": "2013",
+      "notable_cars": "BMW 600 und Isetta , Brütsch Mopetta, Fuldamobil S-4 1956, Goggomobil T 250 Limousine und TS 250 Coupé, Heinkel Kabinenroller 1956, Kleinschnittger F 125 1951, Messerschmitt KR 200 Kabinenroller 1956, Meyra 1962, Victoria Spatz 1957 und Zündapp Janus 1957"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Ostdeutsches Fahrzeugmuseum Benneckenstein",
+      "place": "Benneckenstein",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "18",
+      "as_of": "2011",
+      "notable_cars": "Duo , Lada , SAS-965 1966, Škoda 100 , mehrere Trabant , mehrere Wartburg"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zeitwerkstadt",
+      "place": "Frankenberg",
+      "description": "Nutzfahrzeuge, wenig Pkw",
+      "cars_exhibited": "18",
+      "as_of": "2022",
+      "notable_cars": "Barkas B 1000 , Framo LT 200 und Stromer"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automobil-Veteranen-Salon",
+      "place": "Gundelfingen an der Donau",
+      "description": "Autos, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "18",
+      "as_of": "2003",
+      "notable_cars": "Delage Type D.8 S 1932, Georges Irat 4 A 11 CV 1926, Grégoire 132 B 1919, Hispano-Suiza 12–15 HP 1908, Rolland-Pilain RP 1913, Salmson S 4 DA 1935, Talbot M 67 1927, Unic L 61 1925 und Vermorel ZX 1923"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technoseum",
+      "place": "Mannheim",
+      "description": "Landesmuseum für Technik und Arbeit mit einigen Autos",
+      "cars_exhibited": "18",
+      "as_of": "2018",
+      "notable_cars": "Adler Trumpf Junior , Amphicar 770 , BMW Isetta , C. Benz Söhne 8/25 PS 1924, Ford T 1926, Hanomag 2/10 PS , NSU Ro 80 und Trabant 601"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Bob Forstner Stuttgart",
+      "place": "Stuttgart",
+      "description": "Autos von Lamborghini",
+      "cars_exhibited": "18",
+      "as_of": "2018",
+      "notable_cars": "Lamborghini 400 GT , Countach , Diablo , Jalpa , Jarama , LM 002 , Miura und Urraco"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Industriemuseum Chemnitz",
+      "place": "Chemnitz",
+      "description": "Industriemuseum mit einigen Autos",
+      "cars_exhibited": "17",
+      "as_of": "2022",
+      "notable_cars": "DKW 4=8 , F 1 , F 2 , F 5 , F 7 , F 8 und Typ P , Slaby-Beringer , Trabant 601 und Wanderer W 23"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Schwäbisches Bauern- und Technikmuseum",
+      "place": "Eschach",
+      "description": "Technikmuseum",
+      "cars_exhibited": "17",
+      "as_of": "1999",
+      "notable_cars": "BMW 3/15 , Borgward Isabella , Mercedes-Benz 170 V , Opel Olympia und VW 166 Schwimmwagen"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum für historische Maybach-Fahrzeuge",
+      "place": "Neumarkt in der Oberpfalz",
+      "description": "Autos",
+      "cars_exhibited": "17",
+      "as_of": "2010",
+      "notable_cars": "Maybach W 5 1926, SW 35, SW 38 und Zeppelin DS 8"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Geländewagenmuseum",
+      "place": "Boxberg",
+      "description": "Geländewagen",
+      "cars_exhibited": "16",
+      "as_of": "2022",
+      "notable_cars": "GAZ-69 , Horch H 1 , IFA F 9 , P 2 M und P 3 , Land Rover Series , LuAZ-967 , Moskwitsch-410 , Stoewer M 12, Tempo G 1200 und VW Typ 82 Kübelwagen"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automuseum Prototyp",
+      "place": "Hamburg",
+      "description": "Autos, Schwerpunkt Sport- und Rennwagen",
+      "cars_exhibited": "16",
+      "as_of": "2008",
+      "notable_cars": "Borgward Hansa 1500 RS 1954, Dyna-Veritas 1952, Porsche 356 , 597 Jagdwagen , 904 und 911 und WD 1954"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeug- und Technikmuseum Fürstenau",
+      "place": "Boitzenburger Land",
+      "description": "Autos",
+      "cars_exhibited": "15",
+      "as_of": "2019",
+      "notable_cars": "AWZ P 70 , DKW F 8 , GAZ M-21 Wolga , IFA F 9 , SAS-965 und Trabant P 50"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Patina",
+      "place": "Ebersbach an der Fils",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "15",
+      "as_of": "2018",
+      "notable_cars": "Audi 100 , DKW Munga , Mercedes-Benz SLC , Porsche 924 , VW 411 und VW Typ 3"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Sächsisches Feuerwehrmuseum Zeithain",
+      "place": "Zeithain",
+      "description": "Feuerwehrmuseum mit einigen Pkw",
+      "cars_exhibited": "15",
+      "as_of": "2022",
+      "notable_cars": "IFA P 2 M , Lada 2107 , Smart Fortwo , Wartburg 311 und Wartburg 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Trabi Museum Berlin",
+      "place": "Berlin",
+      "description": "mehrere Trabant",
+      "cars_exhibited": "14",
+      "as_of": "2016",
+      "notable_cars": "AWZ P 70 , DKW F 2 , Trabant 1.1 , P 50 und 601"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Hunsrücker Motorroller- und Kleinwagensammlung",
+      "place": "Gemünden",
+      "description": "Kleinwagen und Motorroller",
+      "cars_exhibited": "14",
+      "as_of": "2019",
+      "notable_cars": "FMR KR 200 , Heinkel Kabine , NSU Prinz , Steinwinter 250 L und Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Stammheim",
+      "place": "Kolitzheim - Stammheim am Main",
+      "description": "Militärmuseum mit einigen Pkw",
+      "cars_exhibited": "14",
+      "as_of": "2018",
+      "notable_cars": "DKW Munga , LuAZ-967 , Opel P 4 , Sachsenring P 3 , Trabant 601 , UAZ-469 , VW 82 , 181 und Iltis"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimermuseum Meßkirch",
+      "place": "Meßkirch",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "14",
+      "as_of": "2018",
+      "notable_cars": "BMW 600 1959, Fuldamobil NWF 200 1959, Hanomag 4/23 PS 1931, Morgan Threewheeler 1936, NSU 1200 1968, Schakomobil 1957 und Wanderer W 22 1934"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeugmuseum Staßfurt",
+      "place": "Staßfurt",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "14",
+      "as_of": "2011",
+      "notable_cars": "Duo 1983, Framo -Lieferwagen 1956, Lada 1987, mehrere Trabant und Wartburg"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Rottauer Museum für Fahrzeuge, Wehrtechnik und Zeitgeschichte",
+      "place": "Pocking",
+      "description": "Militärmuseum mit Autos und Motorrädern",
+      "cars_exhibited": "13",
+      "as_of": "2000",
+      "notable_cars": "BMW 325 , Steyr 1500 A und Trabant P 601 Tramp"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Tatra-Galerie Riesebeck",
+      "place": "Angermünde",
+      "description": "Autos der Marke Tatra , Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "12",
+      "as_of": "2019",
+      "notable_cars": "Tatra 12 , 57 , 87 , 600 , 603 , 613 und 700"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Dingolfing",
+      "place": "Dingolfing",
+      "description": "Industrie- und Stadtmuseum mit einigen Pkw",
+      "cars_exhibited": "12",
+      "as_of": "2018",
+      "notable_cars": "5er-Reihe und 6er-Reihe , Glas 1300 GT , 1304 CL , 3000 V8 und Isar , Goggomobil"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Wehrtechnische Studiensammlung Koblenz",
+      "place": "Koblenz",
+      "description": "Militärmuseum mit ein paar Autos",
+      "cars_exhibited": "12",
+      "as_of": "2024",
+      "notable_cars": "DKW Munga , Europa-Jeep , Goliath Jagdwagen Typ 31 , IFA P3 , Stoewer R 180 , VW Iltis , Typ 82 , Typ 166 Schwimmwagen und Typ 181"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technische Sammlung Hochhut",
+      "place": "Frankfurt am Main",
+      "description": "Technikmuseum mit einigen Autos",
+      "cars_exhibited": "11",
+      "as_of": "2011",
+      "notable_cars": "Bergmann/SAF Gaggenau 1898, Citroën 5 CV, De Dion-Bouton 1903, Dixi 3/15 PS Typ DA 1 1928, Goliath Dreirad-Pritschenwagen 1924, Opel 1,8 Liter 1930, Stanley Dampfwagen 1902 und Wanderer W 45 1937"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Kraftfahrzeug- und Technik-Museum Cunewalde",
+      "place": "Cunewalde",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "10",
+      "as_of": "2004",
+      "notable_cars": "Amilcar 1923, BMW 3/15 PS 1932, Horch P 3 1969, Lada 2102 1980, Opel P 4 und Gutbrod Superior 1933"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Westfälisches Feuerwehrmuseum",
+      "place": "Hattingen",
+      "description": "Feuerwehrmuseum mit einigen Pkw",
+      "cars_exhibited": "10",
+      "as_of": "2024",
+      "notable_cars": "Mercedes-Benz /8 , Opel Omega A und Senator , VW Typ 181 und Passat B2"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Opel Oldtimer Konrad Martin",
+      "place": "Stockach",
+      "description": "Fahrzeuge von Opel",
+      "cars_exhibited": "10",
+      "as_of": "2018",
+      "notable_cars": "Opel Admiral 1938, Diplomat B , GT , Kadett C , Kadett E , Kapitän 1950, Olympia 1951 und Speedster"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technikmuseum Kratzmühle",
+      "place": "Kinding",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "9",
+      "as_of": "2001",
+      "notable_cars": "BMW Isetta 1959, Fiat 500 1972, FMR Kabinenroller 1959, NSU Prinz 1972, Opel 1,2 Liter 1934 und Piccolo 5 PS 1904"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Motorradmuseum",
+      "place": "Neckarsulm",
+      "description": "Autos, Schwerpunkt NSU , und Motorräder",
+      "cars_exhibited": "9",
+      "as_of": "2010",
+      "notable_cars": "De-Dion-Bouton-Motordreirad 1899, Messerschmitt Kabinenroller und NSU 5/15 PS , 8/24 PS , Prinz , Ro 80 , TT und Wankel-Spider"
+    },
+    {
+      "status": "bestehend",
+      "museum": "DDR-Museum Pirna",
+      "place": "Pirna",
+      "description": "DDR-Museum mit einigen Autos",
+      "cars_exhibited": "9",
+      "as_of": "2022",
+      "notable_cars": "Lada 2101 , Škoda 120 , Trabant 600 und 601 , Wartburg 311 und 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "MAC – Museum Art & Cars",
+      "place": "Singen",
+      "description": "Autos und Kunst",
+      "cars_exhibited": "9",
+      "as_of": "2018",
+      "notable_cars": "Audi Sport quattro , BMW i 8 , Bugatti Type 35 , 5 CV , Lancia Fulvia , Porsche 911 und Rolls-Royce Phantom I"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Historische Motorräder Harsewinkel",
+      "place": "Harsewinkel",
+      "description": "einige Autos, mehr Motorräder",
+      "cars_exhibited": "8",
+      "as_of": "2015",
+      "notable_cars": "Auto Union 1000 Coupé , Hille Motordreirad 1898, Seat 600 und Trabant P 50"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Umspannwerk Recklinghausen",
+      "place": "Recklinghausen",
+      "description": "Technikmuseum mit einigen Autos",
+      "cars_exhibited": "8",
+      "as_of": "2019",
+      "notable_cars": "Mini-El , Pöhlmann und VW Golf I Citystromer"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Industriemuseum Brandenburg an der Havel",
+      "place": "Brandenburg an der Havel",
+      "description": "Autos der Marke Brennabor",
+      "cars_exhibited": "7",
+      "as_of": "2016",
+      "notable_cars": "Brennabor 8/24 PS Typ P 1920, Brennaborette 3 PS 1908–1911 und Juwel 6 10/45 PS Typ B 1930"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer- und Fahrzeugmuseum Engen",
+      "place": "Engen",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "7",
+      "as_of": "2018",
+      "notable_cars": "Ford Modell T 1925, Opel Rekord C Taxi von Vogt 1967, Porsche 911 , Renault Type NN und Volvo PV 544 1963"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum der Hamelner Automobilgeschichte",
+      "place": "Hameln",
+      "description": "Autos",
+      "cars_exhibited": "7",
+      "as_of": "2021",
+      "notable_cars": "Colibri 3,5 PS 1908, Selve 8/32 PS 1921 und Sperber 6/18 PS 1911–1912"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer-Atelier",
+      "place": "Sandersdorf",
+      "description": "Autos",
+      "cars_exhibited": "7",
+      "as_of": "2022",
+      "notable_cars": "Citroën Traction Avant , Excalibur Series III und Mercedes-Benz 190 SL"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Internationales Feuerwehrmuseum Schwerin",
+      "place": "Schwerin",
+      "description": "Feuerwehrmuseum mit einigen Pkw",
+      "cars_exhibited": "7",
+      "as_of": "2019",
+      "notable_cars": "Audi 100 , Trabant 601 , VW Typ 181 und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technisches Landesmuseum",
+      "place": "Wismar",
+      "description": "Technikmuseum mit einigen Autos",
+      "cars_exhibited": "7",
+      "as_of": "2004",
+      "notable_cars": "EMW 340-2 , IFA F 8 und F 9 , Wartburg 311 , 312-5 und 353 W"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer-Museum Herbert Schmidt",
+      "place": "Nuthetal -Bergholz-Rehbrücke",
+      "description": "einige Autos, mehr Motorräder, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "6",
+      "as_of": "2004",
+      "notable_cars": "EMW 327/2 1954, Mercedes-Benz 230 1936, NSU-Fiat 1100 1938 und Wanderer W 22 1934"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer im Stall",
+      "place": "Bredstedt",
+      "description": "Autos, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "6",
+      "as_of": "2006",
+      "notable_cars": "DKW 3=6 1956, Ego 1922, Kleinschnittger F 125 und Mercedes-Benz 12/55 PS Typ 300 1926"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer- und Technikmuseum Perleberg",
+      "place": "Perleberg",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "6",
+      "as_of": "2019",
+      "notable_cars": "Adler Trumpf Junior , IFA F 8 , Trabant P 50 und Wartburg 311"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimermuseum Groß Raden",
+      "place": "Sternberg -Groß Raden",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "6",
+      "as_of": "2004",
+      "notable_cars": "Chevrolet 1930, Ford A 1928, IFA F 8 , Škoda 1000MB 1968 und Wartburg 311 1958"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Feuerwehrmuseum Welzow",
+      "place": "Welzow",
+      "description": "Feuerwehrmuseum mit einigen Autos",
+      "cars_exhibited": "6",
+      "as_of": "2025",
+      "notable_cars": "ARO 240, Wartburg 1.3 und 353"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad-Auto-Nostalgie-Museum",
+      "place": "Eschershausen",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "5",
+      "as_of": "2014",
+      "notable_cars": "Auto Union 1000 , Ford Taunus (P 4) , Mercedes-Benz 190 SL und Opel Olympia Rekord"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Historisches Museum Hannover",
+      "place": "Hannover",
+      "description": "Stadtmuseum mit einigen Autos und Motorrädern",
+      "cars_exhibited": "5",
+      "as_of": "2008",
+      "notable_cars": "BMW Isetta 1956, Hanomag 1,3 Liter 1939 und Hawa Elektrowagen 1922"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zeppelin Museum",
+      "place": "Friedrichshafen",
+      "description": "Technikmuseum mit wenigen Autos",
+      "cars_exhibited": "4",
+      "as_of": "2018",
+      "notable_cars": "Gaylord Gladiator 1953 und Maybach Zeppelin DS 8 1938"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad- und Technikmuseum Großschönau",
+      "place": "Großschönau",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "4",
+      "as_of": "2025",
+      "notable_cars": "Adler 4 PS 1902, Peter & Moritz , Phänomen 10/30 PS und Phänomobil"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Historisches Museum",
+      "place": "Berlin",
+      "description": "unter anderem drei Autos",
+      "cars_exhibited": "3",
+      "as_of": "2016",
+      "notable_cars": "Maurer-Union , Trabant P 50 und VW Käfer"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Unimog-Museum",
+      "place": "Gaggenau",
+      "description": "Viele Unimog , wenig Pkw",
+      "cars_exhibited": "3",
+      "as_of": "2023",
+      "notable_cars": "Gaggenau Type D 1909, Liliput 1904 und Orient-Express 1897"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Ober-Ramstadt",
+      "place": "Ober-Ramstadt",
+      "description": "einige Autos",
+      "cars_exhibited": "3",
+      "as_of": "2018",
+      "notable_cars": "HAG-Gastell 5/25 PS 1925–1927, Röhr 8 und Röhr Junior 6/30 PS 1933–1935"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Garage du Pont",
+      "place": "Potsdam",
+      "description": "Autos",
+      "cars_exhibited": "3",
+      "as_of": "2016",
+      "notable_cars": "Citroën 2 CV und Simca 8 Deho 1939"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum Zinkhütter Hof",
+      "place": "Stolberg",
+      "description": "Industriemuseum mit einigen Pkw",
+      "cars_exhibited": "3",
+      "as_of": "2021",
+      "notable_cars": "Cudell 1901, Fafnir 1911 und Streetscooter (Prototyp) 2011"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Schloss Augustusburg",
+      "place": "Augustusburg",
+      "description": "Motorräder, kaum Autos",
+      "cars_exhibited": "2",
+      "as_of": "2022",
+      "notable_cars": "Kayser Motordreirad und Winkler"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Militärhistorisches Museum der Bundeswehr",
+      "place": "Dresden",
+      "description": "Militärmuseum mit einigen Pkw",
+      "cars_exhibited": "2",
+      "as_of": "2022",
+      "notable_cars": "Horch 830 und Stoewer Typ 40"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Vonderau Museum",
+      "place": "Fulda",
+      "description": "auch Autos",
+      "cars_exhibited": "2",
+      "as_of": "2012",
+      "notable_cars": "Fuldamobil S-4 1956 und Fram-King S 7"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Straßenbahnmuseum Halle",
+      "place": "Halle (Saale)",
+      "description": "Straßenbahnen, Autos und Busse",
+      "cars_exhibited": "2",
+      "as_of": "2022",
+      "notable_cars": "GAZ-24 Wolga und Trabant 601 1986"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Sächsisches Nutzfahrzeugmuseum",
+      "place": "Hartmannsdorf",
+      "description": "50 Nutzfahrzeuge, kaum Pkw",
+      "cars_exhibited": "2",
+      "as_of": "2022",
+      "notable_cars": "IFA P 2 M und Trabant 601"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum im Schwedenbau",
+      "place": "Oberndorf am Neckar",
+      "description": "Heimatmuseum mit 2 Autos",
+      "cars_exhibited": "2",
+      "as_of": "2010",
+      "notable_cars": "Mauser 6/24 PS Typ M 7 1926–1927 und Winkler Einspurauto 1921–1927"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad- und Technikmuseum Leiningerland",
+      "place": "Quirnheim",
+      "description": "einige Autos, mehr Motorräder",
+      "cars_exhibited": "2",
+      "as_of": "2010",
+      "notable_cars": "Goggomobil 1964"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Historisches Museum der Stadt Bielefeld",
+      "place": "Bielefeld",
+      "description": "Industriemuseum mit einem Auto",
+      "cars_exhibited": "1",
+      "as_of": "2016",
+      "notable_cars": "Dürkopp ca. 1905"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Unteres Schloss (Greiz)",
+      "place": "Greiz",
+      "description": "Schloss mit Museum und einem Pkw",
+      "cars_exhibited": "1",
+      "as_of": "2022",
+      "notable_cars": "Freia"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Miele-Museum",
+      "place": "Gütersloh",
+      "description": "Miele -Werksmuseum mit einem Auto und einigen Motorrädern",
+      "cars_exhibited": "1",
+      "as_of": "2018",
+      "notable_cars": "Miele K 3 1913"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Museum für Kutschen, Chaisen, Karren",
+      "place": "Heidenheim an der Brenz",
+      "description": "Kutschenmuseum mit einem Auto",
+      "cars_exhibited": "1",
+      "as_of": "2023",
+      "notable_cars": "Daimler Motordroschke"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Michael Schumacher Private Collection",
+      "place": "Köln",
+      "description": "Fahrzeuge des Rennfahrers Michael Schumacher , überwiegend Rennwagen, dazu 1 Pkw",
+      "cars_exhibited": "1",
+      "as_of": "2022",
+      "notable_cars": "Fiat Nuova 500"
+    },
+    {
+      "status": "bestehend",
+      "museum": "N’Ostalgiemuseum",
+      "place": "Leipzig",
+      "description": "DDR-Museum mit einem Auto und einigen Krafträdern",
+      "cars_exhibited": "1",
+      "as_of": "2024",
+      "notable_cars": "Trabant P 50"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Zündapp-Museum Sigmaringen",
+      "place": "Sigmaringen",
+      "description": "Zweiräder und 1 Pkw von Zündapp",
+      "cars_exhibited": "1",
+      "as_of": "2018",
+      "notable_cars": "Zündapp Janus"
+    },
+    {
+      "status": "bestehend",
+      "museum": "Schloss Fachsenfeld",
+      "place": "Aalen",
+      "description": "3 Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Schlepper-, Auto- und Gerätemuseum Hesse",
+      "place": "Aidhausen",
+      "description": "einige Autos, mehr Traktoren, Besichtigung nur nach Vereinbarung",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Agroneum",
+      "place": "Alt Schwerin",
+      "description": "Landwirtschaftsmuseum mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Attendorner Feuerwehr-Museum",
+      "place": "Attendorn",
+      "description": "Feuerwehrmuseum mit einem Auto",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimer- und Techniksammlung",
+      "place": "Augaard bei Sankelmark",
+      "description": "",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "DDR-Museum Berlin",
+      "place": "Berlin",
+      "description": "DDR-Museum mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Polizeihistorische Sammlung (Berlin)",
+      "place": "Berlin",
+      "description": "Polizeiautos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsche Land Rover Sammlung",
+      "place": "Beuron - Neidingen",
+      "description": "Geländewagen von Land Rover",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automobile Zeitzeugen",
+      "place": "Bispingen",
+      "description": "etwa 20 Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Old- und Youngtimer-Museum",
+      "place": "Bötzingen",
+      "description": "etwa 20 Autos und 5 Motorräder",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Kreisagrarmuseum Dorf Mecklenburg",
+      "place": "Dorf Mecklenburg",
+      "description": "Landwirtschaftsmuseum mit einem Auto",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Oldtimerhof Dornburg",
+      "place": "Dornburg",
+      "description": "Autos der Marke Wartburg",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Klima-Lounge Museo CCC",
+      "place": "Eberhardzell",
+      "description": "Autos und Traktoren von Lamborghini",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Rheinisches Feuerwehrmuseum",
+      "place": "Erkelenz - Lövenich",
+      "description": "Feuerwehrmuseum mit mindestens einem Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Bald’s Historische Fahrzeugschau",
+      "place": "Erndtebrück",
+      "description": "Motorräder, Schwerpunkt BMW , mind. 2 Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Feuerwehrmuseum Finsterwalde",
+      "place": "Finsterwalde",
+      "description": "Feuerwehrmuseum mit 3 Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Technikmuseum Freudenberg",
+      "place": "Freudenberg",
+      "description": "Technikmuseum mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "ZF Museum",
+      "place": "Friedrichshafen",
+      "description": "einige Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Deutsches Feuerwehr-Museum",
+      "place": "Fulda",
+      "description": "Feuerwehrmuseum mit 1 Auto",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad-Motoren-Museum",
+      "place": "Ganderkesee - Steinkimmen",
+      "description": "Motorräder, wenig Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Rometsch-Karosserie-Museum",
+      "place": "Hessisch Oldendorf",
+      "description": "Autos mit Karosserien von Rometsch",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Landesfeuerwehrmuseum Mecklenburg-Vorpommern",
+      "place": "Holdorf-Meetzen",
+      "description": "Feuerwehrmuseum mit einigen Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Landesmuseum Koblenz",
+      "place": "Koblenz",
+      "description": "Landesmuseum mit einigen wenigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Kolb-Lollipop-Museum",
+      "place": "Korntal",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Auwärter-Neoplan-Museum",
+      "place": "Landau an der Isar",
+      "description": "Autos und Busse",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Motorrad- und Heimat-Museum",
+      "place": "Lohmar - Wahlscheid",
+      "description": "100 Motorräder, 35 Mopeds, 1 Auto, Schwerpunkt Zündapp",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Industriemuseum Lohne",
+      "place": "Lohne",
+      "description": "Industriemuseum mit mind. 1 Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "BMW Group Classic",
+      "place": "München",
+      "description": "Autos, Besuch nur für Gruppen nach Vereinbarung",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Pinakothek der Moderne",
+      "place": "München",
+      "description": "einige Autos wie den Autonova Fam",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Fahrzeug- und Technikmuseum Neuendorf",
+      "place": "Neuendorf",
+      "description": "Autos und Motorräder",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Heimat- und Technikmuseum Großmehlra",
+      "place": "Großmehlra",
+      "description": "Technikmuseum mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Galeria Auto D’Epoca",
+      "place": "Otzberg -Lengfeld",
+      "description": "italienische Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Feuerwehrmuseum Pasewalk",
+      "place": "Pasewalk",
+      "description": "Feuerwehrmuseum mit einigen Pkw",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Automobil-Park Auwärter",
+      "place": "Pilsting",
+      "description": "Autos und Omnibusse",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "IFA-Sammlung Quilow",
+      "place": "Quilow",
+      "description": "DDR-Fahrzeuge",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Schnauferlstall Ruhpolding",
+      "place": "Ruhpolding",
+      "description": "Motorradmuseum mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Städtisches Museum Schloss Salder",
+      "place": "Salzgitter",
+      "description": "Schloss mit einigen Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Degener Opel Museum",
+      "place": "Schleiden",
+      "description": "Fahrzeuge von Opel",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Erlebnismuseum Winkhausen",
+      "place": "Schmallenberg - Winkhausen",
+      "description": "Landwirtschaftsmuseum mit Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "bestehend",
+      "museum": "Luftfahrtmuseum Wernigerode",
+      "place": "Wernigerode",
+      "description": "Flugzeuge, wenige Autos",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "1. Deutsches Toyota-Museum",
+      "place": "Pocking - Hartkirchen",
+      "description": "1994 eröffnet, stellte über 120 Toyota aus, nach dem Tod des Betreibers ging die Sammlung 2017 an die deutsche Zentrale von Toyota, die einen Großteil der Fahrzeuge in der Toyota Collection ausstellt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Alga",
+      "place": "Sittensen",
+      "description": "Überwiegend Nutzfahrzeuge , die seit 2015 zum PS-Speicher in Einbeck gehören",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Auto- und Motorrad-Museum Pleidelsheim",
+      "place": "Pleidelsheim",
+      "description": "1993 eröffnet, stellte überwiegend Motorräder aus, 2017 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Auto- und Motorradmuseum Endersbach",
+      "place": "Endersbach",
+      "description": "Am 17. April 1976 von Peter Oelschläger eröffnet, stellte es Automobile, Motorräder, Militärfahrzeuge und Flugmotoren aus. Es ist nicht bekannt, wie lange es existierte.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Auto-Museum Hillers",
+      "place": "Hamburg",
+      "description": "1974 (Zweigstelle) eröffnet, 1996 geschlossen. Die Außenstelle Auto-Museum Hillers (Tremsbüttel) war von 1966 bis 1993/94 geöffnet.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Auto-Museum Hillers (Tremsbüttel)",
+      "place": "Tremsbüttel",
+      "description": "1966 (Außenstelle) eröffnet, 1993/94 geschlossen. Die Hauptstelle Auto-Museum Hillers in Hamburg war von 1974 bis 1996 geöffnet.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Auto-Sammlung Gut-Hand",
+      "place": "Aachen",
+      "description": "Heinz Vogel sammelte ab 1960 alte Fahrzeuge und präsentierte sie ab 1968 der Öffentlichkeit. Nach seinem Tod 2016 wurde die Sammlung aufgelöst.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobil-Museum Bremen",
+      "place": "Bremen",
+      "description": "1977 eröffnet, 1978 geschlossen, darauf folgte 1980 das Automuseum Asendorf",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobil-Museum Dortmund",
+      "place": "Dortmund",
+      "description": "1999 eröffnet und Ende 2022 geschlossen. Es stellte Autos und Motorräder aus.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobil-Oldtimer-Museum",
+      "place": "Bad Mergentheim",
+      "description": "1984 war es geöffnet und 1998 wurde es nur noch unter Vorbehalt genannt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobilbaumuseum",
+      "place": "Eisenach",
+      "description": "1994 in den Räumen einer Sparkasse eröffnet, zeigte Fahrzeuge aus Eisenach, besonders Serienautos von Wartburg , in den 1990er oder 2000er Jahren geschlossen, Sammlung ging an die Automobile welt eisenach",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobile Trabant Ausstellung",
+      "place": "Zwickau",
+      "description": "2002 eröffnet, Schwerpunkt Trabant , 2017 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobiles und technisches Museum Berendes",
+      "place": "Bergheim",
+      "description": "1999 eröffnet und 2011 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobilmuseum Dresden",
+      "place": "Dresden",
+      "description": "2003 eröffnet, Schwerpunkt Fahrzeuge aus der DDR , 2005 geschlossen, Fahrzeuge an das DDR-Museum Zeitreise in Radebeul abgegeben",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Engstingen",
+      "place": "Engstingen",
+      "description": "1987 eröffnet, präsentierte Autos und Motorräder, 2024 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automobilmuseum von Fritz B. Busch",
+      "place": "Wolfegg",
+      "description": "1973 von Fritz B. Busch eröffnet, 2016 geschlossen und viele Fahrzeuge an das Auto & Traktor Museum in Uhldingen-Mühlhofen abgegeben. Das Automuseum Wolfegg stellt nun Fahrzeuge im ehemaligen Gebäude aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Asendorf",
+      "place": "Asendorf",
+      "description": "1980 eröffnet, von 2010 bis 2011 vorübergehend geschlossen, seit 2021 offensichtlich aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Bad Rothenfelde",
+      "place": "Bad Rothenfelde",
+      "description": "1975 eröffnet, zwischen 1992 und 1996 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Bad Sassendorf",
+      "place": "Bad Sassendorf",
+      "description": "1994 eröffnet, Schwerpunkt Kleinwagen, etwa 2004 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Burgau",
+      "place": "Burgau",
+      "description": "1974 eröffnet, Autos und Motorräder ausgestellt, 1991 altersbedingt geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Hohenstein",
+      "place": "Hohenstein",
+      "description": "1974 eröffnet, stellte 50 Fahrzeuge aus, 1983 oder später geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Ibbenbüren",
+      "place": "Ibbenbüren",
+      "description": "1984 eröffnet, 1997 geschlossen. Das Automuseum Melle gilt als Nachfolgemuseum.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Nettelstedt",
+      "place": "Nettelstedt",
+      "description": "Etwa 1968 eröffnet, 1972 geschlossen, viele Fahrzeuge gingen an das Motor Technica Museum Bad Oeynhausen in Bad Oeynhausen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Schloss Salem",
+      "place": "Salem",
+      "description": "1976 eröffnet, stellte Sport- und Rennwagen aus, 1977 noch existent, danach verliert sich die Spur",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Automuseum Störy",
+      "place": "Bockenem - Störy",
+      "description": "1974 eröffnet, 2004 geschlossen, 2012 Fahrzeuge an den PS-Speicher übergeben. War das größte Kleinwagenmuseum der Welt.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Bayerisches Automobil & Motorradmuseum Wolfratshausen",
+      "place": "Wolfratshausen",
+      "description": "1974 hat es existiert, mehr ist bisher nicht bekannt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Borgward-Automobil-Museum",
+      "place": "Neuwied",
+      "description": "1975 eröffnet, stellte Fahrzeuge des Borgward -Konzerns aus, 1996 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Borgward-Sammlung",
+      "place": "Niddatal - Ilbenstadt",
+      "description": "2004 existent, vielleicht auch vorher und nachher, stellte 12 Autos von Borgward aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Bullimuseum Hessisch Oldendorf",
+      "place": "Hessisch Oldendorf",
+      "description": "2009 eröffnet, 2020 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Cadillac Museum Hachenburg",
+      "place": "Hachenburg",
+      "description": "1995 eröffnet, stellte Autos überwiegend von Cadillac aus, am 30. Juni 2022 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Caravan-Museum",
+      "place": "Isny im Allgäu",
+      "description": "für 1982 belegbar, Dethleffs stellte Wohnwagen und Zugwagen aus, einige Fahrzeuge sind nun im Erwin-Hymer-Museum",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Dampf- und Nutzfahrzeug-Museum",
+      "place": "Dissen",
+      "description": "1978 eröffnet, Schwerpunkt Nutzfahrzeuge mit zwei Pkw, zwischen 1997 und 2000 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Das kleine Museum der Oldie-Träume",
+      "place": "Laufenburg - Hochsal",
+      "description": "1997 eröffnet, stellte viele Motorräder und Mopeds sowie zwei Autos aus, 2001 geschlossen. Die Zweiradsammlung war danach in Ühlingen-Birkendorf ausgestellt und nannte sich Das kleine Museum der Oldieträume (ohne Bindestrich)",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "DDR Museum Burg",
+      "place": "Burg",
+      "description": "Etwa 2009 eröffnet, stellte Fahrzeuge und andere Dinge der DDR aus, geschlossen spätestens 2019",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "DDR Museum Döberitz",
+      "place": "Premnitz",
+      "description": "2014 eröffnet, zeigte Dinge und Fahrzeuge aus der DDR, 2023 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "DDR-Museum Zeitreise",
+      "place": "Radebeul",
+      "description": "2006 eröffnet, übernahm die Fahrzeuge vom Automobilmuseum Dresden , 2016 aufgelöst, die Die Welt der DDR in Dresden übernahm viele Fahrzeuge",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Deutsch-Dänischer Freizeitpark Seedorf",
+      "place": "Seedorf",
+      "description": "Freizeitpark mit Automuseum, das von 1975 bis 1977 geöffnet war",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Deutsches Kleinwagenmuseum",
+      "place": "Haßmersheim - Neckarmühlbach",
+      "description": "1984 eröffnet, stellte Kleinwagen aus, wohl vor 1998 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Deutsches Museum",
+      "place": "München",
+      "description": "Technikmuseum, das bis zur Eröffnung der Zweigstelle Verkehrszentrum 2003 auch Autos ausstellte",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Die Welt der DDR",
+      "place": "Dresden",
+      "description": "DDR-Museum mit einigen Pkw, existent von 2017 bis 2023",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Erlebnispark Ziegenhagen",
+      "place": "Ziegenhagen",
+      "description": "1967 gegründeter Erlebnispark, der bis etwa 2019 Autos ausstellte, die nun zum PS-Speicher in Einbeck gehören",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Erlebniswelt Sipplingen",
+      "place": "Sipplingen",
+      "description": "1993 eröffnet, stellte auch Autos und Motorräder aus, etwa 2006 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Fahrzeugmuseum Frankenberg",
+      "place": "Frankenberg",
+      "description": "1996 eröffnet, Schwerpunkt Framo und Barkas , 2019 geschlossen. Viele Fahrzeuge sind nun in der Zeitwerkstadt ausgestellt.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Ferrari-Museum",
+      "place": "Bitburg",
+      "description": "1977 belegbar, stellte Fahrzeuge von Ferrari und weitere Sportwagen am Flugplatz Bitburg aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Kleinwagenmuseum Willsbach",
+      "place": "Willsbach",
+      "description": "1980 eröffnet, stellte Kleinwagen aus, 1982 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Gundelsheimer Oldtimermuseum",
+      "place": "Gundelsheim",
+      "description": "1991 eröffnet, etwa 10 Autos und 32 Motorräder ausgestellt, 2017 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Historische Fahrzeugsammlung",
+      "place": "Hannover",
+      "description": "1980 oder eher von Meyer-Spelbrink und Borgmann eröffnet, rund 30 Autos ausgestellt, 1982 oder später aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Kraxenberger Fahrzeug-Museum",
+      "place": "Moosthenning",
+      "description": "2007 eröffnet, Schwerpunkt Borgward , Glas , Goliath und Lloyd , 2015 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Kulturhistorisches Museum Wurzen",
+      "place": "Wurzen",
+      "description": "Kunstmuseum, das bis 2018 ein Polymobil von 1904 ausstellte",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Luftfahrt- und Technikmuseum Merseburg",
+      "place": "Merseburg",
+      "description": "1996 eröffnet, aufgelöst 2020",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "LVR-Industriemuseum Oberhausen",
+      "place": "Oberhausen",
+      "description": "2001 bis 2002 Sonderausstellung Ford in Fahrt mit 17 Autos von Ford",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "LWL-Museum für Naturkunde",
+      "place": "Münster",
+      "description": "1892 gegründet, 1997 Sonderausstellung von Automobilen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Marta Herford",
+      "place": "Herford",
+      "description": "Kunstmuseum, 2011 Sonderausstellung mit einem Dymaxion-Auto",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Mitteldeutsches Eisenbahn- und Spielzeugmuseum",
+      "place": "Quedlinburg",
+      "description": "Museum für Modelleisenbahnen und Spielzeug, das früher auch einen Pkw vom Kaiser Fahrzeugbau ausstellte",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Motor Technica Museum Bad Oeynhausen",
+      "place": "Bad Oeynhausen",
+      "description": "1973 eröffnet, viele Fahrzeuge vom Automuseum Nettelstedt übernommen, 2007 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Motorradmuseum im Campingpark Heidewald",
+      "place": "Sassenberg",
+      "description": "2004 oder eher eröffnet, stellte Motorräder und auch Auto aus, wohl 2014 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Motorradmuseum Lohmühle",
+      "place": "Kipfenberg - Schambach",
+      "description": "spätestens 1998 eröffnet, stellte 2004 auch Autos aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Motorsportmuseum Hockenheimring",
+      "place": "Hockenheim",
+      "description": "1986 eröffnet, Schwerpunkt Rennwagen und Motorräder , 2022 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Museum für Kleinstwagen der Nachkriegszeit",
+      "place": "Warstein - Belecke",
+      "description": "1976 eröffnet, Klein- und Kleinstwagen ausgestellt, 1979 wegen des Todes des Betreibers geschlossen, erst 2004 oder 2005 wurden die Fahrzeuge an Bruce Weiner für sein Bruce Weiner Microcar Museum verkauft",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Museum historischer und aerodynamischer Fahrzeuge",
+      "place": "Mögglingen",
+      "description": "1989 eröffnet, ein Schwerpunkt aerodynamische Fahrzeuge, 1993 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Museum im Hotel Schanzenberg",
+      "place": "Seeon",
+      "description": "Hotel mit Automuseum, das 10 Autos und 20 Motorräder ausstellte und belegt von 1982 bis 1990 existierte, vielleicht auch schon vorher oder noch danach",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Nostalgie-Museum (Hofdorf)",
+      "place": "Wörth an der Donau - Hofdorf",
+      "description": "1997 eröffnet, kleine Autoausstellung, 2015 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Oldtimer- und Technikmuseum Treuen",
+      "place": "Treuen",
+      "description": "Fahrzeugmuseum mit Schwerpunkt Motorrad, das zumindest 2003 und 2004 existierte",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Oldtimer-Gasse",
+      "place": "Hamburg",
+      "description": "1973 eröffnet, wechselnde Ausstellungen, zwischen 1982 und 1984 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Oldtimer-Museum Volante",
+      "place": "Kirchzarten",
+      "description": "2015 eröffnet, 2020 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Oldtimermuseum des DAVC",
+      "place": "Bötzingen",
+      "description": "2005 eröffnet, 2013 geschlossen und vom Old- und Youngtimer-Museum abgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Oldtimermuseum Mensch und Automobil",
+      "place": "Assmannshausen",
+      "description": "1986 eröffnet, stellte Autos und Motorräder aus, Schließungsjahr unbekannt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Opel Live",
+      "place": "Rüsselsheim",
+      "description": "1999 eröffneter Freizeit- oder Erlebnispark mit Werksbesichtigung, stellte rund 30 Autos von Opel aus, wohl 2001 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Opel-Museum Herne",
+      "place": "Herne",
+      "description": "1990 eröffnet, stellte Opel -Fahrzeuge aus, 2022 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Pekol-Museum",
+      "place": "Oldenburg",
+      "description": "etwa 2006 eröffnet, zeigte Pekol -Busse und Pkw, 2010 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Poddig Automobil-Museum Berlin",
+      "place": "Berlin",
+      "description": "In den 1970er Jahren eröffnet, 1978 geschlossen, viele Fahrzeuge gingen an das Deutsche Technikmuseum in Berlin",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Profil Auto- und Technikmuseum",
+      "place": "Mittelbiberach",
+      "description": "2001 eröffnet, zeigte 20 Autos und weitere Fahrzeuge, 2004 oder 2005 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Raule Automobilmuseum",
+      "place": "Eppstein",
+      "description": "1979 eröffnet, 2003 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Renn- und Sportwagenmuseum von Fritz B. Busch",
+      "place": "Friedrichshafen - Ailingen",
+      "description": "Gehörte zum Automobilmuseum von Fritz B. Busch , in den 1970er Jahren eröffnet, stellte anfangs Autos und später Motorräder aus, 1982 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Roller- und Kleinwagenmuseum Bad Iburg",
+      "place": "Bad Iburg",
+      "description": "1984 eröffnet, 1998 aufgelöst. Viele der Klein- und Kleinstwagen gingen an das Bruce Weiner Microcar Museum .",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Rosso Bianco Collection",
+      "place": "Aschaffenburg",
+      "description": "1987 eröffnet, Schwerpunkt Sport- und Rennwagen, 2006 aufgelöst, viele Fahrzeuge gingen an das Louwman Museum in Den Haag",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Schloss Börnicke",
+      "place": "Börnicke",
+      "description": "Schloss mit Autosammlung, die von frühestens 2003 bis längstens 2016 bestand",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Schloss Dennenlohe",
+      "place": "Unterschwaningen",
+      "description": "Automuseum 2002 eröffnet und 2021 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Schloss Hellenstein",
+      "place": "Heidenheim an der Brenz",
+      "description": "1901 wurde das Heimatmuseum im Schloss eröffnet, spätestens ab 1970 war ein Daimler von 1896 ausgestellt, der seit 1987 im neuen Museum für Kutschen, Chaisen, Karren steht",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Schnauferlstall Burghausen",
+      "place": "Burghausen",
+      "description": "1972 oder 1974 eröffnet, stellte Autos und ein Motorrad aus, 1990 geschlossen wegen Umbau, keine Wiedereröffnung bekannt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Schweriner Marstall",
+      "place": "Schwerin",
+      "description": "stellte von etwa 1997 bis etwa 2009 Fahrzeuge des Technischen Landesmuseums aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Siemens Forum",
+      "place": "München",
+      "description": "Firmenmuseum von Siemens, das ab spätestens 1982 ein Auto der Marke Protos ausstellte",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Speedtreibhaus",
+      "place": "Eschenfelden",
+      "description": "2015 eröffnet, 2021 geschlossen, 2024 aufgelöst.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Stoewer-Museum",
+      "place": "Wald-Michelbach",
+      "description": "2002 eröffnet, Schwerpunkt Stoewer -Produkte, 2019 aufgelöst und an das Museum für Technik und Verkehr in Stettin verkauft",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Taximuseum",
+      "place": "Bad Tölz",
+      "description": "2005 im Aufbau, stellte überwiegend Taxis aus, 2012 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Technik- und Verkehrsmuseum Stade",
+      "place": "Stade",
+      "description": "1983 eröffnet, 2012 geschlossen, Museumsbestand an Louis Eilers Stahlbau in Hannover verkauft",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Technik-Modell-Museum Rügen",
+      "place": "Samtens",
+      "description": "2002 eröffnet, zeigte 12.000 Modelle und ein paar Autos, seit Ende 2018 Anzeichen von Schließung",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Technik-Museum Kassel",
+      "place": "Kassel",
+      "description": "2010 eröffnet, 2012 Sonderausstellung Fahrzeuge von Ernst Neumann-Neander",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Technikum Mülheim an der Ruhr",
+      "place": "Mülheim an der Ruhr",
+      "description": "2013 eröffnet, Verbindung zu Tengelmann , stellte 30 Autos aus, 2020 aufgelöst",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Trabiparadies Weberstedt",
+      "place": "Weberstedt",
+      "description": "2006 eröffnet, stellte Trabant aus, 2015 geschlossen, Trabiparadies Kölleda folgte 2016",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Verkehrsmuseum Berlin",
+      "place": "Berlin-Schöneberg",
+      "description": "von 1964 bis 1970 belegbar, stellte Fahrzeuge zu Lande, zu Wasser, auf Schienen und in der Luft aus",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Wartburg-Automobilmuseum",
+      "place": "Eisenach",
+      "description": "1967 eröffnet, Standort Wartburgpavillon , zeigte Fahrzeuge aus Eisenach, besonders Wartburg und Prototypen , in den 1990er Jahren geschlossen, Sammlung ging an die Automobile welt eisenach",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Westfalia-Museum",
+      "place": "Rheda-Wiedenbrück",
+      "description": "Werksmuseum von Westfalia mit Wohnmobilen und Autos, 1979 eröffnet und 2009 geschlossen",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Zeitreise Hohenfichte",
+      "place": "Leubsdorf",
+      "description": "Museum für Modelleisenbahnen, Motorräder, Automobile und Spielzeug, seit mindestens 2017 geschlossen.",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    },
+    {
+      "status": "ehemalig",
+      "museum": "Zweiradmuseum Stefan Klinkenberg",
+      "place": "Berlin-Kreuzberg",
+      "description": "seit 1987 als Motorradmuseum existent, 1998 waren auch zwei Pkw ausgestellt",
+      "cars_exhibited": "",
+      "as_of": "",
+      "notable_cars": ""
+    }
+  ],
+  "meta": {
+    "title": "Automuseen in Deutschland - Free Download",
+    "description": "Bestehende und ehemalige Automuseen in Deutschland mit Ort, Beschreibung und Anzahl ausgestellter Pkw. Contains 287 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Automuseen in Deutschland | ListBase",
+    "seo_description": "Download Automuseen in Deutschland — 287 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 287 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
