@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-22T02:30:13.296Z",
-  "total_datasets": 657,
-  "total_records": 1901552,
+  "generated": "2026-12-23T02:28:07.006Z",
+  "total_datasets": 658,
+  "total_records": 1901575,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -4028,6 +4028,32 @@
         "xlsx": {
           "name": "de-at-traditionelle-lebensmittel_DE.xlsx",
           "size": 23112
+        }
+      }
+    },
+    {
+      "id": "de-biergaerten-muenchen",
+      "name": "Biergärten in München",
+      "category": "food",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "plätze",
+        "lage",
+        "brauerei",
+        "anmerkungen"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5600,
+      "files": {
+        "csv": {
+          "name": "de-biergaerten-muenchen_DE.csv",
+          "size": 1956
+        },
+        "xlsx": {
+          "name": "de-biergaerten-muenchen_DE.xlsx",
+          "size": 8053
         }
       }
     },

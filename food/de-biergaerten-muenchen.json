@@ -1,0 +1,212 @@
+{
+  "id": "de-biergaerten-muenchen",
+  "name": "Biergärten in München",
+  "title": "Biergärten in München",
+  "description": "Bekannte Biergärten in München mit Anzahl der Plätze, Lage, Brauerei und Anmerkungen.",
+  "category": "food",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "plätze",
+      "label": "PläTze",
+      "type": "number"
+    },
+    {
+      "key": "lage",
+      "label": "Lage",
+      "type": "string"
+    },
+    {
+      "key": "brauerei",
+      "label": "Brauerei",
+      "type": "string"
+    },
+    {
+      "key": "anmerkungen",
+      "label": "Anmerkungen",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Augustiner-Keller",
+      "plätze": "5000",
+      "lage": "Maxvorstadt",
+      "brauerei": "Augustiner",
+      "anmerkungen": "Eigentümer ist die Augustiner-Bräu"
+    },
+    {
+      "name": "Augustiner Schützengarten",
+      "plätze": "2500",
+      "lage": "Obersendling",
+      "brauerei": "Augustiner",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Aumeister",
+      "plätze": "2500",
+      "lage": "im Nordteil des Englischen Gartens",
+      "brauerei": "Hofbräu",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Biergarten am Chinesischen Turm",
+      "plätze": "7000",
+      "lage": "Chinesischer Turm im Englischen Garten",
+      "brauerei": "Hofbräu",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Die Fasanerie",
+      "plätze": "1700",
+      "lage": "Hartmannshofer Park",
+      "brauerei": "Hofbräu",
+      "anmerkungen": "Seit 2023 geschlossen."
+    },
+    {
+      "name": "Biergarten Zum Flaucher",
+      "plätze": "2500",
+      "lage": "direkt an der Isar in Sendling",
+      "brauerei": "Löwenbräu",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Franziskanergarten",
+      "plätze": "2300",
+      "lage": "Trudering",
+      "brauerei": "Löwenbräu, Spaten, Franziskaner",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Gasthof Hinterbrühl",
+      "plätze": "1000",
+      "lage": "Hinterbrühl, Thalkirchen",
+      "brauerei": "Augustiner",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Hirschau",
+      "plätze": "1700",
+      "lage": "im Nordteil des Englischen Gartens",
+      "brauerei": "Löwenbräu",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Königlicher Hirschgarten",
+      "plätze": "8000",
+      "lage": "Neuhausen-Nymphenburg",
+      "brauerei": "Augustiner, Tegernseer Spezial, König Ludwig Dunkel",
+      "anmerkungen": "größter Biergarten Münchens"
+    },
+    {
+      "name": "Hofbräukeller",
+      "plätze": "2100",
+      "lage": "Wiener Platz",
+      "brauerei": "Hofbräu",
+      "anmerkungen": "davon 400 Plätze bedient, besteht seit 1892"
+    },
+    {
+      "name": "Hopfengarten",
+      "plätze": "1300",
+      "lage": "Westpark",
+      "brauerei": "Löwenbräu",
+      "anmerkungen": "besteht seit 1983"
+    },
+    {
+      "name": "Leiberheim",
+      "plätze": "2500",
+      "lage": "Waldperlach",
+      "brauerei": "Brauerei Erharting",
+      "anmerkungen": "wiederaufgebaut nach dem Zweiten Weltkrieg"
+    },
+    {
+      "name": "Löwenbräukeller",
+      "plätze": "2000",
+      "lage": "Maxvorstadt",
+      "brauerei": "Löwenbräu",
+      "anmerkungen": "besteht seit 1883"
+    },
+    {
+      "name": "Menterschwaige",
+      "plätze": "2000",
+      "lage": "Harlaching",
+      "brauerei": "Augustiner",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Michaeligarten",
+      "plätze": "2400",
+      "lage": "Ostpark",
+      "brauerei": "Löwenbräu",
+      "anmerkungen": "besteht seit 1979"
+    },
+    {
+      "name": "Nockherberg",
+      "plätze": "4000",
+      "lage": "Au-Haidhausen",
+      "brauerei": "Paulaner",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Rosengarten",
+      "plätze": "1500",
+      "lage": "Westpark",
+      "brauerei": "Paulaner",
+      "anmerkungen": "Im Sommer 2023 geschlossen"
+    },
+    {
+      "name": "Seehaus",
+      "plätze": "2500",
+      "lage": "Englischer Garten",
+      "brauerei": "Paulaner",
+      "anmerkungen": "direkt am Kleinhesseloher See"
+    },
+    {
+      "name": "Taxisgarten",
+      "plätze": "1500",
+      "lage": "Gern",
+      "brauerei": "Hofbräu",
+      "anmerkungen": ""
+    },
+    {
+      "name": "Waldheim",
+      "plätze": "2500",
+      "lage": "Großhadern, Waldheim 1",
+      "brauerei": "Hacker-Pschorr",
+      "anmerkungen": ""
+    },
+    {
+      "name": "See-Biergarten Lerchenau",
+      "plätze": "1200",
+      "lage": "Lerchenauer See",
+      "brauerei": "Spaten, Franziskaner",
+      "anmerkungen": "besteht seit 2012, Betrieb wurde 2018 eingestellt"
+    },
+    {
+      "name": "Biergarten am Viktualienmarkt",
+      "plätze": "1000",
+      "lage": "Viktualienmarkt",
+      "brauerei": "Augustiner, Hofbräu, Spaten, Hacker-Pschorr, Paulaner, Löwenbräu",
+      "anmerkungen": "besteht seit 1970"
+    }
+  ],
+  "meta": {
+    "title": "Biergärten in München - Free Download",
+    "description": "Bekannte Biergärten in München mit Anzahl der Plätze, Lage, Brauerei und Anmerkungen. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Biergärten in München | ListBase",
+    "seo_description": "Download Biergärten in München — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
