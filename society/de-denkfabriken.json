@@ -1,0 +1,736 @@
+{
+  "id": "de-denkfabriken",
+  "name": "Deutsche Denkfabriken",
+  "title": "Deutsche Denkfabriken",
+  "description": "Denkfabriken (Think Tanks) in Deutschland mit Bundesland, Standort, Gründungsjahr und Themenbereich.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 85,
+  "columns": [
+    {
+      "key": "denkfabrik",
+      "label": "Denkfabrik",
+      "type": "string"
+    },
+    {
+      "key": "bundesland",
+      "label": "Bundesland",
+      "type": "string"
+    },
+    {
+      "key": "standort",
+      "label": "Standort",
+      "type": "string"
+    },
+    {
+      "key": "gründung",
+      "label": "GrüNdung",
+      "type": "number"
+    },
+    {
+      "key": "bereich",
+      "label": "Bereich",
+      "type": "string"
+    },
+    {
+      "key": "anmerkung",
+      "label": "Anmerkung",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denkfabrik": "Agora Energiewende",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2012",
+      "bereich": "Energiewende",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Aktionsgemeinschaft Soziale Marktwirtschaft",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Tübingen",
+      "gründung": "1953",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Alfried Krupp von Bohlen und Halbach-Stiftung",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Essen",
+      "gründung": "1968",
+      "bereich": "Wissenschaft, Kultur",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Arbeitsgruppe Alternative Wirtschaftspolitik",
+      "bundesland": "Bremen",
+      "standort": "",
+      "gründung": "1975",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Aspen Institute Deutschland",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1974",
+      "bereich": "Transatlantismus",
+      "anmerkung": "affiliiert mit dem Aspen Institute in Washington, D.C."
+    },
+    {
+      "denkfabrik": "Atlantik-Brücke",
+      "bundesland": "Berlin",
+      "standort": "Friedrichshain-Kreuzberg",
+      "gründung": "1952",
+      "bereich": "Transatlantismus",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Atlantische Initiative",
+      "bundesland": "Berlin",
+      "standort": "Steglitz-Zehlendorf",
+      "gründung": "2004",
+      "bereich": "Transatlantismus",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "August Bebel Institut",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1947",
+      "bereich": "Demokratie",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Bayerische Akademie Ländlicher Raum",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "1988",
+      "bereich": "Vertretung des ländlichen Raums",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Bayerisches Forschungsinstitut für Digitale Transformation",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "2018",
+      "bereich": "Digitale Transformation",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Berlin-Institut für Bevölkerung und Entwicklung",
+      "bundesland": "Berlin",
+      "standort": "Charlottenburg-Wilmersdorf",
+      "gründung": "2000",
+      "bereich": "Demografie",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Bertelsmann Stiftung",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Gütersloh",
+      "gründung": "1977",
+      "bereich": "gesellschaftliche Teilhabe an Politik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Bildungswerk für Heimat und nationale Identität",
+      "bundesland": "Sachsen",
+      "standort": "Dresden",
+      "gründung": "2005",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der Heimat (früher NPD). Seit 2015 ohne Aktivitäten."
+    },
+    {
+      "denkfabrik": "Bundesakademie für Sicherheitspolitik",
+      "bundesland": "Berlin",
+      "standort": "Pankow",
+      "gründung": "1992",
+      "bereich": "Sicherheitspolitik",
+      "anmerkung": "Dienststelle im Geschäftsbereich des BMVg"
+    },
+    {
+      "denkfabrik": "Candid Foundation",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2014",
+      "bereich": "Internationale Beziehungen",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Center für Monitoring, Analyse und Strategie",
+      "bundesland": "Berlin",
+      "standort": "Charlottenburg-Wilmersdorf",
+      "gründung": "2021",
+      "bereich": "Bekämpfung von Desinformation",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Centre for Humanitarian Action",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2018",
+      "bereich": "humanitäre Hilfe",
+      "anmerkung": "bis 2021 Teil der Maecenata Stiftung, seither eigenständig"
+    },
+    {
+      "denkfabrik": "Centrum für angewandte Politikforschung",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "1995",
+      "bereich": "Politikwissenschaft",
+      "anmerkung": "affiliiert mit dem Geschwister-Scholl-Institut der LMU München"
+    },
+    {
+      "denkfabrik": "Centrum für Hochschulentwicklung",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Gütersloh",
+      "gründung": "1994",
+      "bereich": "Hochschulreformen",
+      "anmerkung": "affiliiert mit Bertelsmann Stiftung und Stiftung zur Förderung der Hochschulrektorenkonferenz"
+    },
+    {
+      "denkfabrik": "Clausewitz Netzwerk für strategische Studien",
+      "bundesland": "Hamburg",
+      "standort": "Altona",
+      "gründung": "2009",
+      "bereich": "Sicherheitspolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Deutsche Bank Research",
+      "bundesland": "",
+      "standort": "",
+      "gründung": "",
+      "bereich": "Wirtschaft",
+      "anmerkung": "affiliiert mit der Deutschen Bank AG"
+    },
+    {
+      "denkfabrik": "Deutsche Gesellschaft für Auswärtige Politik",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1955",
+      "bereich": "Internationale Beziehungen, Sicherheitspolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Deutsche Gesellschaft für Personalführung",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1952",
+      "bereich": "Personalführung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Ecolog-Institut",
+      "bundesland": "Niedersachsen",
+      "standort": "Lüneburg",
+      "gründung": "1991",
+      "bereich": "Angewandte Nachhaltigkeitsforschung",
+      "anmerkung": "Außenstellen in Hannover und Bugewitz"
+    },
+    {
+      "denkfabrik": "EHI Retail Institute",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Köln",
+      "gründung": "1951",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Europäische Stabilitätsinitiative",
+      "bundesland": "Berlin",
+      "standort": "Friedrichshain-Kreuzberg",
+      "gründung": "1999",
+      "bereich": "Europäische Einigung",
+      "anmerkung": "Außenstellen in Brüssel, Istanbul und Wien"
+    },
+    {
+      "denkfabrik": "Evangelische Akademie Loccum",
+      "bundesland": "Niedersachsen",
+      "standort": "Rehburg-Loccum",
+      "gründung": "1946",
+      "bereich": "Gesellschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Evangelische Akademie Tutzing",
+      "bundesland": "Bayern",
+      "standort": "Tutzing",
+      "gründung": "1947",
+      "bereich": "Politik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Förderstiftung Konservative Bildung und Forschung",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "2000",
+      "bereich": "Bildung",
+      "anmerkung": "etablierte 2012 die neurechte Bibliothek des Konservatismus"
+    },
+    {
+      "denkfabrik": "Forum Ökologisch-Soziale Marktwirtschaft",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Köln",
+      "gründung": "1994",
+      "bereich": "Wirtschaft, Klimaschutz",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Friedrich-Ebert-Stiftung",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1925, 1954",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der SPD"
+    },
+    {
+      "denkfabrik": "Friedrich-Naumann-Stiftung für die Freiheit",
+      "bundesland": "Brandenburg",
+      "standort": "Potsdam",
+      "gründung": "1958",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der FDP"
+    },
+    {
+      "denkfabrik": "German Institute for Defence and Strategic Studies",
+      "bundesland": "Hamburg",
+      "standort": "Altona",
+      "gründung": "2018",
+      "bereich": "Sicherheitspolitik",
+      "anmerkung": "im Geschäftsbereich des BMVg"
+    },
+    {
+      "denkfabrik": "German Institute of Development and Sustainability",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Bonn",
+      "gründung": "1964",
+      "bereich": "Internationale Entwicklungspolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "German Institute for Global and Area Studies",
+      "bundesland": "Hamburg",
+      "standort": "Hamburg-Mitte",
+      "gründung": "1964",
+      "bereich": "Internationale Entwicklungen",
+      "anmerkung": "Mitglied der Leibniz-Gemeinschaft, Außenstelle in Berlin"
+    },
+    {
+      "denkfabrik": "Global Bridges",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2010",
+      "bereich": "Völkerverständigung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Gunda-Werner-Institut",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2007",
+      "bereich": "Geschlechterpolitik",
+      "anmerkung": "affiliiert mit der parteinahen Stiftung der Grünen, der Heinrich-Böll-Stiftung"
+    },
+    {
+      "denkfabrik": "Hamburger Institut für Sozialforschung",
+      "bundesland": "Hamburg",
+      "standort": "Eimsbüttel",
+      "gründung": "1984",
+      "bereich": "Politikwissenschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Hanns-Seidel-Stiftung",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "1966",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der CSU"
+    },
+    {
+      "denkfabrik": "Haus Rissen Hamburg",
+      "bundesland": "Hamburg",
+      "standort": "Altona",
+      "gründung": "1954",
+      "bereich": "Internationale Politik, Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Heinrich-Böll-Stiftung",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1996",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der Grünen"
+    },
+    {
+      "denkfabrik": "Initiative Neue Soziale Marktwirtschaft",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2000",
+      "bereich": "Wirtschaft",
+      "anmerkung": "affiliiert mit dem Institut der deutschen Wirtschaft"
+    },
+    {
+      "denkfabrik": "Initiativkreis Ruhr",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Essen",
+      "gründung": "1989",
+      "bereich": "Strukturwandel im Ruhrgebiet",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut Arbeit und Technik",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Gelsenkirchen",
+      "gründung": "1988",
+      "bereich": "Wirtschaft",
+      "anmerkung": "affiliiert mit Westfälischer Hochschule Gelsenkirchen Bocholt Recklinghausen und Ruhr-Universität Bochum"
+    },
+    {
+      "denkfabrik": "Institut der deutschen Wirtschaft",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Köln",
+      "gründung": "1951",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für den öffentlichen Sektor",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2005",
+      "bereich": "öffentliche Verwaltung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für Dokumentologie und Editorik",
+      "bundesland": "Berlin",
+      "standort": "Marzahn-Hellersdorf",
+      "gründung": "2006",
+      "bereich": "Digital Humanities",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für Europäische Politik",
+      "bundesland": "Berlin",
+      "standort": "Charlottenburg-Wilmersdorf",
+      "gründung": "1959",
+      "bereich": "Europäische Einigung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für Klimaschutz, Energie und Mobilität",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2009",
+      "bereich": "Umweltrecht",
+      "anmerkung": "Außenstelle in Greifswald, unabhängiges Forschungsinstitut an der Universität Greifswald"
+    },
+    {
+      "denkfabrik": "Institut für Medien- und Kommunikationspolitik",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Köln",
+      "gründung": "2005",
+      "bereich": "Kommunikationswissenschaft, Politikwissenschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für Ökologie und Politik",
+      "bundesland": "Hamburg",
+      "standort": "Altona",
+      "gründung": "1989",
+      "bereich": "Umweltpolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für sozial-ökologische Forschung",
+      "bundesland": "Hessen",
+      "standort": "Frankfurt am Main",
+      "gründung": "1989",
+      "bereich": "Umweltpolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Institut für Staatskirchenrecht der Diözesen Deutschlands",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Bonn",
+      "gründung": "1970",
+      "bereich": "Kirchenrecht",
+      "anmerkung": "affiliiert mit dem Verband der Diözesen Deutschlands"
+    },
+    {
+      "denkfabrik": "Institut Solidarische Moderne",
+      "bundesland": "Berlin",
+      "standort": "Friedrichshain-Kreuzberg",
+      "gründung": "2010",
+      "bereich": "Politik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Interface – Tech analysis and policy ideas for Europe",
+      "bundesland": "Berlin",
+      "standort": "Neukölln",
+      "gründung": "2008",
+      "bereich": "Internet",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Jenaer Allianz",
+      "bundesland": "",
+      "standort": "",
+      "gründung": "2008",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Jüdische Akademie",
+      "bundesland": "Hessen",
+      "standort": "Frankfurt am Main",
+      "gründung": "2026 (geplant)",
+      "bereich": "Jüdische Bildung",
+      "anmerkung": "affiliiert mit dem Zentralrat der Juden in Deutschland"
+    },
+    {
+      "denkfabrik": "Konrad-Adenauer-Stiftung",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1955",
+      "bereich": "Politik",
+      "anmerkung": "parteinahe Stiftung der CDU"
+    },
+    {
+      "denkfabrik": "Leipziger Kreis",
+      "bundesland": "Sachsen",
+      "standort": "Leipzig",
+      "gründung": "2005",
+      "bereich": "Kunst",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Loccumer Initiative kritischer Wissenschaftlerinnen und Wissenschaftler",
+      "bundesland": "Niedersachsen",
+      "standort": "Hannover",
+      "gründung": "1995",
+      "bereich": "Politikwissenschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Ludwig-Erhard-Stiftung",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Bonn",
+      "gründung": "1967",
+      "bereich": "Politik, Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Naturwald Akademie",
+      "bundesland": "Schleswig-Holstein",
+      "standort": "Lübeck",
+      "gründung": "2016",
+      "bereich": "Waldschutz",
+      "anmerkung": "weitere Standorte in Berlin und Hamburg"
+    },
+    {
+      "denkfabrik": "Netzwerk Plurale Ökonomik",
+      "bundesland": "Berlin",
+      "standort": "",
+      "gründung": "2007",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "The New Institute",
+      "bundesland": "Hamburg",
+      "standort": "Eimsbüttel",
+      "gründung": "2020",
+      "bereich": "Gesellschaftswandel",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Öko-Institut",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Freiburg",
+      "gründung": "1977",
+      "bereich": "Ökologie",
+      "anmerkung": "Außenstellen in Darmstadt und Berlin"
+    },
+    {
+      "denkfabrik": "Progressives Zentrum",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2007",
+      "bereich": "Europäische Integration, Demokratie",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Project for Democratic Union",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "2013",
+      "bereich": "Europäische Integration",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Republik21",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "2021",
+      "bereich": "Freiheit",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Roman Herzog Institut",
+      "bundesland": "Bayern",
+      "standort": "München",
+      "gründung": "2002",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Staats- und Wirtschaftspolitische Gesellschaft",
+      "bundesland": "Hamburg",
+      "standort": "Hamburg-Mitte",
+      "gründung": "1962",
+      "bereich": "Politik",
+      "anmerkung": "wird vom Hamburger Verfassungsschutz als „gesichert rechtsextremistisch“ beobachtet"
+    },
+    {
+      "denkfabrik": "Stiftung Arbeit und Umwelt",
+      "bundesland": "Niedersachsen",
+      "standort": "Hannover",
+      "gründung": "2001",
+      "bereich": "Wirtschaft",
+      "anmerkung": "Außenstelle in Berlin"
+    },
+    {
+      "denkfabrik": "Stiftung für die Rechte zukünftiger Generationen",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Stuttgart",
+      "gründung": "1997",
+      "bereich": "Generationengerechtigkeit",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Stiftung Marktwirtschaft",
+      "bundesland": "Berlin",
+      "standort": "Tempelhof-Schöneberg",
+      "gründung": "1982",
+      "bereich": "Wirtschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Stiftung Ordnungspolitik",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Freiburg",
+      "gründung": "1999",
+      "bereich": "Ordnungsökonomik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Stiftung Wissenschaft und Politik",
+      "bundesland": "Berlin",
+      "standort": "Charlottenburg-Wilmersdorf",
+      "gründung": "1962",
+      "bereich": "Internationale Beziehungen, Sicherheitspolitik",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Studienzentrum Weikersheim",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Weikersheim",
+      "gründung": "1979",
+      "bereich": "Konservativismus",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Tönissteiner Kreis",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "1958",
+      "bereich": "Jugendförderung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Deutsche Gruppe der Trilateralen Kommission",
+      "bundesland": "Berlin",
+      "standort": "",
+      "gründung": "1973",
+      "bereich": "Internationale Kooperation",
+      "anmerkung": "weitere Standorte in Washington, D.C., Paris und Tokio"
+    },
+    {
+      "denkfabrik": "Veldensteiner Kreis",
+      "bundesland": "Sachsen",
+      "standort": "Dresden",
+      "gründung": "1990",
+      "bereich": "Extremismusforschung",
+      "anmerkung": "affiliiert mit dem Hannah-Arendt-Institut für Totalitarismusforschung (An-Institut der TU Dresden)"
+    },
+    {
+      "denkfabrik": "Vodafone Stiftung Deutschland",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Düsseldorf",
+      "gründung": "2003",
+      "bereich": "digitale Bildung",
+      "anmerkung": "weiterer Standort in Berlin"
+    },
+    {
+      "denkfabrik": "Walter Eucken Institut",
+      "bundesland": "Baden-Württemberg",
+      "standort": "Freiburg",
+      "gründung": "1954",
+      "bereich": "Politikwissenschaft",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Wuppertal Institut für Klima, Umwelt, Energie",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Wuppertal",
+      "gründung": "1990",
+      "bereich": "Nachhaltigkeitsforschung",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Young Initiative on Foreign Affairs and International Relations",
+      "bundesland": "Rheinland-Pfalz",
+      "standort": "Trier",
+      "gründung": "2010",
+      "bereich": "Internationale Beziehungen",
+      "anmerkung": ""
+    },
+    {
+      "denkfabrik": "Zentrum für Entwicklungsforschung",
+      "bundesland": "Nordrhein-Westfalen",
+      "standort": "Bonn",
+      "gründung": "1995",
+      "bereich": "Entwicklungsforschung",
+      "anmerkung": "affiliiert mit der Rheinischen Friedrich-Wilhelms-Universität Bonn"
+    },
+    {
+      "denkfabrik": "Zentrum Liberale Moderne",
+      "bundesland": "Berlin",
+      "standort": "Mitte",
+      "gründung": "2017",
+      "bereich": "Demokratie",
+      "anmerkung": ""
+    }
+  ],
+  "meta": {
+    "title": "Deutsche Denkfabriken - Free Download",
+    "description": "Denkfabriken (Think Tanks) in Deutschland mit Bundesland, Standort, Gründungsjahr und Themenbereich. Contains 85 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Deutsche Denkfabriken | ListBase",
+    "seo_description": "Download Deutsche Denkfabriken — 85 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 85 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

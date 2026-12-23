@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-23T02:28:07.006Z",
-  "total_datasets": 658,
-  "total_records": 1901575,
+  "generated": "2026-12-23T02:28:17.247Z",
+  "total_datasets": 659,
+  "total_records": 1901660,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -15165,6 +15165,33 @@
         "xlsx": {
           "name": "de-bundesminister-fuer-arbeit-und-soziales_DE.xlsx",
           "size": 8157
+        }
+      }
+    },
+    {
+      "id": "de-denkfabriken",
+      "name": "Deutsche Denkfabriken",
+      "category": "society",
+      "record_count": 85,
+      "columns": [
+        "denkfabrik",
+        "bundesland",
+        "standort",
+        "gründung",
+        "bereich",
+        "anmerkung"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 22006,
+      "files": {
+        "csv": {
+          "name": "de-denkfabriken_DE.csv",
+          "size": 9451
+        },
+        "xlsx": {
+          "name": "de-denkfabriken_DE.xlsx",
+          "size": 12035
         }
       }
     },
