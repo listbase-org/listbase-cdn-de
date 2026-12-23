@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-23T02:28:17.247Z",
-  "total_datasets": 659,
-  "total_records": 1901660,
+  "generated": "2026-12-23T02:28:25.834Z",
+  "total_datasets": 660,
+  "total_records": 1902228,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -16753,6 +16753,34 @@
         "xlsx": {
           "name": "de-offshore-windparks_DE.xlsx",
           "size": 10211
+        }
+      }
+    },
+    {
+      "id": "de-rundsteueranlagen",
+      "name": "Rundsteueranlagen in Deutschland",
+      "category": "tech",
+      "record_count": 568,
+      "columns": [
+        "ort",
+        "netzbetreiber",
+        "versorgungsgebiet",
+        "frequenz_hz",
+        "einspeiseebene",
+        "impulsraster",
+        "bemerkung"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 140375,
+      "files": {
+        "csv": {
+          "name": "de-rundsteueranlagen_DE.csv",
+          "size": 43369
+        },
+        "xlsx": {
+          "name": "de-rundsteueranlagen_DE.xlsx",
+          "size": 31355
         }
       }
     },

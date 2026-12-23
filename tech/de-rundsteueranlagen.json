@@ -1,0 +1,5173 @@
+{
+  "id": "de-rundsteueranlagen",
+  "name": "Rundsteueranlagen in Deutschland",
+  "title": "Rundsteueranlagen in Deutschland",
+  "description": "Rundsteueranlagen in Deutschland mit Ort, Netzbetreiber, Versorgungsgebiet, Frequenz und Einspeiseebene.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 568,
+  "columns": [
+    {
+      "key": "ort",
+      "label": "Ort",
+      "type": "string"
+    },
+    {
+      "key": "netzbetreiber",
+      "label": "Netzbetreiber",
+      "type": "string"
+    },
+    {
+      "key": "versorgungsgebiet",
+      "label": "Versorgungsgebiet",
+      "type": "string"
+    },
+    {
+      "key": "frequenz_hz",
+      "label": "Frequenz Hz",
+      "type": "number"
+    },
+    {
+      "key": "einspeiseebene",
+      "label": "Einspeiseebene",
+      "type": "string"
+    },
+    {
+      "key": "impulsraster",
+      "label": "Impulsraster",
+      "type": "string"
+    },
+    {
+      "key": "bemerkung",
+      "label": "Bemerkung",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ort": "Aachen",
+      "netzbetreiber": "ASEAG Energie GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aachen",
+      "netzbetreiber": "Finanzamt Aachen, Camp Eschweiler",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "200",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aachen",
+      "netzbetreiber": "Finanzamt Aachen, de Gete",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aachen",
+      "netzbetreiber": "Finanzamt Aachen, Lager Brand",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "600",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aachen",
+      "netzbetreiber": "Stadtwerke Aachen AG (STAWAG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aalen",
+      "netzbetreiber": "Stadtwerke Aalen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Achern/Baden",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Überlandwerk Achern",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Achim bei Bremen",
+      "netzbetreiber": "Stadtwerke Achim AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ahaus",
+      "netzbetreiber": "Stadtwerke Ahaus GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Albstadt",
+      "netzbetreiber": "Albstadtwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Albstadt",
+      "netzbetreiber": "Elektrizitätswerk Ebingen Gebrüder Haux GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Albstadt",
+      "netzbetreiber": "Elektrizitätswerk Ebingen Gebrüder Haux GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Alpirsbach",
+      "netzbetreiber": "Gebr. Armbruster KG, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Altensteig",
+      "netzbetreiber": "Stadtwerke Altensteig, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Amberg",
+      "netzbetreiber": "Stadtwerke Amberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Annweiler",
+      "netzbetreiber": "Stadtwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ansbach",
+      "netzbetreiber": "Stadtwerke Ansbach",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aschaffenburg",
+      "netzbetreiber": "Stadtwerke Aschaffenburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Attendorn",
+      "netzbetreiber": "Stadtwerke Attendorn GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Augsburg",
+      "netzbetreiber": "Lech-Elektrizitätswerke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "110 kV",
+      "impulsraster": "RWE / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Augsburg",
+      "netzbetreiber": "Stadt Augsburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Aumühle",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Aibling",
+      "netzbetreiber": "Stadtwerke Bad Aibling",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Bergzabern",
+      "netzbetreiber": "Stadtwerke Bad Bergzabern",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Brückenau",
+      "netzbetreiber": "Stadtwerke Bad Brückenau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Dürkheim",
+      "netzbetreiber": "Stadtwerke Bad Dürkheim, Abteilung Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Endorf",
+      "netzbetreiber": "Elektrizitätswerk Stern",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Harzburg",
+      "netzbetreiber": "Stadtwerke Bad Harzburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Herrenalb",
+      "netzbetreiber": "Stadtwerke Bad Herrenalb",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Hersfeld",
+      "netzbetreiber": "Stadtwerke Bad Hersfeld",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Homburg vor der Höhe",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Elektrizitätswerk Bad Homburg",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Landis & Gyr / Versacom",
+      "bemerkung": "LuG: 383 Hz"
+    },
+    {
+      "ort": "Bad Kissingen",
+      "netzbetreiber": "Stadtwerke Bad Kissingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Kreuznach",
+      "netzbetreiber": "Stadtwerke GmbH Bad Kreuznach",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "430",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Lauterberg im Harz",
+      "netzbetreiber": "Stadtwerke Bad Lauterberg im Harz GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Mergentheim",
+      "netzbetreiber": "Stadtwerk Tauberfranken GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Nauheim",
+      "netzbetreiber": "Stadtwerke Bad Nauheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV, 5 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Neustadt an der Saale",
+      "netzbetreiber": "Stadtwerke Bad Neustadt an der Saale",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Oldesloe",
+      "netzbetreiber": "Vereinigte Stadtwerke GmbH",
+      "versorgungsgebiet": "Stadtwerke Bad Oldesloe",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "11,4 kV",
+      "impulsraster": "Ricontic b / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Orb",
+      "netzbetreiber": "Stromversorgung Bad Orb GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Pyrmont",
+      "netzbetreiber": "Stadtwerke Bad Pyrmont",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Reichenhall",
+      "netzbetreiber": "Stadtwerke Bad Reichenhall",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Sachsa",
+      "netzbetreiber": "Stadtwerke Bad Sachsa GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Säckingen",
+      "netzbetreiber": "Stadtwerke Bad Säckingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Salzuflen",
+      "netzbetreiber": "Stadtwerke Bad Salzuflen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Saulgau",
+      "netzbetreiber": "Stadtwerke Saulgau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Sooden-Allendorf",
+      "netzbetreiber": "Stadtwerke Bad Sooden-Allendorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Tölz",
+      "netzbetreiber": "Stadtwerke Bad Tölz",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Wildbad",
+      "netzbetreiber": "Stadtwerke Bad Wildbad",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bad Wörishofen",
+      "netzbetreiber": "Stadtwerke Bad Wörishofen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Baden-Baden",
+      "netzbetreiber": "Stadtwerke Baden-Baden",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": "AEG, L&G: 396 Hz"
+    },
+    {
+      "ort": "Baienfurt",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Elektrizitätswerk Freiherr von König & Co",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Baienfurt",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Staelin’sche Kunst- und Sägemühle AG",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Baiersbronn",
+      "netzbetreiber": "Gemeindewerke Baiersbronn",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Balingen",
+      "netzbetreiber": "G. Stingel KG, Mühle und Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Balingen",
+      "netzbetreiber": "Stadtwerke Balingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Balingen-Frommern",
+      "netzbetreiber": "K. Stotz KG, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bamberg",
+      "netzbetreiber": "Fränkische Licht- und Kraftversorgungs AG Naila",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "232",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bamberg",
+      "netzbetreiber": "Stadtwerke Bamberg Energie- und Wasserversorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bamberg",
+      "netzbetreiber": "Stadtwerke Bamberg Energie- und Wasserversorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Bammental",
+      "netzbetreiber": "Elektrizitätswerk Elsenztal",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bayreuth",
+      "netzbetreiber": "Bayerische Elektrizitäts-Lieferungs-Gesellschaft (BELG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bayreuth",
+      "netzbetreiber": "BEW Bayreuther Energie- und Wasserversorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": "LuG: 198 Hz"
+    },
+    {
+      "ort": "Bayreuth",
+      "netzbetreiber": "E.ON Netz GmbH",
+      "versorgungsgebiet": "Energieversorgung Oberfranken AG (EVO)",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bensheim",
+      "netzbetreiber": "GGEW Gruppen-Gas- und Elektrizitätswerk Bergstraße AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bergisch Gladbach",
+      "netzbetreiber": "RheinEnergie AG",
+      "versorgungsgebiet": "Rheinisch-Bergische Versorgungsgesellschaft mbH (RBV)",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bergisch Gladbach",
+      "netzbetreiber": "RheinEnergie AG",
+      "versorgungsgebiet": "Rheinisch-Bergische Versorgungsgesellschaft mbH (RBV)",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bergisch Gladbach",
+      "netzbetreiber": "RheinEnergie AG",
+      "versorgungsgebiet": "Bergische Licht-, Kraft- und Wasserwerke (BELKAW) GmbH",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Berlin",
+      "netzbetreiber": "Vattenfall Europe AG",
+      "versorgungsgebiet": "Bewag AG",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV, 6 kV",
+      "impulsraster": "Zellweger, Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Berlin",
+      "netzbetreiber": "Vattenfall Europe AG",
+      "versorgungsgebiet": "Energieversorgung Berlin AG (EBAG)",
+      "frequenz_hz": "220",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Biedenkopf",
+      "netzbetreiber": "Stadtwerke Biedenkopf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bielefeld",
+      "netzbetreiber": "Stadtwerke Bielefeld GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "10 kV, 6 kV",
+      "impulsraster": "50 Impulse/30 Sekunden",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bietigheim-Bissingen",
+      "netzbetreiber": "Stadtwerke Bietigheim-Bissingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bitz",
+      "netzbetreiber": "Energie- und Wasserversorgung Bitz GmbH (EWB)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bleckede",
+      "netzbetreiber": "Kraftwerk Bleckede Ludolf Stamer GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Blieskastel",
+      "netzbetreiber": "Stadtwerke Blieskastel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bochum",
+      "netzbetreiber": "Elektrizitätswerkmr - Energie- und Wasserversorgung Mittleres Ruhrgebiet",
+      "versorgungsgebiet": "Stadtwerke Bochum GmbH",
+      "frequenz_hz": "1667",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bogen/Niederbayern",
+      "netzbetreiber": "Stadtwerke Bogen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "291",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bonn",
+      "netzbetreiber": "Stadtwerke Bonn (SWB)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "ZAG 180, Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Borken",
+      "netzbetreiber": "Stadtwerke Borken / Westfalen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "390",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Borken",
+      "netzbetreiber": "Stadtwerke Borken / Westfalen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Borkum",
+      "netzbetreiber": "Stadtwerke Nordseeheilbad Borkum GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Borkum",
+      "netzbetreiber": "Stadtwerke Nordseeheilbad Borkum GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Bovenden",
+      "netzbetreiber": "Gemeindewerke Bovenden",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Bramsche",
+      "netzbetreiber": "Stadtwerke Osnabrück AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Braunlage",
+      "netzbetreiber": "Stadtwerke Braunlage GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bräunlingen",
+      "netzbetreiber": "Städtisches Elektrizitätswerk Bräunlingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Braunschweig",
+      "netzbetreiber": "Braunschweiger Versorgungs-AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "206",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Bredstedt",
+      "netzbetreiber": "Stadtwerke Bredstedt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bremen",
+      "netzbetreiber": "EWE NETZ GmbH",
+      "versorgungsgebiet": "Überlandwerk Nord-Hannover AG (ÜNH)",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bremen",
+      "netzbetreiber": "wesernetz Bremen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "ZAG 180",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bremen",
+      "netzbetreiber": "wesernetz Bremen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bremerhaven",
+      "netzbetreiber": "wesernetz Bremerhaven GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bremervörde",
+      "netzbetreiber": "Stadtwerke Bremervörde GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bretten/Baden",
+      "netzbetreiber": "Stadtwerke Bretten GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bruchsal",
+      "netzbetreiber": "Energie- und Wasserversorgung Bruchsal GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Brühl/Rheinland",
+      "netzbetreiber": "Stadtwerke Brühl GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Brühl/Rheinland",
+      "netzbetreiber": "Stadtwerke Brühl GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Buchholz in der Nordheide",
+      "netzbetreiber": "Stadtwerke Buchholz in der Nordheide GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bühl/Baden",
+      "netzbetreiber": "Stadtwerke Bühl GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bühlerzell",
+      "netzbetreiber": "Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Burtenbach",
+      "netzbetreiber": "Gemeinde-Elektrizitäts- und Wasserwerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Bussmannshausen",
+      "netzbetreiber": "Freiherr Joachim von Hornstein Elektr.- und Sägewerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Butzbach",
+      "netzbetreiber": "EVB Energie und Versorgung Butzbach GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "180",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Buxtehude",
+      "netzbetreiber": "Stadtwerke Gas-, Wasser-, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Calw",
+      "netzbetreiber": "Elektrizitätswerk Calw GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Celle",
+      "netzbetreiber": "Celle-Uelzen Netz GmbH",
+      "versorgungsgebiet": "Stadtwerke Celle GmbH",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Celle",
+      "netzbetreiber": "Celle-Uelzen Netz GmbH",
+      "versorgungsgebiet": "Stromversorgung Osthannover GmbH",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Cham",
+      "netzbetreiber": "Stadtwerke Cham",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Chemnitz",
+      "netzbetreiber": "enviaM Mitteldeutsche Energie AG",
+      "versorgungsgebiet": "Energieversorgung Südsachsen AG",
+      "frequenz_hz": "206",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Clausthal-Zellerfeld",
+      "netzbetreiber": "Stadtwerke Clausthal-Zellerfeld GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Coburg",
+      "netzbetreiber": "Städtische Werke Überlandwerke Coburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Coburg",
+      "netzbetreiber": "Städtische Werke Überlandwerke Coburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "206",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Coesfeld",
+      "netzbetreiber": "Stadtwerke Coesfeld GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Cottbus",
+      "netzbetreiber": "enviaM Mitteldeutsche Energie AG",
+      "versorgungsgebiet": "Energieversorgung Spree-Schwarze Elster AG (ESSAG)",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "ZPA",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Crailsheim",
+      "netzbetreiber": "Stadtwerke Crailsheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dachau",
+      "netzbetreiber": "Stadtwerke Dachau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dahlenburg",
+      "netzbetreiber": "Elektrizitätswerk Dahlenburg AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dahn",
+      "netzbetreiber": "Gemeindeverwaltungen Dahn, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Darmstadt",
+      "netzbetreiber": "HEAG Südhessische Energie AG (HSE)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Darmstadt",
+      "netzbetreiber": "HEAG Versorgungs-AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "500",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Deggendorf",
+      "netzbetreiber": "Stadtwerke Deggendorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Deidesheim",
+      "netzbetreiber": "Stadtwerke Deidesheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Diessen",
+      "netzbetreiber": "Elektrizitätswerk Diessen Stadler GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dillingen an der Donau",
+      "netzbetreiber": "Donau-Stadtwerke Dillingen Lauingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dillingen/Saar",
+      "netzbetreiber": "Stadtwerke Dillingen Saar GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dingolfing",
+      "netzbetreiber": "Stadtwerke Dingolfing",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dinkelsbühl",
+      "netzbetreiber": "Stadtwerke Dinkelsbühl",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dörnigheim",
+      "netzbetreiber": "Firma Honeywell",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dortmund",
+      "netzbetreiber": "RWE AG",
+      "versorgungsgebiet": "VEW Energie AG",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "110 kV, 10 kV, 10 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dotternhausen",
+      "netzbetreiber": "Überlandwerk Eppler GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dreieich",
+      "netzbetreiber": "Stadtwerke Dreieich GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dresden",
+      "netzbetreiber": "Energieversorgung Sachsen Ost (ESAG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Dresden",
+      "netzbetreiber": "Energieversorgung Sachsen Ost (ESAG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Duderstadt",
+      "netzbetreiber": "Eichsfelder Wirtschaftsbetriebe GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Dudweiler",
+      "netzbetreiber": "Stadtwerke Dudweiler",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Duisburg",
+      "netzbetreiber": "Stadtwerke Duisburg AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "ZAG 60/180, Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Düren",
+      "netzbetreiber": "Stadtwerke Düren GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Düsseldorf",
+      "netzbetreiber": "Stadtwerke Düsseldorf AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ebermannstadt",
+      "netzbetreiber": "Stadtwerke Ebermannstadt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eckernförde",
+      "netzbetreiber": "Stadtwerke Eckernförde GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "435",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ehingen/Donau",
+      "netzbetreiber": "Wendelin Maunz GmbH Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eichstätt",
+      "netzbetreiber": "Stadtwerke Eichstätt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Einbeck",
+      "netzbetreiber": "Stadtwerke Einbeck",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eisenach",
+      "netzbetreiber": "Eisenacher Versorgungsbetriebe",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eisenberg",
+      "netzbetreiber": "Verbandsgemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ellwangen/Jagst",
+      "netzbetreiber": "EnBW Ostwürttemberg DonauRies AG (ODR)",
+      "versorgungsgebiet": "Mittelschwäbische Überlandzentrale AG (MÜAG)",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF (modifiziert)",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ellwangen/Jagst",
+      "netzbetreiber": "EnBW Ostwürttemberg DonauRies AG (ODR)",
+      "versorgungsgebiet": "Ueberlandwerk Jagstkreis AG (UJAG)",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF (modifiziert)",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Elmshorn",
+      "netzbetreiber": "Stadtwerke Elmshorn",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eltville am Rhein",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Rheingau Elektrizitätswerke GmbH",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Emden",
+      "netzbetreiber": "Stadtwerke Emden GmbH (SWE)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Emsdetten",
+      "netzbetreiber": "Stadtwerke Emsdetten GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Engen",
+      "netzbetreiber": "Stadtwerke Engen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Ensdorf",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "291",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Epfendorf",
+      "netzbetreiber": "A. Schörnborn KG, Kunstmühle und Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Erding",
+      "netzbetreiber": "SEW Stromversorgungs-GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Erding",
+      "netzbetreiber": "Stadtwerke Erding",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Erlangen",
+      "netzbetreiber": "Erlanger Stadtwerke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "190",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eschwege",
+      "netzbetreiber": "Stadtwerke Eschwege",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "15 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Eschwege",
+      "netzbetreiber": "Stadtwerke Eschwege",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Espelkamp",
+      "netzbetreiber": "Amtsverwaltung Rahden",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Essen",
+      "netzbetreiber": "RWE AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "110 kV, 30 kV, 25 kV, 20 kV, 20 kV, 10 kV, 10 kV",
+      "impulsraster": "RWE",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ettlingen",
+      "netzbetreiber": "Stadtwerke Ettlingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": "zuk. Versacom"
+    },
+    {
+      "ort": "Fellbach",
+      "netzbetreiber": "Stadtwerke Fellbach GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "190",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "EdF",
+      "bemerkung": "mitgesteuert von EnBW"
+    },
+    {
+      "ort": "Feucht",
+      "netzbetreiber": "Gemeindewerke Feucht",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Feuchtwangen",
+      "netzbetreiber": "Stadtwerke Feuchtwangen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": "alt"
+    },
+    {
+      "ort": "Feuchtwangen",
+      "netzbetreiber": "Stadtwerke Feuchtwangen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "zukünftig"
+    },
+    {
+      "ort": "Fischbach",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Flensburg",
+      "netzbetreiber": "Stadtwerke Flensburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "15 kV, 5 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Frankenthal/Pfalz",
+      "netzbetreiber": "Stadtwerke Frankenthal GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Frankfurt am Main",
+      "netzbetreiber": "Mainova AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Frankfurt am Main",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Main-Kraftwerke AG (MKW)",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "RWE",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Frankfurt/Oder",
+      "netzbetreiber": "Oder-Spree-Energieversorgung AG (OSEAG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Frankfurt-Fechenheim",
+      "netzbetreiber": "Firma Casella, Frankfurt-Fechenheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Freiburg im Breisgau",
+      "netzbetreiber": "badenova AG & Co KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Freilassing",
+      "netzbetreiber": "Elektrizitätswerk Freilassing",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Freising",
+      "netzbetreiber": "Freisinger Stadtwerke Versorgungs-GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "keine Angaben",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Freudenstadt",
+      "netzbetreiber": "Stadtwerke Freudenstadt GmbH & Co KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Friedberg/Hessen",
+      "netzbetreiber": "Oberhessische Versorgungsbetriebe AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "180",
+      "einspeiseebene": "(20 kV?)",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Friedrichshafen",
+      "netzbetreiber": "Technische Werke Friedrichshafen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 56",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Friedrichsthal",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fritzlar",
+      "netzbetreiber": "Stadtwerke Fritzlar",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fröndenberg",
+      "netzbetreiber": "Stadtwerke Fröndenberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "30 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fulda",
+      "netzbetreiber": "Überlandwerk Fulda Aktiengesellschaft",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fürstenfeldbruck",
+      "netzbetreiber": "Stadtwerke Fürstenfeldbruck GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fürstenfeldbruck",
+      "netzbetreiber": "Stadtwerke Fürstenfeldbruck GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Furth im Wald",
+      "netzbetreiber": "Stadtwerke Furth im Wald GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3083",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Fürth/Bay.",
+      "netzbetreiber": "infra fürth gmbh",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Füssen",
+      "netzbetreiber": "Elektrizitätswerke Reutte GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gaggenau",
+      "netzbetreiber": "Stadtwerke Gaggenau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gammertingen",
+      "netzbetreiber": "Energie- und Wasserversorg. GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Garbsen",
+      "netzbetreiber": "Stadtwerke Garbsen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "520",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Garding",
+      "netzbetreiber": "Stadtverwaltung Garding, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Garmisch-Partenkirchen",
+      "netzbetreiber": "Gemeindewerke Garmisch-Partenkirchen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Geesthacht",
+      "netzbetreiber": "Stadtwerke Geesthacht GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "oder 325?"
+    },
+    {
+      "ort": "Geesthacht",
+      "netzbetreiber": "Stadtwerke Geesthacht GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "325",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "oder 425?"
+    },
+    {
+      "ort": "Geilenkirchen",
+      "netzbetreiber": "Kreiswerke Heinsberg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Geilenkirchen",
+      "netzbetreiber": "Kreiswerke Heinsberg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Geislingen an der Steige",
+      "netzbetreiber": "Albwerk GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gelnhausen",
+      "netzbetreiber": "Kreiswerke Gelnhausen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gelsenkirchen",
+      "netzbetreiber": "ELE Emscher Lippe Energie GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "25 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gelsenkirchen",
+      "netzbetreiber": "Stadtwerke Gelsenkirchen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Germersheim",
+      "netzbetreiber": "Stadtwerke Germersheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gersweiler",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gevelsberg",
+      "netzbetreiber": "AVU Aktiengesellschaft für Versorgungs-Unternehmen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": "TRA zum 1. Januar 2003 außer Betrieb"
+    },
+    {
+      "ort": "Gießen",
+      "netzbetreiber": "Stadtwerke Gießen AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Glückstadt",
+      "netzbetreiber": "Stadtwerke Glückstadt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Goldbach/Unterfr.",
+      "netzbetreiber": "Elektrizitätswerk Goldbach-Hösbach GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gottmadingen",
+      "netzbetreiber": "Maschinenfabrik Fahr",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Greding",
+      "netzbetreiber": "Raiffeisenbank Greding e.g.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Greven",
+      "netzbetreiber": "Stadtwerke Greven GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gronau, Leine",
+      "netzbetreiber": "Überlandwerk Leinetal GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gronau/Westfalen",
+      "netzbetreiber": "Stadtwerke Gronau GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Groß-Gerau",
+      "netzbetreiber": "Stadtwerke Groß-Gerau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Groß-Gerau",
+      "netzbetreiber": "Überlandwerk Groß-Gerau GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gunzenhausen",
+      "netzbetreiber": "Stadtwerke Gunzenhausen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Güstrow",
+      "netzbetreiber": "Stadtwerke Güstrow",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "375",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Gütersloh",
+      "netzbetreiber": "Stadtwerke Gütersloh GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Haag (Oberbayern)",
+      "netzbetreiber": "Kraftwerke Haag GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hagen, Westfalen",
+      "netzbetreiber": "Mark-E Aktiengesellschaft",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Halle/Saale",
+      "netzbetreiber": "enviaM Mitteldeutsche Energie AG",
+      "versorgungsgebiet": "MEAG Mitteldeutsche Energieversorgung AG",
+      "frequenz_hz": "168",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Halle/Saale",
+      "netzbetreiber": "enviaM Mitteldeutsche Energie AG",
+      "versorgungsgebiet": "MEAG Mitteldeutsche Energieversorgung AG",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Halstenbek/Holstein",
+      "netzbetreiber": "Gemeindewerke Halstenbek",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hamburg",
+      "netzbetreiber": "Stromnetz Hamburg GmbH",
+      "versorgungsgebiet": "Stromnetz Hamburg GmbH",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "110 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hameln",
+      "netzbetreiber": "E.ON Westfalen Weser AG",
+      "versorgungsgebiet": "Elektrizitätswerk Wesertal GmbH",
+      "frequenz_hz": "194",
+      "einspeiseebene": "30 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hameln",
+      "netzbetreiber": "GWS Stadtwerke Hameln GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "494",
+      "einspeiseebene": "10 kV, 6 kV",
+      "impulsraster": "",
+      "bemerkung": "LUG: 500 Hz"
+    },
+    {
+      "ort": "Hanau",
+      "netzbetreiber": "Stadtwerke Hanau GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": "Ankopplung Frequenz-umschaltbar"
+    },
+    {
+      "ort": "Hannover",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "Hann.-Braunschweigische Stromversorgungs AG (HASTRA)",
+      "frequenz_hz": "500",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hannover",
+      "netzbetreiber": "Deutsche Bundesbahn Hannover",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "198",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hannover",
+      "netzbetreiber": "Stadtwerke Hannover AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic b / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Haslach im Kinzigtal",
+      "netzbetreiber": "Stadtwerke Haslach",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Haßfurt",
+      "netzbetreiber": "Stadtwerke Haßfurt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hattorf",
+      "netzbetreiber": "Kali & Salz AG, Werk Hattorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "167",
+      "einspeiseebene": "5 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heide/Holstein",
+      "netzbetreiber": "Stadtwerke Heide",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heidelberg",
+      "netzbetreiber": "Stadtwerke Heidelberg AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "396",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heidelberg",
+      "netzbetreiber": "US-Army",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "5 kV, 20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heidenheim an der Brenz",
+      "netzbetreiber": "Stadtwerke Heidenheim AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heilbronn/Neckar",
+      "netzbetreiber": "Stadtwerke Heilbronn",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Heilbronn/Neckar",
+      "netzbetreiber": "ZEAG Zementwerk Lauffen - Elektrizitätswerk AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "396",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Helgoland",
+      "netzbetreiber": "Versorgungsbetriebe Helgoland GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "6 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Helgoland",
+      "netzbetreiber": "Versorgungsbetriebe Helgoland GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Helmbrechts",
+      "netzbetreiber": "Licht- und Kraftwerke Helmbrechts GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Helmstedt",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "Überland-Zentrale Helmstedt AG (ÜZH)",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "20 kV, 20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Helmstedt",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "Überland-Zentrale Helmstedt AG (ÜZH)",
+      "frequenz_hz": "492",
+      "einspeiseebene": "15 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hengersberg",
+      "netzbetreiber": "Gemeindliche Werke Strom- u. Wasserversorgung",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Herford",
+      "netzbetreiber": "E.ON Westfalen Weser AG",
+      "versorgungsgebiet": "Elektrizitätswerk Minden-Ravensberg GmbH",
+      "frequenz_hz": "167",
+      "einspeiseebene": "30 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Herne",
+      "netzbetreiber": "Elektrizitätswerkmr - Energie- und Wasserversorgung Mittleres Ruhrgebiet",
+      "versorgungsgebiet": "Stadtwerke Herne AG",
+      "frequenz_hz": "291",
+      "einspeiseebene": "10 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Herten/Westfalen",
+      "netzbetreiber": "Hertener Stadtwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Herzogenaurach",
+      "netzbetreiber": "Herzo Werke GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hettenleidelheim",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hilden",
+      "netzbetreiber": "Stadtwerke Hilden GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hindelang",
+      "netzbetreiber": "Elektrizitätswerk Hindelang e.G.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hindelang",
+      "netzbetreiber": "Elektrizitätswerk Hindelang e.G.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hockenheim",
+      "netzbetreiber": "Stadtwerke Hockenheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Hof/Saale",
+      "netzbetreiber": "Stadtwerke Hof/Saale",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hohentengen am Hochrhein",
+      "netzbetreiber": "Gemeindewerke Hohentengen am Hochrhein, Versorgungsbetriebe",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "16 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Höhr-Grenzhausen",
+      "netzbetreiber": "Stadtwerke Höhr-Grenzhausen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Holzkirchen",
+      "netzbetreiber": "Gemeindewerke Holzkirchen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "198",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Homberg (Efze)",
+      "netzbetreiber": "KBG Kraftstrom-Bezugsgenossenschaft Homberg e.g.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Hüfingen",
+      "netzbetreiber": "Stadtwerke Hüfingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Husum/Nordsee",
+      "netzbetreiber": "Stadtwerke Husum GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ilshofen",
+      "netzbetreiber": "Elektrizitätswerk Braunsbach e.G.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ingelheim",
+      "netzbetreiber": "Boehringer Ingelheim KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ingelheim am Rhein",
+      "netzbetreiber": "Rheinhessische Energie- und Wasserversorgungs-GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ingolstadt/Donau",
+      "netzbetreiber": "Stadtwerke Ingolstadt Netze GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Inzell",
+      "netzbetreiber": "Stromversorgung Inzell eG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "297",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Itzehoe",
+      "netzbetreiber": "Stadtwerke Itzehoe GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Jena-Winzerla",
+      "netzbetreiber": "TEAG Thüringer Energie AG",
+      "versorgungsgebiet": "Ostthüringer Energieversorgung AG (OTEV-AG)",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Jestetten",
+      "netzbetreiber": "Gemeindewerke Jestetten",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "16 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Jülich",
+      "netzbetreiber": "Stadtwerke Jülich Elektrizitäts-Gas-u. Wasserwerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kahl am Main",
+      "netzbetreiber": "Gemeindewerke Kahl am Main, Strom- und Wasserwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kaiserslautern",
+      "netzbetreiber": "TWK Technische Werke Kaiserslautern Versorgungs-AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kall",
+      "netzbetreiber": "Kreis-Energie-Versorgung Schleiden GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Karlsruhe",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Badenwerk",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": "derzeit Umstieg von TRA auf Funk"
+    },
+    {
+      "ort": "Karlsruhe",
+      "netzbetreiber": "Kernforschungszentrum",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Karlsruhe",
+      "netzbetreiber": "Stadtwerke Karlsruhe GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b und Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Karlstadt/Main",
+      "netzbetreiber": "Energieversorgung Lohr-Karlstadt und Umgebung",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kassel",
+      "netzbetreiber": "EnergieNetz-Mitte GmbH",
+      "versorgungsgebiet": "Energie-Aktiengesellschaft Mitteldeutschland EAM",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kassel",
+      "netzbetreiber": "Sonderbauamt Kassel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1050",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kassel",
+      "netzbetreiber": "Städtische Werke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit (Kombiwahl)",
+      "bemerkung": "Ende 2006 außer Betrieb"
+    },
+    {
+      "ort": "Kassel",
+      "netzbetreiber": "Städtische Werke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit (Kombiwahl)",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kaufbeuren",
+      "netzbetreiber": "Vereinigte Wertach-Elektrizitätswerke GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kellinghausen",
+      "netzbetreiber": "Stadtwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "198",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kempen",
+      "netzbetreiber": "Stadtwerke Kempen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "oder 194?"
+    },
+    {
+      "ort": "Kempen",
+      "netzbetreiber": "Stadtwerke Kempen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "oder 283?"
+    },
+    {
+      "ort": "Kempten",
+      "netzbetreiber": "Stadtwerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kempten (Allgäu)",
+      "netzbetreiber": "Allgäuer Überlandwerk GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kiefersfelden",
+      "netzbetreiber": "Gemeindewerke Kiefersfelden",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kiel",
+      "netzbetreiber": "Stadtwerke Kiel AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "30 kV, 10 kV",
+      "impulsraster": "Semagyr 50a",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kirchzarten/Breisgau",
+      "netzbetreiber": "Energie- und Wasserversorgung Kirchzarten GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kirkel",
+      "netzbetreiber": "Gemeindewerke Kirkel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kitzingen",
+      "netzbetreiber": "Licht-, Kraft- und Wasserwerke GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "über N-ERGIE AG"
+    },
+    {
+      "ort": "Koblenz",
+      "netzbetreiber": "Koblenzer Elektrizitätswerk und Verkehrs-Aktiengesellschaft",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Koblenz am Rhein",
+      "netzbetreiber": "Energieversorgung Mittelrhein GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Köln",
+      "netzbetreiber": "RheinEnergie AG",
+      "versorgungsgebiet": "Gas-, Elektrizitäts- und Wasserwerke Köln AG (GEW)",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "ZAG 60",
+      "bemerkung": "unbekannt"
+    },
+    {
+      "ort": "Köln",
+      "netzbetreiber": "Universität Köln",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "200",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Konstanz",
+      "netzbetreiber": "Stadtwerke Konstanz GmbH Versorgungs- und Verkehrsbetriebe",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "735",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Korbach",
+      "netzbetreiber": "Energie Waldeck-Frankenberg GmbH",
+      "versorgungsgebiet": "Stadtwerke Korbach GmbH",
+      "frequenz_hz": "297",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Korbach",
+      "netzbetreiber": "Energie Waldeck-Frankenberg GmbH",
+      "versorgungsgebiet": "Verbandselektrizitätswerk Waldeck-Frankenberg GmbH",
+      "frequenz_hz": "297",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Krefeld",
+      "netzbetreiber": "Deutsche Bundesbahn, Stellwerk Viersen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "592",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Krefeld",
+      "netzbetreiber": "SWK Stadtwerke Krefeld AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Kusel",
+      "netzbetreiber": "Stadtwerke Kusel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "297",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lahr, Schwarzwald",
+      "netzbetreiber": "Elektriziktätswerk Mittelbaden AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lambrecht (Pfalz)",
+      "netzbetreiber": "Stadtwerke Lambrecht (Pfalz) GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Landau in der Pfalz",
+      "netzbetreiber": "EnergieSüdwest AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "_20",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Landshut",
+      "netzbetreiber": "Stadtwerke Landshut",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Langen in Hessen",
+      "netzbetreiber": "Stadtwerke Langen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Langenzenn",
+      "netzbetreiber": "Stadtwerke Langenzenn",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "232",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lauenburg/Elbe",
+      "netzbetreiber": "Stadtwerke Lauenburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lauf an der Pegnitz",
+      "netzbetreiber": "Städtische Werke Lauf an der Pegnitz GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Laufenburg/Baden",
+      "netzbetreiber": "Energiedienst AG",
+      "versorgungsgebiet": "Kraftwerk Laufenburg (KWL)",
+      "frequenz_hz": "228",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lauingen (Donau)",
+      "netzbetreiber": "Stadtwerke Lauingen (Donau)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lauterbach, Hessen",
+      "netzbetreiber": "Stadtwerke Lauterbach, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lauterbach, Hessen",
+      "netzbetreiber": "Stadtwerke Lauterbach, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Leck",
+      "netzbetreiber": "Gemeindewerke Leck",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lehrte",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "495",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lehrte",
+      "netzbetreiber": "Kali & Salz AG, Werk Lehrte",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "6 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Leipzig",
+      "netzbetreiber": "Stadtwerke Leipzig GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Lemgo",
+      "netzbetreiber": "Stadtwerke Lemgo GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "30 kV, 10 kV, 6 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lemgo",
+      "netzbetreiber": "Stadtwerke Lemgo GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Leverkusen",
+      "netzbetreiber": "Energieversorgung Leverkusen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Limburg an der Lahn",
+      "netzbetreiber": "Energieversorgung Limburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lindau (Bodensee)",
+      "netzbetreiber": "Stadtwerke Lindau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lindenberg (Allgäu)",
+      "netzbetreiber": "Allgäuer Elektrizitäts-Gesellschaft GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Löffingen",
+      "netzbetreiber": "Stadtwerke Löffingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "600",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lübeck",
+      "netzbetreiber": "Energie und Wasser Lübeck GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lüdenscheid",
+      "netzbetreiber": "Stadtwerke Lüdenscheid GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ludwigsburg/Württemberg",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Kraftwerk Altwürttemberg AG (KAWAG)",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ludwigshafen",
+      "netzbetreiber": "Pfalzwerke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50a",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ludwigshafen/Rhein",
+      "netzbetreiber": "Technische Werke Ludwigshafen AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lülsfeld",
+      "netzbetreiber": "Unterfränkische Überlandzentrale eG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "190",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Lünen",
+      "netzbetreiber": "Stadtwerke Lünen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Magdeburg",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "Energieversorgung Magdeburg (EVM) AG",
+      "frequenz_hz": "206",
+      "einspeiseebene": "110 kV",
+      "impulsraster": "Versacom Ricontic B",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mainz",
+      "netzbetreiber": "Stadtwerke Mainz AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mannheim",
+      "netzbetreiber": "MVV Energie AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "206",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Marburg",
+      "netzbetreiber": "Stadtwerke Marburg GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Markkleeberg",
+      "netzbetreiber": "enviaM Mitteldeutsche Energie AG",
+      "versorgungsgebiet": "Westsächsische Energie-AG (WESAG)",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Marzoll",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "297",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Meiningen",
+      "netzbetreiber": "TEAG Thüringer Energie AG",
+      "versorgungsgebiet": "Südthüringer Energieversorgung AG (SEAG)",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Meiningen",
+      "netzbetreiber": "TEAG Thüringer Energie AG",
+      "versorgungsgebiet": "Südthüringer Energieversorgung AG (SEAG)",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mellrichstadt",
+      "netzbetreiber": "Überlandwerk Rhön GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mellrichstadt",
+      "netzbetreiber": "Überlandwerk Rhön GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mengen/Württemberg",
+      "netzbetreiber": "Stadtwerke Mengen, Abt. Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Miesenbach",
+      "netzbetreiber": "Verbandsgemeinde",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Miltenberg",
+      "netzbetreiber": "Stadtwerke Miltenberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mittenwald",
+      "netzbetreiber": "Gemeindewerke Mittenwald",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "10 kV, P8.5",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Möckmühl",
+      "netzbetreiber": "Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Moers",
+      "netzbetreiber": "Energie Wasser Niederrhein GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mölln/Kreis Herzogtum. Lauenberg",
+      "netzbetreiber": "Vereinigte Stadtwerke GmbH",
+      "versorgungsgebiet": "Stadtwerke Mölln",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mönchengladbach",
+      "netzbetreiber": "Niederrheinische Versorgung und Verkehr AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "RWE",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Monheim",
+      "netzbetreiber": "Elektrizitätswerk der Stadt Monheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Moosburg an der Isar",
+      "netzbetreiber": "Stadtwerke München, Versorgungsgebiet Moosburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Moosburg an der Isar",
+      "netzbetreiber": "Stadtwerke München, Versorgungsgebiet Moosburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Morsbach",
+      "netzbetreiber": "Elektrizitätswerk Limbacher",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mosbach/Baden",
+      "netzbetreiber": "Stadtwerke Mosbach GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mössingen",
+      "netzbetreiber": "Stadtwerke Mössingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Muggensturm",
+      "netzbetreiber": "eneREGIO GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Mühlacker",
+      "netzbetreiber": "Stadtwerke Mühlacker GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mühldorf am Inn",
+      "netzbetreiber": "Stadtwerke Mühldorf am Inn GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Mühlheim am Main",
+      "netzbetreiber": "Stadtwerke Mühlheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "E.ON Netz GmbH",
+      "versorgungsgebiet": "Isar-Amperwerke AG (IAW)",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "110 kV, 20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "SWM-Versorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "110 kV",
+      "impulsraster": "RWE / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "SWM-Versorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1833",
+      "einspeiseebene": "110 kV",
+      "impulsraster": "RWE / Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "Thüga Aktiengesellschaft",
+      "versorgungsgebiet": "AG für Licht- und Kraftversorgung",
+      "frequenz_hz": "291",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "Thüga Aktiengesellschaft",
+      "versorgungsgebiet": "AG für Licht- und Kraftversorgung",
+      "frequenz_hz": "300",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "Thüga Aktiengesellschaft",
+      "versorgungsgebiet": "AG für Licht- und Kraftversorgung",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "Thüga Aktiengesellschaft",
+      "versorgungsgebiet": "AG für Licht- und Kraftversorgung",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "München",
+      "netzbetreiber": "Thüga Aktiengesellschaft",
+      "versorgungsgebiet": "AG für Licht- und Kraftversorgung",
+      "frequenz_hz": "297",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Münchweiler",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Münsingen",
+      "netzbetreiber": "Stadtwerke Münsingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Naila",
+      "netzbetreiber": "Fränkische Licht- und Kraftvers. AG, Überlandwerke Naila",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "232",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neubrandenburg",
+      "netzbetreiber": "e dis Energie Nord AG",
+      "versorgungsgebiet": "EMO Energieversorgung Müritz-Oderhaff AG",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Neuburg an der Donau",
+      "netzbetreiber": "Stadtwerke Neuburg an der Donau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neuenbürg/Württemberg",
+      "netzbetreiber": "Stadtverwaltung Neuenbürg, Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neuffen",
+      "netzbetreiber": "Stadtwerke Neuffen AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neu-Isenburg",
+      "netzbetreiber": "Stadtwerke Neu-Isenburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neumünster",
+      "netzbetreiber": "SWN Stadtwerke Neumünster GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neunkirchen/Saar",
+      "netzbetreiber": "KEW Kommunale Energie- und Wasserversorgung AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neuss",
+      "netzbetreiber": "Stadtwerke Neuss GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Pilgerverfahren ?",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt an der Weinstraße",
+      "netzbetreiber": "Stadtwerke Neustadt an der Weinstraße GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt am Rübenberge",
+      "netzbetreiber": "Stadtwerke Neustadt am Rübenberge GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt am Rübenberg",
+      "netzbetreiber": "Stadtwerke Neustadt am Rübenberge GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt bei Coburg",
+      "netzbetreiber": "Stadtwerke Neustadt GmbH (SWN)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "190",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt in Holstein",
+      "netzbetreiber": "Stadtwerke Neustadt in Holstein",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "11 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt in Holstein",
+      "netzbetreiber": "Stadtwerke Neustadt in Holstein",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neustadt/Schwarzwald",
+      "netzbetreiber": "Stadtwerke Neustadt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neu-Ulm",
+      "netzbetreiber": "Bayerische Elektrizitätswerke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neuwied",
+      "netzbetreiber": "Stadtwerke Neuwied GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Neuwied",
+      "netzbetreiber": "Süwag Energie AG",
+      "versorgungsgebiet": "Kraftversorgung Rhein-Wied AG",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": "zuk. Versacom"
+    },
+    {
+      "ort": "Niebüll",
+      "netzbetreiber": "Stadtwerke Niebüll",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Niebüll",
+      "netzbetreiber": "Stadtwerke Niebüll",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Nienburg/Weser",
+      "netzbetreiber": "Avacon AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Nonnenweiler/Oberrhein",
+      "netzbetreiber": "Diakonissenhaus",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "200",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Norddeich",
+      "netzbetreiber": "Elektrizitätsgenossenschaft Ostermarsch und Umgeb. eGmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Norden",
+      "netzbetreiber": "Stadtwerke Norden GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Norderstedt",
+      "netzbetreiber": "Stadtwerke Norderstedt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Nortorf bei Neumünster",
+      "netzbetreiber": "Stadtwerke Nortorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "582",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Nürnberg",
+      "netzbetreiber": "N-ERGIE Aktiengesellschaft",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Nürtingen",
+      "netzbetreiber": "Stadtwerke Nürtingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "30 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberaudorf",
+      "netzbetreiber": "Gemeindewerke Oberaudorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberderdingen",
+      "netzbetreiber": "E.G.O.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberhausen, Rheinland",
+      "netzbetreiber": "Gutehoffnungshütte Bauges. mbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "25 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberkirch/Baden",
+      "netzbetreiber": "Stadtwerke Oberkirch GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberstaufen",
+      "netzbetreiber": "Weißachtalkraftwerke eG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oberstdorf",
+      "netzbetreiber": "Energieversorgung Oberstdorf GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "500",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "keine Angaben",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oerlinghausen",
+      "netzbetreiber": "Stadtwerke Oerlinghausen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Offenbach am Main",
+      "netzbetreiber": "Energieversorgung Offenbach",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oldenburg",
+      "netzbetreiber": "EWE NETZE GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Olpe",
+      "netzbetreiber": "Lister- und Lennekraftwerke GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "396",
+      "einspeiseebene": "30 kV, 10 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Olpe",
+      "netzbetreiber": "Stadtwerke Olpe GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "396",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Oppenau",
+      "netzbetreiber": "Stadtwerke Oppenau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Osnabrück",
+      "netzbetreiber": "Stadtwerke Osnabrück AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Osterholz-Scharmbeck",
+      "netzbetreiber": "Stadtwerke Osterholz-Scharmbeck GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Osterode am Harz",
+      "netzbetreiber": "Harz Energie GmbH & Co. KG",
+      "versorgungsgebiet": "Westharzer Kraftwerke GmbH",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Osterode am Harz",
+      "netzbetreiber": "Harz Energie GmbH & Co. KG",
+      "versorgungsgebiet": "Licht- und Kraftwerke Harz",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Otterbach",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ottersberg",
+      "netzbetreiber": "Elektrizitäts-Werk Ottersberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Owen/Teck",
+      "netzbetreiber": "Elektrizitätswerk C. Ensinger Kraftwerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "EdF (modifiziert)",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Paderborn",
+      "netzbetreiber": "E.ON Westfalen Weser AG",
+      "versorgungsgebiet": "PESAG Aktiengesellschaft",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Pappenheim",
+      "netzbetreiber": "Stadtwerke Pappenheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "325",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Passau",
+      "netzbetreiber": "Stadtwerke Passau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV, 0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Peine",
+      "netzbetreiber": "Stadtwerke Peine GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Peißenberg",
+      "netzbetreiber": "Gemeindewerke Peißenberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Pforzheim",
+      "netzbetreiber": "Stadtwerke Pforzheim GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Pfullendorf",
+      "netzbetreiber": "Stadtwerke Pfullendorf - Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Pfullendorf",
+      "netzbetreiber": "Stadtwerke Pfullendorf - Elektrizitätswerk",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Pirmasens",
+      "netzbetreiber": "Stadtwerke Pirmasens Versorgungs GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Plattling",
+      "netzbetreiber": "Stadtwerke Plattling",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Potsdam",
+      "netzbetreiber": "e dis Energie Nord AG",
+      "versorgungsgebiet": "Märkische Energieversorgung A.G. (MEVAG)",
+      "frequenz_hz": "187",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Püttlingen",
+      "netzbetreiber": "energis GmbH",
+      "versorgungsgebiet": "Stadtwerke",
+      "frequenz_hz": "725",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Quierschied",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Radolfzell",
+      "netzbetreiber": "Stadtwerke Radolfzell GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ramsen",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rastatt",
+      "netzbetreiber": "Star.Energiewerke GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ratzeburg",
+      "netzbetreiber": "Vereinigte Stadtwerke GmbH (VSG)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "11 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Regensburg",
+      "netzbetreiber": "E.ON Netz GmbH",
+      "versorgungsgebiet": "Energieversorgung Ostbayern AG (OBAG)",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": "außer Betrieb, jetzt Funkrundsteuerung"
+    },
+    {
+      "ort": "Regensburg",
+      "netzbetreiber": "E.ON Netz GmbH",
+      "versorgungsgebiet": "Energieversorgung Ostbayern AG (OBAG)",
+      "frequenz_hz": "190",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Kurz/Lang",
+      "bemerkung": "außer Betrieb, jetzt Funkrundsteuerung"
+    },
+    {
+      "ort": "Regensburg",
+      "netzbetreiber": "REWAG Regensburger Energie- und Wasserversorgung AG & Co KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rehau",
+      "netzbetreiber": "Stadtwerke Rehau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Remscheid",
+      "netzbetreiber": "ElektrizitätswerkR GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rendsburg",
+      "netzbetreiber": "E.ON Hanse AG",
+      "versorgungsgebiet": "SCHLESWAG Aktiengesellschaft",
+      "frequenz_hz": "180",
+      "einspeiseebene": "30 kV, 20 kV, 10 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rendsburg",
+      "netzbetreiber": "Stadtwerke Rendsburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Reutlingen",
+      "netzbetreiber": "Stadtwerke Reutlingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rheine",
+      "netzbetreiber": "Stadtwerke Rheine GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rheinfelden (Baden)",
+      "netzbetreiber": "Energiedienst AG",
+      "versorgungsgebiet": "Kraftübertragungswerke Rheinfelden AG (KWR)",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rheinhausen",
+      "netzbetreiber": "Gemeindeverwaltung Rheinhausen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Riegelsberg",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ritterhude",
+      "netzbetreiber": "Gemeindewerke Ritterhude GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rodalben",
+      "netzbetreiber": "Verbandsgemeindeverwaltung",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rosengarten, Württ",
+      "netzbetreiber": "Kurz Karl GmbH & Co. E-Werk und PappenFbr.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rosenheim",
+      "netzbetreiber": "Stadtwerke Rosenheim GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV, 5 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rostock",
+      "netzbetreiber": "e dis Energie Nord AG",
+      "versorgungsgebiet": "Hanseatische Energieversorgung AG (HEVAG)",
+      "frequenz_hz": "168",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Rostock",
+      "netzbetreiber": "e dis Energie Nord AG",
+      "versorgungsgebiet": "Hanseatische Energieversorgung AG (HEVAG)",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Rotenburg (Wümme)",
+      "netzbetreiber": "Stadtwerke Rotenburg (Wümme) GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rottenburg am Neckar",
+      "netzbetreiber": "Stadtwerke Rottenburg am Neckar",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rotthalmünster",
+      "netzbetreiber": "Überlandwerk Rotthalmünster",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Rottweil",
+      "netzbetreiber": "ENRW Energieversorgung Rottweil GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Saarbrücken",
+      "netzbetreiber": "Energie SaarLorLux AG",
+      "versorgungsgebiet": "Stadtwerke Saarbrücken AG",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Saarbrücken",
+      "netzbetreiber": "VSE Aktiengesellschaft",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "180",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Saarlouis",
+      "netzbetreiber": "Ford-Werke Saarlouis",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Saarlouis",
+      "netzbetreiber": "Stadtwerke Saarlouis GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "180",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schäftersheim",
+      "netzbetreiber": "Überlandwerk Schäftersheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": "über N-ERGIE AG"
+    },
+    {
+      "ort": "Scheeßel",
+      "netzbetreiber": "Gemeindewerke Scheeßel GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schelklingen",
+      "netzbetreiber": "Stadtwerke Schelklingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schifferstadt",
+      "netzbetreiber": "Stadtwerke Schifferstadt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schkeuditz",
+      "netzbetreiber": "Stadtwerke Schkeuditz GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "325",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schleswig",
+      "netzbetreiber": "Schleswiger Stadtwerke GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "1350",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schneverdingen",
+      "netzbetreiber": "Stadtwerke Schneverdingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schongau",
+      "netzbetreiber": "Elektrizitätswerk Schongau",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schorndorf/Württemberg",
+      "netzbetreiber": "Stadtwerke Schorndorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schramberg",
+      "netzbetreiber": "Gebr. Junghans GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schwäbisch Gmünd",
+      "netzbetreiber": "Stadtwerke Schwäbisch Gmünd GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50 (?)",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schwäbisch Hall",
+      "netzbetreiber": "Stadtwerke Schwäbisch Hall GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schwandorf",
+      "netzbetreiber": "Elektrizitätswerk Schwandorf GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schweinfurt",
+      "netzbetreiber": "Stadtwerke Schweinfurt",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "180",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schwendi",
+      "netzbetreiber": "Gebr. Miller Elektrizitätsversorgung",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Schwerin",
+      "netzbetreiber": "WEMAG AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Seesen",
+      "netzbetreiber": "Versorgungsbetriebe Seesen Harz GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Selb",
+      "netzbetreiber": "Energieversorgung Selb-Marktredwitz GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sigmaringen",
+      "netzbetreiber": "Stadtwerke Sigmaringen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sindelfingen",
+      "netzbetreiber": "Stadtwerke Sindelfingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Singen/Hohentwiel",
+      "netzbetreiber": "Gas- und Elektrizitätswerk Singen (GEWS)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Singen/Hohentwiel",
+      "netzbetreiber": "Gas- und Elektrizitätswerk Singen (GEWS)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "0,4 kV, 20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sinzheim",
+      "netzbetreiber": "Gemeindewerke Sinzheim",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Soest/Westfalen",
+      "netzbetreiber": "Stadtwerke Soest GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Solingen",
+      "netzbetreiber": "Stadtwerke Solingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": "Versacom geplant"
+    },
+    {
+      "ort": "Soltau",
+      "netzbetreiber": "Stadtwerke Soltau GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sontheim an der Brenz",
+      "netzbetreiber": "Ströhle Elektrik - Elektrotechnik GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sonthofen",
+      "netzbetreiber": "Allgäuer Kraftwerke GmbH (AKW)",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "167",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Speyer",
+      "netzbetreiber": "Stadtwerke Speyer GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50a",
+      "bemerkung": ""
+    },
+    {
+      "ort": "St. Ingbert",
+      "netzbetreiber": "Stadtwerke St. Ingbert",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stade",
+      "netzbetreiber": "Stadtwerke Stade GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stein/Mittelfranken",
+      "netzbetreiber": "Stadtwerke Stein GmbH & Co. KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "a.B.",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": "über N-ERGIE AG"
+    },
+    {
+      "ort": "Steinwenden",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stockach",
+      "netzbetreiber": "Stadtwerke Stockach GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stolberg",
+      "netzbetreiber": "ElektrizitätswerkV Energie- und Wasserversorgung GmbH",
+      "versorgungsgebiet": "Rheinische Licht- und Kraftwerke GmbH (RLK)",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "RWE",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stolberg",
+      "netzbetreiber": "ElektrizitätswerkV Energie- und Wasserversorgung GmbH",
+      "versorgungsgebiet": "Licht- und Kraftwerke Eschweiler-Stolberg GmbH",
+      "frequenz_hz": "420",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stralsund",
+      "netzbetreiber": "Stralsunder Energieversorgung GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "325",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Straubing",
+      "netzbetreiber": "Stadtwerke Straubing",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Straubing",
+      "netzbetreiber": "Stadtwerke Straubing",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Stuttgart",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Energieversorgung Schwaben",
+      "frequenz_hz": "175",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF (modifiziert)",
+      "bemerkung": "derzeit Umstieg von TRA auf Funk"
+    },
+    {
+      "ort": "Stuttgart",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Energieversorgung Schwaben (Biberach)",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": "derzeit Umstieg von TRA auf Funk"
+    },
+    {
+      "ort": "Stuttgart",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Neckarwerke Stuttgart AG, früher: Neckarwerke Elektrizitätsversorgungs AG Esslingen",
+      "frequenz_hz": "190",
+      "einspeiseebene": "30 kV, 20 kV, 10 kV",
+      "impulsraster": "EdF",
+      "bemerkung": "derzeit Umstieg von TRA auf Funk"
+    },
+    {
+      "ort": "Stuttgart",
+      "netzbetreiber": "EnBW Regional AG",
+      "versorgungsgebiet": "Neckarwerke Stuttgart AG, früher: Technische Werke der Stadt Stuttgart AG",
+      "frequenz_hz": "410",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": "derzeit Umstieg von TRA auf Funk"
+    },
+    {
+      "ort": "Sulz am Neckar",
+      "netzbetreiber": "Stromversorgung Sulz am Neckar GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 56",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Sulzbach/Saar",
+      "netzbetreiber": "Stadtwerke Sulzbach/Saar GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Tegernsee",
+      "netzbetreiber": "Elektrizitätswerk Tegernsee Carl Miller KG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Todtnau",
+      "netzbetreiber": "Energieversorgung Oberes Wiesental GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "750",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Traunstein/Oberbay.",
+      "netzbetreiber": "Stadtwerke Traunstein/Oberbay.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "175",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Treuchtlingen",
+      "netzbetreiber": "Stadtwerke Treuchtlingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Triberg",
+      "netzbetreiber": "EGT Energie GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Trier",
+      "netzbetreiber": "Stadtwerke Trier GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "25 kV, 20 kV, 10 kV, 10 kV",
+      "impulsraster": "EdF, Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Troisdorf",
+      "netzbetreiber": "Stadtwerke Troisdorf GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "Versacom",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Trossingen",
+      "netzbetreiber": "Stadtwerke Trossingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Trostberg",
+      "netzbetreiber": "Stadtwerke Trostberg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Tübingen",
+      "netzbetreiber": "Stadtwerke Tübingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Tuttlingen",
+      "netzbetreiber": "Stadtwerke Tuttlingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Überlingen/Bodensee",
+      "netzbetreiber": "Stadtwerke Überlingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ulm/Donau",
+      "netzbetreiber": "SWU Energie GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Unna",
+      "netzbetreiber": "Stadtwerke Unna GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Unterkirnach",
+      "netzbetreiber": "Gemeindewerke Unterkirnach",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Ürdingen",
+      "netzbetreiber": "Bayer AG, Ürdingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "600",
+      "einspeiseebene": "0,4 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Utzenfeld",
+      "netzbetreiber": "Energiedienst AG",
+      "versorgungsgebiet": "Elektrizitätswerk Utzenfeld, Hödle KG",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Velbert",
+      "netzbetreiber": "Stadtwerke Velbert GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "10 kV, 10 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Verden/Aller",
+      "netzbetreiber": "Stadtwerke Verden GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "206",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Viernheim",
+      "netzbetreiber": "Stadtwerke Viernheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": "keine Bestätigung vom Betreiber"
+    },
+    {
+      "ort": "Viersen",
+      "netzbetreiber": "Niederrheinwerke Viersen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Villingen-Schwenningen",
+      "netzbetreiber": "Stadtwerke Villingen-Schwenningen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "EdF",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Vilsbiburg",
+      "netzbetreiber": "Stadtwerke Vilsbiburg",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Vilshofen",
+      "netzbetreiber": "Stadtwerke Vilshofen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Völklingen",
+      "netzbetreiber": "Stadtwerke Völklingen",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Waiblingen",
+      "netzbetreiber": "Stadtwerke Waiblingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV, 10 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Waldshut-Tiengen",
+      "netzbetreiber": "Stadtwerke Waldshut-Tiengen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Waldshut-Tiengen",
+      "netzbetreiber": "Stadtwerke Waldshut-Tiengen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Walldorf",
+      "netzbetreiber": "Stadtwerke Walldorf",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Walldürn",
+      "netzbetreiber": "Stadtwerke Walldürn GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert"
+    },
+    {
+      "ort": "Walsrode",
+      "netzbetreiber": "Stadtwerke Böhmetal",
+      "versorgungsgebiet": "Stadtwerke Walsrode GmbH",
+      "frequenz_hz": "725",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wedel",
+      "netzbetreiber": "Stadtwerke Wedel GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weikersheim",
+      "netzbetreiber": "Überlandwerk Schäftersheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weilburg",
+      "netzbetreiber": "Stadtwerke Weilburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weilerbach",
+      "netzbetreiber": "Gemeindewerke",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "300",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weinheim/Bergstrasse",
+      "netzbetreiber": "Stadtwerke Weinheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weißenburg in Bayern",
+      "netzbetreiber": "Stadtwerke Weißenburg GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "228",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Weißenhorn",
+      "netzbetreiber": "Elektrizitätswerk Weißenhorn AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wendelstein/Mittelf.",
+      "netzbetreiber": "Gemeindewerke Wendelstein",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 52",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Werl",
+      "netzbetreiber": "Stadtwerke Werl GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "183",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wertheim",
+      "netzbetreiber": "Stadtwerke Wertheim GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Decabit",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Westerland/Sylt",
+      "netzbetreiber": "Stadtwerke Westerland GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "35 kV, 20 kV, 15 kV",
+      "impulsraster": "Ricontic s",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wetzlar",
+      "netzbetreiber": "Stadtwerke Wetzlar GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wiesbaden",
+      "netzbetreiber": "ESWE Versorgungs AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "400",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "ZAG 60",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wilhelmshaven",
+      "netzbetreiber": "Gas- und Elektrizitätswerke Wilhelmshaven GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Winsen (Luhe)",
+      "netzbetreiber": "Stadtwerke Winsen (Luhe) GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "420",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Witten",
+      "netzbetreiber": "Elektrizitätswerkmr - Energie- und Wasserversorgung Mittleres Ruhrgebiet",
+      "versorgungsgebiet": "Stadtwerke Witten GmbH",
+      "frequenz_hz": "3167",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wittingen",
+      "netzbetreiber": "Energieverband Wittingen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wittlich/Mosel",
+      "netzbetreiber": "Stadtwerke Wittlich an der Mosel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "194",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Witzenhausen",
+      "netzbetreiber": "Stadtwerke Witzenhausen GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wolfenbüttel",
+      "netzbetreiber": "Stadtwerke Wolfenbüttel GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "3833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wolfsburg",
+      "netzbetreiber": "LandE GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wolfsburg",
+      "netzbetreiber": "Stadtwerke Wolfsburg AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "270",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Worms",
+      "netzbetreiber": "ElektrizitätswerkR AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wörth an der Donau",
+      "netzbetreiber": "Elektrizitätswerk Wörth an der Donau, Rupert Heider & Co.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "425",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wunsiedel",
+      "netzbetreiber": "Stadtwerke Wunsiedel",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "210",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Wuppertal",
+      "netzbetreiber": "Wuppertaler Stadtwerke AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2875",
+      "einspeiseebene": "10 kV",
+      "impulsraster": "",
+      "bemerkung": "keine Bestätigung vom Betreiber"
+    },
+    {
+      "ort": "Würzburg",
+      "netzbetreiber": "E.ON Netz GmbH",
+      "versorgungsgebiet": "Überlandwerk Unterfranken AG (ÜWU)",
+      "frequenz_hz": "2167",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Semagyr 50",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Würzburg",
+      "netzbetreiber": "Stadtwerke Würzburg AG",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "168",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": "Frequenz reserviert; Funkrundsteuerung"
+    },
+    {
+      "ort": "Zeven",
+      "netzbetreiber": "Stadtwerke Zeven",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "492",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Landis & Gyr",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Zirndorf",
+      "netzbetreiber": "Stadtwerke Zirndorf GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "485",
+      "einspeiseebene": "20 kV",
+      "impulsraster": "Versacom über Ricontic b",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Zweibrücken",
+      "netzbetreiber": "Stadtwerke Zweibrücken GmbH",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "297",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    },
+    {
+      "ort": "Zwiefalten",
+      "netzbetreiber": "Getreidemühle Zwiefalten e. G.",
+      "versorgungsgebiet": "",
+      "frequenz_hz": "2833",
+      "einspeiseebene": "",
+      "impulsraster": "",
+      "bemerkung": ""
+    }
+  ],
+  "meta": {
+    "title": "Rundsteueranlagen in Deutschland - Free Download",
+    "description": "Rundsteueranlagen in Deutschland mit Ort, Netzbetreiber, Versorgungsgebiet, Frequenz und Einspeiseebene. Contains 568 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rundsteueranlagen in Deutschland | ListBase",
+    "seo_description": "Download Rundsteueranlagen in Deutschland — 568 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 568 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
