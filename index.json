@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-24T02:44:02.658Z",
-  "total_datasets": 661,
-  "total_records": 1902287,
+  "generated": "2026-12-24T02:44:12.267Z",
+  "total_datasets": 662,
+  "total_records": 1902346,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "finance",
@@ -2998,6 +2998,34 @@
         "xlsx": {
           "name": "de-kraftwerke_DE.xlsx",
           "size": 12968483
+        }
+      }
+    },
+    {
+      "id": "de-landschaftsschutzgebiete-berlin",
+      "name": "Landschaftsschutzgebiete in Berlin",
+      "category": "environment",
+      "record_count": 59,
+      "columns": [
+        "name",
+        "code",
+        "wdpa_id",
+        "district",
+        "area_ha",
+        "ordinance_date",
+        "protected_since"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Landschaftsschutzgebiete_in_Berlin",
+      "updated": "2026-12",
+      "size": 15985,
+      "files": {
+        "csv": {
+          "name": "de-landschaftsschutzgebiete-berlin_DE.csv",
+          "size": 5383
+        },
+        "xlsx": {
+          "name": "de-landschaftsschutzgebiete-berlin_DE.xlsx",
+          "size": 10696
         }
       }
     },

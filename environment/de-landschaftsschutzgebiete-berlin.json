@@ -1,0 +1,592 @@
+{
+  "id": "de-landschaftsschutzgebiete-berlin",
+  "name": "Landschaftsschutzgebiete in Berlin",
+  "title": "Landschaftsschutzgebiete in Berlin",
+  "description": "Landschaftsschutzgebiete in Berlin mit Kennung, WDPA-ID, Bezirk, Fläche in Hektar, Datum der Verordnung und Jahr der Unterschutzstellung.",
+  "category": "environment",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Landschaftsschutzgebiete_in_Berlin",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Landschaftsschutzgebiete_in_Berlin",
+  "updated": "2026-12",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "type": "string"
+    },
+    {
+      "key": "wdpa_id",
+      "label": "Wdpa Id",
+      "type": "number"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    },
+    {
+      "key": "ordinance_date",
+      "label": "Ordinance Date",
+      "type": "string"
+    },
+    {
+      "key": "protected_since",
+      "label": "Protected Since",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Pichelswerder",
+      "code": "LSG-01",
+      "wdpa_id": "323673",
+      "district": "Spandau",
+      "area_ha": "29,51",
+      "ordinance_date": "06.01.1937",
+      "protected_since": "1937"
+    },
+    {
+      "name": "Tegeler Forst (nördlicher Teil)",
+      "code": "LSG-02a",
+      "wdpa_id": "555589356",
+      "district": "Reinickendorf",
+      "area_ha": "700,36",
+      "ordinance_date": "10.10.1985",
+      "protected_since": "1985"
+    },
+    {
+      "name": "Tegeler Forst (südlicher Teil)",
+      "code": "LSG-02b",
+      "wdpa_id": "555589355",
+      "district": "Reinickendorf",
+      "area_ha": "692",
+      "ordinance_date": "07.06.1990",
+      "protected_since": "1990"
+    },
+    {
+      "name": "Inseln im Tegeler See",
+      "code": "LSG-02c",
+      "wdpa_id": "555589361",
+      "district": "Reinickendorf und Spandau",
+      "area_ha": "58,37",
+      "ordinance_date": "13.10.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Gemeindewäldchen Zehlendorf",
+      "code": "LSG-03",
+      "wdpa_id": "321052",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "9,6",
+      "ordinance_date": "08.03.1952",
+      "protected_since": "1952"
+    },
+    {
+      "name": "Vogelschutzgebiet am Wildmeisterdamm in Rudow",
+      "code": "LSG-04",
+      "wdpa_id": "325431",
+      "district": "Neukölln",
+      "area_ha": "3,75",
+      "ordinance_date": "08.03.1952",
+      "protected_since": "1952"
+    },
+    {
+      "name": "Weinmeisterhöhe",
+      "code": "LSG-05",
+      "wdpa_id": "325739",
+      "district": "Spandau",
+      "area_ha": "5,59",
+      "ordinance_date": "23.01.1953",
+      "protected_since": "1953"
+    },
+    {
+      "name": "Volkspark Rehberge",
+      "code": "LSG-06",
+      "wdpa_id": "325447",
+      "district": "Mitte",
+      "area_ha": "70,02",
+      "ordinance_date": "25.03.1953",
+      "protected_since": "1953"
+    },
+    {
+      "name": "Faule Spree",
+      "code": "LSG-07",
+      "wdpa_id": "320745",
+      "district": "Spandau",
+      "area_ha": "14,89",
+      "ordinance_date": "07.09.1953",
+      "protected_since": "1953"
+    },
+    {
+      "name": "Schöneberger Südgelände",
+      "code": "LSG-08",
+      "wdpa_id": "324251",
+      "district": "Tempelhof-Schöneberg",
+      "area_ha": "13,02",
+      "ordinance_date": "03.03.1999",
+      "protected_since": "1999"
+    },
+    {
+      "name": "Lichterfelde-Süd",
+      "code": "LSG-09",
+      "wdpa_id": "322598",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "4,15",
+      "ordinance_date": "03.11.1954",
+      "protected_since": "1954"
+    },
+    {
+      "name": "Tegeler Fließ",
+      "code": "LSG-10",
+      "wdpa_id": "325109",
+      "district": "Reinickendorf",
+      "area_ha": "125,5",
+      "ordinance_date": "08.05.1990",
+      "protected_since": "1990"
+    },
+    {
+      "name": "Grimnitzsee",
+      "code": "LSG-11",
+      "wdpa_id": "321160",
+      "district": "Spandau",
+      "area_ha": "7,22",
+      "ordinance_date": "11.10.1955",
+      "protected_since": "1955"
+    },
+    {
+      "name": "Havelufer (nördlich Gatow)",
+      "code": "LSG-12",
+      "wdpa_id": "321453",
+      "district": "Spandau",
+      "area_ha": "11,83",
+      "ordinance_date": "04.12.1957",
+      "protected_since": "1957"
+    },
+    {
+      "name": "Nachtbucht",
+      "code": "LSG-13",
+      "wdpa_id": "323111",
+      "district": "Tempelhof-Schöneberg",
+      "area_ha": "13,16",
+      "ordinance_date": "17.04.1958",
+      "protected_since": "1958"
+    },
+    {
+      "name": "Gut Eule",
+      "code": "LSG-14",
+      "wdpa_id": "321266",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "6,77",
+      "ordinance_date": "11.09.1958",
+      "protected_since": "1958"
+    },
+    {
+      "name": "Spandauer Zitadelle",
+      "code": "LSG-15",
+      "wdpa_id": "324710",
+      "district": "Spandau",
+      "area_ha": "12,51",
+      "ordinance_date": "12.03.1959",
+      "protected_since": "1959"
+    },
+    {
+      "name": "Waldgelände Frohnau",
+      "code": "LSG-16",
+      "wdpa_id": "325606",
+      "district": "Reinickendorf",
+      "area_ha": "114,17",
+      "ordinance_date": "12.03.1959",
+      "protected_since": "1959"
+    },
+    {
+      "name": "Spandauer Forst",
+      "code": "LSG-17",
+      "wdpa_id": "324709",
+      "district": "Spandau",
+      "area_ha": "1.125",
+      "ordinance_date": "22.12.2017",
+      "protected_since": "1990"
+    },
+    {
+      "name": "Waldgelände ostwärts des Kirchhainer Dammes",
+      "code": "LSG-18",
+      "wdpa_id": "325607",
+      "district": "Tempelhof-Schöneberg",
+      "area_ha": "18,32",
+      "ordinance_date": "21.01.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Waldgelände am Oskar-Helene-Heim",
+      "code": "LSG-19",
+      "wdpa_id": "325605",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "3,77",
+      "ordinance_date": "23.03.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Alter Gutshof Düppel",
+      "code": "LSG-20",
+      "wdpa_id": "319549",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "11,78",
+      "ordinance_date": "26.04.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Pfuhlgelände an der Britzer Straße",
+      "code": "LSG-21",
+      "wdpa_id": "323672",
+      "district": "Tempelhof-Schöneberg",
+      "area_ha": "3,56",
+      "ordinance_date": "23.05.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Wiesengelände an der Borussenstraße",
+      "code": "LSG-22",
+      "wdpa_id": "325877",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "4,32",
+      "ordinance_date": "25.08.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Rehwiese und Nikolassee",
+      "code": "LSG-23",
+      "wdpa_id": "323780",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "25,51",
+      "ordinance_date": "25.08.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Tiefwerder Wiesen",
+      "code": "LSG-24",
+      "wdpa_id": "325175",
+      "district": "Spandau",
+      "area_ha": "66,69",
+      "ordinance_date": "12.09.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Krummes Fenn",
+      "code": "LSG-25",
+      "wdpa_id": "322345",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "1,09",
+      "ordinance_date": "20.09.1960",
+      "protected_since": "1960"
+    },
+    {
+      "name": "Zingerwiesen",
+      "code": "LSG-26",
+      "wdpa_id": "325988",
+      "district": "Pankow",
+      "area_ha": "10,53",
+      "ordinance_date": "07.01.1998",
+      "protected_since": "1998"
+    },
+    {
+      "name": "Flughafensee",
+      "code": "LSG-27",
+      "wdpa_id": "320839",
+      "district": "Reinickendorf",
+      "area_ha": "99,92",
+      "ordinance_date": "18.06.1990",
+      "protected_since": "1990"
+    },
+    {
+      "name": "Jungfernheide",
+      "code": "LSG-28",
+      "wdpa_id": "322017",
+      "district": "Reinickendorf",
+      "area_ha": "265,35",
+      "ordinance_date": "07.06.1990",
+      "protected_since": "1990"
+    },
+    {
+      "name": "Feldflur Gatow / Kladow",
+      "code": "LSG-29",
+      "wdpa_id": "320759",
+      "district": "Spandau",
+      "area_ha": "272,59",
+      "ordinance_date": "07.07.1992",
+      "protected_since": "1992"
+    },
+    {
+      "name": "Röthepfuhl",
+      "code": "LSG-30",
+      "wdpa_id": "323989",
+      "district": "Neukölln",
+      "area_ha": "3,03",
+      "ordinance_date": "16.02.1962",
+      "protected_since": "1962"
+    },
+    {
+      "name": "Wäldchen am Königsgraben",
+      "code": "LSG-31",
+      "wdpa_id": "325541",
+      "district": "Tempelhof-Schöneberg",
+      "area_ha": "11,59",
+      "ordinance_date": "08.05.1962",
+      "protected_since": "1962"
+    },
+    {
+      "name": "Volkspark Jungfernheide und Dauerwäldchen",
+      "code": "LSG-32",
+      "wdpa_id": "325444",
+      "district": "Charlottenburg-Wilmersdorf Spandau",
+      "area_ha": "120,48",
+      "ordinance_date": "09.05.1962",
+      "protected_since": "1962"
+    },
+    {
+      "name": "Düppeler Forst",
+      "code": "LSG-33",
+      "wdpa_id": "320476",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "1.315",
+      "ordinance_date": "26.06.1961",
+      "protected_since": "1961"
+    },
+    {
+      "name": "Heinrich-Laehr-Park",
+      "code": "LSG-34",
+      "wdpa_id": "321522",
+      "district": "Steglitz-Zehlendorf",
+      "area_ha": "23,73",
+      "ordinance_date": "04.07.1963",
+      "protected_since": "1963"
+    },
+    {
+      "name": "Gatow, Kladow und Groß-Glienicke",
+      "code": "LSG-35",
+      "wdpa_id": "320960",
+      "district": "Spandau",
+      "area_ha": "537",
+      "ordinance_date": "21.08.1963",
+      "protected_since": "1963"
+    },
+    {
+      "name": "Heiligensee",
+      "code": "LSG-37",
+      "wdpa_id": "321516",
+      "district": "Reinickendorf",
+      "area_ha": "43,14",
+      "ordinance_date": "08.04.1969",
+      "protected_since": "1969"
+    },
+    {
+      "name": "Grunewald",
+      "code": "LSG-38",
+      "wdpa_id": "321256",
+      "district": "Steglitz-Zehlendorf Charlottenburg-Wilmersdorf",
+      "area_ha": "3.008",
+      "ordinance_date": "20.12.2017",
+      "protected_since": "1963"
+    },
+    {
+      "name": "Rieselfelder Karolinenhöhe",
+      "code": "LSG-39",
+      "wdpa_id": "323893",
+      "district": "Spandau",
+      "area_ha": "220,4",
+      "ordinance_date": "24.08.1987",
+      "protected_since": "1987"
+    },
+    {
+      "name": "Lübarser Felder",
+      "code": "LSG-40",
+      "wdpa_id": "322849",
+      "district": "Reinickendorf",
+      "area_ha": "110,57",
+      "ordinance_date": "07.09.1989",
+      "protected_since": "1989"
+    },
+    {
+      "name": "Kaulsdorfer Seen",
+      "code": "LSG-41",
+      "wdpa_id": "322077",
+      "district": "Marzahn-Hellersdorf",
+      "area_ha": "93,67",
+      "ordinance_date": "20.09.1994",
+      "protected_since": "1994"
+    },
+    {
+      "name": "Neue Wiesen",
+      "code": "LSG-42",
+      "wdpa_id": "323182",
+      "district": "Treptow-Köpenick",
+      "area_ha": "65",
+      "ordinance_date": "03.04.1995",
+      "protected_since": "1995"
+    },
+    {
+      "name": "Erpetal (siehe Neuenhagener Mühlenfließ )",
+      "code": "LSG-43",
+      "wdpa_id": "320689",
+      "district": "Treptow-Köpenick",
+      "area_ha": "45,96",
+      "ordinance_date": "29.03.1995",
+      "protected_since": "1995"
+    },
+    {
+      "name": "Falkenberger Krugwiesen",
+      "code": "LSG-44",
+      "wdpa_id": "320738",
+      "district": "Lichtenberg",
+      "area_ha": "42,09",
+      "ordinance_date": "04.10.1995",
+      "protected_since": "1995"
+    },
+    {
+      "name": "Müggelspree",
+      "code": "LSG-45",
+      "wdpa_id": "323074",
+      "district": "Treptow-Köpenick",
+      "area_ha": "71,3",
+      "ordinance_date": "22.03.1996",
+      "protected_since": "1996"
+    },
+    {
+      "name": "Plänterwald",
+      "code": "LSG-46",
+      "wdpa_id": "323681",
+      "district": "Treptow-Köpenick",
+      "area_ha": "89,65",
+      "ordinance_date": "24.09.1998",
+      "protected_since": "1998"
+    },
+    {
+      "name": "Buch",
+      "code": "LSG-47",
+      "wdpa_id": "320131",
+      "district": "Pankow",
+      "area_ha": "863,1",
+      "ordinance_date": "23.06.2002",
+      "protected_since": "2002"
+    },
+    {
+      "name": "Ehemaliges Flugfeld Johannisthal",
+      "code": "LSG-48",
+      "wdpa_id": "322004",
+      "district": "Treptow-Köpenick",
+      "area_ha": "37,2",
+      "ordinance_date": "04.09.2002",
+      "protected_since": "2002"
+    },
+    {
+      "name": "Blankenfelde",
+      "code": "LSG-49",
+      "wdpa_id": "329038",
+      "district": "Pankow Reinickendorf",
+      "area_ha": "800,16",
+      "ordinance_date": "13.02.2004",
+      "protected_since": "2004"
+    },
+    {
+      "name": "Hönower Weiherkette",
+      "code": "LSG-50",
+      "wdpa_id": "344863",
+      "district": "Marzahn-Hellersdorf",
+      "area_ha": "55,76",
+      "ordinance_date": "11.10.2005",
+      "protected_since": "2005"
+    },
+    {
+      "name": "Hahneberg und Umgebung",
+      "code": "LSG-51",
+      "wdpa_id": "390085",
+      "district": "Spandau",
+      "area_ha": "39,94",
+      "ordinance_date": "22.07.2009",
+      "protected_since": "2009"
+    },
+    {
+      "name": "Ehemaliger Mauerstreifen, Schönholzer Heide und Bürgerpark",
+      "code": "LSG-52",
+      "wdpa_id": "555513801",
+      "district": "Pankow Reinickendorf Mitte",
+      "area_ha": "143",
+      "ordinance_date": "18.11.2010",
+      "protected_since": "2010"
+    },
+    {
+      "name": "Barnimhang",
+      "code": "LSG-53",
+      "wdpa_id": "555558887",
+      "district": "Marzahn-Hellersdorf",
+      "area_ha": "36,6",
+      "ordinance_date": "18.06.2012",
+      "protected_since": "2012"
+    },
+    {
+      "name": "Müggelsee und Fredersdorfer Mühlenfließ",
+      "code": "LSG-54",
+      "wdpa_id": "555632901",
+      "district": "Treptow-Köpenick",
+      "area_ha": "802",
+      "ordinance_date": "03.07.2017",
+      "protected_since": "2017"
+    },
+    {
+      "name": "Herzberge",
+      "code": "LSG-55",
+      "wdpa_id": "555690944",
+      "district": "Lichtenberg",
+      "area_ha": "61,13",
+      "ordinance_date": "21.12.2018",
+      "protected_since": "2018"
+    },
+    {
+      "name": "Köpenicker Wälder nördlich der Müggelspree",
+      "code": "LSG-56",
+      "wdpa_id": "555737202",
+      "district": "Treptow-Köpenick Marzahn-Hellersdorf",
+      "area_ha": "2.090,91",
+      "ordinance_date": "09.05.2021",
+      "protected_since": "2021"
+    },
+    {
+      "name": "Grünauer Forst",
+      "code": "LSG-57",
+      "wdpa_id": "555754908",
+      "district": "Treptow-Köpenick",
+      "area_ha": "847,69",
+      "ordinance_date": "09.12.2022",
+      "protected_since": "2022"
+    },
+    {
+      "name": "Wartenberger und Falkenberger Feldflur",
+      "code": "LSG-58",
+      "wdpa_id": "555770688",
+      "district": "Lichtenberg",
+      "area_ha": "640",
+      "ordinance_date": "25.04.2023",
+      "protected_since": "2023"
+    }
+  ],
+  "meta": {
+    "title": "Landschaftsschutzgebiete in Berlin - Free Download",
+    "description": "Landschaftsschutzgebiete in Berlin mit Kennung, WDPA-ID, Bezirk, Fläche in Hektar, Datum der Verordnung und Jahr der Unterschutzstellung. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Landschaftsschutzgebiete in Berlin | ListBase",
+    "seo_description": "Download Landschaftsschutzgebiete in Berlin — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Landschaftsschutzgebiete_in_Berlin"
+    ]
+  }
+}
