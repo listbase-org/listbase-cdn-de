@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-24T02:44:12.267Z",
-  "total_datasets": 662,
-  "total_records": 1902346,
+  "generated": "2026-12-24T02:44:21.667Z",
+  "total_datasets": 663,
+  "total_records": 1902365,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "geography",
@@ -4219,6 +4219,30 @@
         "xlsx": {
           "name": "de-brauereien-nrw-hessen-niedersachsen_DE.xlsx",
           "size": 21274
+        }
+      }
+    },
+    {
+      "id": "de-bremer-spezialitaeten",
+      "name": "Bremer Spezialitäten",
+      "category": "food",
+      "record_count": 19,
+      "columns": [
+        "section",
+        "specialty",
+        "description"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Bremer_K%C3%BCche",
+      "updated": "2026-12",
+      "size": 17678,
+      "files": {
+        "csv": {
+          "name": "de-bremer-spezialitaeten_DE.csv",
+          "size": 15003
+        },
+        "xlsx": {
+          "name": "de-bremer-spezialitaeten_DE.xlsx",
+          "size": 13231
         }
       }
     },
