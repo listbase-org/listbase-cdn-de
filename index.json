@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2026-12-23T02:28:25.834Z",
-  "total_datasets": 660,
-  "total_records": 1902228,
+  "generated": "2026-12-24T02:44:02.658Z",
+  "total_datasets": 661,
+  "total_records": 1902287,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "culture",
@@ -181,6 +181,31 @@
         "xlsx": {
           "name": "de-at-weinbaugebiete-hauptrebsorten_DE.xlsx",
           "size": 11303
+        }
+      }
+    },
+    {
+      "id": "de-baumartenkuerzel-sachsen",
+      "name": "Baumartenkürzel der Forsteinrichtung in Sachsen",
+      "category": "agriculture",
+      "record_count": 59,
+      "columns": [
+        "group",
+        "code",
+        "name_de",
+        "scientific_name"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_K%C3%BCrzel_der_Baumarten_in_der_Forsteinrichtung_in_Sachsen",
+      "updated": "2026-12",
+      "size": 10491,
+      "files": {
+        "csv": {
+          "name": "de-baumartenkuerzel-sachsen_DE.csv",
+          "size": 3566
+        },
+        "xlsx": {
+          "name": "de-baumartenkuerzel-sachsen_DE.xlsx",
+          "size": 8975
         }
       }
     },

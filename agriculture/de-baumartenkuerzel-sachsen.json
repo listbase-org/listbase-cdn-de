@@ -1,0 +1,400 @@
+{
+  "id": "de-baumartenkuerzel-sachsen",
+  "name": "Baumartenkürzel der Forsteinrichtung in Sachsen",
+  "title": "Baumartenkürzel der Forsteinrichtung in Sachsen",
+  "description": "Kürzel der Baumarten in der Forsteinrichtung des Staatsbetriebs Sachsenforst, mit deutschem und wissenschaftlichem Namen und der Baumartengruppe.",
+  "category": "agriculture",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_K%C3%BCrzel_der_Baumarten_in_der_Forsteinrichtung_in_Sachsen",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_K%C3%BCrzel_der_Baumarten_in_der_Forsteinrichtung_in_Sachsen",
+  "updated": "2026-12",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "type": "string"
+    },
+    {
+      "key": "name_de",
+      "label": "Name De",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "Fichten",
+      "code": "GFI",
+      "name_de": "Gemeine Fichte",
+      "scientific_name": "Picea abies"
+    },
+    {
+      "group": "Fichten",
+      "code": "OFI",
+      "name_de": "Omorikafichte",
+      "scientific_name": "Picea omorika"
+    },
+    {
+      "group": "Fichten",
+      "code": "PFI",
+      "name_de": "Stechfichte",
+      "scientific_name": "Picea pungens"
+    },
+    {
+      "group": "Fichten",
+      "code": "FIS",
+      "name_de": "Sonstige Fichten",
+      "scientific_name": "Picea spec."
+    },
+    {
+      "group": "Kiefern",
+      "code": "GKI",
+      "name_de": "Gemeine Kiefer",
+      "scientific_name": "Pinus sylvestris"
+    },
+    {
+      "group": "Kiefern",
+      "code": "WKI",
+      "name_de": "Weymouthskiefer",
+      "scientific_name": "Pinus strobus"
+    },
+    {
+      "group": "Kiefern",
+      "code": "SKI",
+      "name_de": "Schwarzkiefer",
+      "scientific_name": "Pinus nigra (ssp. nigra )"
+    },
+    {
+      "group": "Kiefern",
+      "code": "MKI",
+      "name_de": "Murraykiefer",
+      "scientific_name": "Pinus contorta"
+    },
+    {
+      "group": "Kiefern",
+      "code": "RKI",
+      "name_de": "Rumelische Kiefer",
+      "scientific_name": "Pinus peuce"
+    },
+    {
+      "group": "Kiefern",
+      "code": "BKI",
+      "name_de": "Bergkiefer",
+      "scientific_name": "Pinus mugo"
+    },
+    {
+      "group": "Kiefern",
+      "code": "KIS",
+      "name_de": "Sonstige Kiefern",
+      "scientific_name": "Pinus spec ."
+    },
+    {
+      "group": "Lärchen",
+      "code": "ELA",
+      "name_de": "Europäische Lärche",
+      "scientific_name": "Larix decidua"
+    },
+    {
+      "group": "Lärchen",
+      "code": "JLA",
+      "name_de": "Japanische Lärche",
+      "scientific_name": "Larix kaempferi"
+    },
+    {
+      "group": "Lärchen",
+      "code": "HLA",
+      "name_de": "Hybridlärche",
+      "scientific_name": "Larix x eurolepis"
+    },
+    {
+      "group": "Lärchen",
+      "code": "LAS",
+      "name_de": "Sonstige Lärchen",
+      "scientific_name": "Larix spec ."
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "WTA",
+      "name_de": "Weißtanne",
+      "scientific_name": "Abies alba"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "KTA",
+      "name_de": "Küstentanne",
+      "scientific_name": "Abies grandis"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "CTA",
+      "name_de": "Coloradotanne",
+      "scientific_name": "Abies concolor"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "NTA",
+      "name_de": "Nordmanntanne",
+      "scientific_name": "Abies nordmanniana"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "TAS",
+      "name_de": "Sonstige Tannen",
+      "scientific_name": "Abies spec."
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "DGL",
+      "name_de": "Douglasie",
+      "scientific_name": "Pseudotsuga spec."
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "LEB",
+      "name_de": "Lebensbäume",
+      "scientific_name": "Thuja spec ."
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "SZP",
+      "name_de": "Scheinzypressen",
+      "scientific_name": "Chamaecyparis spec."
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "HLO",
+      "name_de": "Hemlockstanne",
+      "scientific_name": "Tsuga canadensis"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "EIB",
+      "name_de": "Eibe",
+      "scientific_name": "Taxus baccata"
+    },
+    {
+      "group": "Sonstige Nadelbaumarten",
+      "code": "SNA",
+      "name_de": "Sonstige Nadelbaumarten",
+      "scientific_name": ""
+    },
+    {
+      "group": "Eichen",
+      "code": "SEI",
+      "name_de": "Stieleiche",
+      "scientific_name": "Quercus robur"
+    },
+    {
+      "group": "Eichen",
+      "code": "TEI",
+      "name_de": "Traubeneiche",
+      "scientific_name": "Quercus petraea"
+    },
+    {
+      "group": "Eichen",
+      "code": "REI",
+      "name_de": "Roteiche",
+      "scientific_name": "Quercus rubra"
+    },
+    {
+      "group": "Eichen",
+      "code": "EIS",
+      "name_de": "Sonstige Eichen",
+      "scientific_name": "Quercus spec."
+    },
+    {
+      "group": "Buchen",
+      "code": "RBU",
+      "name_de": "Rotbuche",
+      "scientific_name": "Fagus silvatica"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "HBU",
+      "name_de": "Hainbuche",
+      "scientific_name": "Carpinus betulus"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "GES",
+      "name_de": "Gemeine Esche",
+      "scientific_name": "Fraxinus excelsior"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "BAH",
+      "name_de": "Bergahorn",
+      "scientific_name": "Acer pseudoplatanus"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "SAH",
+      "name_de": "Spitzahorn",
+      "scientific_name": "Acer platanoides"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "FAH",
+      "name_de": "Feldahorn",
+      "scientific_name": "Acer campestre"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "BUL",
+      "name_de": "Bergulme (-rüster)",
+      "scientific_name": "Ulmus glabra"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "FUL",
+      "name_de": "Flatterulme (-rüster)",
+      "scientific_name": "Ulmus laevis"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "MUL",
+      "name_de": "Feldulme",
+      "scientific_name": "Ulmus minor , alternativ ULS – sonstige Ulmen"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "ROB",
+      "name_de": "Robinie",
+      "scientific_name": "Robinia pseudoacacia"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "VKI",
+      "name_de": "Vogelkirsche",
+      "scientific_name": "Prunus avium (ssp. avium )"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "SKB",
+      "name_de": "Spätblühender Traubenkirschenbaum",
+      "scientific_name": "Prunus serotina"
+    },
+    {
+      "group": "Hartlaubbaumarten",
+      "code": "SHL",
+      "name_de": "Sonstige Hartlaubbaumarten",
+      "scientific_name": ""
+    },
+    {
+      "group": "Birke",
+      "code": "GBI",
+      "name_de": "Gemeine Birke",
+      "scientific_name": "Betula pendula"
+    },
+    {
+      "group": "Birke",
+      "code": "MBI",
+      "name_de": "Moorbirke",
+      "scientific_name": "Betula pubescens"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "RER",
+      "name_de": "Roterle (Schwarzerle)",
+      "scientific_name": "Alnus glutinosa"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "WER",
+      "name_de": "Weißerle (Grauerle)",
+      "scientific_name": "Alnus incana"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "GER",
+      "name_de": "Grünerle",
+      "scientific_name": "Alnus viridis"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "RKA",
+      "name_de": "Rosskastanie",
+      "scientific_name": "Aesculus hippocastanum"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "GEB",
+      "name_de": "Gemeine Eberesche",
+      "scientific_name": "Sorbus aucuparia"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "WLI",
+      "name_de": "Winterlinde",
+      "scientific_name": "Tilia cordata"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "SLI",
+      "name_de": "Sommerlinde",
+      "scientific_name": "Tilia platyphyllos"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "HAS",
+      "name_de": "Haselstrauch",
+      "scientific_name": "Corylus avellana"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "PAP",
+      "name_de": "Pappel",
+      "scientific_name": "Populus spec ."
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "ASP",
+      "name_de": "Aspe",
+      "scientific_name": "Populus tremula"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "FLB",
+      "name_de": "Faulbaum",
+      "scientific_name": "Frangula alnus"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "SWE",
+      "name_de": "Salweide",
+      "scientific_name": "Salix caprea"
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "BWS",
+      "name_de": "Sonstige Baumweiden",
+      "scientific_name": "Salix spec ."
+    },
+    {
+      "group": "Sonstige Weichlaubbaumarten",
+      "code": "SWL",
+      "name_de": "Sonstige Weichlaubbaumarten",
+      "scientific_name": ""
+    }
+  ],
+  "meta": {
+    "title": "Baumartenkürzel der Forsteinrichtung in Sachsen - Free Download",
+    "description": "Kürzel der Baumarten in der Forsteinrichtung des Staatsbetriebs Sachsenforst, mit deutschem und wissenschaftlichem Namen und der Baumartengruppe. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Baumartenkürzel der Forsteinrichtung in Sachsen | ListBase",
+    "seo_description": "Download Baumartenkürzel der Forsteinrichtung in Sachsen — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_K%C3%BCrzel_der_Baumarten_in_der_Forsteinrichtung_in_Sachsen"
+    ]
+  }
+}
