@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-25T02:22:10.658Z",
-  "total_datasets": 665,
-  "total_records": 1902659,
+  "generated": "2026-12-25T02:22:18.786Z",
+  "total_datasets": 666,
+  "total_records": 1902783,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "time",
@@ -16776,6 +16776,39 @@
         "xlsx": {
           "name": "de-tv-sender-sport_DE.xlsx",
           "size": 10831
+        }
+      }
+    },
+    {
+      "id": "de-biomassekraftwerke",
+      "name": "Biomassekraftwerke in Deutschland",
+      "category": "tech",
+      "record_count": 124,
+      "columns": [
+        "name",
+        "state",
+        "thermal_capacity_mw",
+        "electrical_capacity_mw",
+        "heat_extraction_mw",
+        "steam_pressure",
+        "steam_temperature",
+        "fuel",
+        "commissioned",
+        "location",
+        "notes",
+        "operator"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_von_Biomassekraftwerken_in_Deutschland",
+      "updated": "2026-12",
+      "size": 60822,
+      "files": {
+        "csv": {
+          "name": "de-biomassekraftwerke_DE.csv",
+          "size": 23836
+        },
+        "xlsx": {
+          "name": "de-biomassekraftwerke_DE.xlsx",
+          "size": 19980
         }
       }
     },
