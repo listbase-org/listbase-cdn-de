@@ -1,0 +1,728 @@
+{
+  "id": "de-fische-oesterreichs",
+  "name": "Fische Österreichs",
+  "title": "Fische Österreichs",
+  "description": "Liste der Fische Österreichs mit Familie, deutschem Namen, wissenschaftlichem Namen, Verbreitungsgebiet sowie IUCN- und Rote-Liste-Status.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Fische_%C3%96sterreichs",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Fische_%C3%96sterreichs",
+  "updated": "2026-12",
+  "record_count": 84,
+  "columns": [
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "german_name",
+      "label": "German Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "distribution",
+      "label": "Distribution",
+      "type": "string"
+    },
+    {
+      "key": "iucn_status",
+      "label": "Iucn Status",
+      "type": "string"
+    },
+    {
+      "key": "red_list_status_austria",
+      "label": "Red List Status Austria",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "family": "Petromyzontidae",
+      "german_name": "Ukrainisches Bachneunauge",
+      "scientific_name": "Eudontomyzon mariae ( Berg , 1931)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Petromyzontidae",
+      "german_name": "Bachneunauge",
+      "scientific_name": "Lampetra planeri ( Bloch , 1784)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Störe (Acipenseridae)",
+      "german_name": "Russischer Stör , Waxdick , Ossietra-Stör",
+      "scientific_name": "Acipenser gueldenstaedtii Brandt & Ratzeburg , 1833",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "RE"
+    },
+    {
+      "family": "Störe (Acipenseridae)",
+      "german_name": "Glattdick , Dick-Stör , Glatt-Stör",
+      "scientific_name": "Acipenser nudiventris Lovetzky , 1828",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "RE"
+    },
+    {
+      "family": "Störe (Acipenseridae)",
+      "german_name": "Sterlet",
+      "scientific_name": "Acipenser ruthenus Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Störe (Acipenseridae)",
+      "german_name": "Sternhausen , Scherg",
+      "scientific_name": "Acipenser stellatus Pallas , 1771",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "RE"
+    },
+    {
+      "family": "Störe (Acipenseridae)",
+      "german_name": "Europäischer Hausen , Beluga-Stör , Hausen",
+      "scientific_name": "Huso huso ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "RE"
+    },
+    {
+      "family": "Aale (Anguillidae)",
+      "german_name": "Europäischer Aal , Aal",
+      "scientific_name": "Anguilla anguilla ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "RE"
+    },
+    {
+      "family": "Groppen (Cottidae)",
+      "german_name": "Groppe , Koppe, Kaulkopf , Rotzkopf , Westgroppe , Mühlkoppe , Dickkopf, Dolm",
+      "scientific_name": "Cottus gobio Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Stichlinge (Gasterosteidae)",
+      "german_name": "Dreistachliger Stichling",
+      "scientific_name": "Gasterosteus aculeatus Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Donaukaulbarsch",
+      "scientific_name": "Gymnocephalus baloni Holčík & Hensel , 1974",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Kaulbarsch",
+      "scientific_name": "Gymnocephalus cernua , Syn. : Gymnocephalus cernuus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Schrätzer",
+      "scientific_name": "Gymnocephalus schraetser ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Flussbarsch , Kretzer, Egli",
+      "scientific_name": "Perca fluviatilis Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Zander , Hechtbarsch , Zahnmaul , Fogosch , Schill, Sander",
+      "scientific_name": "Sander lucioperca ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Wolgazander , Steinschill",
+      "scientific_name": "Sander volgensis ( Gmelin , 1788)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Streber",
+      "scientific_name": "Zingel streber ( Siebold , 1863)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Echte Barsche (Percidae)",
+      "german_name": "Zingel",
+      "scientific_name": "Zingel zingel ( Linnaeus , 1766)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Quappen (Lotidae)",
+      "german_name": "Quappe , Aalrutte , Trüsche , Trische , Rutte , Ruppe, Aalquappe, Aalraupe , Quappaal",
+      "scientific_name": "Lota lota ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Grundeln (Gobiidae)",
+      "german_name": "Nackthals-Grundel , Nackthalsgrundel",
+      "scientific_name": "Babka gymnotrachelus , Syn. : Neogobius gymnotrachelus ( Kessler , 1857)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Grundeln (Gobiidae)",
+      "german_name": "Schwarzmund-Grundel , Schwarzmundgrundel , Schwarzmeer-Grundel",
+      "scientific_name": "Neogobius melanostomus ( Pallas , 1814)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Grundeln (Gobiidae)",
+      "german_name": "Kessler-Grundel , Kesslergrundel",
+      "scientific_name": "Ponticola kessleri , Syn. : Neogobius kessleri ( Günther , 1861)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Grundeln (Gobiidae)",
+      "german_name": "Marmorierte Grundel",
+      "scientific_name": "Proterorhinus marmoratus ( Pallas , 1814)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Esocidae",
+      "german_name": "Hecht",
+      "scientific_name": "Esox lucius Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Esocidae",
+      "german_name": "Europäischer Hundsfisch , Ungarischer Hundsfisch , Hundsfisch",
+      "scientific_name": "Umbra krameri Walbaum , 1792",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Bachschmerlen (Nemacheilidae)",
+      "german_name": "Bachschmerle , Bartgrundel , Schmerle",
+      "scientific_name": "Barbatula barbatula ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Bitterlinge (Acheilognathidae)",
+      "german_name": "Bitterling",
+      "scientific_name": "Rhodeus amarus ( Bloch , 1782)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Gründlingsverwandte (Gobionidae)",
+      "german_name": "Gründling , Kressling , Kreßling, Kresse",
+      "scientific_name": "Gobio gobio ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Gründlingsverwandte (Gobionidae)",
+      "german_name": "Blaubandbärbling",
+      "scientific_name": "Pseudorasbora parva ( Temminck & Schlegel , 1846)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Gründlingsverwandte (Gobionidae)",
+      "german_name": "Weißflossen-Gründling , Weißflossengründling",
+      "scientific_name": "Romanogobio albipinnatus , Syn. : Gobio albipinnatus ( Lukasch , 1933)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Gründlingsverwandte (Gobionidae)",
+      "german_name": "Kesslers Gründling , Kesslergründling",
+      "scientific_name": "Romanogobio kesslerii , Syn. : Gobio kesslerii Dybowski , 1862",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Gründlingsverwandte (Gobionidae)",
+      "german_name": "Steingreßling , Steingressling",
+      "scientific_name": "Romanogobio uranoscopus , Syn. : Gobio uranoscopus ( Agassiz , 1828)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Barbe , Flussbarbe , Barbel, Pigge",
+      "scientific_name": "Barbus barbus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Hundsbarbe , Nudelbarbe , Semling",
+      "scientific_name": "Barbus sp. ( petenyi -Gruppe)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Karausche",
+      "scientific_name": "Carassius carassius ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Giebel , Silberkarausche",
+      "scientific_name": "Carassius gibelio ( Bloch , 1782)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Karpfen",
+      "scientific_name": "Cyprinus carpio Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Karpfenfische (Cyprinidae)",
+      "german_name": "Seerüssling",
+      "scientific_name": "Vimba elongata ( Valenciennes , 1844)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Steinbeißer (Cobitidae)",
+      "german_name": "Steinbeißer , Dorngrundel",
+      "scientific_name": "Cobitis taenia , Cobitis sp. , „Steinbeißer“ ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Steinbeißer (Cobitidae)",
+      "german_name": "Europäischer Schlammpeitzger , Schlammpeitzger",
+      "scientific_name": "Misgurnus fossilis ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Steinbeißer (Cobitidae)",
+      "german_name": "Balkan-Goldsteinbeißer",
+      "scientific_name": "Sabanejewia balcanica ( Karaman , 1922)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Tincidae",
+      "german_name": "Schleie , Schlei",
+      "scientific_name": "Tinca tinca ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Brachse , Brasse, Brachsme , Bresen, Pliete, Blei",
+      "scientific_name": "Abramis brama ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Schneider , Alandblecke , Breitblecke",
+      "scientific_name": "Alburnoides bipunctatus ( Bloch , 1782)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Ukelei , Laube, Ablette , Zwiebelfisch, Laugele",
+      "scientific_name": "Alburnus alburnus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Mairenke , Seelaube",
+      "scientific_name": "Alburnus chalcoides , Syn. : Chalcalburnus chalcoides ( Güldenstädt , 1772)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Zope , Spitzpleinzen",
+      "scientific_name": "Ballerus ballerus , Syn. : Abramis ballerus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Zobel , Scheibpleinzen",
+      "scientific_name": "Ballerus sapa , Syn. : Abramis sapa ( Pallas , 1814)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Güster , Blicke , Pliete , Halbbrasse",
+      "scientific_name": "Blicca bjoerkna , Syn. : Abramis bjoerkna ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Nase , Näsling , Schnabel",
+      "scientific_name": "Chondrostoma nasus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Moderlieschen , Malinchen, Modke, Mudchen, Mutterloseken, Schneiderkarpfen, Sonnenfischchen, Witting, Zwerglaube",
+      "scientific_name": "Leucaspius delineatus ( Heckel , 1843)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Rapfen , Schied",
+      "scientific_name": "Leuciscus aspius , Syn. : Aspius aspius ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Aland , Nerfling , Orfe , Seider",
+      "scientific_name": "Leuciscus idus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Hasel",
+      "scientific_name": "Leuciscus leuciscus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Ziege , Sichling",
+      "scientific_name": "Pelecus cultratus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Elritze , Pfrille , Bitterfisch , Maipiere",
+      "scientific_name": "Phoxinus phoxinus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Perlfisch",
+      "scientific_name": "Rutilus meidingeri ( Heckel , 1851)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Frauennerfling , Pigo",
+      "scientific_name": "Rutilus pigus ( Lacépède , 1803)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Rotauge , Plötze, Unechte Rotfeder, Schwal",
+      "scientific_name": "Rutilus rutilus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Rotfeder , Unechtes Rotauge , Rotblei , Rötel",
+      "scientific_name": "Scardinius erythrophthalmus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Döbel , Aitel , Alet, Eitel",
+      "scientific_name": "Squalius cephalus , Syn. : Leuciscus cephalus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Strömer , Rißling",
+      "scientific_name": "Telestes souffia , Syn. : Leuciscus souffia Risso , 1826",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Weißfische (Leuciscidae)",
+      "german_name": "Zährte , Russnase , Rußnase",
+      "scientific_name": "Vimba vimba ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Sandfelchen",
+      "scientific_name": "Coregonus arenicolus Kottelat , 1997",
+      "distribution": "endemisch im Bodensee",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Attersee-Reinanke",
+      "scientific_name": "Coregonus atterensis Kottelat , 1997",
+      "distribution": "endemisch im Attersee , Millstätter See , Ossiacher See",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Riedling",
+      "scientific_name": "Coregonus danneri Vogt , 1908",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Bodensee-Kilch , Kilch",
+      "scientific_name": "Coregonus gutturosus ( Gmelin , 1818)",
+      "distribution": "endemisch im Bodensee",
+      "iucn_status": "",
+      "red_list_status_austria": "EX"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Gangfisch",
+      "scientific_name": "Coregonus macrophthalmus Nüsslin , 1882",
+      "distribution": "endemisch im Bodensee",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Starnberger Renke , Traunsee-Reinanke",
+      "scientific_name": "Coregonus renke ( Schrank , 1783)",
+      "distribution": "in Österreich nur im Traunsee und Hallstätter See",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Bodenseefelchen , Blaufelchen",
+      "scientific_name": "Coregonus wartmanni ( Bloch , 1784)",
+      "distribution": "endemisch im Bodensee",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Kröpfling",
+      "scientific_name": "Coregonus sp. „Kröpfling“",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "CR"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "",
+      "scientific_name": "Coregonus sp. „Kärnten“",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "DD"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "",
+      "scientific_name": "Coregonus sp. „Tirol“",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "DD"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "",
+      "scientific_name": "Coregonus sp. „ Trumer Seen “",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "DD"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "",
+      "scientific_name": "Coregonus sp.",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Huchen , Donaulachs , Rotfisch",
+      "scientific_name": "Hucho hucho ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "EN"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Regenbogenforelle",
+      "scientific_name": "Oncorhynchus mykiss ( Walbaum , 1792)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Forelle , Bachforelle",
+      "scientific_name": "Salmo trutta Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NT"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Bachsaibling",
+      "scientific_name": "Salvelinus fontinalis ( Mitchill , 1814)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Tiefseesaibling , Bodensee-Tiefensaibling",
+      "scientific_name": "Salvelinus profundus Schillinger , 1901",
+      "distribution": "endemisch im Bodensee",
+      "iucn_status": "",
+      "red_list_status_austria": "EX"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Seesaibling",
+      "scientific_name": "Salvelinus umbla ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "LC"
+    },
+    {
+      "family": "Lachsfische (Salmonidae)",
+      "german_name": "Europäische Äsche , Äsche",
+      "scientific_name": "Thymallus thymallus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    },
+    {
+      "family": "Sonnenbarsche (Centrarchidae)",
+      "german_name": "Gemeiner Sonnenbarsch , Sonnenbarsch, Kürbiskernbarsch",
+      "scientific_name": "Lepomis gibbosus ( Linnaeus , 1758)",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "NE"
+    },
+    {
+      "family": "Echte Welse (Siluridae)",
+      "german_name": "Europäischer Wels , Schaidfisch , Flusswels , Wels, Waller",
+      "scientific_name": "Silurus glanis Linnaeus , 1758",
+      "distribution": "",
+      "iucn_status": "",
+      "red_list_status_austria": "VU"
+    }
+  ],
+  "meta": {
+    "title": "Fische Österreichs - Free Download",
+    "description": "Liste der Fische Österreichs mit Familie, deutschem Namen, wissenschaftlichem Namen, Verbreitungsgebiet sowie IUCN- und Rote-Liste-Status. Contains 84 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fische Österreichs | ListBase",
+    "seo_description": "Download Fische Österreichs — 84 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 84 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Fische_%C3%96sterreichs"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-24T02:44:21.667Z",
-  "total_datasets": 663,
-  "total_records": 1902365,
+  "generated": "2026-12-25T02:22:01.365Z",
+  "total_datasets": 664,
+  "total_records": 1902449,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "society",
@@ -14711,6 +14711,33 @@
         "xlsx": {
           "name": "de-deutscher-zukunftspreis-preistraeger_DE.xlsx",
           "size": 10216
+        }
+      }
+    },
+    {
+      "id": "de-fische-oesterreichs",
+      "name": "Fische Österreichs",
+      "category": "science",
+      "record_count": 84,
+      "columns": [
+        "family",
+        "german_name",
+        "scientific_name",
+        "distribution",
+        "iucn_status",
+        "red_list_status_austria"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Fische_%C3%96sterreichs",
+      "updated": "2026-12",
+      "size": 24424,
+      "files": {
+        "csv": {
+          "name": "de-fische-oesterreichs_DE.csv",
+          "size": 9622
+        },
+        "xlsx": {
+          "name": "de-fische-oesterreichs_DE.xlsx",
+          "size": 11582
         }
       }
     },
