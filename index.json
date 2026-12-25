@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-25T02:22:01.365Z",
-  "total_datasets": 664,
-  "total_records": 1902449,
+  "generated": "2026-12-25T02:22:10.658Z",
+  "total_datasets": 665,
+  "total_records": 1902659,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -7244,6 +7244,33 @@
         "xlsx": {
           "name": "de-helvetismen_DE.xlsx",
           "size": 30673
+        }
+      }
+    },
+    {
+      "id": "de-italienische-woerter-deutscher-herkunft",
+      "name": "Italienische Wörter deutscher Herkunft",
+      "category": "language",
+      "record_count": 210,
+      "columns": [
+        "italian_word",
+        "german_meaning",
+        "origin",
+        "intermediate_form",
+        "related_german_word",
+        "group"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_italienischer_W%C3%B6rter_deutscher_Herkunft",
+      "updated": "2026-12",
+      "size": 47636,
+      "files": {
+        "csv": {
+          "name": "de-italienische-woerter-deutscher-herkunft_DE.csv",
+          "size": 13987
+        },
+        "xlsx": {
+          "name": "de-italienische-woerter-deutscher-herkunft_DE.xlsx",
+          "size": 15880
         }
       }
     },
