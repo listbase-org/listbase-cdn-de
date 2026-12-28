@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-25T02:22:18.786Z",
-  "total_datasets": 666,
-  "total_records": 1902783,
+  "generated": "2026-12-28T02:25:21.777Z",
+  "total_datasets": 667,
+  "total_records": 1902862,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "education",
@@ -1381,6 +1381,31 @@
         "xlsx": {
           "name": "de-groesste-unternehmen-wertschoepfung_DE.xlsx",
           "size": 12726
+        }
+      }
+    },
+    {
+      "id": "de-industrie-und-handelskammern",
+      "name": "Industrie- und Handelskammern in Deutschland",
+      "category": "economy",
+      "record_count": 79,
+      "columns": [
+        "name",
+        "seat",
+        "district",
+        "members_2026"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Industrie-_und_Handelskammern_in_Deutschland",
+      "updated": "2026-12",
+      "size": 20726,
+      "files": {
+        "csv": {
+          "name": "de-industrie-und-handelskammern_DE.csv",
+          "size": 12421
+        },
+        "xlsx": {
+          "name": "de-industrie-und-handelskammern_DE.xlsx",
+          "size": 12246
         }
       }
     },

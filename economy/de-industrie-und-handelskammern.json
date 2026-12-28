@@ -1,0 +1,520 @@
+{
+  "id": "de-industrie-und-handelskammern",
+  "name": "Industrie- und Handelskammern in Deutschland",
+  "title": "Industrie- und Handelskammern in Deutschland",
+  "description": "Liste der Industrie- und Handelskammern in Deutschland mit Hauptsitz, Bezirk und Anzahl der Mitgliedsunternehmen (2026).",
+  "category": "economy",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Industrie-_und_Handelskammern_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Industrie-_und_Handelskammern_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 79,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "seat",
+      "label": "Seat",
+      "type": "string"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "members_2026",
+      "label": "Members 2026",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Industrie- und Handelskammer Aachen",
+      "seat": "Aachen",
+      "district": "Städteregion Aachen , Kreise Düren , Euskirchen und Heinsberg",
+      "members_2026": "81.400"
+    },
+    {
+      "name": "Industrie- und Handelskammer Arnsberg, Hellweg-Sauerland",
+      "seat": "Arnsberg",
+      "district": "Hochsauerlandkreis und Kreis Soest",
+      "members_2026": "32.800"
+    },
+    {
+      "name": "Industrie- und Handelskammer Aschaffenburg",
+      "seat": "Aschaffenburg",
+      "district": "kreisfreie Stadt Aschaffenburg, Landkreise Aschaffenburg und Miltenberg",
+      "members_2026": "29.742"
+    },
+    {
+      "name": "Industrie- und Handelskammer Schwaben",
+      "seat": "Augsburg",
+      "district": "Regierungsbezirk Schwaben",
+      "members_2026": "146.509"
+    },
+    {
+      "name": "Industrie- und Handelskammer für Oberfranken Bayreuth",
+      "seat": "Bayreuth",
+      "district": "Regierungsbezirk Oberfranken (ohne die kreisfreie Stadt Coburg und den Landkreis Coburg)",
+      "members_2026": "51.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Berlin",
+      "seat": "Berlin",
+      "district": "Berlin",
+      "members_2026": "340.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Ostwestfalen zu Bielefeld",
+      "seat": "Bielefeld",
+      "district": "kreisfreie Stadt Bielefeld, Kreise Gütersloh , Herford , Höxter , Minden-Lübbecke und Paderborn",
+      "members_2026": "116.300"
+    },
+    {
+      "name": "Industrie- und Handelskammer Mittleres Ruhrgebiet",
+      "seat": "Bochum",
+      "district": "kreisfreie Städte Bochum und Herne , Städte Hattingen und Witten (Ennepe-Ruhr-Kreis)",
+      "members_2026": "38.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Bonn/Rhein-Sieg",
+      "seat": "Bonn",
+      "district": "kreisfreie Stadt Bonn und Rhein-Sieg-Kreis",
+      "members_2026": "55.400"
+    },
+    {
+      "name": "Industrie- und Handelskammer Braunschweig",
+      "seat": "Braunschweig",
+      "district": "kreisfreie Städte Braunschweig und Salzgitter sowie die Landkreise Goslar , Helmstedt , Peine und Wolfenbüttel",
+      "members_2026": "43.000"
+    },
+    {
+      "name": "Handelskammer Bremen – IHK für Bremen und Bremerhaven",
+      "seat": "Bremen",
+      "district": "Gebiet des Bundeslandes Freie Hansestadt Bremen (Städte Bremen und Bremerhaven)",
+      "members_2026": "59.400"
+    },
+    {
+      "name": "Industrie- und Handelskammer Chemnitz",
+      "seat": "Chemnitz",
+      "district": "kreisfreie Stadt Chemnitz, Landkreise Erzgebirgskreis , Mittelsachsen , Vogtlandkreis und Zwickau",
+      "members_2026": "76.700"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Coburg",
+      "seat": "Coburg",
+      "district": "kreisfreie Stadt und Landkreis Coburg",
+      "members_2026": "8.153"
+    },
+    {
+      "name": "Industrie- und Handelskammer Cottbus",
+      "seat": "Cottbus",
+      "district": "kreisfreie Stadt Cottbus, Landkreise Dahme-Spreewald , Elbe-Elster , Oberspreewald-Lausitz und Spree-Neiße",
+      "members_2026": "35.100"
+    },
+    {
+      "name": "Industrie- und Handelskammer Darmstadt Rhein Main Neckar",
+      "seat": "Darmstadt",
+      "district": "kreisfreie Stadt Darmstadt, Landkreise Bergstraße , Darmstadt-Dieburg , Groß-Gerau und Odenwaldkreis",
+      "members_2026": "66.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Lippe zu Detmold",
+      "seat": "Detmold",
+      "district": "Kreis Lippe",
+      "members_2026": "23.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Lahn-Dill",
+      "seat": "Dillenburg",
+      "district": "Lahn-Dill-Kreis , Altkreis Biedenkopf , Gemeinden Biebertal und Wettenberg (beide im Landkreis Gießen)",
+      "members_2026": "20.608"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Dortmund",
+      "seat": "Dortmund",
+      "district": "kreisfreie Städte Dortmund und Hamm , Kreis Unna",
+      "members_2026": "61.900"
+    },
+    {
+      "name": "Industrie- und Handelskammer Dresden",
+      "seat": "Dresden",
+      "district": "kreisfreie Stadt Dresden, Landkreise Bautzen , Görlitz , Meißen und Sächsische Schweiz-Osterzgebirge",
+      "members_2026": "96.000"
+    },
+    {
+      "name": "Niederrheinische Industrie- und Handelskammer Duisburg-Wesel-Kleve zu Duisburg",
+      "seat": "Duisburg",
+      "district": "kreisfreie Stadt Duisburg, Kreise Kleve und Wesel",
+      "members_2026": "70.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Düsseldorf",
+      "seat": "Düsseldorf",
+      "district": "kreisfreie Stadt Düsseldorf und Kreis Mettmann",
+      "members_2026": "96.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für Ostfriesland und Papenburg",
+      "seat": "Emden",
+      "district": "kreisfreie Stadt Emden, Landkreise Aurich , Leer und Wittmund und die Stadt Papenburg (Landkreis Emsland)",
+      "members_2026": "33.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Erfurt",
+      "seat": "Erfurt",
+      "district": "kreisfreie Städte Eisenach , Erfurt und Weimar , die Landkreise Eichsfeld , Gotha , Kyffhäuserkreis , Nordhausen , Sömmerda , Unstrut-Hainich-Kreis , Wartburgkreis und Weimarer Land",
+      "members_2026": "59.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für Essen, Mülheim an der Ruhr, Oberhausen zu Essen",
+      "seat": "Essen",
+      "district": "kreisfreie Städte Essen, Mülheim an der Ruhr und Oberhausen",
+      "members_2026": "61.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Flensburg",
+      "seat": "Flensburg",
+      "district": "kreisfreie Stadt Flensburg, Kreise Dithmarschen , Nordfriesland und Schleswig-Flensburg",
+      "members_2026": "38.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Frankfurt am Main",
+      "seat": "Frankfurt am Main",
+      "district": "kreisfreie Stadt Frankfurt am Main, Landkreise Hochtaunuskreis und Main-Taunus-Kreis (ohne die Stadt Hochheim am Main)",
+      "members_2026": "115.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Ostbrandenburg",
+      "seat": "Frankfurt (Oder)",
+      "district": "kreisfreie Stadt Frankfurt (Oder), Landkreise Barnim , Märkisch-Oderland , Oder-Spree und Uckermark",
+      "members_2026": "42.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Südlicher Oberrhein",
+      "seat": "Freiburg im Breisgau",
+      "district": "Stadtkreis Freiburg im Breisgau, Landkreise Breisgau-Hochschwarzwald , Emmendingen und Ortenaukreis",
+      "members_2026": "75.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Fulda",
+      "seat": "Fulda",
+      "district": "Landkreis Fulda",
+      "members_2026": "15.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Ostthüringen zu Gera",
+      "seat": "Gera",
+      "district": "kreisfreie Städte Gera und Jena , Landkreise Altenburger Land , Greiz , Saale-Holzland-Kreis , Saale-Orla-Kreis und Saalfeld-Rudolstadt",
+      "members_2026": "33.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Gießen-Friedberg",
+      "seat": "Gießen",
+      "district": "Landkreise Gießen (ohne die Gemeinden Biebertal und Wettenberg), Vogelsbergkreis und Wetteraukreis",
+      "members_2026": "50.000"
+    },
+    {
+      "name": "Südwestfälische Industrie- und Handelskammer zu Hagen",
+      "seat": "Hagen",
+      "district": "kreisfreie Stadt Hagen, Ennepe-Ruhr-Kreis (ohne die Städte Hattingen und Witten) und Märkischer Kreis",
+      "members_2026": "27.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Halle-Dessau",
+      "seat": "Halle (Saale)",
+      "district": "kreisfreie Städte Dessau-Roßlau und Halle (Saale), Landkreise Anhalt-Bitterfeld , Burgenlandkreis , ehemaliges Gebiet des Landkreises Bernburg , Mansfeld-Südharz , Saalekreis und Wittenberg",
+      "members_2026": "53.000"
+    },
+    {
+      "name": "Handelskammer Hamburg",
+      "seat": "Hamburg",
+      "district": "Hamburg",
+      "members_2026": "170.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Hanau-Gelnhausen-Schlüchtern",
+      "seat": "Hanau",
+      "district": "Main-Kinzig-Kreis",
+      "members_2026": "25.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Hannover",
+      "seat": "Hannover",
+      "district": "Region Hannover , Landkreise Diepholz , Göttingen , Hameln-Pyrmont , Hildesheim , Holzminden , Nienburg/Weser , Northeim und Schaumburg",
+      "members_2026": "180.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Ostwürttemberg",
+      "seat": "Heidenheim an der Brenz",
+      "district": "Landkreise Heidenheim und Ostalbkreis",
+      "members_2026": "38.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Heilbronn-Franken",
+      "seat": "Heilbronn",
+      "district": "Stadtkreis Heilbronn, Landkreise Heilbronn , Hohenlohekreis , Main-Tauber-Kreis und Schwäbisch Hall",
+      "members_2026": "69.300"
+    },
+    {
+      "name": "Industrie- und Handelskammer Karlsruhe",
+      "seat": "Karlsruhe",
+      "district": "Stadtkreise Baden-Baden und Karlsruhe, Landkreise Karlsruhe und Rastatt",
+      "members_2026": "70.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Kassel-Marburg",
+      "seat": "Kassel",
+      "district": "kreisfreie Stadt Kassel, Landkreise Hersfeld-Rotenburg , Kassel , Schwalm-Eder-Kreis , Waldeck-Frankenberg , Werra-Meißner-Kreis und Altkreis Marburg",
+      "members_2026": "76.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Kiel",
+      "seat": "Kiel",
+      "district": "kreisfreie Städte Kiel und Neumünster , Kreise Pinneberg , Plön , Rendsburg-Eckernförde und Steinburg",
+      "members_2026": "70.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Koblenz",
+      "seat": "Koblenz",
+      "district": "kreisfreie Stadt Koblenz, Landkreise Ahrweiler , Altenkirchen (Westerwald) , Bad Kreuznach , Birkenfeld , Cochem-Zell , Mayen-Koblenz , Neuwied , Rhein-Hunsrück-Kreis , Rhein-Lahn-Kreis und Westerwaldkreis",
+      "members_2026": "108.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Köln",
+      "seat": "Köln",
+      "district": "kreisfreie Städte Köln und Leverkusen , Oberbergischer Kreis , Rhein-Erft-Kreis und Rheinisch-Bergischer Kreis",
+      "members_2026": "150.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Hochrhein-Bodensee",
+      "seat": "Konstanz",
+      "district": "Landkreise Konstanz , Lörrach , Waldshut",
+      "members_2026": "35.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Mittlerer Niederrhein",
+      "seat": "Krefeld",
+      "district": "kreisfreie Städte Krefeld und Mönchengladbach , Rhein-Kreis Neuss und Kreis Viersen",
+      "members_2026": "80.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Leipzig",
+      "seat": "Leipzig",
+      "district": "kreisfreie Stadt Leipzig , Landkreise Leipzig und Nordsachsen",
+      "members_2026": "69.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Limburg",
+      "seat": "Limburg an der Lahn",
+      "district": "Landkreis Limburg-Weilburg",
+      "members_2026": "13.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Lübeck",
+      "seat": "Lübeck",
+      "district": "kreisfreie Stadt Lübeck, Kreise Herzogtum Lauenburg , Ostholstein , Segeberg und Stormarn",
+      "members_2026": "65.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für die Pfalz",
+      "seat": "Ludwigshafen am Rhein",
+      "district": "kreisfreie Städte Frankenthal (Pfalz) , Kaiserslautern , Landau in der Pfalz , Ludwigshafen am Rhein, Neustadt an der Weinstraße , Pirmasens , Speyer und Zweibrücken , Landkreise Bad Dürkheim , Donnersbergkreis , Germersheim , Kaiserslautern , Kusel , Rhein-Pfalz-Kreis , Südliche Weinstraße und Südwestpfalz",
+      "members_2026": "80.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Lüneburg-Wolfsburg",
+      "seat": "Lüneburg",
+      "district": "kreisfreie Stadt Wolfsburg , Landkreise Celle , Gifhorn , Harburg , Heidekreis , Lüchow-Dannenberg , Lüneburg und Uelzen",
+      "members_2026": "71.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Magdeburg",
+      "seat": "Magdeburg",
+      "district": "kreisfreie Stadt Magdeburg, Landkreise Altmarkkreis Salzwedel , Börde , Harz , Jerichower Land , Salzlandkreis außer das Gebiet des ehem. Landkreises Bernburg und Stendal",
+      "members_2026": "53.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für Rheinhessen",
+      "seat": "Mainz",
+      "district": "kreisfreie Städte Mainz und Worms , Landkreise Alzey-Worms und Mainz-Bingen",
+      "members_2026": "44.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Rhein-Neckar",
+      "seat": "Mannheim",
+      "district": "Stadtkreise Heidelberg und Mannheim, Neckar-Odenwald-Kreis und Rhein-Neckar-Kreis",
+      "members_2026": "75.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für München und Oberbayern",
+      "seat": "München",
+      "district": "Regierungsbezirk Oberbayern",
+      "members_2026": "400.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Nord Westfalen",
+      "seat": "Münster",
+      "district": "kreisfreie Städte Bottrop , Gelsenkirchen und Münster, Kreise Borken , Coesfeld , Recklinghausen , Steinfurt und Warendorf",
+      "members_2026": "160.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Neubrandenburg",
+      "seat": "Neubrandenburg",
+      "district": "Landkreise Mecklenburgische Seenplatte und Vorpommern-Greifswald",
+      "members_2026": "22.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Nürnberg für Mittelfranken",
+      "seat": "Nürnberg",
+      "district": "Regierungsbezirk Mittelfranken",
+      "members_2026": "140.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Offenbach am Main",
+      "seat": "Offenbach am Main",
+      "district": "kreisfreie Stadt Offenbach am Main und Landkreis Offenbach",
+      "members_2026": "35.000"
+    },
+    {
+      "name": "Oldenburgische Industrie- und Handelskammer",
+      "seat": "Oldenburg (Oldenburg)",
+      "district": "kreisfreie Städte Delmenhorst , Oldenburg (Oldenburg) und Wilhelmshaven , Landkreise Ammerland , Cloppenburg , Friesland , Oldenburg , Vechta und Wesermarsch",
+      "members_2026": "73.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Osnabrück-Emsland-Grafschaft Bentheim",
+      "seat": "Osnabrück",
+      "district": "kreisfreie Stadt Osnabrück, Landkreise Emsland (ohne die Stadt Papenburg), Grafschaft Bentheim und Osnabrück",
+      "members_2026": "62.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer für Niederbayern in Passau",
+      "seat": "Passau",
+      "district": "Regierungsbezirk Niederbayern (ohne den Landkreis Kelheim)",
+      "members_2026": "90.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Nordschwarzwald",
+      "seat": "Pforzheim",
+      "district": "Stadtkreis Pforzheim, Landkreise Calw , Enzkreis und Freudenstadt",
+      "members_2026": "44.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Potsdam",
+      "seat": "Potsdam",
+      "district": "kreisfreie Städte Brandenburg an der Havel und Potsdam, Landkreise Havelland , Oberhavel , Ostprignitz-Ruppin , Potsdam-Mittelmark , Prignitz und Teltow-Fläming",
+      "members_2026": "87.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Regensburg für Oberpfalz/Kelheim",
+      "seat": "Regensburg",
+      "district": "Regierungsbezirk Oberpfalz und Landkreis Kelheim",
+      "members_2026": "90.800"
+    },
+    {
+      "name": "Industrie- und Handelskammer Reutlingen",
+      "seat": "Reutlingen",
+      "district": "Landkreise Reutlingen , Tübingen und Zollernalbkreis",
+      "members_2026": "44.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Rostock",
+      "seat": "Rostock",
+      "district": "kreisfreie Stadt Rostock, Landkreise Rostock und Vorpommern-Rügen",
+      "members_2026": "38.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer des Saarlandes",
+      "seat": "Saarbrücken",
+      "district": "Saarland",
+      "members_2026": "59.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer zu Schwerin",
+      "seat": "Schwerin",
+      "district": "kreisfreie Stadt Schwerin, Landkreise Ludwigslust-Parchim und Nordwestmecklenburg",
+      "members_2026": "25.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Siegen",
+      "seat": "Siegen",
+      "district": "Kreise Olpe und Siegen-Wittgenstein",
+      "members_2026": "27.450"
+    },
+    {
+      "name": "Industrie- und Handelskammer Stade für den Elbe-Weser-Raum",
+      "seat": "Stade",
+      "district": "Landkreise Cuxhaven , Osterholz , Rotenburg (Wümme) , Stade und Verden",
+      "members_2026": "50.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Region Stuttgart",
+      "seat": "Stuttgart",
+      "district": "Stadtkreis Stuttgart, Landkreise Böblingen , Esslingen , Göppingen , Ludwigsburg und Rems-Murr-Kreis",
+      "members_2026": "175.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Südthüringen",
+      "seat": "Suhl",
+      "district": "kreisfreie Stadt Suhl, Landkreise Hildburghausen , Ilm-Kreis , Schmalkalden-Meiningen und Sonneberg",
+      "members_2026": "25.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Trier",
+      "seat": "Trier",
+      "district": "kreisfreie Stadt Trier, Landkreise Bernkastel-Wittlich , Eifelkreis Bitburg-Prüm , Trier-Saarburg und Vulkaneifel",
+      "members_2026": "30.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Ulm",
+      "seat": "Ulm",
+      "district": "Stadtkreis Ulm, Alb-Donau-Kreis und Landkreis Biberach",
+      "members_2026": "44.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Schwarzwald-Baar-Heuberg",
+      "seat": "Villingen-Schwenningen",
+      "district": "Landkreise Rottweil , Schwarzwald-Baar-Kreis und Tuttlingen",
+      "members_2026": "35.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Bodensee-Oberschwaben",
+      "seat": "Weingarten",
+      "district": "Landkreise Bodenseekreis , Ravensburg und Sigmaringen",
+      "members_2026": "38.000"
+    },
+    {
+      "name": "Industrie- und Handelskammer Wiesbaden",
+      "seat": "Wiesbaden",
+      "district": "Stadt Wiesbaden, Rheingau-Taunus-Kreis und die Stadt Hochheim am Main (Main-Taunus-Kreis)",
+      "members_2026": "36.000"
+    },
+    {
+      "name": "Bergische Industrie- und Handelskammer Wuppertal-Solingen-Remscheid",
+      "seat": "Wuppertal",
+      "district": "kreisfreie Städte Remscheid , Solingen und Wuppertal",
+      "members_2026": "42.500"
+    },
+    {
+      "name": "Industrie- und Handelskammer Würzburg-Schweinfurt",
+      "seat": "Würzburg",
+      "district": "Regierungsbezirk Unterfranken ohne Stadt und Landkreis Aschaffenburg und Landkreis Miltenberg",
+      "members_2026": "72.000"
+    }
+  ],
+  "meta": {
+    "title": "Industrie- und Handelskammern in Deutschland - Free Download",
+    "description": "Liste der Industrie- und Handelskammern in Deutschland mit Hauptsitz, Bezirk und Anzahl der Mitgliedsunternehmen (2026). Contains 79 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Industrie- und Handelskammern in Deutschland | ListBase",
+    "seo_description": "Download Industrie- und Handelskammern in Deutschland — 79 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 79 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Industrie-_und_Handelskammern_in_Deutschland"
+    ]
+  }
+}
