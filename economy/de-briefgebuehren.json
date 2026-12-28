@@ -1,0 +1,2844 @@
+{
+  "id": "de-briefgebuehren",
+  "name": "Briefgebühren in Deutschland seit 1946",
+  "title": "Briefgebühren in Deutschland seit 1946",
+  "description": "Entwicklung der Briefgebühren (Porto) in Deutschland seit 1946 nach Datum, Porto, Gewicht, Versandart und Reichweite.",
+  "category": "economy",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Briefgebühren_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Briefgebühren_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 399,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "date"
+    },
+    {
+      "key": "postage",
+      "label": "Postage",
+      "type": "string"
+    },
+    {
+      "key": "weight_g",
+      "label": "Weight G",
+      "type": "number"
+    },
+    {
+      "key": "mail_type",
+      "label": "Mail Type",
+      "type": "string"
+    },
+    {
+      "key": "scope",
+      "label": "Scope",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "1946-03-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Orts- und Nachbarortsverkehr / westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "12 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "16 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "24 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "32 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "40 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "48 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "60 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "80 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "120 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "westliche Besatzungszonen"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "45 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "75 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "8 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "60 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1948-09-01",
+      "postage": "80 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Orts- und Nachbarortsverkehr / Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "60 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1949-05-23",
+      "postage": "80 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland / ohne West-Berlin"
+    },
+    {
+      "date": "1954-07-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1954-07-01",
+      "postage": "40 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "15 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "70 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "90 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "50 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "70 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "90 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "110 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-07-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1971-07-01",
+      "postage": "60 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "25 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "50 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "60 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "70 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "90 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "130 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "40 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "60 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "70 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "80 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "110 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "140 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "170 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "80 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "120 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "160 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "200 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "240 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "60 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "90 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "100 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "140 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "180 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "230 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "280 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "70 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "80 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "120 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "130 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "190 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "250 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "310 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "370 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "80 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "100 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "140 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Welt"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "170 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "240 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "320 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "400 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "480 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "100 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "200 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "240 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "320 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "400 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1992-07-01",
+      "postage": "480 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "80 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "80 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "100 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "100 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "200 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "200 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "200 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "300 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "300 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt-Luftpost"
+    },
+    {
+      "date": "1993-04-01",
+      "postage": "400 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "100 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "100 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "110 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "110 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "200 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "200 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "220 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "300 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "300 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt-Luftpost"
+    },
+    {
+      "date": "1997-09-01",
+      "postage": "440 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "100 Pf (51 Ct)",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "51 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "110 Pf (56 Ct)",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "56 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "102 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "102 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "220 Pf (112 Ct)",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "300 Pf (153 Ct)",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "153 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt-Luftpost"
+    },
+    {
+      "date": "2002-01-01",
+      "postage": "440 Pf (225 Ct)",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "55 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "55 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "100 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "100 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "144 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "150 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2003-01-01",
+      "postage": "220 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2004-04-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "2004-04-01",
+      "postage": "55 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "2004-04-01",
+      "postage": "100 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2004-04-01",
+      "postage": "155 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2005-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2005-01-01",
+      "postage": "55 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2005-01-01",
+      "postage": "95 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2005-01-01",
+      "postage": "144 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2005-01-01",
+      "postage": "220 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "55 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "65 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Europa"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "70 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Europa"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "90 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "100 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "145 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "170 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2006-01-01",
+      "postage": "240 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2011-01-01",
+      "postage": "75 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2011-01-01",
+      "postage": "75 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2013-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2013-01-01",
+      "postage": "58 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2013-01-01",
+      "postage": "90 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2013-01-01",
+      "postage": "145 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2013-01-01",
+      "postage": "240 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2014-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2014-01-01",
+      "postage": "60 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2014-01-01",
+      "postage": "90 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2014-01-01",
+      "postage": "145 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2014-01-01",
+      "postage": "240 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "62 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "80 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "80 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "85 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "145 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2015-01-01",
+      "postage": "240 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "45 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "70 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "85 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "90 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "90 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "145 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "150 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "260 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2016-01-01",
+      "postage": "370 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "60 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "80 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "95 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "95 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "110 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "155 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2019-07-01",
+      "postage": "270 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2022-01-01",
+      "postage": "70 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2022-01-01",
+      "postage": "85 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2022-01-01",
+      "postage": "100 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2022-01-01",
+      "postage": "160 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2022-01-01",
+      "postage": "275 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "95 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "95 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "110 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "125 ct",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "Welt"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "125 ct",
+      "weight_g": "20",
+      "mail_type": "Brief (Standard-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "180 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "180 ct",
+      "weight_g": "50",
+      "mail_type": "Brief (Kompakt-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "290 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "330 ct",
+      "weight_g": "500",
+      "mail_type": "Brief (Groß-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "510 ct",
+      "weight_g": "2000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Bundesrepublik Deutschland"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "650 ct",
+      "weight_g": "1000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "2025-01-01",
+      "postage": "1700 ct",
+      "weight_g": "2000",
+      "mail_type": "Brief (Maxi-Brief)",
+      "scope": "Welt"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "12 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "16 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "24 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "32 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "40 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "48 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "60 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "80 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "120 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "45 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "75 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "8 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "60 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1949-06-01",
+      "postage": "80 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1949-07-07",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1949-07-07",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1954-07-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1954-07-01",
+      "postage": "40 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "8 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "15 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "70 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1963-03-01",
+      "postage": "90 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "8 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "50 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "70 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "90 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1966-04-01",
+      "postage": "110 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-07-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1971-07-01",
+      "postage": "60 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "8 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "25 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "50 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "60 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "70 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "90 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1971-09-01",
+      "postage": "130 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "15 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "30 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "40 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "40 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "50 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "60 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "60 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "70 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "70 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "80 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "110 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "140 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1972-07-01",
+      "postage": "170 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "30 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "40 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "60 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "70 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "80 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "80 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "100 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "120 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "120 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "160 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "200 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1974-07-01",
+      "postage": "240 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "40 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "60 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "60 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "80 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "90 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "100 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "100 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "120 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "140 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "150 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "180 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "230 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1979-01-01",
+      "postage": "280 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "70 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "80 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "80 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "110 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "120 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "130 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "140 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "170 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "190 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "210 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "250 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "310 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1982-07-01",
+      "postage": "370 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "40 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "60 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "60 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "80 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "100 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "100 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "140 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "140 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Ausland"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "170 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "180 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "220 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "240 Pf",
+      "weight_g": "100",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "260 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "320 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "400 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1989-04-01",
+      "postage": "480 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "West-Berlin: Fernverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "12 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "16 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "24 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "32 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "40 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "48 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "60 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "80 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1946-03-01",
+      "postage": "120 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "45 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1946-04-01",
+      "postage": "75 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1947-09-15",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1952-07-01",
+      "postage": "20 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1952-07-01",
+      "postage": "35 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "10 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "10 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "20 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "20 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "30 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "40 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "DDR: Ortsverkehr"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "40 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "60 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1954-10-01",
+      "postage": "80 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1956-10-01",
+      "postage": "15 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1956-10-01",
+      "postage": "25 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1959-01-01",
+      "postage": "80 Pf",
+      "weight_g": "1000",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1971-01-01",
+      "postage": "25 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1971-01-01",
+      "postage": "35 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "30 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "50 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "50 Pf",
+      "weight_g": "",
+      "mail_type": "Postkarte",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "70 Pf",
+      "weight_g": "20",
+      "mail_type": "Brief",
+      "scope": "DDR: Ausland"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "100 Pf",
+      "weight_g": "50",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "160 Pf",
+      "weight_g": "250",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    },
+    {
+      "date": "1990-07-01",
+      "postage": "200 Pf",
+      "weight_g": "500",
+      "mail_type": "Brief",
+      "scope": "DDR"
+    }
+  ],
+  "meta": {
+    "title": "Briefgebühren in Deutschland seit 1946 - Free Download",
+    "description": "Entwicklung der Briefgebühren (Porto) in Deutschland seit 1946 nach Datum, Porto, Gewicht, Versandart und Reichweite. Contains 399 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Briefgebühren in Deutschland seit 1946 | ListBase",
+    "seo_description": "Download Briefgebühren in Deutschland seit 1946 — 399 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 399 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Briefgebühren_in_Deutschland"
+    ]
+  }
+}

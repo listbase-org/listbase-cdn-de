@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-28T02:25:21.777Z",
-  "total_datasets": 667,
-  "total_records": 1902862,
+  "generated": "2026-12-28T02:25:31.408Z",
+  "total_datasets": 668,
+  "total_records": 1903261,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "education",
@@ -1088,6 +1088,32 @@
         "xlsx": {
           "name": "de-at-groesste-unternehmen_DE.xlsx",
           "size": 8227
+        }
+      }
+    },
+    {
+      "id": "de-briefgebuehren",
+      "name": "Briefgebühren in Deutschland seit 1946",
+      "category": "economy",
+      "record_count": 399,
+      "columns": [
+        "date",
+        "postage",
+        "weight_g",
+        "mail_type",
+        "scope"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Briefgebühren_in_Deutschland",
+      "updated": "2026-12",
+      "size": 66114,
+      "files": {
+        "csv": {
+          "name": "de-briefgebuehren_DE.csv",
+          "size": 24557
+        },
+        "xlsx": {
+          "name": "de-briefgebuehren_DE.xlsx",
+          "size": 15779
         }
       }
     },
