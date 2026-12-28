@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-28T02:25:31.408Z",
-  "total_datasets": 668,
-  "total_records": 1903261,
+  "generated": "2026-12-28T02:25:41.093Z",
+  "total_datasets": 669,
+  "total_records": 1903343,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "reference",
@@ -8747,6 +8747,33 @@
         "xlsx": {
           "name": "de-politische-parteien_DE.xlsx",
           "size": 13262
+        }
+      }
+    },
+    {
+      "id": "de-praesidenten-des-bundesrates",
+      "name": "Präsidenten des deutschen Bundesrates",
+      "category": "politics",
+      "record_count": 82,
+      "columns": [
+        "number",
+        "president",
+        "state",
+        "start",
+        "end",
+        "party"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Präsidenten_des_deutschen_Bundesrates",
+      "updated": "2026-12",
+      "size": 17611,
+      "files": {
+        "csv": {
+          "name": "de-praesidenten-des-bundesrates_DE.csv",
+          "size": 6754
+        },
+        "xlsx": {
+          "name": "de-praesidenten-des-bundesrates_DE.xlsx",
+          "size": 10794
         }
       }
     },

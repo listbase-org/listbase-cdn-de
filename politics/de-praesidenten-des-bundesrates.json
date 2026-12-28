@@ -1,0 +1,712 @@
+{
+  "id": "de-praesidenten-des-bundesrates",
+  "name": "Präsidenten des deutschen Bundesrates",
+  "title": "Präsidenten des deutschen Bundesrates",
+  "description": "Liste der Präsidenten des deutschen Bundesrates seit 1949 mit Bundesland, Beginn und Ende der Amtszeit und Partei.",
+  "category": "politics",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Präsidenten_des_deutschen_Bundesrates",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Präsidenten_des_deutschen_Bundesrates",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "president",
+      "label": "President",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "01",
+      "president": "Karl Arnold",
+      "state": "Nordrhein-Westfalen",
+      "start": "7. September 1949",
+      "end": "8. September 1950",
+      "party": "CDU"
+    },
+    {
+      "number": "02",
+      "president": "Hans Ehard",
+      "state": "Bayern",
+      "start": "8. September 1950",
+      "end": "7. September 1951",
+      "party": "CSU"
+    },
+    {
+      "number": "03",
+      "president": "Hinrich Wilhelm Kopf",
+      "state": "Niedersachsen",
+      "start": "7. September 1951",
+      "end": "6. September 1952",
+      "party": "SPD"
+    },
+    {
+      "number": "04",
+      "president": "Reinhold Maier",
+      "state": "Baden-Württemberg",
+      "start": "7. September 1952",
+      "end": "6. September 1953",
+      "party": "FDP"
+    },
+    {
+      "number": "05",
+      "president": "Georg-August Zinn",
+      "state": "Hessen",
+      "start": "7. September 1953",
+      "end": "6. September 1954",
+      "party": "SPD"
+    },
+    {
+      "number": "06",
+      "president": "Peter Altmeier",
+      "state": "Rheinland-Pfalz",
+      "start": "7. September 1954",
+      "end": "6. September 1955",
+      "party": "CDU"
+    },
+    {
+      "number": "07",
+      "president": "Kai-Uwe von Hassel",
+      "state": "Schleswig-Holstein",
+      "start": "7. September 1955",
+      "end": "6. September 1956",
+      "party": "CDU"
+    },
+    {
+      "number": "08",
+      "president": "Kurt Sieveking",
+      "state": "Hamburg",
+      "start": "7. September 1956",
+      "end": "2 31. Oktober 1957 2",
+      "party": "CDU"
+    },
+    {
+      "number": "09",
+      "president": "Willy Brandt",
+      "state": "West-Berlin",
+      "start": "2 1. November 1957 2",
+      "end": "31. Oktober 1958",
+      "party": "SPD"
+    },
+    {
+      "number": "10",
+      "president": "Wilhelm Kaisen",
+      "state": "Bremen",
+      "start": "1. November 1958",
+      "end": "31. Oktober 1959",
+      "party": "SPD"
+    },
+    {
+      "number": "11",
+      "president": "Franz-Josef Röder",
+      "state": "Saarland",
+      "start": "1. November 1959",
+      "end": "31. Oktober 1960",
+      "party": "CDU"
+    },
+    {
+      "number": "12",
+      "president": "Franz Meyers",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 1960",
+      "end": "31. Oktober 1961",
+      "party": "CDU"
+    },
+    {
+      "number": "13",
+      "president": "Hans Ehard",
+      "state": "Bayern",
+      "start": "1. November 1961",
+      "end": "31. Oktober 1962",
+      "party": "CSU"
+    },
+    {
+      "number": "14",
+      "president": "Kurt Georg Kiesinger",
+      "state": "Baden-Württemberg",
+      "start": "1. November 1962",
+      "end": "31. Oktober 1963",
+      "party": "CDU"
+    },
+    {
+      "number": "15",
+      "president": "Georg Diederichs",
+      "state": "Niedersachsen",
+      "start": "1. November 1963",
+      "end": "31. Oktober 1964",
+      "party": "SPD"
+    },
+    {
+      "number": "16",
+      "president": "Georg-August Zinn",
+      "state": "Hessen",
+      "start": "1. November 1964",
+      "end": "31. Oktober 1965",
+      "party": "SPD"
+    },
+    {
+      "number": "17",
+      "president": "Peter Altmeier",
+      "state": "Rheinland-Pfalz",
+      "start": "1. November 1965",
+      "end": "31. Oktober 1966",
+      "party": "CDU"
+    },
+    {
+      "number": "18",
+      "president": "Helmut Lemke",
+      "state": "Schleswig-Holstein",
+      "start": "1. November 1966",
+      "end": "31. Oktober 1967",
+      "party": "CDU"
+    },
+    {
+      "number": "19",
+      "president": "Klaus Schütz",
+      "state": "West-Berlin",
+      "start": "1. November 1967",
+      "end": "31. Oktober 1968",
+      "party": "SPD"
+    },
+    {
+      "number": "20",
+      "president": "Herbert Weichmann",
+      "state": "Hamburg",
+      "start": "1. November 1968",
+      "end": "31. Oktober 1969",
+      "party": "SPD"
+    },
+    {
+      "number": "21",
+      "president": "Franz-Josef Röder",
+      "state": "Saarland",
+      "start": "1. November 1969",
+      "end": "31. Oktober 1970",
+      "party": "CDU"
+    },
+    {
+      "number": "22",
+      "president": "Hans Koschnick",
+      "state": "Bremen",
+      "start": "1. November 1970",
+      "end": "31. Oktober 1971",
+      "party": "SPD"
+    },
+    {
+      "number": "23",
+      "president": "Heinz Kühn",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 1971",
+      "end": "31. Oktober 1972",
+      "party": "SPD"
+    },
+    {
+      "number": "24",
+      "president": "Alfons Goppel",
+      "state": "Bayern",
+      "start": "1. November 1972",
+      "end": "31. Oktober 1973",
+      "party": "CSU"
+    },
+    {
+      "number": "25",
+      "president": "Hans Filbinger",
+      "state": "Baden-Württemberg",
+      "start": "1. November 1973",
+      "end": "31. Oktober 1974",
+      "party": "CDU"
+    },
+    {
+      "number": "26",
+      "president": "Alfred Kubel",
+      "state": "Niedersachsen",
+      "start": "1. November 1974",
+      "end": "31. Oktober 1975",
+      "party": "SPD"
+    },
+    {
+      "number": "27",
+      "president": "Albert Osswald",
+      "state": "Hessen",
+      "start": "1. November 1975",
+      "end": "3 20. Oktober 1976 3",
+      "party": "SPD"
+    },
+    {
+      "number": "28",
+      "president": "Bernhard Vogel",
+      "state": "Rheinland-Pfalz",
+      "start": "4 3. Dezember 1976 4",
+      "end": "31. Oktober 1977",
+      "party": "CDU"
+    },
+    {
+      "number": "29",
+      "president": "Gerhard Stoltenberg",
+      "state": "Schleswig-Holstein",
+      "start": "1. November 1977",
+      "end": "31. Oktober 1978",
+      "party": "CDU"
+    },
+    {
+      "number": "30",
+      "president": "Dietrich Stobbe",
+      "state": "West-Berlin",
+      "start": "1. November 1978",
+      "end": "31. Oktober 1979",
+      "party": "SPD"
+    },
+    {
+      "number": "31",
+      "president": "Hans-Ulrich Klose",
+      "state": "Hamburg",
+      "start": "1. November 1979",
+      "end": "31. Oktober 1980",
+      "party": "SPD"
+    },
+    {
+      "number": "32",
+      "president": "Werner Zeyer",
+      "state": "Saarland",
+      "start": "1. November 1980",
+      "end": "31. Oktober 1981",
+      "party": "CDU"
+    },
+    {
+      "number": "33",
+      "president": "Hans Koschnick",
+      "state": "Bremen",
+      "start": "1. November 1981",
+      "end": "31. Oktober 1982",
+      "party": "SPD"
+    },
+    {
+      "number": "34",
+      "president": "Johannes Rau",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 1982",
+      "end": "31. Oktober 1983",
+      "party": "SPD"
+    },
+    {
+      "number": "35",
+      "president": "Franz Josef Strauß",
+      "state": "Bayern",
+      "start": "1. November 1983",
+      "end": "31. Oktober 1984",
+      "party": "CSU"
+    },
+    {
+      "number": "36",
+      "president": "Lothar Späth",
+      "state": "Baden-Württemberg",
+      "start": "1. November 1984",
+      "end": "31. Oktober 1985",
+      "party": "CDU"
+    },
+    {
+      "number": "37",
+      "president": "Ernst Albrecht",
+      "state": "Niedersachsen",
+      "start": "1. November 1985",
+      "end": "31. Oktober 1986",
+      "party": "CDU"
+    },
+    {
+      "number": "38",
+      "president": "Holger Börner",
+      "state": "Hessen",
+      "start": "1. November 1986",
+      "end": "5 24. April 1987 5",
+      "party": "SPD"
+    },
+    {
+      "number": "39",
+      "president": "Walter Wallmann",
+      "state": "Hessen",
+      "start": "5 15. Mai 1987 5",
+      "end": "31. Oktober 1987",
+      "party": "CDU"
+    },
+    {
+      "number": "40",
+      "president": "Bernhard Vogel",
+      "state": "Rheinland-Pfalz",
+      "start": "1. November 1987",
+      "end": "31. Oktober 1988",
+      "party": "CDU"
+    },
+    {
+      "number": "41",
+      "president": "Björn Engholm",
+      "state": "Schleswig-Holstein",
+      "start": "1. November 1988",
+      "end": "31. Oktober 1989",
+      "party": "SPD"
+    },
+    {
+      "number": "42",
+      "president": "Walter Momper",
+      "state": "West-Berlin",
+      "start": "1. November 1989",
+      "end": "2. Oktober 1990",
+      "party": "SPD"
+    },
+    {
+      "number": "42",
+      "president": "Walter Momper",
+      "state": "Berlin",
+      "start": "3. Oktober 1990",
+      "end": "31. Oktober 1990",
+      "party": "SPD"
+    },
+    {
+      "number": "43",
+      "president": "Henning Voscherau",
+      "state": "Hamburg",
+      "start": "1. November 1990",
+      "end": "31. Oktober 1991",
+      "party": "SPD"
+    },
+    {
+      "number": "44",
+      "president": "Alfred Gomolka",
+      "state": "Mecklenburg-Vorpommern",
+      "start": "1. November 1991",
+      "end": "6 19. März 1992 6",
+      "party": "CDU"
+    },
+    {
+      "number": "45",
+      "president": "Berndt Seite",
+      "state": "Mecklenburg-Vorpommern",
+      "start": "6 15. Mai 1992 6",
+      "end": "31. Oktober 1992",
+      "party": "CDU"
+    },
+    {
+      "number": "46",
+      "president": "Oskar Lafontaine",
+      "state": "Saarland",
+      "start": "1. November 1992",
+      "end": "31. Oktober 1993",
+      "party": "SPD"
+    },
+    {
+      "number": "47",
+      "president": "Klaus Wedemeier",
+      "state": "Bremen",
+      "start": "1. November 1993",
+      "end": "31. Oktober 1994",
+      "party": "SPD"
+    },
+    {
+      "number": "48",
+      "president": "Johannes Rau",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 1994",
+      "end": "31. Oktober 1995",
+      "party": "SPD"
+    },
+    {
+      "number": "49",
+      "president": "Edmund Stoiber",
+      "state": "Bayern",
+      "start": "1. November 1995",
+      "end": "31. Oktober 1996",
+      "party": "CSU"
+    },
+    {
+      "number": "50",
+      "president": "Erwin Teufel",
+      "state": "Baden-Württemberg",
+      "start": "1. November 1996",
+      "end": "31. Oktober 1997",
+      "party": "CDU"
+    },
+    {
+      "number": "51",
+      "president": "Gerhard Schröder",
+      "state": "Niedersachsen",
+      "start": "1. November 1997",
+      "end": "7 27. Oktober 1998 7",
+      "party": "SPD"
+    },
+    {
+      "number": "52",
+      "president": "Hans Eichel",
+      "state": "Hessen",
+      "start": "1. November 1998",
+      "end": "8 7. April 1999 8",
+      "party": "SPD"
+    },
+    {
+      "number": "53",
+      "president": "Roland Koch",
+      "state": "Hessen",
+      "start": "8 30. April 1999 8",
+      "end": "31. Oktober 1999",
+      "party": "CDU"
+    },
+    {
+      "number": "54",
+      "president": "Kurt Biedenkopf",
+      "state": "Sachsen",
+      "start": "1. November 1999",
+      "end": "31. Oktober 2000",
+      "party": "CDU"
+    },
+    {
+      "number": "55",
+      "president": "Kurt Beck",
+      "state": "Rheinland-Pfalz",
+      "start": "1. November 2000",
+      "end": "31. Oktober 2001",
+      "party": "SPD"
+    },
+    {
+      "number": "56",
+      "president": "Klaus Wowereit",
+      "state": "Berlin",
+      "start": "1. November 2001",
+      "end": "31. Oktober 2002",
+      "party": "SPD"
+    },
+    {
+      "number": "57",
+      "president": "Wolfgang Böhmer",
+      "state": "Sachsen-Anhalt",
+      "start": "1. November 2002",
+      "end": "31. Oktober 2003",
+      "party": "CDU"
+    },
+    {
+      "number": "58",
+      "president": "Dieter Althaus",
+      "state": "Thüringen",
+      "start": "1. November 2003",
+      "end": "31. Oktober 2004",
+      "party": "CDU"
+    },
+    {
+      "number": "59",
+      "president": "Matthias Platzeck",
+      "state": "Brandenburg",
+      "start": "1. November 2004",
+      "end": "31. Oktober 2005",
+      "party": "SPD"
+    },
+    {
+      "number": "60",
+      "president": "Peter Harry Carstensen",
+      "state": "Schleswig-Holstein",
+      "start": "1. November 2005",
+      "end": "31. Oktober 2006",
+      "party": "CDU"
+    },
+    {
+      "number": "61",
+      "president": "Harald Ringstorff",
+      "state": "Mecklenburg-Vorpommern",
+      "start": "1. November 2006",
+      "end": "31. Oktober 2007",
+      "party": "SPD"
+    },
+    {
+      "number": "62",
+      "president": "Ole von Beust",
+      "state": "Hamburg",
+      "start": "1. November 2007",
+      "end": "31. Oktober 2008",
+      "party": "CDU"
+    },
+    {
+      "number": "63",
+      "president": "Peter Müller",
+      "state": "Saarland",
+      "start": "1. November 2008",
+      "end": "31. Oktober 2009",
+      "party": "CDU"
+    },
+    {
+      "number": "64",
+      "president": "Jens Böhrnsen",
+      "state": "Bremen",
+      "start": "1. November 2009",
+      "end": "31. Oktober 2010",
+      "party": "SPD"
+    },
+    {
+      "number": "65",
+      "president": "Hannelore Kraft",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 2010",
+      "end": "31. Oktober 2011",
+      "party": "SPD"
+    },
+    {
+      "number": "66",
+      "president": "Horst Seehofer",
+      "state": "Bayern",
+      "start": "1. November 2011",
+      "end": "31. Oktober 2012",
+      "party": "CSU"
+    },
+    {
+      "number": "67",
+      "president": "Winfried Kretschmann",
+      "state": "Baden-Württemberg",
+      "start": "1. November 2012",
+      "end": "31. Oktober 2013",
+      "party": "Grüne"
+    },
+    {
+      "number": "68",
+      "president": "Stephan Weil",
+      "state": "Niedersachsen",
+      "start": "1. November 2013",
+      "end": "31. Oktober 2014",
+      "party": "SPD"
+    },
+    {
+      "number": "69",
+      "president": "Volker Bouffier",
+      "state": "Hessen",
+      "start": "1. November 2014",
+      "end": "31. Oktober 2015",
+      "party": "CDU"
+    },
+    {
+      "number": "70",
+      "president": "Stanislaw Tillich",
+      "state": "Sachsen",
+      "start": "1. November 2015",
+      "end": "31. Oktober 2016",
+      "party": "CDU"
+    },
+    {
+      "number": "71",
+      "president": "Malu Dreyer",
+      "state": "Rheinland-Pfalz",
+      "start": "1. November 2016",
+      "end": "31. Oktober 2017",
+      "party": "SPD"
+    },
+    {
+      "number": "72",
+      "president": "Michael Müller",
+      "state": "Berlin",
+      "start": "1. November 2017",
+      "end": "31. Oktober 2018",
+      "party": "SPD"
+    },
+    {
+      "number": "73",
+      "president": "Daniel Günther",
+      "state": "Schleswig-Holstein",
+      "start": "1. November 2018",
+      "end": "31. Oktober 2019",
+      "party": "CDU"
+    },
+    {
+      "number": "74",
+      "president": "Dietmar Woidke",
+      "state": "Brandenburg",
+      "start": "1. November 2019",
+      "end": "31. Oktober 2020",
+      "party": "SPD"
+    },
+    {
+      "number": "75",
+      "president": "Reiner Haseloff",
+      "state": "Sachsen-Anhalt",
+      "start": "1. November 2020",
+      "end": "31. Oktober 2021",
+      "party": "CDU"
+    },
+    {
+      "number": "76",
+      "president": "Bodo Ramelow",
+      "state": "Thüringen",
+      "start": "1. November 2021",
+      "end": "31. Oktober 2022",
+      "party": "Linke"
+    },
+    {
+      "number": "77",
+      "president": "Peter Tschentscher",
+      "state": "Hamburg",
+      "start": "1. November 2022",
+      "end": "31. Oktober 2023",
+      "party": "SPD"
+    },
+    {
+      "number": "78",
+      "president": "Manuela Schwesig",
+      "state": "Mecklenburg-Vorpommern",
+      "start": "1. November 2023",
+      "end": "31. Oktober 2024",
+      "party": "SPD"
+    },
+    {
+      "number": "79",
+      "president": "Anke Rehlinger",
+      "state": "Saarland",
+      "start": "1. November 2024",
+      "end": "31. Oktober 2025",
+      "party": "SPD"
+    },
+    {
+      "number": "80",
+      "president": "Andreas Bovenschulte",
+      "state": "Bremen",
+      "start": "1. November 2025",
+      "end": "31. Oktober 2026",
+      "party": "SPD"
+    },
+    {
+      "number": "81",
+      "president": "Hendrik Wüst",
+      "state": "Nordrhein-Westfalen",
+      "start": "1. November 2026",
+      "end": "amtierend",
+      "party": "CDU"
+    }
+  ],
+  "meta": {
+    "title": "Präsidenten des deutschen Bundesrates - Free Download",
+    "description": "Liste der Präsidenten des deutschen Bundesrates seit 1949 mit Bundesland, Beginn und Ende der Amtszeit und Partei. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Präsidenten des deutschen Bundesrates | ListBase",
+    "seo_description": "Download Präsidenten des deutschen Bundesrates — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Präsidenten_des_deutschen_Bundesrates"
+    ]
+  }
+}
