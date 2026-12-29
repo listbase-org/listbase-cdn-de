@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-28T02:25:41.093Z",
-  "total_datasets": 669,
-  "total_records": 1903343,
+  "generated": "2026-12-29T02:22:06.893Z",
+  "total_datasets": 670,
+  "total_records": 1903431,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "history",
@@ -6631,6 +6631,33 @@
         "xlsx": {
           "name": "de-kurorte_DE.xlsx",
           "size": 19527
+        }
+      }
+    },
+    {
+      "id": "de-luftrettung-stuetzpunkte",
+      "name": "Stützpunkte der Luftrettung in Deutschland",
+      "category": "health",
+      "record_count": 88,
+      "columns": [
+        "call_sign",
+        "location",
+        "state",
+        "operator",
+        "mission_profile",
+        "notes"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Luftrettung_in_Deutschland",
+      "updated": "2026-12",
+      "size": 24269,
+      "files": {
+        "csv": {
+          "name": "de-luftrettung-stuetzpunkte_DE.csv",
+          "size": 11296
+        },
+        "xlsx": {
+          "name": "de-luftrettung-stuetzpunkte_DE.xlsx",
+          "size": 11936
         }
       }
     },

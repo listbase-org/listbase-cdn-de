@@ -1,0 +1,760 @@
+{
+  "id": "de-luftrettung-stuetzpunkte",
+  "name": "Stützpunkte der Luftrettung in Deutschland",
+  "title": "Stützpunkte der Luftrettung in Deutschland",
+  "description": "Rettungshubschrauber-Stützpunkte in Deutschland mit Rufname, Ort, Bundesland, Betreiber und Einsatzprofil.",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Luftrettung_in_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Luftrettung_in_Deutschland",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "call_sign",
+      "label": "Call Sign",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    },
+    {
+      "key": "mission_profile",
+      "label": "Mission Profile",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "call_sign": "Christoph 1",
+      "location": "München",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "mit Rettungswinde"
+    },
+    {
+      "call_sign": "Christoph 2",
+      "location": "Frankfurt am Main",
+      "state": "HE",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 3",
+      "location": "Köln",
+      "state": "NW",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": "Gemeinsamer Standort mit Christoph Rheinland am Flughafen Köln/Bonn"
+    },
+    {
+      "call_sign": "Christoph 4",
+      "location": "Hannover",
+      "state": "NI",
+      "operator": "Johanniter-Unfall-Hilfe e. V. Landesverband Niedersachsen/Bremen",
+      "mission_profile": "Primäreinsatz",
+      "notes": "Zivilschutzhubschrauber des Bundesministeriums des Innern"
+    },
+    {
+      "call_sign": "Christoph 5",
+      "location": "Ludwigshafen am Rhein",
+      "state": "RP",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 6",
+      "location": "Bremen",
+      "state": "HB",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 7",
+      "location": "Kassel",
+      "state": "HE",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 8",
+      "location": "Lünen",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 9",
+      "location": "Duisburg",
+      "state": "NW",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": "fliegt auch grenzüberschreitende Einsätze in die Niederlande"
+    },
+    {
+      "call_sign": "Christoph 10",
+      "location": "Wittlich",
+      "state": "RP",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "fliegt auch grenzüberschreitende Einsätze in Luxemburg (Kooperation mit der Air Rescue Luxemburg)"
+    },
+    {
+      "call_sign": "Christoph 11",
+      "location": "Villingen-Schwenningen",
+      "state": "BW",
+      "operator": "DRK Rettungsdienst Schwarzwald-Baar gGmbH",
+      "mission_profile": "Dual Use",
+      "notes": "Höchstgelegene Luftrettungsstation Deutschlands (767 m) und einzige vom DRK betriebene Luftrettungsstation Deutschlands. Der Flugbetrieb erfolgt durch die DRF Luftrettung. Seit 1. Oktober 2017 im 24-Stunden-Betrieb."
+    },
+    {
+      "call_sign": "Christoph 12",
+      "location": "Siblin / Ahrensbök in Ostholstein",
+      "state": "SH",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 13",
+      "location": "Bielefeld",
+      "state": "NW",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 14",
+      "location": "Traunstein",
+      "state": "BY",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": "mit Rettungswinde, fliegt auch grenzüberschreitende Einsätze."
+    },
+    {
+      "call_sign": "Christoph 15",
+      "location": "Straubing",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "mit Rettungswinde"
+    },
+    {
+      "call_sign": "Christoph 16",
+      "location": "Saarbrücken",
+      "state": "SL",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "fliegt auch grenzüberschreitende Einsätze in Frankreich"
+    },
+    {
+      "call_sign": "Christoph 17",
+      "location": "Durach",
+      "state": "BY",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": "fliegt auch Einsätze in Österreich (vor allem im Winter bei Skiunfällen), mit Rettungswinde"
+    },
+    {
+      "call_sign": "Christoph 18",
+      "location": "Ochsenfurt",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 19",
+      "location": "Uelzen",
+      "state": "NI",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Phönix 14"
+    },
+    {
+      "call_sign": "Christoph 20",
+      "location": "Bayreuth",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph Europa 1",
+      "location": "Würselen bei Aachen",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "Christoph 21 ist die vorherige, abrechnungstechnische interne Nummer, die nicht als BOS-Funkrufname für den RTH eingeführt wurde. Vorgänger war SAR 72"
+    },
+    {
+      "call_sign": "Christoph 22",
+      "location": "Ulm",
+      "state": "BW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 75"
+    },
+    {
+      "call_sign": "Christoph 23",
+      "location": "Koblenz",
+      "state": "RP",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 73"
+    },
+    {
+      "call_sign": "Christoph Europa 2",
+      "location": "Rheine",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "Christoph 24 war die zunächst abrechnungstechnische interne Bezeichnung, mit dem Wechsel von der Luftwaffe auf den ADAC dann auch der BOS-Funkrufname. Vorgänger war SAR 76"
+    },
+    {
+      "call_sign": "Christoph 25",
+      "location": "Siegen",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 26",
+      "location": "Sande bei Wilhelmshaven",
+      "state": "NI",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Christopher Friesland, rund um die Uhr einsatzbereit, mit Rettungswinde und Wetterradar"
+    },
+    {
+      "call_sign": "Christoph 27",
+      "location": "Nürnberg",
+      "state": "BY",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 74, gemeinsamer Standort mit Christoph Nürnberg, mit Rettungswinde"
+    },
+    {
+      "call_sign": "Christoph 28",
+      "location": "Fulda",
+      "state": "HE",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 29",
+      "location": "Hamburg",
+      "state": "HH",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 71"
+    },
+    {
+      "call_sign": "Christoph 30",
+      "location": "Wolfenbüttel",
+      "state": "NI",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Phönix 14"
+    },
+    {
+      "call_sign": "Christoph 31",
+      "location": "Berlin",
+      "state": "BE",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "höchste Einsatzfrequenz in Deutschland"
+    },
+    {
+      "call_sign": "Christoph 32",
+      "location": "Ingolstadt",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 33",
+      "location": "Senftenberg",
+      "state": "BB",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "gemeinsamer Standort mit Christoph Brandenburg"
+    },
+    {
+      "call_sign": "Christoph 34",
+      "location": "Güstrow",
+      "state": "MV",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 35",
+      "location": "Brandenburg (Havel)",
+      "state": "BB",
+      "operator": "Bundesministerium des Innern",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 36",
+      "location": "Magdeburg",
+      "state": "ST",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 37",
+      "location": "Nordhausen",
+      "state": "TH",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 38",
+      "location": "Dresden",
+      "state": "SN",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 39",
+      "location": "Perleberg",
+      "state": "BB",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 40",
+      "location": "Augsburg",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "höchstgelegene Luftrettungsstation Deutschlands – auf dem Dach des Universitätsklinikum Augsburg in 58 Metern Höhe"
+    },
+    {
+      "call_sign": "Christoph 41",
+      "location": "Leonberg",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Rotkreuz Baden-Württemberg 7"
+    },
+    {
+      "call_sign": "Christoph 42",
+      "location": "Rendsburg",
+      "state": "SH",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph 43",
+      "location": "Karlsruhe",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Rotkreuz Baden-Württemberg 6"
+    },
+    {
+      "call_sign": "Christoph 44",
+      "location": "Göttingen",
+      "state": "NI",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 45",
+      "location": "Friedrichshafen",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 46",
+      "location": "Zwickau",
+      "state": "SN",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 47",
+      "location": "Greifswald",
+      "state": "MV",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 48",
+      "location": "Neustrelitz",
+      "state": "MV",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 93"
+    },
+    {
+      "call_sign": "Christoph 49",
+      "location": "Bad Saarow",
+      "state": "BB",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph Hansa",
+      "location": "Hamburg",
+      "state": "HH",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "frühere ADAC-interne Abrechnungsnummer Christoph 50, offiziell ITH, 85 % Primäreinsätze, ab Sommer 2022 mit Rettungswinde, Floats und Dual-Use-Beauftragung"
+    },
+    {
+      "call_sign": "Christoph 51",
+      "location": "Stuttgart",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph Europa 5",
+      "location": "Niebüll",
+      "state": "SH",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "früher Christoph 52 in Itzehoe, davor über 20 Jahre in Hartenholm und auch im Nachtflug unterwegs, fliegt auch grenzüberschreitende Einsätze nach Dänemark"
+    },
+    {
+      "call_sign": "Christoph Mannheim",
+      "location": "Mannheim",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "früher Flugwacht Mannheim 71. Bis 1. November 2026 als Christoph 53 im Betrieb, ab dann im Dual-Use-Betrieb mit Randzeitenerweiterung als Christoph Mannheim."
+    },
+    {
+      "call_sign": "Christoph 54",
+      "location": "Freiburg im Breisgau",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "früher Flugwacht Freiburg 71, mit Rettungswinde (seit Ende 2019)"
+    },
+    {
+      "call_sign": "Christoph Weser",
+      "location": "Bremen",
+      "state": "HB",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 55, früher verschiedene BOS-Funkrufnamen, nicht öffentlich-rechtlich"
+    },
+    {
+      "call_sign": "Christoph Ortenau",
+      "location": "Lahr/Schwarzwald",
+      "state": "BW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "inoffiziell Christoph 56"
+    },
+    {
+      "call_sign": "Christoph 57 bis 59",
+      "location": "",
+      "state": "",
+      "operator": "",
+      "mission_profile": "",
+      "notes": "Funkrufnamen (Stand: Januar 2024) unbelegt."
+    },
+    {
+      "call_sign": "Christoph 60",
+      "location": "Suhl",
+      "state": "TH",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 61",
+      "location": "Schkeuditz, OT Dölzig",
+      "state": "SN",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "gemeinsamer Standort mit Christoph 63"
+    },
+    {
+      "call_sign": "Christoph 62",
+      "location": "Bautzen",
+      "state": "SN",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "rund um die Uhr einsatzbereit, mit Winde (seit Anfang 2019)"
+    },
+    {
+      "call_sign": "Christoph 63",
+      "location": "Schkeuditz, OT Dölzig",
+      "state": "SN",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher Christoph Leipzig, gemeinsamer Standort mit Christoph 61"
+    },
+    {
+      "call_sign": "Christoph 64",
+      "location": "Angermünde",
+      "state": "BB",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 65",
+      "location": "Dinkelsbühl-Sinbronn",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph 66",
+      "location": "Imsweiler",
+      "state": "RP",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "zunächst nur testweise; ersetzt Air Rescue Pfalz; ab September 2019 in Eßweiler, seit Dezember 2020 in Imsweiler stationiert; mit Rettungswinde"
+    },
+    {
+      "call_sign": "Christoph 67",
+      "location": "Hohenlockstedt",
+      "state": "SH",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "ab Juli 2024 zunächst in Interimsstation am Flugplatz Hungriger Wolf"
+    },
+    {
+      "call_sign": "Christoph 70",
+      "location": "Jena",
+      "state": "TH",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": "früher SAR 77"
+    },
+    {
+      "call_sign": "Christoph Brandenburg",
+      "location": "Senftenberg",
+      "state": "BB",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "früher Christoph 71, gemeinsamer Standort mit Christoph 33, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph 72 bis 73",
+      "location": "",
+      "state": "",
+      "operator": "",
+      "mission_profile": "",
+      "notes": "Funkrufnamen (Stand: Januar 2024) unbelegt."
+    },
+    {
+      "call_sign": "Christoph Murnau",
+      "location": "Murnau",
+      "state": "BY",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "frühere ADAC-interne Abrechnungsnummer Christoph 74, ITH, ca. 60 % Primäreinsätze, ausgestattet mit Winde"
+    },
+    {
+      "call_sign": "Christoph Rheinland",
+      "location": "Köln",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "frühere ADAC-interne Abrechnungsnummer Christoph 75, gemeinsamer Standort mit Christoph 3"
+    },
+    {
+      "call_sign": "Christoph Westfalen",
+      "location": "Greven",
+      "state": "NW",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "ADAC-abrechnungsinterne Bezeichnung Christoph 76, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph 77",
+      "location": "Mainz",
+      "state": "RP",
+      "operator": "ADAC Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "Rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph 78 und 79",
+      "location": "",
+      "state": "",
+      "operator": "",
+      "mission_profile": "",
+      "notes": "Funkrufnamen (Stand: Januar 2024) unbelegt."
+    },
+    {
+      "call_sign": "Christoph 80",
+      "location": "Weiden in der Oberpfalz",
+      "state": "BY",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    },
+    {
+      "call_sign": "Christoph Thüringen",
+      "location": "Bad Berka",
+      "state": "TH",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 81, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Berlin",
+      "location": "Berlin",
+      "state": "BE",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 82, früher ITH Berlin, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Dortmund",
+      "location": "Dortmund-Wickede",
+      "state": "NW",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 83, früher Florian Unna 0-84-1, nicht öffentlich-rechtlich, mit Winde"
+    },
+    {
+      "call_sign": "Christoph Sachsen-Anhalt",
+      "location": "Halle (Saale)",
+      "state": "ST",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 84, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Halle",
+      "location": "Halle (Saale)",
+      "state": "ST",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "inoffiziell Christoph 85, Ersatz für Christoph Sachsen-Anhalt (nur tagsüber)"
+    },
+    {
+      "call_sign": "Christoph Niedersachsen",
+      "location": "Hannover",
+      "state": "NI",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "inoffiziell Christoph 86, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph München",
+      "location": "München-Großhadern",
+      "state": "BY",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 87, früher ITH München, ursprünglich Sama München 78-1, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Nürnberg",
+      "location": "Nürnberg",
+      "state": "BY",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 88, gemeinsamer Standort mit Christoph 27, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Regensburg",
+      "location": "Regensburg",
+      "state": "BY",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "inoffiziell Christoph 89, rund um die Uhr einsatzbereit"
+    },
+    {
+      "call_sign": "Christoph Gießen",
+      "location": "Gießen",
+      "state": "HE",
+      "operator": "Johanniter Luftrettung",
+      "mission_profile": "Dual Use",
+      "notes": "inoffiziell Christoph 90, bis 2006 Christoph Reichelsheim, bis 28. Februar 2014 Christoph Hessen, Einsatzbereit rund um die Uhr, vorrangig ITH, jedoch auch Primäreinsätze, in Verbindung mit Christoph Mittelhessen"
+    },
+    {
+      "call_sign": "Christoph Mittelhessen",
+      "location": "Reichelsheim",
+      "state": "HE",
+      "operator": "Johanniter Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 91, früher Christoph Hessen, vorrangig ITH, jedoch auch Primäreinsätze in Verbindung mit Christoph Gießen"
+    },
+    {
+      "call_sign": "Christoph Rostock",
+      "location": "Rostock",
+      "state": "MV",
+      "operator": "Johanniter Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 92, bis zum 30. Oktober 2014 Akkon Rostock 15-84-01, ärztlich besetzt überwiegend mit Anaesthesisten, im Bedarfsfall auch Neonatologen und/oder Kinder-Intensivpflegekräfte der Neugeborenen-Intensivstation."
+    },
+    {
+      "call_sign": "Air Rescue Nürburgring",
+      "location": "Nürburgring",
+      "state": "RP",
+      "operator": "Johanniter Luftrettung",
+      "mission_profile": "Sekundäreinsatz",
+      "notes": "inoffiziell Christoph 94, Der ITH steht 1. Mai 2016 bundesweit für Interhospitaltransporte zur Verfügung, kann bei Bedarf aber auch von den örtlichen Rettungsleitstellen für Primäreinsätze angefordert werden."
+    },
+    {
+      "call_sign": "Christoph 100",
+      "location": "Berlin",
+      "state": "BE",
+      "operator": "DRF Luftrettung",
+      "mission_profile": "Primäreinsatz",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Stützpunkte der Luftrettung in Deutschland - Free Download",
+    "description": "Rettungshubschrauber-Stützpunkte in Deutschland mit Rufname, Ort, Bundesland, Betreiber und Einsatzprofil. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stützpunkte der Luftrettung in Deutschland | ListBase",
+    "seo_description": "Download Stützpunkte der Luftrettung in Deutschland — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Luftrettung_in_Deutschland"
+    ]
+  }
+}
