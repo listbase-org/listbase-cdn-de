@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-29T02:22:27.059Z",
+  "generated": "2026-12-29T02:23:06.524Z",
   "total_datasets": 672,
-  "total_records": 1903566,
+  "total_records": 1903563,
   "categories": [
     {
       "id": "agriculture",
@@ -6638,7 +6638,7 @@
       "id": "de-luftrettung-stuetzpunkte",
       "name": "Stützpunkte der Luftrettung in Deutschland",
       "category": "health",
-      "record_count": 88,
+      "record_count": 85,
       "columns": [
         "call_sign",
         "location",
@@ -6649,7 +6649,7 @@
       ],
       "source": "https://de.wikipedia.org/wiki/Luftrettung_in_Deutschland",
       "updated": "2026-12",
-      "size": 24269,
+      "size": 23645,
       "files": {
         "csv": {
           "name": "de-luftrettung-stuetzpunkte_DE.csv",
