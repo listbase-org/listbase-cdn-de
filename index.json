@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-29T02:22:17.546Z",
-  "total_datasets": 671,
-  "total_records": 1903445,
+  "generated": "2026-12-29T02:22:27.059Z",
+  "total_datasets": 672,
+  "total_records": 1903566,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "transport",
@@ -18607,6 +18607,36 @@
         "xlsx": {
           "name": "de-automuseen_DE.xlsx",
           "size": 33930
+        }
+      }
+    },
+    {
+      "id": "de-ch-schweizer-passstrassen",
+      "name": "Passstraßen in der Schweiz",
+      "category": "tourism",
+      "record_count": 121,
+      "columns": [
+        "name",
+        "from_location",
+        "to_location",
+        "elevation_m",
+        "length_km",
+        "average_gradient_from",
+        "average_gradient_to",
+        "road_type",
+        "notes"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_P%C3%A4sse_in_der_Schweiz",
+      "updated": "2026-12",
+      "size": 38646,
+      "files": {
+        "csv": {
+          "name": "de-ch-schweizer-passstrassen_DE.csv",
+          "size": 10976
+        },
+        "xlsx": {
+          "name": "de-ch-schweizer-passstrassen_DE.xlsx",
+          "size": 15185
         }
       }
     },
