@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-29T02:22:06.893Z",
-  "total_datasets": 670,
-  "total_records": 1903431,
+  "generated": "2026-12-29T02:22:17.546Z",
+  "total_datasets": 671,
+  "total_records": 1903445,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "language",
@@ -7039,6 +7039,30 @@
         "xlsx": {
           "name": "de-limeskastelle-obergermanisch-raetischer-limes_DE.xlsx",
           "size": 20180
+        }
+      }
+    },
+    {
+      "id": "de-mitgliedstaaten-deutscher-zollverein-1854",
+      "name": "Mitgliedstaaten des Deutschen Zollvereins 1854",
+      "category": "history",
+      "record_count": 14,
+      "columns": [
+        "member_state",
+        "joined",
+        "associated_territories"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Deutscher_Zollverein",
+      "updated": "2026-12",
+      "size": 3449,
+      "files": {
+        "csv": {
+          "name": "de-mitgliedstaaten-deutscher-zollverein-1854_DE.csv",
+          "size": 768
+        },
+        "xlsx": {
+          "name": "de-mitgliedstaaten-deutscher-zollverein-1854_DE.xlsx",
+          "size": 7286
         }
       }
     },
