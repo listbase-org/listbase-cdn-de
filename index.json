@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-29T02:23:06.524Z",
-  "total_datasets": 672,
-  "total_records": 1903563,
+  "generated": "2026-12-30T02:25:45.917Z",
+  "total_datasets": 673,
+  "total_records": 1903647,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -7949,6 +7949,33 @@
         "xlsx": {
           "name": "de-staatsanwaltschaften_DE.xlsx",
           "size": 9373
+        }
+      }
+    },
+    {
+      "id": "de-bayreuther-festspiele-inszenierungen",
+      "name": "Inszenierungen der Bayreuther Festspiele",
+      "category": "music",
+      "record_count": 84,
+      "columns": [
+        "year",
+        "work",
+        "direction",
+        "musical_direction",
+        "stage_design",
+        "costumes"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Bayreuther_Festspiele",
+      "updated": "2026-12",
+      "size": 25800,
+      "files": {
+        "csv": {
+          "name": "de-bayreuther-festspiele-inszenierungen_DE.csv",
+          "size": 12974
+        },
+        "xlsx": {
+          "name": "de-bayreuther-festspiele-inszenierungen_DE.xlsx",
+          "size": 13154
         }
       }
     },

@@ -1,0 +1,728 @@
+{
+  "id": "de-bayreuther-festspiele-inszenierungen",
+  "name": "Inszenierungen der Bayreuther Festspiele",
+  "title": "Inszenierungen der Bayreuther Festspiele",
+  "description": "Übersicht der Werke und Inszenierungen der Bayreuther Festspiele seit 1876 mit musikalischer Leitung, Bühnenbild und Kostümen.",
+  "category": "music",
+  "source": "https://de.wikipedia.org/wiki/Bayreuther_Festspiele",
+  "source_url": "https://de.wikipedia.org/wiki/Bayreuther_Festspiele",
+  "updated": "2026-12",
+  "record_count": 84,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "work",
+      "label": "Work",
+      "type": "string"
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "type": "string"
+    },
+    {
+      "key": "musical_direction",
+      "label": "Musical Direction",
+      "type": "string"
+    },
+    {
+      "key": "stage_design",
+      "label": "Stage Design",
+      "type": "string"
+    },
+    {
+      "key": "costumes",
+      "label": "Costumes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1876",
+      "work": "Ring -1-",
+      "direction": "Richard Wagner",
+      "musical_direction": "Hans Richter",
+      "stage_design": "Josef Hoffmann",
+      "costumes": "Carl Emil Doepler"
+    },
+    {
+      "year": "1882(–1933)",
+      "work": "Parsifal -1-",
+      "direction": "Richard Wagner",
+      "musical_direction": "Hermann Levi (1882–84, 1886, 1889, 1891–92, 1894), Franz Fischer (1882–84, 1899), Richard Wagner (Schluss der letzten Vorstellung 1882), Felix Mottl (1888, 1897), Anton Seidl (1897), Karl Muck (1901–02, 1906, 1908–09, 1911–12, 1914, 1924–25, 1927–28, 1930), Michael Balling (1904, 1906, 1908, 1911–12), Franz Beidler (1906), Siegfried Wagner (1909), Willibald Kaehler (1924–25), Arturo Toscanini (1931), Richard Strauss (1933)",
+      "stage_design": "Max Brückner, Paul von Joukowsky",
+      "costumes": "Paul von Joukowsky"
+    },
+    {
+      "year": "1886(–1906)",
+      "work": "Tristan -1-",
+      "direction": "Cosima Wagner",
+      "musical_direction": "Felix Mottl (1886, 1889, 1891–92, 1906), Michael Balling (1906)",
+      "stage_design": "Max Brückner",
+      "costumes": "Joseph Flüggen"
+    },
+    {
+      "year": "1888(–1899)",
+      "work": "Meistersinger -1-",
+      "direction": "August Harlacher",
+      "musical_direction": "Hans Richter (1888–89, 1892, 1899), Felix Mottl (1892)",
+      "stage_design": "Max Brückner",
+      "costumes": ""
+    },
+    {
+      "year": "1891(–1904)",
+      "work": "Tannhäuser -1-",
+      "direction": "Cosima Wagner",
+      "musical_direction": "Felix Mottl (1891–92), Richard Strauss (1894), Siegfried Wagner (1904)",
+      "stage_design": "Max Brückner",
+      "costumes": "Joseph Flüggen"
+    },
+    {
+      "year": "1894(–1909)",
+      "work": "Lohengrin -1-",
+      "direction": "Cosima Wagner",
+      "musical_direction": "Felix Mottl (1894), Siegfried Wagner (1908–09), Karl Muck (1909)",
+      "stage_design": "Max Brückner",
+      "costumes": "Joseph Flüggen"
+    },
+    {
+      "year": "1896(–1931)",
+      "work": "Ring -2-",
+      "direction": "Cosima Wagner",
+      "musical_direction": "Hans Richter (1896–97, 1901–02, 1904, 1906, 1908), Felix Mottl (1896), Siegfried Wagner (1896–97, 1899, 1901–02, 1906, 1911–12, 1928), Franz Beidler (1904), Michael Balling (1909, 1911–12, 1914, 1924–25), Franz von Hoeßlin (1927–28), Karl Elmendorff (1930–31)",
+      "stage_design": "Max Brückner, Paul von Joukowsky",
+      "costumes": "Arpad Schmidhammer, Hans Thoma"
+    },
+    {
+      "year": "1901(–1902)",
+      "work": "Holländer -1-",
+      "direction": "Siegfried Wagner",
+      "musical_direction": "Felix Mottl",
+      "stage_design": "Max Brückner",
+      "costumes": "Max Roßmann"
+    },
+    {
+      "year": "1911(–1925)",
+      "work": "Meistersinger -2-",
+      "direction": "Siegfried Wagner",
+      "musical_direction": "Hans Richter (1911–12), Fritz Busch (1924), Karl Muck (1925)",
+      "stage_design": "Max Brückner",
+      "costumes": "Daniela Thode"
+    },
+    {
+      "year": "1914",
+      "work": "Holländer -2-",
+      "direction": "Siegfried Wagner",
+      "musical_direction": "Siegfried Wagner",
+      "stage_design": "Siegfried Wagner",
+      "costumes": "Daniela Thode, Max Roßmann"
+    },
+    {
+      "year": "1927(–1931)",
+      "work": "Tristan -2-",
+      "direction": "Siegfried Wagner",
+      "musical_direction": "Karl Elmendorff (1927–28), Arturo Toscanini (1930), Wilhelm Furtwängler (1931)",
+      "stage_design": "Kurt Söhnlein",
+      "costumes": "Daniela Thode, Irma Nierenheim"
+    },
+    {
+      "year": "1930(–1931)",
+      "work": "Tannhäuser -2-",
+      "direction": "Siegfried Wagner",
+      "musical_direction": "Arturo Toscanini",
+      "stage_design": "Kurt Söhnlein",
+      "costumes": "Daniela Thode, Irma Nierenheim"
+    },
+    {
+      "year": "1933(–1934)",
+      "work": "Meistersinger -3-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Karl Elmendorff, Heinz Tietjen",
+      "stage_design": "Emil Preetorius",
+      "costumes": "Emil Preetorius, Kurt Palm"
+    },
+    {
+      "year": "1933(–1942)",
+      "work": "Ring -3-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Karl Elmendorff (1933–34, 1942), Heinz Tietjen (1934, 1936, 1938–39, 1941), Wilhelm Furtwängler (1936–37), Franz von Hoeßlin (1940)",
+      "stage_design": "Emil Preetorius",
+      "costumes": "Emil Preetorius, Kurt Palm"
+    },
+    {
+      "year": "1934(–1936)",
+      "work": "Parsifal -2-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Franz von Hoeßlin (1934), Richard Strauss (1934), Wilhelm Furtwängler (1936)",
+      "stage_design": "Alfred Roller",
+      "costumes": "Emil Preetorius, Alfred Roller"
+    },
+    {
+      "year": "1936(–1937)",
+      "work": "Lohengrin -2-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Wilhelm Furtwängler (1936), Heinz Tietjen (1936–37)",
+      "stage_design": "Emil Preetorius",
+      "costumes": "Emil Preetorius"
+    },
+    {
+      "year": "1937(–1939)",
+      "work": "Parsifal -3-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Wilhelm Furtwängler (1937), Franz von Hoeßlin (1938–39)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Alfred Roller, Wieland Wagner"
+    },
+    {
+      "year": "1938(–1939)",
+      "work": "Tristan -3-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Karl Elmendorff (1938), Victor de Sabata (1939)",
+      "stage_design": "Emil Preetorius",
+      "costumes": "Emil Preetorius"
+    },
+    {
+      "year": "1939(–1942)",
+      "work": "Holländer -3-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Karl Elmendorff (1939–41), Richard Kraus (1942)",
+      "stage_design": "Emil Preetorius",
+      "costumes": "Emil Preetorius"
+    },
+    {
+      "year": "1943(–1944)",
+      "work": "Meistersinger -4-",
+      "direction": "Heinz Tietjen",
+      "musical_direction": "Wilhelm Furtwängler, Hermann Abendroth",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm, Emil Preetorius, Wieland Wagner"
+    },
+    {
+      "year": "1951(–1973)",
+      "work": "Parsifal -4-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Hans Knappertsbusch (1951–52, 1954–64), Clemens Krauss (1953), André Cluytens (1957, 1965), Pierre Boulez (1966–68, 1970), Horst Stein (1969), Eugen Jochum (1971–73)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Charlotte Vocke"
+    },
+    {
+      "year": "1951(–1952)",
+      "work": "Meistersinger -5-",
+      "direction": "Rudolf Hartmann",
+      "musical_direction": "Herbert von Karajan (1951), Hans Knappertsbusch (1951–52)",
+      "stage_design": "Hans Reissinger",
+      "costumes": "Margarete Kaulbach"
+    },
+    {
+      "year": "1951(–1958)",
+      "work": "Ring -4-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Herbert von Karajan (1951), Hans Knappertsbusch (1951, 1956–58), Joseph Keilberth (1952–56), Clemens Krauss (1953)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Ingrid Jorissen"
+    },
+    {
+      "year": "1952(–1953)",
+      "work": "Tristan -4-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Herbert von Karajan (1952), Eugen Jochum (1953)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Fred Thiel"
+    },
+    {
+      "year": "1953(–1954)",
+      "work": "Lohengrin -3-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Joseph Keilberth (1953–54), Eugen Jochum (1954)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Fred Thiel"
+    },
+    {
+      "year": "1954(–1955)",
+      "work": "Tannhäuser -3-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Joseph Keilberth (1954–55), Eugen Jochum (1954), André Cluytens (1955)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1955(–1956)",
+      "work": "Holländer -4-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Joseph Keilberth (1955–56), Hans Knappertsbusch (1955)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1956(–1960)",
+      "work": "Meistersinger -6-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "André Cluytens (1956–58), Erich Leinsdorf (1959), Hans Knappertsbusch (1960)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1957(–1959)",
+      "work": "Tristan -5-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Wolfgang Sawallisch",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1958(–1962)",
+      "work": "Lohengrin -4-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "André Cluytens (1958), Lovro von Matačić (1959), Heinz Tietjen (1959), Ferdinand Leitner (1960), Lorin Maazel (1960), Wolfgang Sawallisch (1962)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1959(–1965)",
+      "work": "Holländer -5-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Wolfgang Sawallisch (1959–61), Otmar Suitner (1965)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1960(–1964)",
+      "work": "Ring -5-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Rudolf Kempe (1960–63), Berislav Klobučar (1964)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1961(–1967)",
+      "work": "Tannhäuser -4-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Wolfgang Sawallisch (1961–62), Otmar Suitner (1964), André Cluytens (1965), Carl Melles (1966), Berislav Klobučar (1967)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1962(–1970)",
+      "work": "Tristan -6-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Karl Böhm (1962–64, 1966, 1968–70)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1963(–1964)",
+      "work": "Meistersinger -7-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Thomas Schippers (1963), Karl Böhm (1964), Robert Heger (1964)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1965(–1969)",
+      "work": "Ring -6-",
+      "direction": "Wieland Wagner",
+      "musical_direction": "Karl Böhm (1965–66; Walküre und Götterdämmerung 1967), Otmar Suitner (1966–67), Lorin Maazel (1968–69)",
+      "stage_design": "Wieland Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1967(–1972)",
+      "work": "Lohengrin -5-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Rudolf Kempe (1967), Berislav Klobučar (1967), Alberto Erede (1968), Silvio Varviso (1971–72)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1968(–1975)",
+      "work": "Meistersinger -8-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Berislav Klobučar (1968–69), Hans Wallat (1970), Silvio Varviso (1973–74), Heinrich Hollreiser (1975)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1969(–1971)",
+      "work": "Holländer -6-",
+      "direction": "August Everding",
+      "musical_direction": "Silvio Varviso (1969–70), Karl Böhm (1971), Hans Wallat (1971)",
+      "stage_design": "Josef Svoboda",
+      "costumes": "Jörg Zimmermann"
+    },
+    {
+      "year": "1970(–1975)",
+      "work": "Ring -7-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Horst Stein",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Kurt Palm"
+    },
+    {
+      "year": "1972(–1978)",
+      "work": "Tannhäuser -5-",
+      "direction": "Götz Friedrich",
+      "musical_direction": "Erich Leinsdorf (1972), Horst Stein (1972–73), Heinrich Hollreiser (1973–74), Colin Davis (1977–78)",
+      "stage_design": "Jürgen Rose",
+      "costumes": "Jürgen Rose"
+    },
+    {
+      "year": "1974(–1977)",
+      "work": "Tristan -7-",
+      "direction": "August Everding",
+      "musical_direction": "Carlos Kleiber (1974–76), Horst Stein (1976–77)",
+      "stage_design": "Josef Svoboda",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1975(–1981)",
+      "work": "Parsifal -5-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Horst Stein (1975–81), Hans Zender (1975)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1976(–1980)",
+      "work": "Ring -8-; („Jahrhundertring“)",
+      "direction": "Patrice Chéreau",
+      "musical_direction": "Pierre Boulez",
+      "stage_design": "Richard Peduzzi",
+      "costumes": "Jacques Schmidt"
+    },
+    {
+      "year": "1978(–1985)",
+      "work": "Holländer -7-",
+      "direction": "Harry Kupfer",
+      "musical_direction": "Dennis Russell Davies (1978–80), Peter Schneider (1981–82), Woldemar Nelsson (1984–85)",
+      "stage_design": "Peter Sykora",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1979(–1982)",
+      "work": "Lohengrin -6-",
+      "direction": "Götz Friedrich",
+      "musical_direction": "Edo de Waart (1979), Woldemar Nelsson (1980–82)",
+      "stage_design": "Günther Uecker",
+      "costumes": "Frida Parmeggiani"
+    },
+    {
+      "year": "1981(–1987)",
+      "work": "Tristan -8-",
+      "direction": "Jean-Pierre Ponnelle",
+      "musical_direction": "Daniel Barenboim",
+      "stage_design": "Jean-Pierre Ponnelle",
+      "costumes": "Jean-Pierre Ponnelle"
+    },
+    {
+      "year": "1981(–1988)",
+      "work": "Meistersinger -9-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Mark Elder (1981), Horst Stein (1982–84, 1986), Michael Schønwandt (1987–88)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1982(–1988)",
+      "work": "Parsifal -6-",
+      "direction": "Götz Friedrich",
+      "musical_direction": "James Levine (1982–86, 1988), Daniel Barenboim (1987)",
+      "stage_design": "Andreas Reinhardt",
+      "costumes": "Andreas Reinhardt"
+    },
+    {
+      "year": "1983(–1986)",
+      "work": "Ring -9-",
+      "direction": "Peter Hall",
+      "musical_direction": "Georg Solti (1983), Peter Schneider (1984–86)",
+      "stage_design": "William Dudley",
+      "costumes": "William Dudley"
+    },
+    {
+      "year": "1985(–1995)",
+      "work": "Tannhäuser -6-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Giuseppe Sinopoli",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1987(–1993)",
+      "work": "Lohengrin -7-",
+      "direction": "Werner Herzog",
+      "musical_direction": "Peter Schneider",
+      "stage_design": "Henning von Gierke",
+      "costumes": "Henning von Gierke"
+    },
+    {
+      "year": "1988(–1992)",
+      "work": "Ring -10-",
+      "direction": "Harry Kupfer",
+      "musical_direction": "Daniel Barenboim",
+      "stage_design": "Hans Schavernoch",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1989(–2001)",
+      "work": "Parsifal -7-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "James Levine (1989–93), Giuseppe Sinopoli (1994–99), Christoph Eschenbach (2000), Christian Thielemann (2001)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1990(–1999)",
+      "work": "Holländer -8-",
+      "direction": "Dieter Dorn",
+      "musical_direction": "Giuseppe Sinopoli (1990–93), Peter Schneider (1994, 1998–99)",
+      "stage_design": "Jürgen Rose",
+      "costumes": "Jürgen Rose"
+    },
+    {
+      "year": "1993(–1999)",
+      "work": "Tristan -9-",
+      "direction": "Heiner Müller",
+      "musical_direction": "Daniel Barenboim",
+      "stage_design": "Erich Wonder",
+      "costumes": "Yōji Yamamoto"
+    },
+    {
+      "year": "1994(–1998)",
+      "work": "Ring -11-",
+      "direction": "Alfred Kirchner",
+      "musical_direction": "James Levine",
+      "stage_design": "Rosalie",
+      "costumes": "Rosalie"
+    },
+    {
+      "year": "1996(–2002)",
+      "work": "Meistersinger -10-",
+      "direction": "Wolfgang Wagner",
+      "musical_direction": "Daniel Barenboim (1996–99), Christian Thielemann (2000–02)",
+      "stage_design": "Wolfgang Wagner",
+      "costumes": "Reinhard Heinrich"
+    },
+    {
+      "year": "1999(–2005)",
+      "work": "Lohengrin -8-",
+      "direction": "Keith Warner",
+      "musical_direction": "Antonio Pappano (1999–2001), Andrew Davis (2002–03), Peter Schneider (2005)",
+      "stage_design": "Stefanos Lazaridis",
+      "costumes": "Sue Blane"
+    },
+    {
+      "year": "2000(–2004)",
+      "work": "Ring -12-",
+      "direction": "Jürgen Flimm",
+      "musical_direction": "Giuseppe Sinopoli (2000), Ádám Fischer (2001–04)",
+      "stage_design": "Erich Wonder",
+      "costumes": "Florence von Gerkan"
+    },
+    {
+      "year": "2002(–2007)",
+      "work": "Tannhäuser -7-",
+      "direction": "Philippe Arlaud",
+      "musical_direction": "Christian Thielemann (2002–05), Christoph Ulrich Meier (2007)",
+      "stage_design": "Philippe Arlaud",
+      "costumes": "Carin Bartels"
+    },
+    {
+      "year": "2003(–2006)",
+      "work": "Holländer -9-",
+      "direction": "Claus Guth",
+      "musical_direction": "Marc Albrecht",
+      "stage_design": "Christian Schmidt",
+      "costumes": "Christian Schmidt"
+    },
+    {
+      "year": "2004(–2007)",
+      "work": "Parsifal -8-",
+      "direction": "Christoph Schlingensief",
+      "musical_direction": "Pierre Boulez (2004–05), Ádám Fischer (2006–07)",
+      "stage_design": "Daniel Angermayr, Thomas Goerge",
+      "costumes": "Tabea Braun"
+    },
+    {
+      "year": "2005(–2012)",
+      "work": "Tristan -10-",
+      "direction": "Christoph Marthaler",
+      "musical_direction": "Eiji Ōue (2005), Peter Schneider (2006, 2008–09, 2011–12)",
+      "stage_design": "Anna Viebrock",
+      "costumes": "Anna Viebrock"
+    },
+    {
+      "year": "2006(–2010)",
+      "work": "Ring -13-",
+      "direction": "Tankred Dorst",
+      "musical_direction": "Christian Thielemann",
+      "stage_design": "Frank Philipp Schlößmann",
+      "costumes": "Bernd Ernst Skodzig"
+    },
+    {
+      "year": "2007(–2011)",
+      "work": "Meistersinger -11-",
+      "direction": "Katharina Wagner",
+      "musical_direction": "Sebastian Weigle",
+      "stage_design": "Tilo Steffens",
+      "costumes": "Michaela Barth"
+    },
+    {
+      "year": "2008(–2012)",
+      "work": "Parsifal -9-",
+      "direction": "Stefan Herheim",
+      "musical_direction": "Daniele Gatti (2008–11), Philippe Jordan (2012)",
+      "stage_design": "Heike Scheele",
+      "costumes": "Gesine Völlm"
+    },
+    {
+      "year": "2010(–2015)",
+      "work": "Lohengrin -9-",
+      "direction": "Hans Neuenfels",
+      "musical_direction": "Andris Nelsons (2010–14), Alain Altinoglu (2015)",
+      "stage_design": "Reinhard von der Thannen",
+      "costumes": "Reinhard von der Thannen"
+    },
+    {
+      "year": "2011(–2014)",
+      "work": "Tannhäuser -8-",
+      "direction": "Sebastian Baumgarten",
+      "musical_direction": "Thomas Hengelbrock (2011), Peter Tilling (2011), Christian Thielemann (2012), Axel Kober (2013–14)",
+      "stage_design": "Joep van Lieshout",
+      "costumes": "Nina von Mechow"
+    },
+    {
+      "year": "2012(–2018)",
+      "work": "Holländer -10-",
+      "direction": "Jan Philipp Gloger",
+      "musical_direction": "Christian Thielemann (2012–14), Axel Kober (2015–16, 2018)",
+      "stage_design": "Christof Hetzer",
+      "costumes": "Karin Jud"
+    },
+    {
+      "year": "2013(–2017, 2018 Die Walküre)",
+      "work": "Ring -14-",
+      "direction": "Frank Castorf",
+      "musical_direction": "Kirill Petrenko (2013–15), Marek Janowski (2016–17), Plácido Domingo (2018 Die Walküre)",
+      "stage_design": "Aleksandar Denić",
+      "costumes": "Adriana Braga Peretzki"
+    },
+    {
+      "year": "2015(–2019)",
+      "work": "Tristan -11-",
+      "direction": "Katharina Wagner",
+      "musical_direction": "Christian Thielemann",
+      "stage_design": "Frank Philipp Schlößmann, Matthias Lippert",
+      "costumes": "Thomas Kaiser"
+    },
+    {
+      "year": "2016(–2019)",
+      "work": "Parsifal -10-",
+      "direction": "Uwe Eric Laufenberg",
+      "musical_direction": "Hartmut Haenchen (2016–17), Marek Janowski (2017), Semyon Bychkov (2018–19)",
+      "stage_design": "Gisbert Jäkel",
+      "costumes": "Jessica Karge"
+    },
+    {
+      "year": "2017(–2021)",
+      "work": "Meistersinger -12-",
+      "direction": "Barrie Kosky",
+      "musical_direction": "Philippe Jordan",
+      "stage_design": "Rebecca Ringst",
+      "costumes": "Klaus Bruns"
+    },
+    {
+      "year": "2018(–2025)",
+      "work": "Lohengrin -10-",
+      "direction": "Yuval Sharon",
+      "musical_direction": "Christian Thielemann (2018–22, 2025)",
+      "stage_design": "Neo Rauch, Rosa Loy",
+      "costumes": "Neo Rauch, Rosa Loy"
+    },
+    {
+      "year": "2019(–?)",
+      "work": "Tannhäuser -9-",
+      "direction": "Tobias Kratzer",
+      "musical_direction": "Waleri Gergijew (2019), Christian Thielemann (2019), Axel Kober (2021–22), Nathalie Stutzmann (2023–24)",
+      "stage_design": "Rainer Sellmaier",
+      "costumes": "Rainer Sellmaier"
+    },
+    {
+      "year": "2021(–2026)",
+      "work": "Holländer -11-",
+      "direction": "Dmitri Tcherniakov",
+      "musical_direction": "Oksana Lyniv (2021–24, 2026)",
+      "stage_design": "Dmitri Tcherniakov",
+      "costumes": "Elena Zaytseva"
+    },
+    {
+      "year": "2022(–2023)",
+      "work": "Tristan -12-",
+      "direction": "Roland Schwab",
+      "musical_direction": "Markus Poschner",
+      "stage_design": "Piero Vinciguerra",
+      "costumes": "Gabriele Rupprecht"
+    },
+    {
+      "year": "2022(–2025)",
+      "work": "Ring -15-",
+      "direction": "Valentin Schwarz",
+      "musical_direction": "Cornelius Meister (2022), Pietari Inkinen (2023), Simone Young (2024–25)",
+      "stage_design": "Andrea Cozzi",
+      "costumes": "Andy Besuch"
+    },
+    {
+      "year": "2023(–2026)",
+      "work": "Parsifal -11-",
+      "direction": "Jay Scheib",
+      "musical_direction": "Pablo Heras-Casado",
+      "stage_design": "Mimi Lien",
+      "costumes": "Meentje Nielsen"
+    },
+    {
+      "year": "2024(–?)",
+      "work": "Tristan -13-",
+      "direction": "Þorleifur Örn Arnarsson",
+      "musical_direction": "Semjon Bytschkow (2024–?)",
+      "stage_design": "Vytautas Narbutas",
+      "costumes": "Sibylle Wallum"
+    },
+    {
+      "year": "2025(–?)",
+      "work": "Meistersinger -13-",
+      "direction": "Matthias Davids",
+      "musical_direction": "Daniele Gatti (2025–?), Axel Kober (2025)",
+      "stage_design": "Andrew D. Edwards",
+      "costumes": "Susanne Hubrich"
+    },
+    {
+      "year": "2026",
+      "work": "Rienzi",
+      "direction": "Alexandra Szemerédy / Magdolna Parditka",
+      "musical_direction": "Nathalie Stutzmann",
+      "stage_design": "Alexandra Szemerédy / Magdolna Parditka",
+      "costumes": "Alexandra Szemerédy / Magdolna Parditka"
+    },
+    {
+      "year": "2026",
+      "work": "Ring -16-",
+      "direction": "Marcus Lobbes (Kurator)",
+      "musical_direction": "Christian Thielemann",
+      "stage_design": "Wolf Gutjahr",
+      "costumes": "Pia Maria Mackert"
+    }
+  ],
+  "meta": {
+    "title": "Inszenierungen der Bayreuther Festspiele - Free Download",
+    "description": "Übersicht der Werke und Inszenierungen der Bayreuther Festspiele seit 1876 mit musikalischer Leitung, Bühnenbild und Kostümen. Contains 84 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Inszenierungen der Bayreuther Festspiele | ListBase",
+    "seo_description": "Download Inszenierungen der Bayreuther Festspiele — 84 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 84 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Bayreuther_Festspiele"
+    ]
+  }
+}
