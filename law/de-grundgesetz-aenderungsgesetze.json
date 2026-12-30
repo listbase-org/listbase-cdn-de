@@ -1,0 +1,824 @@
+{
+  "id": "de-grundgesetz-aenderungsgesetze",
+  "name": "Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland",
+  "title": "Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland",
+  "description": "Liste der Gesetze zur Änderung des Grundgesetzes mit Erlassdatum, geänderten Artikeln und Art der Änderung.",
+  "category": "law",
+  "source": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland",
+  "source_url": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland",
+  "updated": "2026-12",
+  "record_count": 96,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "amending_law",
+      "label": "Amending Law",
+      "type": "string"
+    },
+    {
+      "key": "enacted_on",
+      "label": "Enacted On",
+      "type": "string"
+    },
+    {
+      "key": "federal_gazette",
+      "label": "Federal Gazette",
+      "type": "string"
+    },
+    {
+      "key": "amended_articles",
+      "label": "Amended Articles",
+      "type": "number"
+    },
+    {
+      "key": "amendment_type",
+      "label": "Amendment Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "amending_law": "Strafrechtsänderungsgesetz",
+      "enacted_on": "30. August 1951",
+      "federal_gazette": "BGBl. I S. 739, 747",
+      "amended_articles": "143",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "2",
+      "amending_law": "Gesetz zur Einfügung eines Artikels 120a in das Grundgesetz",
+      "enacted_on": "14. August 1952",
+      "federal_gazette": "BGBl. I S. 445",
+      "amended_articles": "120a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "3",
+      "amending_law": "Gesetz zur Änderung des Art. 107 des Grundgesetzes",
+      "enacted_on": "20. April 1953",
+      "federal_gazette": "BGBl. I S. 130",
+      "amended_articles": "107",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "4",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "26. März 1954",
+      "federal_gazette": "BGBl. I S. 45",
+      "amended_articles": "73, 79",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "4",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "26. März 1954",
+      "federal_gazette": "BGBl. I S. 45",
+      "amended_articles": "142a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "5",
+      "amending_law": "Zweites Gesetz zur Änderung des Art. 107 des Grundgesetzes",
+      "enacted_on": "25. Dezember 1954",
+      "federal_gazette": "BGBl. I S. 517",
+      "amended_articles": "107",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "6",
+      "amending_law": "Gesetz zur Änderung und Ergänzung der Finanzverfassung (Finanzverfassungsgesetz)",
+      "enacted_on": "23. Dezember 1955",
+      "federal_gazette": "BGBl. I S. 817",
+      "amended_articles": "106, 107",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "7",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "19. März 1956",
+      "federal_gazette": "BGBl. I S. 111",
+      "amended_articles": "1, 12, 36, 49, 60, 96, 137",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "7",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "19. März 1956",
+      "federal_gazette": "BGBl. I S. 111",
+      "amended_articles": "17a, 45a, 45b, 59a, 65a, 87a, 87b, 96a, 143",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "8",
+      "amending_law": "Gesetz zur Änderung und Ergänzung des Artikels 106 des Grundgesetzes",
+      "enacted_on": "24. Dezember 1956",
+      "federal_gazette": "BGBl. I S. 1077",
+      "amended_articles": "106",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "9",
+      "amending_law": "Gesetz zur Einfügung eines Artikels 135a in das Grundgesetz",
+      "enacted_on": "22. Oktober 1957",
+      "federal_gazette": "BGBl. I S. 1745",
+      "amended_articles": "135a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "10",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "23. Dezember 1959",
+      "federal_gazette": "BGBl. I S. 813",
+      "amended_articles": "74",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "10",
+      "amending_law": "Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "23. Dezember 1959",
+      "federal_gazette": "BGBl. I S. 813",
+      "amended_articles": "87c",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "11",
+      "amending_law": "Gesetz zur Einfügung eines Artikels über die Luftverkehrsverwaltung in das Grundgesetz (11. Änderung des Grundgesetzes)",
+      "enacted_on": "6. Februar 1961",
+      "federal_gazette": "BGBl. I S. 65",
+      "amended_articles": "87d",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "12",
+      "amending_law": "Zwölftes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "6. März 1961",
+      "federal_gazette": "BGBl. I S. 141",
+      "amended_articles": "96a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "12",
+      "amending_law": "Zwölftes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "6. März 1961",
+      "federal_gazette": "BGBl. I S. 141",
+      "amended_articles": "96",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "13",
+      "amending_law": "Dreizehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "16. Juni 1965",
+      "federal_gazette": "BGBl. I S. 513",
+      "amended_articles": "74",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "14",
+      "amending_law": "Vierzehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "30. Juli 1965",
+      "federal_gazette": "BGBl. I S. 649",
+      "amended_articles": "120",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "15",
+      "amending_law": "Fünfzehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "8. Juni 1967",
+      "federal_gazette": "BGBl. I S. 581",
+      "amended_articles": "109",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "16",
+      "amending_law": "Sechzehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "18. Juni 1968",
+      "federal_gazette": "BGBl. I S. 657",
+      "amended_articles": "92, 95, 96a, 99, 100; 96a wird 96",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "16",
+      "amending_law": "Sechzehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "18. Juni 1968",
+      "federal_gazette": "BGBl. I S. 657",
+      "amended_articles": "96 a.F.",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "17",
+      "amending_law": "Siebzehntes Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "24. Juni 1968",
+      "federal_gazette": "BGBl. I S. 709",
+      "amended_articles": "9 Abs. 3, 10, 11 Abs. 2, 12, 19, 20, 35, 73, 87a, 91",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "17",
+      "amending_law": "Siebzehntes Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "24. Juni 1968",
+      "federal_gazette": "BGBl. I S. 709",
+      "amended_articles": "12a, 53a, 80a, 115a–l",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "17",
+      "amending_law": "Siebzehntes Gesetz zur Ergänzung des Grundgesetzes",
+      "enacted_on": "24. Juni 1968",
+      "federal_gazette": "BGBl. I S. 709",
+      "amended_articles": "59a, 65a Abs. 2, 142a, 143",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "18",
+      "amending_law": "Achtzehntes Gesetz zur Änderung des Grundgesetzes (Artikel 76 und 77)",
+      "enacted_on": "15. November 1968",
+      "federal_gazette": "BGBl. I S. 1177",
+      "amended_articles": "76, 77",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "19",
+      "amending_law": "Neunzehntes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "29. Januar 1969",
+      "federal_gazette": "BGBl. I S. 97",
+      "amended_articles": "93, 94",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "20",
+      "amending_law": "Zwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "12. Mai 1969",
+      "federal_gazette": "BGBl. I S. 357",
+      "amended_articles": "109 Abs. 3, 110, 112, 113, 114, 115",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "21",
+      "amending_law": "Einundzwanzigstes Gesetz zur Änderung des Grundgesetzes (Finanzreformgesetz)",
+      "enacted_on": "12. Mai 1969",
+      "federal_gazette": "BGBl. I S. 359",
+      "amended_articles": "105, 106, 107, 108, 115c, 115k",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "21",
+      "amending_law": "Einundzwanzigstes Gesetz zur Änderung des Grundgesetzes (Finanzreformgesetz)",
+      "enacted_on": "12. Mai 1969",
+      "federal_gazette": "BGBl. I S. 359",
+      "amended_articles": "91a, 91b, 104a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "22",
+      "amending_law": "Zweiundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "12. Mai 1969",
+      "federal_gazette": "BGBl. I S. 363",
+      "amended_articles": "74, 75, 96",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "23",
+      "amending_law": "Dreiundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "17. Juli 1969",
+      "federal_gazette": "BGBl. I S. 817",
+      "amended_articles": "76",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "24",
+      "amending_law": "Vierundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "28. Juli 1969",
+      "federal_gazette": "BGBl. I S. 985",
+      "amended_articles": "120",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "25",
+      "amending_law": "Fünfundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "19. August 1969",
+      "federal_gazette": "BGBl. I S. 1241",
+      "amended_articles": "29",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "26",
+      "amending_law": "Sechsundzwanzigstes Gesetz zur Änderung des Grundgesetzes (Artikel 96)",
+      "enacted_on": "26. August 1969",
+      "federal_gazette": "BGBl. I S. 1357",
+      "amended_articles": "96",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "27",
+      "amending_law": "Siebenundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "31. Juli 1970",
+      "federal_gazette": "BGBl. I S. 1161",
+      "amended_articles": "38, 91a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "28",
+      "amending_law": "Achtundzwanzigstes Gesetz zur Änderung des Grundgesetzes (Artikel 74a GG)",
+      "enacted_on": "18. März 1971",
+      "federal_gazette": "BGBl. I S. 206",
+      "amended_articles": "75, 98",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "28",
+      "amending_law": "Achtundzwanzigstes Gesetz zur Änderung des Grundgesetzes (Artikel 74a GG)",
+      "enacted_on": "18. März 1971",
+      "federal_gazette": "BGBl. I S. 206",
+      "amended_articles": "74a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "29",
+      "amending_law": "Neunundzwanzigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "18. März 1971",
+      "federal_gazette": "BGBl. I S. 207",
+      "amended_articles": "74",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "30",
+      "amending_law": "Dreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 74 GG — Umweltschutz)",
+      "enacted_on": "12. April 1972",
+      "federal_gazette": "BGBl. I S. 593",
+      "amended_articles": "74",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "31",
+      "amending_law": "Einunddreißigstes Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "28. Juli 1972",
+      "federal_gazette": "BGBl. I S. 1305",
+      "amended_articles": "35, 73, 74, 87",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "32",
+      "amending_law": "Zweiunddreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 45c)",
+      "enacted_on": "15. Juli 1975",
+      "federal_gazette": "BGBl. I S. 1901",
+      "amended_articles": "45c",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "33",
+      "amending_law": "Dreiunddreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 29 und 39)",
+      "enacted_on": "23. August 1976",
+      "federal_gazette": "BGBl. I S. 2381",
+      "amended_articles": "29, 39, 45a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "33",
+      "amending_law": "Dreiunddreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 29 und 39)",
+      "enacted_on": "23. August 1976",
+      "federal_gazette": "BGBl. I S. 2381",
+      "amended_articles": "45, 49",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "34",
+      "amending_law": "Vierunddreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 74 Nr. 4a)",
+      "enacted_on": "23. August 1976",
+      "federal_gazette": "BGBl. I S. 2383",
+      "amended_articles": "74",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "35",
+      "amending_law": "Fünfunddreißigstes Gesetz zur Änderung des Grundgesetzes (Artikel 21 Abs. 1)",
+      "enacted_on": "21. Dezember 1983",
+      "federal_gazette": "BGBl. I S. 1481",
+      "amended_articles": "21",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "36",
+      "amending_law": "Einigungsvertrag",
+      "enacted_on": "23. September 1990",
+      "federal_gazette": "BGBl. II S. 885, 890",
+      "amended_articles": "Präambel, 51, 135a, 146",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "36",
+      "amending_law": "Einigungsvertrag",
+      "enacted_on": "23. September 1990",
+      "federal_gazette": "BGBl. II S. 885, 890",
+      "amended_articles": "143",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "36",
+      "amending_law": "Einigungsvertrag",
+      "enacted_on": "23. September 1990",
+      "federal_gazette": "BGBl. II S. 885, 890",
+      "amended_articles": "23",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "37",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "14. Juli 1992",
+      "federal_gazette": "BGBl. I S. 1254",
+      "amended_articles": "87d",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "38",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "21. Dezember 1992",
+      "federal_gazette": "BGBl. I S. 2086",
+      "amended_articles": "24, 28, 50, 52, 88, 115e",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "38",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "21. Dezember 1992",
+      "federal_gazette": "BGBl. I S. 2086",
+      "amended_articles": "23, 45",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "39",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 16 und 18)",
+      "enacted_on": "28. Juni 1993",
+      "federal_gazette": "BGBl. I S. 1002",
+      "amended_articles": "16, 18",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "39",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 16 und 18)",
+      "enacted_on": "28. Juni 1993",
+      "federal_gazette": "BGBl. I S. 1002",
+      "amended_articles": "16a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "40",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "20. Dezember 1993",
+      "federal_gazette": "BGBl. I S. 2089",
+      "amended_articles": "73, 74, 80, 87",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "40",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "20. Dezember 1993",
+      "federal_gazette": "BGBl. I S. 2089",
+      "amended_articles": "87e, 106a, 143a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "41",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "30. August 1994",
+      "federal_gazette": "BGBl. I S. 2245",
+      "amended_articles": "73, 80, 87",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "41",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "30. August 1994",
+      "federal_gazette": "BGBl. I S. 2245",
+      "amended_articles": "87f, 143b",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "42",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 3, 20a, 28, 29, 72, 74, 75, 76, 77, 80, 87, 93, 118a und 125a)",
+      "enacted_on": "27. Oktober 1994",
+      "federal_gazette": "BGBl. I S. 3146",
+      "amended_articles": "3, 28, 29, 72, 74, 75, 76, 77, 80, 87, 93",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "42",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 3, 20a, 28, 29, 72, 74, 75, 76, 77, 80, 87, 93, 118a und 125a)",
+      "enacted_on": "27. Oktober 1994",
+      "federal_gazette": "BGBl. I S. 3146",
+      "amended_articles": "20a, 118a, 125a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "43",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes",
+      "enacted_on": "3. November 1995",
+      "federal_gazette": "BGBl. I S. 1492",
+      "amended_articles": "106",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "44",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 28 und 106)",
+      "enacted_on": "20. Oktober 1997",
+      "federal_gazette": "BGBl. I S. 2470",
+      "amended_articles": "28, 106",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "45",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 13)",
+      "enacted_on": "26. März 1998",
+      "federal_gazette": "BGBl. I S. 610",
+      "amended_articles": "13",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "46",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 39)",
+      "enacted_on": "16. Juli 1998",
+      "federal_gazette": "BGBl. I S. 1822",
+      "amended_articles": "39",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "47",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 16)",
+      "enacted_on": "29. November 2000",
+      "federal_gazette": "BGBl. I S. 1633",
+      "amended_articles": "16",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "48",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 12a)",
+      "enacted_on": "19. Dezember 2000",
+      "federal_gazette": "BGBl. I S. 1755",
+      "amended_articles": "12a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "49",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 108)",
+      "enacted_on": "26. November 2001",
+      "federal_gazette": "BGBl. I S. 3219",
+      "amended_articles": "108",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "50",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Staatsziel Tierschutz)",
+      "enacted_on": "26. Juli 2002",
+      "federal_gazette": "BGBl. I S. 2862",
+      "amended_articles": "20a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "51",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 96)",
+      "enacted_on": "26. Juli 2002",
+      "federal_gazette": "BGBl. I S. 2863",
+      "amended_articles": "96",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "52",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 22, 23, 33, 52, 72, 73, 74, 74a, 75, 84, 85, 87c, 91a, 91b, 93, 98, 104a, 104b, 105, 107, 109, 125a, 125b, 125c, 143c); Änderungen",
+      "enacted_on": "28. August 2006",
+      "federal_gazette": "BGBl. I S. 2034",
+      "amended_articles": "22, 23, 33, 52, 72, 73, 74, 84, 85, 87c, 91a, 91b, 93, 98, 104a, 105, 107, 109, 125a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "52",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 22, 23, 33, 52, 72, 73, 74, 74a, 75, 84, 85, 87c, 91a, 91b, 93, 98, 104a, 104b, 105, 107, 109, 125a, 125b, 125c, 143c); Änderungen",
+      "enacted_on": "28. August 2006",
+      "federal_gazette": "BGBl. I S. 2034",
+      "amended_articles": "104b, 125b, 125c, 143c",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "52",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 22, 23, 33, 52, 72, 73, 74, 74a, 75, 84, 85, 87c, 91a, 91b, 93, 98, 104a, 104b, 105, 107, 109, 125a, 125b, 125c, 143c); Änderungen",
+      "enacted_on": "28. August 2006",
+      "federal_gazette": "BGBl. I S. 2034",
+      "amended_articles": "74a, 75",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "53",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 23, 45 und 93); Änderungen",
+      "enacted_on": "8. Oktober 2008",
+      "federal_gazette": "BGBl. I S. 1926",
+      "amended_articles": "45, 93",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "53",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 23, 45 und 93); Änderungen",
+      "enacted_on": "8. Oktober 2008",
+      "federal_gazette": "BGBl. I S. 1926",
+      "amended_articles": "23 Abs. 1a",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "54",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 106, 106 b, 107, 108); Änderungen 26. März 2009, 1. Juli 2009",
+      "enacted_on": "19. März 2009",
+      "federal_gazette": "BGBl. I S. 606",
+      "amended_articles": "106, 107, 108",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "54",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 106, 106 b, 107, 108); Änderungen 26. März 2009, 1. Juli 2009",
+      "enacted_on": "19. März 2009",
+      "federal_gazette": "BGBl. I S. 606",
+      "amended_articles": "106b",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "55",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Art. 45d); Änderungen",
+      "enacted_on": "17. Juli 2009",
+      "federal_gazette": "BGBl. I S. 1977",
+      "amended_articles": "45d",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "56",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Art. 87d); Änderungen",
+      "enacted_on": "29. Juli 2009",
+      "federal_gazette": "BGBl. I S. 2247",
+      "amended_articles": "87d",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "57",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Art. 91c, 91d, 104b, 109, 109a, 115, 143d); Änderungen",
+      "enacted_on": "29. Juli 2009",
+      "federal_gazette": "BGBl. I S. 2248",
+      "amended_articles": "104b, 109, 115",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "57",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Art. 91c, 91d, 104b, 109, 109a, 115, 143d); Änderungen",
+      "enacted_on": "29. Juli 2009",
+      "federal_gazette": "BGBl. I S. 2248",
+      "amended_articles": "91c, 91d, 109a, 143d",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "58",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 91e); Änderungen",
+      "enacted_on": "21. Juli 2010",
+      "federal_gazette": "BGBl. I S. 944",
+      "amended_articles": "91e",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "59",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 93); Änderungen",
+      "enacted_on": "11. Juli 2012",
+      "federal_gazette": "BGBl. I S. 1478",
+      "amended_articles": "93",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "60",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 91b); Änderungen",
+      "enacted_on": "23. Dezember 2014",
+      "federal_gazette": "BGBl. I S. 2438",
+      "amended_articles": "91b",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "61",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 21); Änderungen",
+      "enacted_on": "13. Juli 2017",
+      "federal_gazette": "BGBl. I S. 2346",
+      "amended_articles": "21",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "62",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 90, 91c, 104b, 104c, 107, 108, 109a, 114, 125c, 143d, 143e, 143f, 143g); Änderungen",
+      "enacted_on": "13. Juli 2017",
+      "federal_gazette": "BGBl. I S. 2347",
+      "amended_articles": "90, 91c, 104b, 107, 108, 109a, 114, 125c, 143d",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "62",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 90, 91c, 104b, 104c, 107, 108, 109a, 114, 125c, 143d, 143e, 143f, 143g); Änderungen",
+      "enacted_on": "13. Juli 2017",
+      "federal_gazette": "BGBl. I S. 2347",
+      "amended_articles": "104c, 143e, 143f, 143g",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "63",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 104b, 104c, 104d, 125c, 143e); Änderungen",
+      "enacted_on": "28. März 2019",
+      "federal_gazette": "BGBl. I S. 404",
+      "amended_articles": "104b, 104c, 125c, 143e",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "63",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 104b, 104c, 104d, 125c, 143e); Änderungen",
+      "enacted_on": "28. März 2019",
+      "federal_gazette": "BGBl. I S. 404",
+      "amended_articles": "104d",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "64",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 72, 105 und 125b); Änderungen",
+      "enacted_on": "15. November 2019",
+      "federal_gazette": "BGBl. I S. 1546",
+      "amended_articles": "72, 105, 125b",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "65",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 104a und 143h); Änderungen 8. Oktober 2020, 31. Dezember 2020",
+      "enacted_on": "29. September 2020",
+      "federal_gazette": "BGBl. I S. 2048",
+      "amended_articles": "104a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "65",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 104a und 143h); Änderungen 8. Oktober 2020, 31. Dezember 2020",
+      "enacted_on": "29. September 2020",
+      "federal_gazette": "BGBl. I S. 2048",
+      "amended_articles": "143h",
+      "amendment_type": "eingefügt"
+    },
+    {
+      "number": "65",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 104a und 143h); Änderungen 8. Oktober 2020, 31. Dezember 2020",
+      "enacted_on": "29. September 2020",
+      "federal_gazette": "BGBl. I S. 2048",
+      "amended_articles": "143h",
+      "amendment_type": "aufgehoben"
+    },
+    {
+      "number": "66",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 87a); Änderungen",
+      "enacted_on": "28. Juni 2022",
+      "federal_gazette": "BGBl. I S. 968",
+      "amended_articles": "87a",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "67",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 82); Änderungen",
+      "enacted_on": "19. Dezember 2022",
+      "federal_gazette": "BGBl. I S. 2478",
+      "amended_articles": "82",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "68",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 93 und 94); Änderungen",
+      "enacted_on": "20. Dezember 2024",
+      "federal_gazette": "BGBl. I Nr. 439",
+      "amended_articles": "93, 94",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "69",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 109, 115 und 143h); Änderungen",
+      "enacted_on": "22. März 2025",
+      "federal_gazette": "BGBl. I Nr. 94",
+      "amended_articles": "109, 115",
+      "amendment_type": "geändert"
+    },
+    {
+      "number": "69",
+      "amending_law": "Gesetz zur Änderung des Grundgesetzes (Artikel 109, 115 und 143h); Änderungen",
+      "enacted_on": "22. März 2025",
+      "federal_gazette": "BGBl. I Nr. 94",
+      "amended_articles": "143h",
+      "amendment_type": "eingefügt"
+    }
+  ],
+  "meta": {
+    "title": "Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland - Free Download",
+    "description": "Liste der Gesetze zur Änderung des Grundgesetzes mit Erlassdatum, geänderten Artikeln und Art der Änderung. Contains 96 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland | ListBase",
+    "seo_description": "Download Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland — 96 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 96 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland"
+    ]
+  }
+}

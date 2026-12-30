@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-30T02:25:45.917Z",
-  "total_datasets": 673,
-  "total_records": 1903647,
+  "generated": "2026-12-30T02:25:58.844Z",
+  "total_datasets": 674,
+  "total_records": 1903743,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "music",
@@ -7707,6 +7707,33 @@
         "xlsx": {
           "name": "de-fachgerichte_DE.xlsx",
           "size": 9635
+        }
+      }
+    },
+    {
+      "id": "de-grundgesetz-aenderungsgesetze",
+      "name": "Änderungsgesetze zum Grundgesetz der Bundesrepublik Deutschland",
+      "category": "law",
+      "record_count": 96,
+      "columns": [
+        "number",
+        "amending_law",
+        "enacted_on",
+        "federal_gazette",
+        "amended_articles",
+        "amendment_type"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland",
+      "updated": "2026-12",
+      "size": 29601,
+      "files": {
+        "csv": {
+          "name": "de-grundgesetz-aenderungsgesetze_DE.csv",
+          "size": 13185
+        },
+        "xlsx": {
+          "name": "de-grundgesetz-aenderungsgesetze_DE.xlsx",
+          "size": 11429
         }
       }
     },
