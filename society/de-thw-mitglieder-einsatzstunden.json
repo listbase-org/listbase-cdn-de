@@ -1,0 +1,232 @@
+{
+  "id": "de-thw-mitglieder-einsatzstunden",
+  "name": "Angehörige und Einsatzstunden des Technischen Hilfswerks",
+  "title": "Angehörige und Einsatzstunden des Technischen Hilfswerks",
+  "description": "Entwicklung der Zahl der Angehörigen des Technischen Hilfswerks und seiner Einsatzstunden im Inland seit 2003.",
+  "category": "society",
+  "source": "https://de.wikipedia.org/wiki/Technisches_Hilfswerk",
+  "source_url": "https://de.wikipedia.org/wiki/Technisches_Hilfswerk",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_members",
+      "label": "Total Members",
+      "type": "number"
+    },
+    {
+      "key": "emergency_personnel",
+      "label": "Emergency Personnel",
+      "type": "string"
+    },
+    {
+      "key": "youth",
+      "label": "Youth",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "string"
+    },
+    {
+      "key": "domestic_operation_hours",
+      "label": "Domestic Operation Hours",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2003",
+      "total_members": "76.725",
+      "emergency_personnel": "–",
+      "youth": "13.843",
+      "women": "–",
+      "domestic_operation_hours": "–"
+    },
+    {
+      "year": "2004",
+      "total_members": "77.021",
+      "emergency_personnel": "–",
+      "youth": "14.481",
+      "women": "–",
+      "domestic_operation_hours": "–"
+    },
+    {
+      "year": "2005",
+      "total_members": "79.044",
+      "emergency_personnel": "–",
+      "youth": "15.202",
+      "women": "–",
+      "domestic_operation_hours": "–"
+    },
+    {
+      "year": "2006",
+      "total_members": "80.615",
+      "emergency_personnel": "41.279",
+      "youth": "14.696",
+      "women": "7.489",
+      "domestic_operation_hours": "901.000"
+    },
+    {
+      "year": "2007",
+      "total_members": "82.486",
+      "emergency_personnel": "41.945",
+      "youth": "15.497",
+      "women": "7.792",
+      "domestic_operation_hours": "623.000"
+    },
+    {
+      "year": "2008",
+      "total_members": "83.351",
+      "emergency_personnel": "42.039",
+      "youth": "15.203",
+      "women": "7.937",
+      "domestic_operation_hours": "392.000"
+    },
+    {
+      "year": "2009",
+      "total_members": "83.807",
+      "emergency_personnel": "41.887",
+      "youth": "15.497",
+      "women": "8.086",
+      "domestic_operation_hours": "494.000"
+    },
+    {
+      "year": "2010",
+      "total_members": "83.404",
+      "emergency_personnel": "41.127",
+      "youth": "14.696",
+      "women": "8.209",
+      "domestic_operation_hours": "856.000"
+    },
+    {
+      "year": "2011",
+      "total_members": "82.444",
+      "emergency_personnel": "39.326",
+      "youth": "14.791",
+      "women": "8.696",
+      "domestic_operation_hours": "570.000"
+    },
+    {
+      "year": "2012",
+      "total_members": "82.711",
+      "emergency_personnel": "38.604",
+      "youth": "15.098",
+      "women": "9.187",
+      "domestic_operation_hours": "349.000"
+    },
+    {
+      "year": "2013",
+      "total_members": "83.830",
+      "emergency_personnel": "38.781",
+      "youth": "15.264",
+      "women": "9.873",
+      "domestic_operation_hours": "1.862.000"
+    },
+    {
+      "year": "2014",
+      "total_members": "83.625",
+      "emergency_personnel": "38.986",
+      "youth": "15.072",
+      "women": "10.149",
+      "domestic_operation_hours": "455.519"
+    },
+    {
+      "year": "2015",
+      "total_members": "81.332",
+      "emergency_personnel": "66.601",
+      "youth": "14.731",
+      "women": "10.576",
+      "domestic_operation_hours": "1.108.489"
+    },
+    {
+      "year": "2016",
+      "total_members": "79.514",
+      "emergency_personnel": "64.406",
+      "youth": "15.108",
+      "women": "10.874",
+      "domestic_operation_hours": "448.763"
+    },
+    {
+      "year": "2017",
+      "total_members": "78.756",
+      "emergency_personnel": "63.286",
+      "youth": "15.470",
+      "women": "11.265",
+      "domestic_operation_hours": "478.085"
+    },
+    {
+      "year": "2018",
+      "total_members": "78.541",
+      "emergency_personnel": "62.695",
+      "youth": "15.846",
+      "women": "11.654",
+      "domestic_operation_hours": "698.138"
+    },
+    {
+      "year": "2019",
+      "total_members": "79.543",
+      "emergency_personnel": "63.363",
+      "youth": "16.180",
+      "women": "12.229",
+      "domestic_operation_hours": "667.542"
+    },
+    {
+      "year": "2020",
+      "total_members": "79.927",
+      "emergency_personnel": "64.550",
+      "youth": "15.377",
+      "women": "12.525",
+      "domestic_operation_hours": "1.124.398"
+    },
+    {
+      "year": "2021",
+      "total_members": "83.698",
+      "emergency_personnel": "68.506",
+      "youth": "15.192",
+      "women": "13.732",
+      "domestic_operation_hours": "3.747.161"
+    },
+    {
+      "year": "2022",
+      "total_members": "86.117",
+      "emergency_personnel": "69.747",
+      "youth": "16.370",
+      "women": "11.351",
+      "domestic_operation_hours": "1.088.470"
+    },
+    {
+      "year": "2023",
+      "total_members": "87.769",
+      "emergency_personnel": "-",
+      "youth": "17.379",
+      "women": "11.790",
+      "domestic_operation_hours": "828.913"
+    },
+    {
+      "year": "2024",
+      "total_members": "87.955",
+      "emergency_personnel": "-",
+      "youth": "17.508",
+      "women": "12.035",
+      "domestic_operation_hours": "1.194.097"
+    }
+  ],
+  "meta": {
+    "title": "Angehörige und Einsatzstunden des Technischen Hilfswerks - Free Download",
+    "description": "Entwicklung der Zahl der Angehörigen des Technischen Hilfswerks und seiner Einsatzstunden im Inland seit 2003. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Angehörige und Einsatzstunden des Technischen Hilfswerks | ListBase",
+    "seo_description": "Download Angehörige und Einsatzstunden des Technischen Hilfswerks — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Technisches_Hilfswerk"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-30T02:25:58.844Z",
-  "total_datasets": 674,
-  "total_records": 1903743,
+  "generated": "2026-12-30T02:26:11.050Z",
+  "total_datasets": 675,
+  "total_records": 1903765,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "sports",
@@ -15694,6 +15694,33 @@
         "xlsx": {
           "name": "de-terroranschlaege-seit-1945_DE.xlsx",
           "size": 34156
+        }
+      }
+    },
+    {
+      "id": "de-thw-mitglieder-einsatzstunden",
+      "name": "Angehörige und Einsatzstunden des Technischen Hilfswerks",
+      "category": "society",
+      "record_count": 22,
+      "columns": [
+        "year",
+        "total_members",
+        "emergency_personnel",
+        "youth",
+        "women",
+        "domestic_operation_hours"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Technisches_Hilfswerk",
+      "updated": "2026-12",
+      "size": 6274,
+      "files": {
+        "csv": {
+          "name": "de-thw-mitglieder-einsatzstunden_DE.csv",
+          "size": 1220
+        },
+        "xlsx": {
+          "name": "de-thw-mitglieder-einsatzstunden_DE.xlsx",
+          "size": 7943
         }
       }
     },
