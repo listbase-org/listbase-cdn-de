@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-30T02:26:11.050Z",
-  "total_datasets": 675,
-  "total_records": 1903765,
+  "generated": "2026-12-31T02:25:52.561Z",
+  "total_datasets": 676,
+  "total_records": 1903830,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "law",
@@ -7495,6 +7495,30 @@
         "xlsx": {
           "name": "de-unwort-des-jahres_DE.xlsx",
           "size": 11849
+        }
+      }
+    },
+    {
+      "id": "de-woerter-aus-dem-japanischen",
+      "name": "Deutsche Wörter aus dem Japanischen",
+      "category": "language",
+      "record_count": 65,
+      "columns": [
+        "german",
+        "japanese",
+        "notes"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_deutscher_W%C3%B6rter_aus_dem_Japanischen",
+      "updated": "2026-12",
+      "size": 10451,
+      "files": {
+        "csv": {
+          "name": "de-woerter-aus-dem-japanischen_DE.csv",
+          "size": 4827
+        },
+        "xlsx": {
+          "name": "de-woerter-aus-dem-japanischen_DE.xlsx",
+          "size": 10529
         }
       }
     },
