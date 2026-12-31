@@ -1,0 +1,289 @@
+{
+  "id": "de-amphibien-reptilien-oesterreich",
+  "name": "Amphibien und Reptilien Österreichs",
+  "title": "Amphibien und Reptilien Österreichs",
+  "description": "Übersicht der Amphibien und Reptilien Österreichs mit Familie und Gefährdungsstatus nach der Roten Liste Österreichs.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Amphibien_und_Reptilien_%C3%96sterreichs",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Amphibien_und_Reptilien_%C3%96sterreichs",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name_and_authority",
+      "label": "Scientific Name And Authority",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "austria_red_list",
+      "label": "Austria Red List",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Feuersalamander",
+      "scientific_name_and_authority": "Salamandra salamandra (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Alpensalamander",
+      "scientific_name_and_authority": "Salamandra atra Laurenti, 1768",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Bergmolch, Alpenmolch",
+      "scientific_name_and_authority": "Ichthyosaura alpestris, Syn.: Triturus alpestris (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Nördlicher Kammmolch, Kammmolch",
+      "scientific_name_and_authority": "Triturus cristatus (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Alpen-Kammmolch, Alpenkammmolch, Italienischer Kammmolch",
+      "scientific_name_and_authority": "Triturus carnifex (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Donau-Kammmolch, Donaukammmolch",
+      "scientific_name_and_authority": "Triturus dobrogicus (Kiritzescu, 1903)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Teichmolch",
+      "scientific_name_and_authority": "Lissotriton vulgaris, Syn.: Triturus vulgaris (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Echte Salamander (Salamandridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Rotbauchunke, Tieflandunke, Feuerkröte",
+      "scientific_name_and_authority": "Bombina bombina (Linnaeus, 1761)",
+      "group": "Amphibien",
+      "family": "Unken und Barbourfrösche (Bombinatoridae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Gelbbauchunke, Bergunke",
+      "scientific_name_and_authority": "Bombina variegata (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Unken und Barbourfrösche (Bombinatoridae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Knoblauchkröte",
+      "scientific_name_and_authority": "Pelobates fuscus (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Pelobatidae",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Erdkröte",
+      "scientific_name_and_authority": "Bufo bufo (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Kröten (Bufonidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Kreuzkröte",
+      "scientific_name_and_authority": "Epidalea calamita, Syn.: Bufo calamita (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Kröten (Bufonidae)",
+      "austria_red_list": "CR"
+    },
+    {
+      "name": "Wechselkröte",
+      "scientific_name_and_authority": "Bufotes viridis, Syn.: Bufo viridis (Laurenti, 1768)",
+      "group": "Amphibien",
+      "family": "Kröten (Bufonidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Europäischer Laubfrosch",
+      "scientific_name_and_authority": "Hyla arborea (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Laubfrösche (Hylidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Moorfrosch",
+      "scientific_name_and_authority": "Rana arvalis Nilsson, 1842",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Springfrosch",
+      "scientific_name_and_authority": "Rana dalmatina Fitzinger in Bonaparte, 1839",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Grasfrosch",
+      "scientific_name_and_authority": "Rana temporaria (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Kleiner Wasserfrosch, Kleiner Teichfrosch, Tümpelfrosch",
+      "scientific_name_and_authority": "Pelophylax lessonae, Syn.: Rana lessonae (Camerano, 1882)",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Teichfrosch, Wasserfrosch",
+      "scientific_name_and_authority": "Pelophylax kl. esculentus, Pelophylax „esculentus“, Syn.: Rana esculenta (Linnaeus, 1758)",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Seefrosch",
+      "scientific_name_and_authority": "Pelophylax ridibundus, Syn.: Rana ridibunda (Pallas, 1771)",
+      "group": "Amphibien",
+      "family": "Echte Frösche (Ranidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Europäische Sumpfschildkröte",
+      "scientific_name_and_authority": "Emys orbicularis (Linnaeus, 1758)",
+      "group": "Reptilien",
+      "family": "Neuwelt-Sumpfschildkröten (Emydidae)",
+      "austria_red_list": "CR"
+    },
+    {
+      "name": "Blindschleiche, Westliche Blindschleiche",
+      "scientific_name_and_authority": "Anguis fragilis Linnaeus, 1758",
+      "group": "Reptilien",
+      "family": "Schleichen (Anguidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Zauneidechse",
+      "scientific_name_and_authority": "Lacerta agilis Linnaeus, 1758",
+      "group": "Reptilien",
+      "family": "Echte Eidechsen (Lacertidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Östliche Smaragdeidechse",
+      "scientific_name_and_authority": "Lacerta viridis (Laurenti, 1768)",
+      "group": "Reptilien",
+      "family": "Echte Eidechsen (Lacertidae)",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Kroatische Gebirgseidechse",
+      "scientific_name_and_authority": "Iberolacerta horvathi (Méhely, 1904)",
+      "group": "Reptilien",
+      "family": "Echte Eidechsen (Lacertidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Bergeidechse, Waldeidechse, Mooreidechse",
+      "scientific_name_and_authority": "Zootoca vivipara (Lichtenstein, 1823)",
+      "group": "Reptilien",
+      "family": "Echte Eidechsen (Lacertidae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Mauereidechse",
+      "scientific_name_and_authority": "Podarcis muralis (Laurenti, 1768)",
+      "group": "Reptilien",
+      "family": "Echte Eidechsen (Lacertidae)",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Ringelnatter",
+      "scientific_name_and_authority": "Natrix natrix (Linnaeus, 1758)",
+      "group": "Reptilien",
+      "family": "Nattern (Colubridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Würfelnatter",
+      "scientific_name_and_authority": "Natrix tessellata (Laurenti, 1768)",
+      "group": "Reptilien",
+      "family": "Nattern (Colubridae)",
+      "austria_red_list": "EN"
+    },
+    {
+      "name": "Schlingnatter, Glattnatter",
+      "scientific_name_and_authority": "Coronella austriaca Laurenti, 1768",
+      "group": "Reptilien",
+      "family": "Nattern (Colubridae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Äskulapnatter",
+      "scientific_name_and_authority": "Zamenis longissimus, Syn.: Elaphe longissima (Laurenti, 1768)",
+      "group": "Reptilien",
+      "family": "Nattern (Colubridae)",
+      "austria_red_list": "NT"
+    },
+    {
+      "name": "Kreuzotter",
+      "scientific_name_and_authority": "Vipera berus (Linnaeus, 1758)",
+      "group": "Reptilien",
+      "family": "Vipern (Viperidae)",
+      "austria_red_list": "VU"
+    },
+    {
+      "name": "Europäische Hornotter, Sandviper, Hornviper, Sandotter, Europäische Sandotter",
+      "scientific_name_and_authority": "Vipera ammodytes (Linnaeus, 1758)",
+      "group": "Reptilien",
+      "family": "Vipern (Viperidae)",
+      "austria_red_list": "CR"
+    },
+    {
+      "name": "Wiesenotter, Spitzkopfotter, Karstotter",
+      "scientific_name_and_authority": "Vipera ursinii (Bonaparte, 1835)",
+      "group": "Reptilien",
+      "family": "Vipern (Viperidae)",
+      "austria_red_list": "CR"
+    }
+  ],
+  "meta": {
+    "title": "Amphibien und Reptilien Österreichs - Free Download",
+    "description": "Übersicht der Amphibien und Reptilien Österreichs mit Familie und Gefährdungsstatus nach der Roten Liste Österreichs. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Amphibien und Reptilien Österreichs | ListBase",
+    "seo_description": "Download Amphibien und Reptilien Österreichs — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Amphibien_und_Reptilien_%C3%96sterreichs"
+    ]
+  }
+}

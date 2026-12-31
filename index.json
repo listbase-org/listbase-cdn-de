@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-31T02:25:52.561Z",
-  "total_datasets": 676,
-  "total_records": 1903830,
+  "generated": "2026-12-31T02:26:04.850Z",
+  "total_datasets": 677,
+  "total_records": 1903864,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "society",
@@ -14896,6 +14896,32 @@
         "xlsx": {
           "name": "li-communes_DE.xlsx",
           "size": 7088
+        }
+      }
+    },
+    {
+      "id": "de-amphibien-reptilien-oesterreich",
+      "name": "Amphibien und Reptilien Österreichs",
+      "category": "science",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "scientific_name_and_authority",
+        "group",
+        "family",
+        "austria_red_list"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Amphibien_und_Reptilien_%C3%96sterreichs",
+      "updated": "2026-12",
+      "size": 10047,
+      "files": {
+        "csv": {
+          "name": "de-amphibien-reptilien-oesterreich_DE.csv",
+          "size": 4006
+        },
+        "xlsx": {
+          "name": "de-amphibien-reptilien-oesterreich_DE.xlsx",
+          "size": 8634
         }
       }
     },
