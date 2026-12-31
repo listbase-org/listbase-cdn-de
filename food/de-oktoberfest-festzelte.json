@@ -1,0 +1,206 @@
+{
+  "id": "de-oktoberfest-festzelte",
+  "name": "Große Festzelte auf dem Münchner Oktoberfest",
+  "title": "Große Festzelte auf dem Münchner Oktoberfest",
+  "description": "Übersicht der großen Oktoberfestzelte mit Sitzplätzen, Bierpreis 2025, Festwirten und Brauereien.",
+  "category": "food",
+  "source": "https://de.wikipedia.org/wiki/Oktoberfest",
+  "source_url": "https://de.wikipedia.org/wiki/Oktoberfest",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "tent",
+      "label": "Tent",
+      "type": "string"
+    },
+    {
+      "key": "first_year",
+      "label": "First Year",
+      "type": "number"
+    },
+    {
+      "key": "seats_total",
+      "label": "Seats Total",
+      "type": "number"
+    },
+    {
+      "key": "seats_indoor",
+      "label": "Seats Indoor",
+      "type": "number"
+    },
+    {
+      "key": "seats_outdoor",
+      "label": "Seats Outdoor",
+      "type": "number"
+    },
+    {
+      "key": "beer_price_2025_eur",
+      "label": "Beer Price 2025 Eur",
+      "type": "string"
+    },
+    {
+      "key": "host",
+      "label": "Host",
+      "type": "string"
+    },
+    {
+      "key": "brewery",
+      "label": "Brewery",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tent": "Armbrustschützenzelt",
+      "first_year": "1895",
+      "seats_total": "7420",
+      "seats_indoor": "5820",
+      "seats_outdoor": "1600",
+      "beer_price_2025_eur": "15,50",
+      "host": "Familie Peter Inselkammer",
+      "brewery": "Paulaner"
+    },
+    {
+      "tent": "Augustiner-Festhalle",
+      "first_year": "1898",
+      "seats_total": "8500",
+      "seats_indoor": "6000",
+      "seats_outdoor": "2500",
+      "beer_price_2025_eur": "14,50",
+      "host": "Manfred Vollmer & Thomas Vollmer",
+      "brewery": "Augustiner-Bräu"
+    },
+    {
+      "tent": "Fischer-Vroni",
+      "first_year": "1904",
+      "seats_total": "3862",
+      "seats_indoor": "3162",
+      "seats_outdoor": "700",
+      "beer_price_2025_eur": "15,40",
+      "host": "Johann Stadtmüller",
+      "brewery": "Augustiner-Bräu"
+    },
+    {
+      "tent": "Hacker-Festzelt",
+      "first_year": "1907",
+      "seats_total": "9378",
+      "seats_indoor": "6838",
+      "seats_outdoor": "2540",
+      "beer_price_2025_eur": "15,40",
+      "host": "Christl Roiderer & Toni Roiderer",
+      "brewery": "Hacker-Pschorr"
+    },
+    {
+      "tent": "Hofbräu-Festzelt",
+      "first_year": "1955",
+      "seats_total": "9051",
+      "seats_indoor": "6017",
+      "seats_outdoor": "3034",
+      "beer_price_2025_eur": "15,40",
+      "host": "Silja Schrank-Steinberg",
+      "brewery": "Hofbräu München"
+    },
+    {
+      "tent": "Käfer Wiesn-Schänke",
+      "first_year": "1971",
+      "seats_total": "3413",
+      "seats_indoor": "1383",
+      "seats_outdoor": "2030",
+      "beer_price_2025_eur": "15,40",
+      "host": "Michael Käfer & Clarissa Käfer",
+      "brewery": "Paulaner"
+    },
+    {
+      "tent": "Kufflers Weinzelt",
+      "first_year": "1984",
+      "seats_total": "2500",
+      "seats_indoor": "1920",
+      "seats_outdoor": "580",
+      "beer_price_2025_eur": "17,80 (nur Weißbier)",
+      "host": "Doris Kuffler, Sebastian Kuffler & Stephan Kuffler",
+      "brewery": "Paulaner"
+    },
+    {
+      "tent": "Löwenbräu-Festzelt",
+      "first_year": "1910",
+      "seats_total": "8500",
+      "seats_indoor": "5700",
+      "seats_outdoor": "2800",
+      "beer_price_2025_eur": "15,40",
+      "host": "Stephanie Spendler",
+      "brewery": "Löwenbräu"
+    },
+    {
+      "tent": "Marstall Festzelt",
+      "first_year": "2014",
+      "seats_total": "4082",
+      "seats_indoor": "3200",
+      "seats_outdoor": "882",
+      "beer_price_2025_eur": "15,40",
+      "host": "Siegfried Able & Sabine Able",
+      "brewery": "Spatenbräu"
+    },
+    {
+      "tent": "Ochsenbraterei",
+      "first_year": "1881",
+      "seats_total": "7546",
+      "seats_indoor": "5900",
+      "seats_outdoor": "1646",
+      "beer_price_2025_eur": "15,35",
+      "host": "Anneliese Haberl & Antje Schneider",
+      "brewery": "Spatenbräu"
+    },
+    {
+      "tent": "Paulaner-Festzelt",
+      "first_year": "1895",
+      "seats_total": "8365",
+      "seats_indoor": "6385",
+      "seats_outdoor": "1980",
+      "beer_price_2025_eur": "15,40",
+      "host": "Arabella Schörghuber",
+      "brewery": "Paulaner"
+    },
+    {
+      "tent": "Pschorr-Festzelt Bräurosl",
+      "first_year": "1902",
+      "seats_total": "8250",
+      "seats_indoor": "6490",
+      "seats_outdoor": "1760",
+      "beer_price_2025_eur": "15,40",
+      "host": "Peter Reichert",
+      "brewery": "Hacker-Pschorr"
+    },
+    {
+      "tent": "Schottenhamel-Festhalle",
+      "first_year": "1867",
+      "seats_total": "9030",
+      "seats_indoor": "6288",
+      "seats_outdoor": "2742",
+      "beer_price_2025_eur": "15,40",
+      "host": "Christian Schottenhamel & Michael Schottenhamel",
+      "brewery": "Spatenbräu"
+    },
+    {
+      "tent": "Schützen-Festzelt",
+      "first_year": "1876",
+      "seats_total": "6158",
+      "seats_indoor": "4923",
+      "seats_outdoor": "1235",
+      "beer_price_2025_eur": "15,40",
+      "host": "Familie Eduard Reinbold",
+      "brewery": "Löwenbräu"
+    }
+  ],
+  "meta": {
+    "title": "Große Festzelte auf dem Münchner Oktoberfest - Free Download",
+    "description": "Übersicht der großen Oktoberfestzelte mit Sitzplätzen, Bierpreis 2025, Festwirten und Brauereien. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Große Festzelte auf dem Münchner Oktoberfest | ListBase",
+    "seo_description": "Download Große Festzelte auf dem Münchner Oktoberfest — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Oktoberfest"
+    ]
+  }
+}

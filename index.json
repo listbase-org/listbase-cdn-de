@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-31T02:26:04.850Z",
-  "total_datasets": 677,
-  "total_records": 1903864,
+  "generated": "2026-12-31T02:26:23.033Z",
+  "total_datasets": 678,
+  "total_records": 1903878,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "geography",
@@ -4469,6 +4469,35 @@
         "xlsx": {
           "name": "de-michelin-restaurants_DE.xlsx",
           "size": 489091
+        }
+      }
+    },
+    {
+      "id": "de-oktoberfest-festzelte",
+      "name": "Große Festzelte auf dem Münchner Oktoberfest",
+      "category": "food",
+      "record_count": 14,
+      "columns": [
+        "tent",
+        "first_year",
+        "seats_total",
+        "seats_indoor",
+        "seats_outdoor",
+        "beer_price_2025_eur",
+        "host",
+        "brewery"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Oktoberfest",
+      "updated": "2026-12",
+      "size": 5918,
+      "files": {
+        "csv": {
+          "name": "de-oktoberfest-festzelte_DE.csv",
+          "size": 1570
+        },
+        "xlsx": {
+          "name": "de-oktoberfest-festzelte_DE.xlsx",
+          "size": 8007
         }
       }
     },
