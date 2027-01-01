@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2027-01-01T02:17:56.929Z",
-  "total_datasets": 679,
-  "total_records": 1903927,
+  "generated": "2027-01-01T02:18:09.084Z",
+  "total_datasets": 680,
+  "total_records": 1903954,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "time",
@@ -17125,6 +17125,29 @@
         "xlsx": {
           "name": "de-biomassekraftwerke_DE.xlsx",
           "size": 19980
+        }
+      }
+    },
+    {
+      "id": "de-cix-frankfurt-spitzendurchsatz",
+      "name": "DE-CIX Frankfurt – Datendurchsatz zu Spitzenzeiten",
+      "category": "tech",
+      "record_count": 27,
+      "columns": [
+        "date",
+        "peak_throughput"
+      ],
+      "source": "https://de.wikipedia.org/wiki/DE-CIX",
+      "updated": "2027-01",
+      "size": 3473,
+      "files": {
+        "csv": {
+          "name": "de-cix-frankfurt-spitzendurchsatz_DE.csv",
+          "size": 695
+        },
+        "xlsx": {
+          "name": "de-cix-frankfurt-spitzendurchsatz_DE.xlsx",
+          "size": 7267
         }
       }
     },
