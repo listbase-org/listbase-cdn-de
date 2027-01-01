@@ -1,0 +1,448 @@
+{
+  "id": "de-at-naturparks",
+  "name": "Naturparks in Österreich",
+  "title": "Naturparks in Österreich",
+  "description": "Naturparks in Österreich mit Bundesland, Bezirk, Lage, Beschreibung und Fläche.",
+  "category": "environment",
+  "source": "https://de.wikipedia.org/wiki/Liste_der_Naturparks_in_%C3%96sterreich",
+  "source_url": "https://de.wikipedia.org/wiki/Liste_der_Naturparks_in_%C3%96sterreich",
+  "updated": "2027-01",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "state_and_district",
+      "label": "State And District",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Almenland",
+      "state_and_district": "Steiermark; Bruck-Mürzzuschlag, Graz-Umgebung, Weiz",
+      "location": "Anger, Birkfeld, Breitenau am Hochlantsch, Fladnitz an der Teichalm, Gasen, Passail, Pernegg an der Mur, Sankt Kathrein am Offenegg",
+      "description": "Der Naturpark umfasst ausgedehnte Almlandschaften mit Felswänden und Schluchten. Zu den Aufgaben des Schutzgebietes gehören der Schutz und die Weiterentwicklung der Landschaft, Erholung, Bildung und Regionalentwicklung.",
+      "area": "268 km²",
+      "date": "12.08.2006"
+    },
+    {
+      "name": "Attersee-Traunsee",
+      "state_and_district": "Oberösterreich; Gmunden, Vöcklabruck",
+      "location": "Altmünster, Aurach am Hongar, Schörfling am Attersee, Steinbach am Attersee, Weyregg am Attersee",
+      "description": "Der Naturpark ist Teil der Raumeinheit Traun- und Atterseer Flyschberge und reicht von den Ausläufern des Hongars im Norden bis zu den Ausläufern des Höllengebirges im Süden. Er ist durch eine Mischung aus bewaldeten Gebieten (hauptsächlich Fichtenwälder) und unbewaldeten Bereichen (Bergkuppen, untere Berghänge, Tallagen) gekennzeichnet.",
+      "area": "97 km²",
+      "date": "29.06.2012"
+    },
+    {
+      "name": "Blockheide-Eibenstein",
+      "state_and_district": "Niederösterreich; Gmünd",
+      "location": "Gmünd",
+      "description": "Die Blockheide-Eibenstein beherbergt eine Heidelandschaft mit kleinteiliger bäuerlicher Kulturlandschaft. Neben Ackerflächen bestehen extensiv genutzte Wiesen und Mischwäldern, wobei das Gebiet mit Restlingen, Blockburgen und Findlingen durchsetzt ist.",
+      "area": "105,58 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Buchberg",
+      "state_and_district": "Salzburg; Salzburg-Umgebung",
+      "location": "Mattsee",
+      "description": "Deckungsgleich mit dem Naturpark ist der geschützte Landschaftsteil Buchberg.",
+      "area": "34,04 ha",
+      "date": "2009"
+    },
+    {
+      "name": "Buchenberg",
+      "state_and_district": "Niederösterreich; Waidhofen an der Ybbs",
+      "location": "Waidhofen an der Ybbs",
+      "description": "Der verhältnismäßig kleine Naturpark liegt am Übergangsbereich der Voralpen zum Alpenvorland. Er beherbergt offene Weideflächen und Mischwälder sowie einen Wildtier- und Haustierpark.",
+      "area": "237,24 ha",
+      "date": "1987"
+    },
+    {
+      "name": "Dobersberg",
+      "state_and_district": "Niederösterreich; Waidhofen an der Thaya",
+      "location": "Dobersberg",
+      "description": "Der Naturpark Dobersberg liegt im Thayatal im niederösterreichischen Grenzgebiet zu Tschechien.",
+      "area": "199,81 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Dobratsch",
+      "state_and_district": "Kärnten; Villach, Villach-Land",
+      "location": "Arnoldstein, Bad Bleiberg, Nötsch im Gailtal, Villach",
+      "description": "→ Hauptartikel: Naturpark Dobratsch",
+      "area": "71 km²",
+      "date": "24.09.2002"
+    },
+    {
+      "name": "Eichenhain",
+      "state_and_district": "Niederösterreich; Tulln",
+      "location": "Klosterneuburg, St. Andrä-Wördern",
+      "description": "Der Naturpark Eichenhain umfasst vor allem Eichen- und Buchenwälder, die von landwirtschaftlich extensiv genutzten Wiesen unterbrochen werden. Zudem kommen in den weichen Sandstein eingegrabene Bäche vor.",
+      "area": "38 km²",
+      "date": "1983"
+    },
+    {
+      "name": "Eisenwurzen",
+      "state_and_district": "Niederösterreich; Amstetten",
+      "location": "Hollenstein an der Ybbs",
+      "description": "Der Naturpark Eisenwurzen liegt im Bereich der nördlichen Kalkalpen (Mostviertel) und beherbergt eine Mittelgebirgslandschaft mit urwaldähnlichen Gebieten. Weiters kommen Waldmoore und extensiv genutzte Weideflächen vor.",
+      "area": "49 km²",
+      "date": "1987"
+    },
+    {
+      "name": "Falkenstein",
+      "state_and_district": "Niederösterreich; Neunkirchen",
+      "location": "Schwarzau im Gebirge",
+      "description": "Der Naturpark ist für seine im Kalkgestein auftretenden Karsterscheinungen (z. B. Karstquellen und Höhlen) bekannt.",
+      "area": "16,91 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Föhrenberge",
+      "state_and_district": "Niederösterreich; Mödling",
+      "location": "Gaaden, Gießhübl, Gumpoldskirchen, Guntramsdorf, Hinterbrühl, Kaltenleutgeben, Maria Enzersdorf, Mödling, Perchtoldsdorf, Wienerwald (Gemeinde)",
+      "description": "Der Naturpark Föhrenberge umfasst vor allem Schwarz-Föhren-Wälder auf Kalksteinboden. Botanische Raritäten der Föhrenwälder sind die Mödlinger Feder-Nelke und das Karpaten-Felsenblümchen.",
+      "area": "65 km²",
+      "date": "1979"
+    },
+    {
+      "name": "Geras",
+      "state_and_district": "Niederösterreich; Horn",
+      "location": "Drosendorf-Zissersdorf, Geras",
+      "description": "",
+      "area": "126,6 ha",
+      "date": "1970"
+    },
+    {
+      "name": "Geschriebenstein-Írottkő",
+      "state_and_district": "Burgenland; Oberpullendorf, Oberwart",
+      "location": "Lockenhaus, Markt Neuhodis, Rechnitz, Unterkohlstätten",
+      "description": "Grenzübergreifend mit Ungarn.",
+      "area": "87 km²",
+      "date": "01.07.1999"
+    },
+    {
+      "name": "Heidenreichsteiner Moor",
+      "state_and_district": "Niederösterreich; Gmünd",
+      "location": "Heidenreichstein",
+      "description": "→ Hauptartikel: Naturpark Heidenreichsteiner Moor",
+      "area": "30,64 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Hochmoor Schrems",
+      "state_and_district": "Niederösterreich; Gmünd",
+      "location": "Schrems",
+      "description": "→ Hauptartikel: Naturpark Hochmoor Schrems",
+      "area": "107,13 ha",
+      "date": "2000"
+    },
+    {
+      "name": "Hohe Wand",
+      "state_and_district": "Niederösterreich; Wiener Neustadt",
+      "location": "Höflein an der Hohen Wand, Hohe Wand, Markt Piesting, Winzendorf-Muthmannsdorf",
+      "description": "→ Hauptartikel: Naturpark Hohe Wand",
+      "area": "24 km²",
+      "date": "1979"
+    },
+    {
+      "name": "Jauerling-Wachau",
+      "state_and_district": "Niederösterreich; Krems, Melk",
+      "location": "Aggsbach, Emmersdorf an der Donau, Maria Laach am Jauerling, Mühldorf, Raxendorf, Spitz, Weiten",
+      "description": "→ Hauptartikel: Naturpark Jauerling–Wachau",
+      "area": "116 km²",
+      "date": "1983"
+    },
+    {
+      "name": "Kamptal-Schönberg",
+      "state_and_district": "Niederösterreich; Krems",
+      "location": "Schönberg am Kamp",
+      "description": "→ Hauptartikel: Naturpark Kamptal-Schönberg",
+      "area": "15 km²",
+      "date": "1986"
+    },
+    {
+      "name": "Karwendel",
+      "state_and_district": "Tirol; Innsbruck, Innsbruck-Land, Schwaz",
+      "location": "Absam, Achenkirch, Eben am Achensee, Gnadenwald, Innsbruck, Jenbach, Reith bei Seefeld, Rum, Scharnitz, Seefeld, Stans, Terfens, Thaur, Vomp, Zirl",
+      "description": "→ Hauptartikel: Naturpark Karwendel",
+      "area": "727 km²",
+      "date": "30.06.2009"
+    },
+    {
+      "name": "Kaunergrat",
+      "state_and_district": "Tirol; Imst, Landeck",
+      "location": "Arzl im Pitztal, Faggen, Fließ, Jerzens, Kaunerberg, Kaunertal, Kauns, St. Leonhard im Pitztal",
+      "description": "→ Hauptartikel: Kaunergrat",
+      "area": "53 km²",
+      "date": "2003"
+    },
+    {
+      "name": "Landseer Berge",
+      "state_and_district": "Burgenland; Oberpullendorf, Wiener Neustadt Anm.: Bz. WN liegt im Bundesland NÖ.",
+      "location": "Draßmarkt, Kaisersdorf, Kobersdorf, Markt Sankt Martin, Schwarzenbach (NÖ), Weingraben",
+      "description": "→ Hauptartikel: Naturpark Landseer Berge",
+      "area": "56 km²",
+      "date": "01.12.2000"
+    },
+    {
+      "name": "Leiserberge",
+      "state_and_district": "Niederösterreich; Korneuburg, Mistelbach",
+      "location": "Asparn an der Zaya, Ernstbrunn, Gnadendorf, Ladendorf, Niederleis",
+      "description": "→ Hauptartikel: Naturpark Leiser Berge",
+      "area": "40 km²",
+      "date": "1979"
+    },
+    {
+      "name": "Mannersdorf-Wüste",
+      "state_and_district": "Niederösterreich; Bruck an der Leitha",
+      "location": "Mannersdorf am Leithagebirge",
+      "description": "→ Hauptartikel: Naturpark Mannersdorf-Wüste",
+      "area": "114,91 ha",
+      "date": "1984"
+    },
+    {
+      "name": "Mühlviertel",
+      "state_and_district": "Oberösterreich; Freistadt, Perg",
+      "location": "Allerheiligen im Mühlkreis, Bad Zell, Rechberg, St. Thomas am Blasenstein",
+      "description": "→ Hauptartikel: Naturpark Mühlviertel",
+      "area": "10 km²",
+      "date": "2005"
+    },
+    {
+      "name": "Mürzer Oberland",
+      "state_and_district": "Steiermark; Bruck-Mürzzuschlag",
+      "location": "Neuberg an der Mürz",
+      "description": "→ Hauptartikel: Naturpark Mürzer Oberland",
+      "area": "224 km²",
+      "date": "2003"
+    },
+    {
+      "name": "Nagelfluhkette",
+      "state_and_district": "Vorarlberg; Bregenz",
+      "location": "Doren, Hittisau, Krumbach, Langenegg, Lingenau, Riefensberg, Sibratsgfäll, Sulzberg",
+      "description": "→ Hauptartikel: Naturpark Nagelfluhkette",
+      "area": "",
+      "date": ""
+    },
+    {
+      "name": "Neusiedler See - Leithagebirge",
+      "state_and_district": "Burgenland; Neusiedl am See, Eisenstadt-Umgebung",
+      "location": "Breitenbrunn am Neusiedler See, Donnerskirchen, Jois, Purbach am Neusiedler See, Winden am See",
+      "description": "→ Hauptartikel: Naturpark Neusiedler See - Leithagebirge",
+      "area": "110 km²",
+      "date": "01.02.2006"
+    },
+    {
+      "name": "Nordwald",
+      "state_and_district": "Niederösterreich; Gmünd",
+      "location": "Bad Großpertholz",
+      "description": "Der Naturpark Nordwald umfasst ein ausgedehntes Waldgebiet am Westrand des Waldviertler Hochlandes. Neben dichten Nadelwäldern besteht das Schutzgebiet auch aus Acker- und Wiesenfluren, stillen Teiche und Hochmoorlandschaften. Neben Torfmoosen, isländischem Moos, rundblättrigem Sonnentau und Zwergbirken beherbergt das Areal auch Birkhühner, Auerhühner und verschiedene Insektenarten.",
+      "area": "525,64 ha",
+      "date": "1987"
+    },
+    {
+      "name": "Obst-Hügel-Land",
+      "state_and_district": "Oberösterreich; Eferding",
+      "location": "St. Marienkirchen an der Polsenz, Scharten",
+      "description": "→ Hauptartikel: Naturpark Obst-Hügel-Land",
+      "area": "26 km²",
+      "date": "31.03.2005"
+    },
+    {
+      "name": "Ötscher-Tormäuer",
+      "state_and_district": "Niederösterreich; Scheibbs",
+      "location": "Gaming, Puchenstuben",
+      "description": "→ Hauptartikel: Naturpark Ötscher-Tormäuer",
+      "area": "159 km²",
+      "date": "1979"
+    },
+    {
+      "name": "Ötztal",
+      "state_and_district": "Tirol; Imst",
+      "location": "Haiming, Längenfeld, Oetz, Sautens, Sölden, Umhausen",
+      "description": "",
+      "area": "508 km²",
+      "date": "2009"
+    },
+    {
+      "name": "Pöllauer Tal",
+      "state_and_district": "Steiermark; Hartberg-Fürstenfeld",
+      "location": "Pöllau, Pöllauberg",
+      "description": "→ Hauptartikel: Naturpark Pöllauer Tal",
+      "area": "123 km²",
+      "date": "1982"
+    },
+    {
+      "name": "Purkersdorf – Sandsteinwienerwald",
+      "state_and_district": "Niederösterreich; St. Pölten",
+      "location": "Purkersdorf",
+      "description": "→ Hauptartikel: Naturpark Purkersdorf – Sandsteinwienerwald",
+      "area": "77,14 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Raab-Őrség-Goričko",
+      "state_and_district": "Burgenland; Jennersdorf",
+      "location": "Jennersdorf, Minihof-Liebau, Mogersdorf, Mühlgraben, Neuhaus am Klausenbach, Sankt Martin an der Raab, Weichselbaum",
+      "description": "Grenzübergreifend mit Ungarn und mit Slowenien.",
+      "area": "148 km²",
+      "date": "01.01.1998"
+    },
+    {
+      "name": "Riedingtal in Zederhaus",
+      "state_and_district": "Salzburg; Tamsweg",
+      "location": "Zederhaus",
+      "description": "",
+      "area": "27 km²",
+      "date": "2002"
+    },
+    {
+      "name": "Rosalia-Kogelberg",
+      "state_and_district": "Burgenland; Mattersburg",
+      "location": "Bad Sauerbrunn, Baumgarten, Draßburg, Forchtenstein, Loipersbach, Marz, Pöttelsdorf, Pöttsching, Rohrbach bei Mattersburg, Schattendorf, Sieggraben, Sigleß, Zemendorf-Stöttera",
+      "description": "→ Hauptartikel: Naturpark Rosalia-Kogelberg",
+      "area": "72 km²",
+      "date": "01.11.2006"
+    },
+    {
+      "name": "Seebenstein",
+      "state_and_district": "Niederösterreich; Neunkirchen",
+      "location": "Seebenstein",
+      "description": "Anmerkung: 1. nicht auf der Homepage der Naturparke Österreich, aber im NÖ Atlas des Landes Niederösterreich enthalten. 2. Die Standorte von Np Seebenstein und Np Türkensturz liegen etwa 2,5 km auseinander.",
+      "area": "",
+      "date": "1987"
+    },
+    {
+      "name": "Sierningtal-Flatzer Wand",
+      "state_and_district": "Niederösterreich; Neunkirchen",
+      "location": "Ternitz",
+      "description": "→ Hauptartikel: Naturpark Sierningtal-Flatzer Wand",
+      "area": "15 km²",
+      "date": "1979"
+    },
+    {
+      "name": "Sölktäler",
+      "state_and_district": "Steiermark; Liezen",
+      "location": "Sölk",
+      "description": "→ Hauptartikel: Naturpark Sölktäler",
+      "area": "288 km²",
+      "date": "21.10.1982"
+    },
+    {
+      "name": "Sparbach",
+      "state_and_district": "Niederösterreich; Mödling",
+      "location": "Hinterbrühl, Kaltenleutgeben",
+      "description": "→ Hauptartikel: Naturpark Sparbach",
+      "area": "355,26 ha",
+      "date": "1979"
+    },
+    {
+      "name": "Steirische Eisenwurzen",
+      "state_and_district": "Steiermark; Liezen",
+      "location": "Altenmarkt bei Sankt Gallen, Landl, Sankt Gallen, Wildalpen",
+      "description": "→ Hauptartikel: Naturpark Steirische Eisenwurzen",
+      "area": "584 km²",
+      "date": "1996"
+    },
+    {
+      "name": "Südsteiermark",
+      "state_and_district": "Steiermark; Leibnitz",
+      "location": "Arnfels, Ehrenhausen an der Weinstraße, Gamlitz, Gleinstätten, Großklein, Heimschuh, Kitzeck im Sausal, Leibnitz, Leutschach an der Weinstraße, Oberhaag, Sankt Andrä-Höch, Sankt Johann im Saggautal, Sankt Nikolai im Sausal, Straß in Steiermark",
+      "description": "→ Hauptartikel: Naturpark Südsteiermark",
+      "area": "304 km²",
+      "date": "2001"
+    },
+    {
+      "name": "Tiroler Lech",
+      "state_and_district": "Tirol; Reutte",
+      "location": "Bach, Ehenbichl, Elbigenalp, Elmen, Forchach, Gramais, Häselgehr, Hinterhornbach, Höfen, Holzgau, Kaisers, Lechaschau, Musau, Namlos, Pfafflar, Pflach, Pinswang, Reutte, Stanzach, Steeg, Vils, Vorderhornbach, Wängle, Weißenbach",
+      "description": "→ Hauptartikel: Naturpark Tiroler Lech",
+      "area": "41 km²",
+      "date": "2004"
+    },
+    {
+      "name": "Türkensturz",
+      "state_and_district": "Niederösterreich; Neunkirchen",
+      "location": "Scheiblingkirchen-Thernberg",
+      "description": "Anmerkung: 1. nicht auf der Homepage der Naturparke Österreich, aber im NÖ Atlas des Landes Niederösterreich enthalten. 2. Die Standorte von Np Seebenstein und Np Türkensturz liegen etwa 2,5 km auseinander.",
+      "area": "",
+      "date": "1987"
+    },
+    {
+      "name": "Weinidylle",
+      "state_and_district": "Burgenland; Güssing, Oberwart",
+      "location": "Deutsch Schützen-Eisenberg, Eberau, Güssing, Heiligenbrunn, Moschendorf, Strem",
+      "description": "Der Naturpark Weinidylle liegt in einer hügeligen Landschaft mit kleinen Wiesen und Feldern, Auwäldern und Feuchtwiesen, lichten Hutweiden und alten Eichenhainen sowie zahlreichen kleinstrukturierten Weingärten und romantischen Kellergassen. Teile des 1978 geschaffenen Clusius Naturpark Güssing wurden 1999 in diesen Naturpark integriert.",
+      "area": "73 km²",
+      "date": "01.06.1999"
+    },
+    {
+      "name": "Weißbach",
+      "state_and_district": "Salzburg; Zell am See",
+      "location": "Sankt Martin bei Lofer, Weißbach bei Lofer",
+      "description": "",
+      "area": "28 km²",
+      "date": "2007"
+    },
+    {
+      "name": "Weißensee",
+      "state_and_district": "Kärnten; Spittal an der Drau, Villach-Land",
+      "location": "Stockenboi, Weißensee",
+      "description": "→ Hauptartikel: Naturpark Weißensee",
+      "area": "76 km²",
+      "date": "2006"
+    },
+    {
+      "name": "Zillertaler Alpen",
+      "state_and_district": "Tirol; Bezirk Schwaz",
+      "location": "Brandberg, Finkenberg, Mayrhofen, Tux",
+      "description": "→ Hauptartikel: Naturpark Zillertaler Alpen",
+      "area": "379 km²",
+      "date": "2006"
+    },
+    {
+      "name": "Zirbitzkogel-Grebenzen",
+      "state_and_district": "Steiermark; Murau",
+      "location": "Mühlen, Neumarkt, Sankt Lambrecht",
+      "description": "→ Hauptartikel: Naturpark Zirbitzkogel-Grebenzen",
+      "area": "68 km²",
+      "date": "1982"
+    }
+  ],
+  "meta": {
+    "title": "Naturparks in Österreich - Free Download",
+    "description": "Naturparks in Österreich mit Bundesland, Bezirk, Lage, Beschreibung und Fläche. Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Naturparks in Österreich | ListBase",
+    "seo_description": "Download Naturparks in Österreich — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Liste_der_Naturparks_in_%C3%96sterreich"
+    ]
+  }
+}

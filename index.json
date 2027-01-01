@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2026-12-31T02:26:23.033Z",
-  "total_datasets": 678,
-  "total_records": 1903878,
+  "generated": "2027-01-01T02:17:56.929Z",
+  "total_datasets": 679,
+  "total_records": 1903927,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "finance",
@@ -2828,6 +2828,33 @@
         "xlsx": {
           "name": "de-arboreten_DE.xlsx",
           "size": 12018
+        }
+      }
+    },
+    {
+      "id": "de-at-naturparks",
+      "name": "Naturparks in Österreich",
+      "category": "environment",
+      "record_count": 49,
+      "columns": [
+        "name",
+        "state_and_district",
+        "location",
+        "description",
+        "area",
+        "date"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Liste_der_Naturparks_in_%C3%96sterreich",
+      "updated": "2027-01",
+      "size": 18823,
+      "files": {
+        "csv": {
+          "name": "de-at-naturparks_DE.csv",
+          "size": 11001
+        },
+        "xlsx": {
+          "name": "de-at-naturparks_DE.xlsx",
+          "size": 12442
         }
       }
     },
