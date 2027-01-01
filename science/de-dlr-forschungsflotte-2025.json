@@ -1,0 +1,118 @@
+{
+  "id": "de-dlr-forschungsflotte-2025",
+  "name": "Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025)",
+  "title": "Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025)",
+  "description": "Bemannte Forschungsflugzeuge und Hubschrauber des DLR mit Nutzungsbeginn und Forschungsgebieten.",
+  "category": "science",
+  "source": "https://de.wikipedia.org/wiki/Deutsches_Zentrum_f%C3%BCr_Luft-_und_Raumfahrt",
+  "source_url": "https://de.wikipedia.org/wiki/Deutsches_Zentrum_f%C3%BCr_Luft-_und_Raumfahrt",
+  "updated": "2027-01",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "registration",
+      "label": "Registration",
+      "type": "string"
+    },
+    {
+      "key": "aircraft_type",
+      "label": "Aircraft Type",
+      "type": "string"
+    },
+    {
+      "key": "service_start",
+      "label": "Service Start",
+      "type": "number"
+    },
+    {
+      "key": "research_use",
+      "label": "Research Use",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "registration": "D-ADLR",
+      "aircraft_type": "Gulfstream G550",
+      "service_start": "2009",
+      "research_use": "Atmosphärenmessungen"
+    },
+    {
+      "registration": "D-ATRA",
+      "aircraft_type": "Airbus A320",
+      "service_start": "2008",
+      "research_use": "Flugführung, Kraftstoffe und Aerodynamik"
+    },
+    {
+      "registration": "D-BDLR",
+      "aircraft_type": "Dassault Falcon 2000LX",
+      "service_start": "2020",
+      "research_use": "Flugsysteme, Automatisierung, Digitalisierung"
+    },
+    {
+      "registration": "D-CEFD",
+      "aircraft_type": "Dornier DO 228-202k",
+      "service_start": "2021",
+      "research_use": "Elektrische Antriebs- und Brennstoffzelltechnik"
+    },
+    {
+      "registration": "D-CFFU",
+      "aircraft_type": "Dornier DO 228-212",
+      "service_start": "1991",
+      "research_use": "Radarsysteme, Hyperspektralsensorik, Luftbildaufnahmen"
+    },
+    {
+      "registration": "D-CODE",
+      "aircraft_type": "Dornier DO 228-101",
+      "service_start": "1986",
+      "research_use": "Autonome Systeme, Lärmreduktion"
+    },
+    {
+      "registration": "D-CMET",
+      "aircraft_type": "Dassault Falcon 20E-5",
+      "service_start": "1976",
+      "research_use": "Umwelt- und Klimaforschung, Emissionsmessung"
+    },
+    {
+      "registration": "D-CUPL",
+      "aircraft_type": "Dornier 328-120",
+      "service_start": "2023",
+      "research_use": "Umweltverträgliche System-, Treibstoff- und Antriebstechnologien"
+    },
+    {
+      "registration": "D-FDLR",
+      "aircraft_type": "Cessna 208B Grand Caravan",
+      "service_start": "1998",
+      "research_use": "„Fliegender Hörsaal“, Luftqualität, Luftbildaufnahmen"
+    },
+    {
+      "registration": "D-HDDP",
+      "aircraft_type": "BO 105 CB (Hubschrauber)",
+      "service_start": "1974",
+      "research_use": "Verkehrsüberwachung, Katastrophenschutz, Aerodynamik, Lärm"
+    },
+    {
+      "registration": "D-HFHS",
+      "aircraft_type": "EC 135 (Hubschrauber)",
+      "service_start": "2002",
+      "research_use": "Sensorik, Aktorik, Assistenzsysteme, Ausbildung"
+    },
+    {
+      "registration": "D-9833",
+      "aircraft_type": "Discus-2c",
+      "service_start": "2011",
+      "research_use": "Referenzflugzeug, Predictive Maintenance"
+    }
+  ],
+  "meta": {
+    "title": "Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025) - Free Download",
+    "description": "Bemannte Forschungsflugzeuge und Hubschrauber des DLR mit Nutzungsbeginn und Forschungsgebieten. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025) | ListBase",
+    "seo_description": "Download Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Deutsches_Zentrum_f%C3%BCr_Luft-_und_Raumfahrt"
+    ]
+  }
+}

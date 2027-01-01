@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2027-01-01T02:18:09.084Z",
-  "total_datasets": 680,
-  "total_records": 1903954,
+  "generated": "2027-01-01T02:18:20.275Z",
+  "total_datasets": 681,
+  "total_records": 1903966,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "society",
@@ -15027,6 +15027,31 @@
         "xlsx": {
           "name": "de-deutscher-zukunftspreis-preistraeger_DE.xlsx",
           "size": 10216
+        }
+      }
+    },
+    {
+      "id": "de-dlr-forschungsflotte-2025",
+      "name": "Forschungsflotte des Deutschen Zentrums für Luft- und Raumfahrt (2025)",
+      "category": "science",
+      "record_count": 12,
+      "columns": [
+        "registration",
+        "aircraft_type",
+        "service_start",
+        "research_use"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Deutsches_Zentrum_f%C3%BCr_Luft-_und_Raumfahrt",
+      "updated": "2027-01",
+      "size": 4124,
+      "files": {
+        "csv": {
+          "name": "de-dlr-forschungsflotte-2025_DE.csv",
+          "size": 1101
+        },
+        "xlsx": {
+          "name": "de-dlr-forschungsflotte-2025_DE.xlsx",
+          "size": 7568
         }
       }
     },
