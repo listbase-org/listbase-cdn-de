@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2027-01-02T02:27:57.511Z",
-  "total_datasets": 683,
-  "total_records": 1904009,
+  "generated": "2027-01-02T02:28:08.247Z",
+  "total_datasets": 684,
+  "total_records": 1904024,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "history",
@@ -6658,6 +6658,29 @@
         "xlsx": {
           "name": "de-hospize_DE.xlsx",
           "size": 19299
+        }
+      }
+    },
+    {
+      "id": "de-impfkalender-deutschland",
+      "name": "Impfkalender für Deutschland",
+      "category": "health",
+      "record_count": 15,
+      "columns": [
+        "timing",
+        "vaccination"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Impfkalender",
+      "updated": "2027-01",
+      "size": 3473,
+      "files": {
+        "csv": {
+          "name": "de-impfkalender-deutschland_DE.csv",
+          "size": 1474
+        },
+        "xlsx": {
+          "name": "de-impfkalender-deutschland_DE.xlsx",
+          "size": 7463
         }
       }
     },

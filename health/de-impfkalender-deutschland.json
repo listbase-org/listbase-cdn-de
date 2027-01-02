@@ -1,0 +1,96 @@
+{
+  "id": "de-impfkalender-deutschland",
+  "name": "Impfkalender für Deutschland",
+  "title": "Impfkalender für Deutschland",
+  "description": "Empfohlene Impfungen in Deutschland nach Lebensalter beziehungsweise Impftermin.",
+  "category": "health",
+  "source": "https://de.wikipedia.org/wiki/Impfkalender",
+  "source_url": "https://de.wikipedia.org/wiki/Impfkalender",
+  "updated": "2027-01",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "timing",
+      "label": "Timing",
+      "type": "string"
+    },
+    {
+      "key": "vaccination",
+      "label": "Vaccination",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "timing": "unmittelbar nach der Geburt",
+      "vaccination": "RSV"
+    },
+    {
+      "timing": "6 Wochen",
+      "vaccination": "Rotavirus"
+    },
+    {
+      "timing": "2 Monate",
+      "vaccination": "Tetanus, Diphtherie, Pertussis, Haemophilus influenzae Typ b (Hib), Polio, Hepatitis B, Meningokokken B, Pneumokokken"
+    },
+    {
+      "timing": "3 Monate",
+      "vaccination": "Tetanus, Diphtherie, Pertussis, Haemophilus influenzae Typ b (Hib), Polio, Hepatitis B, Pneumokokken, Rotavirus"
+    },
+    {
+      "timing": "4 Monate",
+      "vaccination": "Tetanus, Diphtherie, Pertussis, Hib, Polio, Hepatitis B, Meningokokken B, Pneumokokken, Rotavirus"
+    },
+    {
+      "timing": "11 Monate",
+      "vaccination": "Tetanus, Diphtherie, Pertussis, Hib, Polio, Hepatitis B, Pneumokokken, Masern, Mumps, Röteln, Windpocken"
+    },
+    {
+      "timing": "12 Monate",
+      "vaccination": "Meningokokken B, Meningokokken C"
+    },
+    {
+      "timing": "15 Monate",
+      "vaccination": "Masern, Mumps, Röteln, Windpocken"
+    },
+    {
+      "timing": "5–6 Jahre",
+      "vaccination": "Tetanus-, Diphtherie- und Pertussis-Auffrischung"
+    },
+    {
+      "timing": "9–16 Jahre",
+      "vaccination": "Tetanus-, Diphtherie-, Pertussis- und Polio-Auffrischung, gegebenenfalls Komplettierung des Hepatitis-B-Impfschutzes"
+    },
+    {
+      "timing": "9–14 Jahre",
+      "vaccination": "Humane Papillomviren"
+    },
+    {
+      "timing": "ab 18 Jahren",
+      "vaccination": "Tetanus- und Diphtherie-Auffrischung (alle 10 Jahre), bei der nächsten Tetanus-Diphtherie-Auffrischung einmalig in Kombination mit Pertussis; Coronavirus Disease 2019 (COVID-19)"
+    },
+    {
+      "timing": "Erwachsene Jahrgang 1970 und jünger",
+      "vaccination": "Masern-Impfung (mit Masern/Mumps/Röteln-Impfstoff), wenn in der Kindheit nur einmal oder gar nicht geimpft wurde"
+    },
+    {
+      "timing": "über 60 Jahre",
+      "vaccination": "Influenza und COVID-19 jährlich; zweimalige Impfung mit dem adjuvantierten Herpes-zoster-Totimpfstoff; Pneumokokken einmalig, Auffrischungen bei Sonderindikationen (alle 5 Jahre)"
+    },
+    {
+      "timing": "ab 75 Jahre",
+      "vaccination": "RSV"
+    }
+  ],
+  "meta": {
+    "title": "Impfkalender für Deutschland - Free Download",
+    "description": "Empfohlene Impfungen in Deutschland nach Lebensalter beziehungsweise Impftermin. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Impfkalender für Deutschland | ListBase",
+    "seo_description": "Download Impfkalender für Deutschland — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Impfkalender"
+    ]
+  }
+}
