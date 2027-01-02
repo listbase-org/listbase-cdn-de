@@ -1,12 +1,12 @@
 {
   "lang": "de",
-  "generated": "2027-01-02T02:27:45.902Z",
-  "total_datasets": 682,
-  "total_records": 1903991,
+  "generated": "2027-01-02T02:27:57.511Z",
+  "total_datasets": 683,
+  "total_records": 1904009,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "culture",
@@ -235,6 +235,30 @@
         "xlsx": {
           "name": "de-fuehrende-rebsorten-anbauflaeche_DE.xlsx",
           "size": 7506
+        }
+      }
+    },
+    {
+      "id": "de-gartenbau-gemuese-des-jahres",
+      "name": "Gemüse des Jahres in Deutschland",
+      "category": "agriculture",
+      "record_count": 18,
+      "columns": [
+        "year",
+        "name",
+        "scientific_name"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Gem%C3%BCse_des_Jahres",
+      "updated": "2027-01",
+      "size": 3543,
+      "files": {
+        "csv": {
+          "name": "de-gartenbau-gemuese-des-jahres_DE.csv",
+          "size": 861
+        },
+        "xlsx": {
+          "name": "de-gartenbau-gemuese-des-jahres_DE.xlsx",
+          "size": 7473
         }
       }
     },
