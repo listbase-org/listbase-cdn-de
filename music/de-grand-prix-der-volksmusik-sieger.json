@@ -1,0 +1,196 @@
+{
+  "id": "de-grand-prix-der-volksmusik-sieger",
+  "name": "Sieger des Grand Prix der Volksmusik",
+  "title": "Sieger des Grand Prix der Volksmusik",
+  "description": "Austragungsorte, Sieger und Siegertitel des deutschsprachigen Musikwettbewerbs Grand Prix der Volksmusik.",
+  "category": "music",
+  "source": "https://de.wikipedia.org/wiki/Grand_Prix_der_Volksmusik",
+  "source_url": "https://de.wikipedia.org/wiki/Grand_Prix_der_Volksmusik",
+  "updated": "2027-01",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "winning_song",
+      "label": "Winning Song",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1986",
+      "location": "Wien",
+      "winner": "Nella Martinetti (Schweiz)",
+      "winning_song": "„Bella Musica“"
+    },
+    {
+      "year": "1987",
+      "location": "Dortmund",
+      "winner": "Maja Brunner (Schweiz)",
+      "winning_song": "„Das kommt uns spanisch vor“"
+    },
+    {
+      "year": "1988",
+      "location": "Zürich",
+      "winner": "Original Naabtal Duo (Deutschland)",
+      "winning_song": "„Patrona Bavariae“"
+    },
+    {
+      "year": "1989",
+      "location": "Linz",
+      "winner": "Stefan Mross (Deutscher für Österreich startend)",
+      "winning_song": "„Heimwehmelodie“"
+    },
+    {
+      "year": "1990",
+      "location": "Saarbrücken",
+      "winner": "Kastelruther Spatzen (Südtiroler für Deutschland startend)",
+      "winning_song": "„Tränen passen nicht zu dir“"
+    },
+    {
+      "year": "1991",
+      "location": "Innsbruck",
+      "winner": "Alpentrio Tirol (Österreich)",
+      "winning_song": "„Hast a bisserl Zeit für mi“"
+    },
+    {
+      "year": "1992",
+      "location": "Zürich",
+      "winner": "Stefanie Hertel (Deutschland)",
+      "winning_song": "„Über jedes Bacherl geht a Brückerl“"
+    },
+    {
+      "year": "1993",
+      "location": "Rostock",
+      "winner": "Die jungen Klostertaler (Österreich)",
+      "winning_song": "„An a Wunder hob i g'laubt“"
+    },
+    {
+      "year": "1994",
+      "location": "Zürich",
+      "winner": "Henry Arland mit Hansi und Maxi (Deutschland)",
+      "winning_song": "„Echo der Berge“"
+    },
+    {
+      "year": "1995",
+      "location": "Wien",
+      "winner": "Géraldine Olivier (Schweiz)",
+      "winning_song": "„Nimm dir wieder einmal Zeit“"
+    },
+    {
+      "year": "1996",
+      "location": "Mainz",
+      "winner": "Daniela und Dirk (Schweiz)",
+      "winning_song": "„Monte Cristallo“"
+    },
+    {
+      "year": "1997",
+      "location": "Zürich",
+      "winner": "Sandra Weiss (Schweiz)",
+      "winning_song": "„Ich suche nicht das Paradies“"
+    },
+    {
+      "year": "1998",
+      "location": "Wien",
+      "winner": "Francine Jordi (Schweiz)",
+      "winning_song": "„Das Feuer der Sehnsucht“"
+    },
+    {
+      "year": "1999",
+      "location": "Erfurt",
+      "winner": "Monique (Schweiz)",
+      "winning_song": "„Einmal so, einmal so“"
+    },
+    {
+      "year": "2000",
+      "location": "Zürich",
+      "winner": "Oswald Sattler & Jantje Smit (Südtirol)",
+      "winning_song": "„Ich zeig dir die Berge“"
+    },
+    {
+      "year": "2001",
+      "location": "Wien",
+      "winner": "Marianne Cathomen (Schweiz)",
+      "winning_song": "„Hey Baby, küss mich noch mal“"
+    },
+    {
+      "year": "2002",
+      "location": "Meran",
+      "winner": "Nockalm Quintett & Stephanie (Österreich)",
+      "winning_song": "„Dort auf Wolke Sieben“"
+    },
+    {
+      "year": "2003",
+      "location": "Rust",
+      "winner": "Marc Pircher (Österreich)",
+      "winning_song": "„Hey Diandl, spürst es so wia i“"
+    },
+    {
+      "year": "2004",
+      "location": "Wien",
+      "winner": "Die Ladiner (Südtirol)",
+      "winning_song": "„Beuge dich vor grauem Haar“"
+    },
+    {
+      "year": "2005",
+      "location": "Zürich",
+      "winner": "Die Psayrer mit Barbara (Südtirol)",
+      "winning_song": "„Berge im Feuer“"
+    },
+    {
+      "year": "2006",
+      "location": "München",
+      "winner": "Rudy Giovannini, Belsy und der Coro Monti Pallidi (Südtirol)",
+      "winning_song": "„Salve Regina“"
+    },
+    {
+      "year": "2007",
+      "location": "Wien",
+      "winner": "Sigrid & Marina mit den Zillertaler Haderlumpen (Österreich)",
+      "winning_song": "„Alles hat zwei Seiten“"
+    },
+    {
+      "year": "2008",
+      "location": "Zürich",
+      "winner": "Die Klostertaler (Österreich)",
+      "winning_song": "„Heimat ist dort wo die Berge sind“"
+    },
+    {
+      "year": "2009",
+      "location": "München",
+      "winner": "Vincent und Fernando (Südtirol)",
+      "winning_song": "„Der Engel von Marienberg“"
+    },
+    {
+      "year": "2010",
+      "location": "Wien",
+      "winner": "Belsy und Florian Fesl (Deutschland)",
+      "winning_song": "„I hab Di gern“"
+    }
+  ],
+  "meta": {
+    "title": "Sieger des Grand Prix der Volksmusik - Free Download",
+    "description": "Austragungsorte, Sieger und Siegertitel des deutschsprachigen Musikwettbewerbs Grand Prix der Volksmusik. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sieger des Grand Prix der Volksmusik | ListBase",
+    "seo_description": "Download Sieger des Grand Prix der Volksmusik — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://de.wikipedia.org/wiki/Grand_Prix_der_Volksmusik"
+    ]
+  }
+}

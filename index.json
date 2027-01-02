@@ -1,8 +1,8 @@
 {
   "lang": "de",
-  "generated": "2027-01-01T02:18:20.275Z",
-  "total_datasets": 681,
-  "total_records": 1903966,
+  "generated": "2027-01-02T02:27:45.902Z",
+  "total_datasets": 682,
+  "total_records": 1903991,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "politics",
@@ -8174,6 +8174,31 @@
         "xlsx": {
           "name": "de-eurovision-teilnahmen_DE.xlsx",
           "size": 13263
+        }
+      }
+    },
+    {
+      "id": "de-grand-prix-der-volksmusik-sieger",
+      "name": "Sieger des Grand Prix der Volksmusik",
+      "category": "music",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "location",
+        "winner",
+        "winning_song"
+      ],
+      "source": "https://de.wikipedia.org/wiki/Grand_Prix_der_Volksmusik",
+      "updated": "2027-01",
+      "size": 5831,
+      "files": {
+        "csv": {
+          "name": "de-grand-prix-der-volksmusik-sieger_DE.csv",
+          "size": 2165
+        },
+        "xlsx": {
+          "name": "de-grand-prix-der-volksmusik-sieger_DE.xlsx",
+          "size": 8240
         }
       }
     },
